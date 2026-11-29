@@ -26,6 +26,5 @@ New places (new pin + existing pin by another creator, 0 m):
 Part-vs-whole:
 14. The Vanderbilt Acorns at Grand Central (@kligerman.ad) shares a point with the Grand Central tour and four pins.
 15. 1107 Fifth Avenue: @notenoughangers now has two pins at the same point ("1107 Fifth Avenue" and "Marjorie Merriweather Post's Front Door"). Make it a place?
-| 4 | https://www.instagram.com/reel/DgH-h61MyG5/ | unknown | Instagram returns nothing for this post (embed disabled or deleted) |
 
 Already in the catalogue, skipped: Noguchi Museum (Dfm-9u3Pbl5), Unfinished Arch (DfnbBDWSsjW), Stourhead (DfwhT1gESuc), BMW Headquarters (DfxLjfDAzpo).
