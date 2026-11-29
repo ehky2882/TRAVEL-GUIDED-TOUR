@@ -119,7 +119,7 @@ WDQS = "https://query.wikidata.org/sparql"
 
 # A descriptive User-Agent is REQUIRED by WDQS policy; an anonymous or
 # library-default agent is throttled or refused.
-UA = "AtlasPlaceSpine/1.0 (https://dozent.world; edward.yung@gmail.com)"
+UA = "AtlasPlaceSpine/1.0 (https://dozent.world; hello@dozent.world)"
 
 TIMEOUT_S = 55          # WDQS enforces 60; stay under it.
 SLEEP_S = 1.0           # WDQS is a free shared service.

@@ -68,7 +68,7 @@ WDQS = "https://query.wikidata.org/sparql"
 
 # A descriptive User-Agent is REQUIRED by the WDQS policy; an anonymous or
 # library-default agent is throttled or refused.
-UA = "AtlasPlaceSpine/1.0 (https://dozent.world; edward.yung@gmail.com)"
+UA = "AtlasPlaceSpine/1.0 (https://dozent.world; hello@dozent.world)"
 
 # WDQS enforces 60 s. Stay well under it — a tile that times out returns
 # nothing, and a silently empty tile is the failure this script exists to
