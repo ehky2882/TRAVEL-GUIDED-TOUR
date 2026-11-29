@@ -9089,6 +9089,16 @@
       "avatarEmoji": "📷",
       "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
       "websiteURL": "https://www.instagram.com/lateadulting/"
+    },
+    {
+      "id": "2FD2E105-DA33-5234-AE6C-48E09DA81FC6",
+      "displayName": "Instagram @cvlager",
+      "platform": "instagram",
+      "handle": "cvlager",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/cvlager/"
     }
   ],
   "tours": [
@@ -443380,6 +443390,99 @@
         "Commerce",
         "Designed by a Master",
         "Frank Lloyd Wright"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "0935A542-FC79-55E4-B5D3-16874675D36B",
+      "createdAt": "2026-11-29",
+      "title": "Imanishi Motoakasaka Building",
+      "shortDescription": "A post by @tokyo.like.a.local on Instagram.",
+      "longDescription": "”Imanishi Motoakasaka Building” Did you know there is a building in central Tokyo that looks like a giant combat mecha or an anime spaceship docking bay? ”Imanishi Motoakasaka Building” is one of the wildest architectural relics from Japan’s bubble era! 🛸✨ Designed in 1991 by cult postmodern architect ”Shin Takamatsu”, this metallic fortress completely rejects conventional commercial architecture. Clad in polished black granite and studded with high-precision stainless steel cylinders, bolts, and mechanical fins, the facade resembles a futuristic industrial machine frozen right in the middle of a quiet urban street! 💡 Why travelers & sci-fi fans are obsessed with this spot: 🤖 ”Cyberpunk Machine Aesthetic:” Marvel at the intricate array of bolted steel nozzles, metallic fins, and high-tech detailing that looks straight out of a classic 90s anime. 🪨 ”Heavy Granite Meets Industrial Steel:” Feel the immense physical weight of monolithic stone contrasted against ultra-sleek, gleaming metallic elements. 📍 ”Ultimate Hidden Architectural Gem:” Discover a surreal secret structure tucked away in the backstreets between Akasaka-mitsuke and the Imperial Akasaka Estate. 📍 ”Imanishi Motoakasaka Building” 📍 1-1-10 Motoakasaka, Minato-ku, Tokyo 🚶‍♂️ 4-min walk from Akasaka-mitsuke Station (Ginza & Marunouchi Lines) / Nagatacho Station Architect: Shin Takamatsu Year Completed: 1991 🏛️ SAVE THIS for your Tokyo cyberpunk & architecture guide! 🤖⚡️✨ Follow @tokyo.like.a.local for more iconic architecture & design spots in Tokyo! 🗼✨ — #tokyoarchitecture #shintakamatsu #architecture #akasakamitsuke #japanarchitecture",
+      "makerId": "2611D8E7-9861-5467-B8C2-B78E6FE6BAC2",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/imanishi-motoakasaka-building-tokyolikealocal_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DfFJxnozwI4/",
+      "sourceAuthor": "@tokyo.like.a.local",
+      "stops": [
+        {
+          "id": "13E623DF-BF6E-579B-91ED-9368DCA64758",
+          "order": 0,
+          "title": "Imanishi Motoakasaka Building",
+          "caption": "”Imanishi Motoakasaka Building” Did you know there is a building in central Tokyo that looks like a giant combat mecha or an anime spaceship docking bay? ”Imanishi Motoakasaka Building” is one of the wildest architectural relics from Japan’s bubble era! 🛸✨ Designed in 1991 by cult postmodern architect ”Shin Takamatsu”, this metallic fortress completely rejects conventional commercial architecture. Clad in polished black granite and studded with high-precision stainless steel cylinders, bolts, and mechanical fins, the facade resembles a futuristic industrial machine frozen right in the middle of a quiet urban street! 💡 Why travelers & sci-fi fans are obsessed with this spot: 🤖 ”Cyberpunk Machine Aesthetic:” Marvel at the intricate array of bolted steel nozzles, metallic fins, and high-tech detailing that looks straight out of a classic 90s anime. 🪨 ”Heavy Granite Meets Industrial Steel:” Feel the immense physical weight of monolithic stone contrasted against ultra-sleek, gleaming metallic elements. 📍 ”Ultimate Hidden Architectural Gem:” Discover a surreal secret structure tucked away in the backstreets between Akasaka-mitsuke and the Imperial Akasaka Estate. 📍 ”Imanishi Motoakasaka Building” 📍 1-1-10 Motoakasaka, Minato-ku, Tokyo 🚶‍♂️ 4-min walk from Akasaka-mitsuke Station (Ginza & Marunouchi Lines) / Nagatacho Station Architect: Shin Takamatsu Year Completed: 1991 🏛️ SAVE THIS for your Tokyo cyberpunk & architecture guide! 🤖⚡️✨ Follow @tokyo.like.a.local for more iconic architecture & design spots in Tokyo! 🗼✨ — #tokyoarchitecture #shintakamatsu #architecture #akasakamitsuke #japanarchitecture",
+          "latitude": 35.678165,
+          "longitude": 139.734344,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/imanishi-motoakasaka-building-tokyolikealocal_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 35.678165,
+      "centroidLongitude": 139.734344,
+      "city": "Tokyo",
+      "country": "Japan",
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Contemporary",
+        "Designed by a Master",
+        "Shin Takamatsu"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7C8FC4C0-9361-5A30-ACC9-040C4BE2E0E4",
+      "createdAt": "2026-11-29",
+      "title": "Macchina",
+      "shortDescription": "A post by @cvlager on Instagram.",
+      "longDescription": "Amazing coffee and Zonda! ☕️",
+      "makerId": "2FD2E105-DA33-5234-AE6C-48E09DA81FC6",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/macchina-cvlager_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgR_phoMKel/",
+      "sourceAuthor": "@cvlager",
+      "stops": [
+        {
+          "id": "7F2E9FAF-5D2E-5AB2-86DA-7F3ED469E265",
+          "order": 0,
+          "title": "Macchina",
+          "caption": "Amazing coffee and Zonda! ☕️",
+          "latitude": 22.280805,
+          "longitude": 114.180988,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/macchina-cvlager_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 22.280805,
+      "centroidLongitude": 114.180988,
+      "city": "Hong Kong",
+      "country": "Hong Kong",
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Engineering",
+        "Hidden Gem"
       ],
       "priceUSD": 0
     }
