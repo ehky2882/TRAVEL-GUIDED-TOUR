@@ -17,7 +17,7 @@ Mostly architecture (Glenstone, Milwaukee City Hall, Miho Museum, Lingotto, Guar
 
 ## Not pinned (11)
 
-Four were already live and four are held. The held list, with URLs, is in `status/owner/pin-batch-261129.md`.
+Four were already live. Ed dropped the other four on 2026-11-29: Museum SAN (DgDWMTqBTwE, a second take by the same creator), Arcadia CA (DfsJhe0IKrq, several buildings), the 1970s Toronto plaza (Df2Y92wsk9w, unidentified) and DgH-h61MyG5 (dead post).
 
 ## Environment
 
@@ -27,4 +27,4 @@ Four were already live and four are held. The held list, with URLs, is in `statu
 
 ## For Edward
 
-Fifteen place questions and four held posts are in `status/owner/pin-batch-261129.md`.
+Fifteen place questions are in `status/owner/pin-batch-261129.md`.
