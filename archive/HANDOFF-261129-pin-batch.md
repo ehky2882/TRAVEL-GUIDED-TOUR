@@ -1,8 +1,8 @@
 # Handoff 2026-11-29: 39-pin triage batch (36 creators)
 
-Ed pasted 50 links (46 Instagram, 4 TikTok), "new links started 11/13". They were triaged, read by hand, and 39 were pinned. A 40th, the Imanishi Motoakasaka Building, and a 41st, Macchina (the Pagani Zonda café, @cvlager, Centre Point, 181 Gloucester Rd, Wan Chai), were added once Ed supplied their addresses (Imanishi: 1-1-16 Motoakasaka, GSI block-level coordinate).
+Ed pasted 50 links (46 Instagram, 4 TikTok), "new links started 11/13". They were triaged, read by hand, and 39 were pinned. A 40th, the Imanishi Motoakasaka Building, and a 41st, Macchina (the Pagani Zonda café, @cvlager, Centre Point, 181 Gloucester Rd, Wan Chai), were added once Ed supplied their addresses, and a 42nd, the former front door of Marjorie Merriweather Post's apartment at 1107 Fifth Ave, once Ed confirmed it is a different post from the existing 1107 Fifth pin (Imanishi: 1-1-16 Motoakasaka, GSI block-level coordinate).
 
-## Pinned (41)
+## Pinned (42)
 
 Mostly architecture (Glenstone, Milwaukee City Hall, Miho Museum, Lingotto, Guardian Building, Fallingwater, Hollyhock House, the V. C. Morris shop, MOA at UBC), plus three NYC food posts (Sea & Sea, Renee's Kitchenette, Church of Sweden Café) and Jade Mountain in Saint Lucia (the first Saint Lucian content).
 
@@ -17,7 +17,7 @@ Mostly architecture (Glenstone, Milwaukee City Hall, Miho Museum, Lingotto, Guar
 
 ## Not pinned (11)
 
-Four were already live and five are held. The held list, with URLs, is in `status/owner/pin-batch-261129.md`.
+Four were already live and four are held. The held list, with URLs, is in `status/owner/pin-batch-261129.md`.
 
 ## Environment
 
@@ -27,4 +27,4 @@ Four were already live and five are held. The held list, with URLs, is in `statu
 
 ## For Edward
 
-Fourteen place questions and seven held posts are in `status/owner/pin-batch-261129.md`.
+Fifteen place questions and four held posts are in `status/owner/pin-batch-261129.md`.

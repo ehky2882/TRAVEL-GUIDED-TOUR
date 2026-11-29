@@ -443485,6 +443485,51 @@
         "Hidden Gem"
       ],
       "priceUSD": 0
+    },
+    {
+      "id": "3D9BE41B-35AD-59C7-8786-DBDE0F8DD8C0",
+      "createdAt": "2026-11-29",
+      "title": "Marjorie Merriweather Post's Front Door",
+      "shortDescription": "A post by @notenoughangers on Instagram.",
+      "longDescription": "I had to stop and admire the former front door! #nychistory #prewar #gildedage #fifthave",
+      "makerId": "FAE1C1E9-89E7-523B-8BF1-D3017DE33F63",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/marjorie-merriweather-post-s-front-door-notenoughangers_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/Df3LpNwCw1Q/",
+      "sourceAuthor": "@notenoughangers",
+      "stops": [
+        {
+          "id": "AA5A14CC-1ED2-5C9F-9A4F-39C517F2EEA8",
+          "order": 0,
+          "title": "Marjorie Merriweather Post's Front Door",
+          "caption": "I had to stop and admire the former front door! #nychistory #prewar #gildedage #fifthave",
+          "latitude": 40.7850986,
+          "longitude": -73.9575907,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/marjorie-merriweather-post-s-front-door-notenoughangers_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.7850986,
+      "centroidLongitude": -73.9575907,
+      "city": "New York",
+      "country": "United States",
+      "primaryCategory": "history",
+      "tags": [
+        "History",
+        "Gilded Age",
+        "Notable Building"
+      ],
+      "priceUSD": 0
     }
   ]
 }
