@@ -27,4 +27,4 @@ Four were already live. Ed dropped the other four on 2026-11-29: Museum SAN (DgD
 
 ## For Edward
 
-Fifteen place questions are in `status/owner/pin-batch-261129.md`.
+Ed answered all fifteen place questions "yes" on 2026-11-29. Ten new places (Central Park Tower, Fallingwater, Sea & Sea, Chicago Board of Trade Building, Museum of Anthropology at UBC, Hatoya Hotel, Arcosanti, Guardian Building, Church of Sweden Café, 1107 Fifth Avenue) and five joins (NACT, Mercedes-Benz Museum, Les Tours Aillaud, Hollyhock House, and the Vanderbilt Acorns into Grand Central Terminal), all 0 m. Places 610 → 620. The owner item is cleared.

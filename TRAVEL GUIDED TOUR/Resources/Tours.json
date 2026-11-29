@@ -173784,7 +173784,8 @@
       "tourIds": [
         "6883A947-1F9F-5B28-8A6F-878C3966DE19",
         "E58C1109-23E7-5D7E-AB86-233AB930A6A8",
-        "11F7DFB1-AF93-522D-A927-DBCE3DA4C9D7"
+        "11F7DFB1-AF93-522D-A927-DBCE3DA4C9D7",
+        "29111B4F-D6B3-56D3-B104-7BD34F0917DA"
       ]
     },
     {
@@ -174622,7 +174623,8 @@
         "F4E16DB9-C6CB-5586-82E0-24C55F434947",
         "11DE617D-E034-5FC9-9198-6AE97034BC41",
         "D9535C7B-5DC2-58C3-9C1D-CF6DC3F2BAF6",
-        "29FED271-CFAD-50B9-94D4-01EA5E56BB36"
+        "29FED271-CFAD-50B9-94D4-01EA5E56BB36",
+        "3EB1112A-2084-5F4D-B999-C9C95EC6F3A2"
       ]
     },
     {
@@ -176377,7 +176379,8 @@
       "additionalImageURLs": null,
       "tourIds": [
         "E2792600-DE3D-5D1D-B0E2-581043AD85FA",
-        "86AA69D9-C9E2-5999-8950-741EF849B813"
+        "86AA69D9-C9E2-5999-8950-741EF849B813",
+        "4B2D7D2E-779D-5C1D-8149-1962A3F0D725"
       ]
     },
     {
@@ -176607,7 +176610,8 @@
       "tourIds": [
         "7c53e4fa-c0ed-5016-a731-ea51a3828866",
         "F298ECD1-84CA-5806-A234-5C2707E294CA",
-        "4CC98F15-08E5-5E75-8D59-AC65C27AB0F2"
+        "4CC98F15-08E5-5E75-8D59-AC65C27AB0F2",
+        "2BCDAC9B-44D9-54FB-862F-D8F0DBA30948"
       ]
     },
     {
@@ -180061,7 +180065,8 @@
       "additionalImageURLs": null,
       "tourIds": [
         "726c0fd2-ae39-5ed5-b84c-20c6783e67f5",
-        "0758555B-6807-5AB1-8E54-1CB2B4B2DAF3"
+        "0758555B-6807-5AB1-8E54-1CB2B4B2DAF3",
+        "7E9D5CEE-5F6D-5C66-9258-63BDF5461C70"
       ]
     },
     {
@@ -181077,6 +181082,156 @@
       "tourIds": [
         "C7610C0B-7F78-5F9E-9B29-225BE03786C5",
         "3FD970E0-DE37-5D13-9E5C-4639E7C5742B"
+      ]
+    },
+    {
+      "id": "24621302-350c-598e-a2c7-12b01f4788b1",
+      "name": "Central Park Tower",
+      "description": null,
+      "latitude": 40.7663896,
+      "longitude": -73.9809959,
+      "city": "New York",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "9645858A-2A4C-55B6-AE89-6B5503AA3630",
+        "D6D1E71D-1F15-52CB-8E01-FF50AF42FD0D"
+      ]
+    },
+    {
+      "id": "37f76186-40ae-53db-93f3-609dbc240531",
+      "name": "Fallingwater",
+      "description": null,
+      "latitude": 39.9062558,
+      "longitude": -79.4679276,
+      "city": "Mill Run",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "D42165BC-B18A-5860-BF1C-DF9178DCBBC9",
+        "DB2046A1-4EB2-5048-A469-76046751D91F"
+      ]
+    },
+    {
+      "id": "75026d42-83ec-5290-b0ca-21b7cb978845",
+      "name": "Sea & Sea",
+      "description": null,
+      "latitude": 40.8015934,
+      "longitude": -73.949073,
+      "city": "New York",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "A5A24EDA-8BDB-5AC6-8E2E-CC36EAE5E3A4",
+        "C7A1F3F9-F9ED-579D-969A-4912C2E0B86B"
+      ]
+    },
+    {
+      "id": "bcfd08eb-3ef3-5074-b266-d596ca03e9b5",
+      "name": "Chicago Board of Trade Building",
+      "description": null,
+      "latitude": 41.87745,
+      "longitude": -87.631785,
+      "city": "Chicago",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "1328F132-7D89-556A-A116-5DE3E6C89324",
+        "13CB043B-D0D6-5B37-B7F0-D58587E8DCAF"
+      ]
+    },
+    {
+      "id": "89a56906-f5da-5cf5-81a6-7c79f68a8f6c",
+      "name": "Museum of Anthropology at UBC",
+      "description": null,
+      "latitude": 49.2694691,
+      "longitude": -123.2594145,
+      "city": "Vancouver",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "E0848661-7021-5CC0-81C8-A300184B516A",
+        "45793F2F-B659-5C7E-A146-6125477FE15E"
+      ]
+    },
+    {
+      "id": "bc676304-e622-52f7-8fff-00dd9a23fa5a",
+      "name": "Hatoya Hotel",
+      "description": null,
+      "latitude": 34.9648125,
+      "longitude": 139.0889375,
+      "city": "Itō",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "B216B6C5-7F48-5395-B38C-0DE1104AA074",
+        "62348700-B99F-517F-865A-56D5E965CB66"
+      ]
+    },
+    {
+      "id": "05142e1d-cc26-54fe-8c5c-d3d92c2b9811",
+      "name": "Arcosanti",
+      "description": null,
+      "latitude": 34.34278,
+      "longitude": -112.10063,
+      "city": "Mayer",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "9E20EAAB-03B4-5EA0-8FFC-502B33DDA394",
+        "1DDAD284-A131-5E73-A821-89E4E246C2B7"
+      ]
+    },
+    {
+      "id": "e73b36be-bbf6-5fd9-b21d-0d1d4ef21fcf",
+      "name": "Guardian Building",
+      "description": null,
+      "latitude": 42.32952,
+      "longitude": -83.04606,
+      "city": "Detroit",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "225BF3A5-52F1-5F92-9526-E2E1E6B0EC9C",
+        "D07A81DC-2682-5A48-BEA7-AB783CC7EA9B"
+      ]
+    },
+    {
+      "id": "afc8d2d2-df12-5653-aeb1-89781cf41edb",
+      "name": "Church of Sweden Café",
+      "description": null,
+      "latitude": 40.7571796,
+      "longitude": -73.9774102,
+      "city": "New York",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "72D63BBA-7133-5739-966D-9F3C331B2EA3",
+        "A1D83836-C3FA-53B4-9997-96B9B5DD0990"
+      ]
+    },
+    {
+      "id": "eadbfe94-bcd1-5155-9421-7bef2b34bf80",
+      "name": "1107 Fifth Avenue",
+      "description": null,
+      "latitude": 40.7850986,
+      "longitude": -73.9575907,
+      "city": "New York",
+      "address": null,
+      "heroImageURL": null,
+      "additionalImageURLs": null,
+      "tourIds": [
+        "B9401085-7AAA-52F0-9DED-53AB42D08B4D",
+        "3D9BE41B-35AD-59C7-8786-DBDE0F8DD8C0"
       ]
     }
   ],
