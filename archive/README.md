@@ -420,3 +420,4 @@ Full text for every one of them is in
 - [HANDOFF-261127-puglia.md](HANDOFF-261127-puglia.md) — **Puglia batch:** Atlas Studio BRI (76th studio) launches with 5 singles across Puglia; 2 new architect tags (De Giglio, Cicciomessere); no place questions.
 - [HANDOFF-261126-lombardy.md](HANDOFF-261126-lombardy.md) — **Lombardy batch:** Atlas Studio LOM (74th studio) launches with 16 singles, MIL +3; 7 new architect tags; one place question (Villa Necchi).
 - [HANDOFF-261129-pin-batch.md](HANDOFF-261129-pin-batch.md) — **39-pin triage batch** from 36 creators (23 new), first Saint Lucia content; 14 place questions + 7 held posts for Edward.
+- [HANDOFF-261130-pin-batch.md](HANDOFF-261130-pin-batch.md) — **36-pin triage batch** from 23 Instagram creators (10 new); 12 place questions + 1 held post for Edward.
