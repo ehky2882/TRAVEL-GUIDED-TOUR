@@ -5951,6 +5951,16 @@
       "websiteURL": null
     },
     {
+      "id": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "displayName": "Atlas Studio GRO",
+      "platform": "dozent",
+      "handle": "atlas.gro",
+      "avatarURL": null,
+      "avatarEmoji": "🇪🇸",
+      "bio": "Atlas Studio's Girona bureau: the widest Gothic nave in the world at the top of ninety steps; river houses that were grey until the 1980s; a red iron bridge from Eiffel's company; a flour mill dressed up by Rafael Masó; and the Roca brothers' kitchens, from three Michelin stars to an ice cream counter.",
+      "websiteURL": null
+    },
+    {
       "id": "AC52DD77-1381-5650-8B5F-62BC5EF4D2B3",
       "displayName": "TikTok @agathusstudios",
       "platform": "tiktok",
@@ -23700,9 +23710,9 @@
         "3A61D9A3-8787-4AD2-B754-F33B3FFB03EB",
         "EC39474D-A865-4751-84B5-27F7895109AA",
         "8ED8CB10-3E8A-4C09-AFFD-356102F75948",
+        "003cb329-f177-5d22-9f1b-9dc1aa0f19d2",
         "668f0e85-d032-57a2-b906-1654caf1f6c2",
-        "00b0f205-5245-58a1-82a3-6b47cc7261d9",
-        "7fd6b9a9-f997-555b-92cc-e087df352ac3"
+        "00b0f205-5245-58a1-82a3-6b47cc7261d9"
       ],
       "primaryCategory": "literature",
       "tags": [
@@ -46286,11 +46296,11 @@
         "463962a5-669f-5d58-9c35-7be9a99dfe1b",
         "de8989de-b757-5ffd-82cc-82f6ee3d17f6",
         "f8c2a6e1-9b43-4e54-8a06-3c9e7b2d1f98",
+        "afa27edf-fbb8-57e1-9194-44b47024473c",
         "c9eb87c3-d8d6-5a8b-9ef1-e959a7495d30",
         "6428989c-e2b1-5c2b-8b4e-f7e017918af6",
         "F36BF447-B03A-5C48-986C-0F9F2C68E7CD",
-        "b794fa21-1665-4f09-bf8f-ce6ce68fff9b",
-        "675cff67-7f73-543a-8339-61b55d4a8ec8"
+        "b794fa21-1665-4f09-bf8f-ce6ce68fff9b"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -79426,8 +79436,8 @@
         "54fd0804-2858-5002-82f4-8f27a02b24fe",
         "9f48ffaf-5128-5c14-b945-630978f6e185",
         "04429cad-7f7e-52d5-9f1c-ca7c77b26471",
-        "b57293ab-8421-54c1-b750-580af0a53a30",
-        "75db02b7-50c7-59fa-9dac-1a400182cadc"
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "b57293ab-8421-54c1-b750-580af0a53a30"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -86623,10 +86633,10 @@
         "9b67b300-1f87-570f-96e4-c77186d445ed",
         "24a3b3ef-9ae7-5d1f-bcc3-e28cb0aa65a2",
         "1acbaeeb-ba40-5c80-88a2-a7e51c060d10",
+        "983ce3b3-610b-5a66-8354-9c23ef6df197",
         "506a89b5-7917-5ddd-a17a-fe97a9e5850a",
         "73a7f84f-5eb3-570b-9d0c-ba613f7f2d1d",
-        "346e343c-a9fd-5542-99db-126e36904781",
-        "6428989c-e2b1-5c2b-8b4e-f7e017918af6"
+        "346e343c-a9fd-5542-99db-126e36904781"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -92346,13 +92356,13 @@
       "country": "Spain",
       "relatedTourIds": [
         "b4f87483-ebae-567e-896f-b7b4042ca34a",
+        "3bddbb7a-6858-5dd5-be20-61894d32427c",
         "e98bc0b4-2984-51a7-8bf9-d247d1d1d4f2",
         "64d99140-a75c-5332-8f2c-171b8f344c4e",
         "1fc56f3c-0d32-5a0c-8ebe-a52844d28cf2",
         "92f37b11-9516-53ee-8255-1303c088a097",
         "45fc4e96-4d9c-5a6a-9d8f-aae30897aaff",
-        "fd836835-98e7-5174-b87c-5d4b63fa08e9",
-        "79A79A2C-DC49-4C42-8FD0-4C2B0ADF54E5"
+        "fd836835-98e7-5174-b87c-5d4b63fa08e9"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -92791,8 +92801,8 @@
         "42927d59-4ee8-5f54-85b1-5cd07bfcdb40",
         "8a734239-474d-56a3-ab5f-16f502d48def",
         "e205b670-1574-5402-9f44-6bb2122d91e7",
-        "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
-        "19452F7C-FDF6-5BF2-881E-3688C0594C1B"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "734e5f61-f82f-52b1-ab20-4639a5c99d3a"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -92954,10 +92964,10 @@
         "0165232e-3d55-5685-a448-a7bf5afece8f",
         "ab09a95e-e50a-52fa-b42b-9800bffe8d09",
         "42927d59-4ee8-5f54-85b1-5cd07bfcdb40",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
         "5e78d185-f167-5bb9-bfe2-9106957897ac",
-        "003f73f6-456d-5a12-ba47-e3558f7eb277",
-        "b1fb37af-feb1-5d87-be76-7540c2768cc1",
-        "43421C52-997D-567B-B860-C0EC0B72BE8F"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "003f73f6-456d-5a12-ba47-e3558f7eb277"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -93574,10 +93584,10 @@
         "c9f3078e-7d07-5530-aef1-e4cf255b9e09",
         "89f876ec-c28d-5a1f-9603-31c4706bdf65",
         "42927d59-4ee8-5f54-85b1-5cd07bfcdb40",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
         "8e8cfd3d-279e-5d8c-ac59-0134465d123e",
         "34887987-540B-4388-839D-D0CD4BD5BBCE",
-        "726c0fd2-ae39-5ed5-b84c-20c6783e67f5",
-        "ed91593f-60d4-597c-86c5-cd8e6efaf207"
+        "726c0fd2-ae39-5ed5-b84c-20c6783e67f5"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -101144,11 +101154,11 @@
         "ACE22085-56A5-538F-8F6C-713074E072A1",
         "fe8af15c-f542-5dd2-be52-a39a052052da",
         "04429cad-7f7e-52d5-9f1c-ca7c77b26471",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
         "30ddfe99-5f42-56dc-8bea-fd05a38724f2",
         "2e0198e7-55ff-5f65-a197-6c1be6d7319a",
         "194398fe-4c19-5c96-8ab4-60f690c06f1d",
-        "2864f0e2-951e-54bb-afe1-bcc732f69d95",
-        "8f5cab88-5bbf-5232-9cca-9f0a678ed055"
+        "2864f0e2-951e-54bb-afe1-bcc732f69d95"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -117142,11 +117152,11 @@
         "70cf47eb-947f-5f56-bfa2-8b3177886871",
         "b2d278dc-b373-5b6a-8082-bd0fc44766e7",
         "46ae1b3d-591c-513f-bb30-318a1333c60b",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
         "79FED394-1311-4446-A55C-9BEC9C772081",
         "CF1FAC10-88A3-51D1-AFC9-4CA6CF5569F5",
         "9776d9ce-94c5-490d-a0d8-cb5a0241d83f",
-        "44435929-e4f2-5dbd-a6d7-d96b42d25097",
-        "98f0406d-f7fa-531f-8db0-540bcb932621"
+        "44435929-e4f2-5dbd-a6d7-d96b42d25097"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -119043,8 +119053,8 @@
         "1c1b956a-4b83-5a3f-8f89-c29965091c1f",
         "eea68c3b-8c58-58bb-bb18-830b9d984ee4",
         "80a47940-55b3-506f-b20c-e734de5e589f",
-        "98f0406d-f7fa-531f-8db0-540bcb932621",
-        "bc6ad19d-3355-5a1b-9fb5-f2317d266d7e"
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "98f0406d-f7fa-531f-8db0-540bcb932621"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -125410,11 +125420,11 @@
         "03c18be5-fa1d-502c-bee2-da87aca34151",
         "ada17ad9-8c2d-5e74-b104-88c92eec5299",
         "d96f4611-cbf7-56c4-9e9b-2f1c5cbb0900",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
         "54acd589-bb34-57ca-98df-4f220870468f",
         "e1c6669c-67b2-5c1c-ac8a-76db540d86bd",
         "1c1b956a-4b83-5a3f-8f89-c29965091c1f",
-        "7efd2038-8b5d-5652-ac25-e5b644b83371",
-        "B8BDA2BF-FA8E-5902-809E-F6AE24E7EEEE"
+        "7efd2038-8b5d-5652-ac25-e5b644b83371"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -134665,8 +134675,8 @@
         "30ddfe99-5f42-56dc-8bea-fd05a38724f2",
         "1af8c5fc-a882-580b-9ab7-7c68ffd9c19f",
         "867fc656-e20a-569f-a0a5-297e6fbc00a6",
-        "194398fe-4c19-5c96-8ab4-60f690c06f1d",
-        "9f48ffaf-5128-5c14-b945-630978f6e185"
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "194398fe-4c19-5c96-8ab4-60f690c06f1d"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -140431,7 +140441,7 @@
         "5fe721f4-2bf9-5d47-afcf-6eda222ac5a3",
         "92041407-6b30-5d78-a03e-8802b4161918",
         "824c0c6e-c104-511d-bc83-131831982977",
-        "aa220274-aadd-51cd-88c7-60654c1c13f1"
+        "5a20db35-fef4-5b9f-8213-239e24093f65"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -144391,10 +144401,10 @@
         "19ca1ab2-8a69-5931-9fe8-ac64e6143565",
         "b36072b2-2d64-505c-aa5e-93f8b72c4fa3",
         "b6723c09-a77e-51ca-8ccd-0065488e1438",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
         "8244e8c6-2039-5866-be1b-1887d22ac56d",
         "ae20b167-fe77-51bf-ac3f-96499b418250",
-        "aac3a9e4-7a9e-5476-b40c-bbe3bf6495ef",
-        "3caaeeb7-b8b3-5dc2-a2ad-a4a326362405"
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -145479,12 +145489,12 @@
       "relatedTourIds": [
         "13f598f3-b6e5-5653-9481-daab905ff60d",
         "9db246ee-f617-5efa-ae09-988b9b448806",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
         "f67f6de1-e449-5b31-bb9c-8be2905e7b9a",
         "FAEC55D1-8D65-5063-9A28-E46C0187E274",
         "f0ff8c57-b498-53d5-9738-58f3f4904243",
         "37f20d89-88ab-523e-a780-59653982d91b",
-        "7efd2038-8b5d-5652-ac25-e5b644b83371",
-        "dd2fb227-ec66-5e26-a4ec-e65dc08f61fb"
+        "7efd2038-8b5d-5652-ac25-e5b644b83371"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -147026,10 +147036,10 @@
         "42369150-d506-5e79-bc30-052ba3600a3e",
         "ae3102d8-45ad-5490-8e7f-8ea66d83254b",
         "75db02b7-50c7-59fa-9dac-1a400182cadc",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
         "867fc656-e20a-569f-a0a5-297e6fbc00a6",
         "35189aad-9ad8-58c4-966d-6bad58b7c2fa",
-        "30ddfe99-5f42-56dc-8bea-fd05a38724f2",
-        "26b9009e-f823-5649-9183-9d7efe0e28be"
+        "30ddfe99-5f42-56dc-8bea-fd05a38724f2"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -162019,13 +162029,13 @@
       "country": "France",
       "relatedTourIds": [
         "f5fbccad-9389-501a-96e6-f9a322f7ec6a",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
         "6a48b1a8-2896-58d6-af40-4af1c584eac2",
         "9f048578-4538-5dec-ab87-406d4eed58c7",
         "bc6ad19d-3355-5a1b-9fb5-f2317d266d7e",
         "5E8454BF-D088-5A05-8621-9BA2CFB1C78E",
         "e1c6669c-67b2-5c1c-ac8a-76db540d86bd",
-        "4053D78D-C33B-54DC-805A-3C09E26CB3EB",
-        "e1e5e09b-36e0-51ff-bde3-e8b2b7f65187"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -167222,14 +167232,14 @@
       "city": "Arquà Petrarca",
       "country": "Italy",
       "relatedTourIds": [
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
         "7efd2038-8b5d-5652-ac25-e5b644b83371",
         "d96f4611-cbf7-56c4-9e9b-2f1c5cbb0900",
         "7b4f5f61-16c2-5c61-aa3d-527c4fc99d5e",
         "0c87b47e-8ebb-5b41-a177-cc620c3ef6c4",
         "8a734239-474d-56a3-ab5f-16f502d48def",
         "e0566808-f11e-53bb-9beb-0f853d45f3be",
-        "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27",
-        "34b8104f-318d-5276-bf7d-04e933deebe9"
+        "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27"
       ],
       "primaryCategory": "literature",
       "tags": [
@@ -168064,7 +168074,7 @@
         "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
         "e6bd876c-7210-5d45-a806-b109bb5522d0",
         "9ce70403-81e1-566e-8288-349f2be37e9c",
-        "15b6cba8-daa1-501b-b1ce-2b207df9350b"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -168298,7 +168308,7 @@
         "9d8991ce-07d9-5938-99fd-efe3258886f9",
         "27eea851-bb35-5012-8076-f825aaf991cf",
         "e205b670-1574-5402-9f44-6bb2122d91e7",
-        "734793f0-1df7-51c2-ac12-6506dd88681e"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -169478,9 +169488,9 @@
         "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
         "e6bd876c-7210-5d45-a806-b109bb5522d0",
         "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
         "7ed84c6e-2698-572e-901f-4fc13969845a",
-        "b22666df-064a-58ae-9bd2-9e1d6d1a566f",
-        "734793f0-1df7-51c2-ac12-6506dd88681e"
+        "b22666df-064a-58ae-9bd2-9e1d6d1a566f"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -169655,11 +169665,11 @@
         "f7e9e489-f276-4681-9efa-b8064340d18b",
         "89a46a3a-4e06-48c8-a27b-c1da6d376bf2",
         "3b2c3297-4f4f-5816-ac0c-f592faaca829",
+        "cef5564d-feba-501f-9f8c-2da0a1786b58",
         "c101c01c-1c40-5ecb-85d1-1b291635b6e1",
         "24d7a8cc-63bf-5e6e-9252-a7375a53b854",
         "0af5ad78-98ec-5e5f-b2a5-70867bd69a3c",
-        "FF1CD921-3EA7-458C-99D9-0411BC932FA7",
-        "f1f1d615-c789-5075-8b21-440d490c89b6"
+        "FF1CD921-3EA7-458C-99D9-0411BC932FA7"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -170409,14 +170419,14 @@
       "city": "Troia",
       "country": "Italy",
       "relatedTourIds": [
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
         "fb9c16a1-8a99-585a-abee-c5869052f50f",
         "ee0f9fbe-25b2-4aa6-ba15-590e1e26402c",
         "40a5cbe9-fb42-5101-9655-127f8f9d803c",
         "3b83c694-3a45-53b0-8208-99fe2dcac30e",
         "ebbc8517-e4db-516f-8644-16a4f0c45db6",
         "70cf47eb-947f-5f56-bfa2-8b3177886871",
-        "9d7c66f0-1c4a-4f00-966c-4f5bb41615de",
-        "6fc552fb-643a-5fe8-a7b8-328e90d031ac"
+        "9d7c66f0-1c4a-4f00-966c-4f5bb41615de"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -170652,8 +170662,8 @@
         "6165be6c-ff3b-581f-95cb-71686ab5a3ba",
         "21dad720-d2dd-5fb1-b263-d37752c18c5f",
         "27eea851-bb35-5012-8076-f825aaf991cf",
-        "1163c8d4-a4f8-594d-9e87-75fdc7f42aee",
-        "e205b670-1574-5402-9f44-6bb2122d91e7"
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "1163c8d4-a4f8-594d-9e87-75fdc7f42aee"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -171115,7 +171125,7 @@
         "ee4e3363-0e29-55df-a5f5-de531a6d6cae",
         "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3",
         "eda5db91-cc53-5e92-bbe5-24def5cc18a5",
-        "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27"
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -171228,11 +171238,11 @@
         "7b4f5f61-16c2-5c61-aa3d-527c4fc99d5e",
         "33abafb1-404b-5078-abbb-fbd97132fbba",
         "e9740319-7b4f-5e89-ac29-7471dd0f3881",
+        "3bddbb7a-6858-5dd5-be20-61894d32427c",
         "a1e5db7c-abfd-5e45-840e-ab93db84c92b",
         "16729030-54d1-5d85-a169-262bbd7ccce8",
         "21e731da-0bdd-59b9-a125-5a19ce0d0589",
-        "198f2d6f-f024-5a98-a9cf-d88d300c5f63",
-        "e5051402-b0c7-5bbb-9e66-421e4a3b5c9d"
+        "198f2d6f-f024-5a98-a9cf-d88d300c5f63"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -171689,8 +171699,8 @@
         "b4a638a4-81fd-4876-90f5-60949a742c5f",
         "fb9c16a1-8a99-585a-abee-c5869052f50f",
         "3b0808ae-0324-57e1-bdc0-5352abbd4897",
-        "b22666df-064a-58ae-9bd2-9e1d6d1a566f",
-        "2283b2b6-90d5-5037-a72e-56ba35ef019e"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "b22666df-064a-58ae-9bd2-9e1d6d1a566f"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -171758,6 +171768,1927 @@
         "History",
         "Green Escape",
         "Viewpoint"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+      "createdAt": "2026-11-30",
+      "title": "Casa Cacao",
+      "shortDescription": "The building on this corner of the square smells faintly of chocolate, and that is entirely deliberate.",
+      "longDescription": "The building on this corner of the square smells faintly of chocolate, and that is entirely deliberate.\n\nIt belongs to the Roca family, the three brothers behind El Celler de Can Roca, and it opened in February twenty twenty as two ideas under one roof. On the ground floor, Jordi Roca, the youngest brother and the family's pastry chef, runs a bean to bar chocolate workshop. Bean to bar means they take raw cocoa beans and do every step themselves, the roasting, the grinding, the long slow mixing, all the way to the finished bar. Upstairs, Anna Payet, who is married to the eldest brother, Joan, runs a hotel of fifteen rooms.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-cacao_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-cacao_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-cacao_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-cacao_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-cacao_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-cacao_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f05032e3-3d5a-56f8-9389-3af763194821",
+          "order": 0,
+          "title": "Casa Cacao",
+          "caption": "On Plaça de Catalunya, outside number twenty-three, the pale building on the edge of the square.",
+          "latitude": 41.9819151,
+          "longitude": 2.8226803,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-casa-cacao.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-cacao_hero.webp",
+          "transcriptText": "The building on this corner of the square smells faintly of chocolate, and that is entirely deliberate.\n\nPlaça de Catalunya is the wide square laid over the river Onyar, just south of the old town. With the water behind you, find number twenty-three: a tall, pale building on the edge of the square, with a shop and a bar at street level. That is Casa Cacao.\n\nIt belongs to the Roca family, the three brothers behind El Celler de Can Roca, and it opened in February twenty twenty as two ideas under one roof. On the ground floor, Jordi Roca, the youngest brother and the family's pastry chef, runs a bean to bar chocolate workshop. Bean to bar means they take raw cocoa beans and do every step themselves, the roasting, the grinding, the long slow mixing, all the way to the finished bar. Upstairs, Anna Payet, who is married to the eldest brother, Joan, runs a hotel of fifteen rooms.\n\nNow look up at the roofline. Breakfast is served on the rooftop terrace, with the old town spread out across the river, and the breakfast menu is Joan Roca's own. So for the price of a room you can eat a breakfast designed by a chef with three Michelin stars, which is rather a good trick.\n\nWhat I like is where they put it. Not in a medieval palace up the hill, but in a mid twentieth century block on a busy square that most people cross on their way to somewhere else. The family took their most playful project and set it on the ordinary side of the river, and let the old town be the view.\n\nBefore you go, walk to the corner of the square where the old stone bridge, the Pont de Pedra, crosses the Onyar. Stand in the middle of it and look upstream. That is your first proper look at the painted houses along the river, and it is a very good place to begin."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9819151,
+      "centroidLongitude": 2.8226803,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "4a45d5eb-0341-562f-a563-a6f72013a726"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+      "createdAt": "2026-11-30",
+      "title": "Nord 1901",
+      "shortDescription": "Behind this rather sober street front there is a swimming pool, and in the middle of an old city that is a genuinely rare thing.",
+      "longDescription": "Behind this rather sober street front there is a swimming pool, and in the middle of an old city that is a genuinely rare thing.\n\nThe hotel takes its name from its street and its date, and the building it occupies was completely restored in two thousand and nine. It is run by the owner's family, and you can feel that in the scale of it: rooms, a few suites, and a handful of apartments in the old town nearby, rather than a long anonymous corridor.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-nord-1901_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-nord-1901_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-nord-1901_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "81a37ab4-5829-56e1-be61-3591cefbe23b",
+          "order": 0,
+          "title": "Nord 1901",
+          "caption": "On Carrer Nord, outside the hotel's discreet townhouse entrance on the west bank.",
+          "latitude": 41.9850838,
+          "longitude": 2.8226445,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-nord-1901.mp3",
+          "audioDurationSeconds": 96,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-nord-1901_hero.webp",
+          "transcriptText": "Behind this rather sober street front there is a swimming pool, and in the middle of an old city that is a genuinely rare thing.\n\nYou are on Carrer Nord, a narrow shopping street on the west bank of the Onyar, a few minutes' walk from the river. Find the hotel's entrance, and notice how little it gives away. A townhouse front, a discreet sign, and that is your lot.\n\nThe hotel takes its name from its street and its date, and the building it occupies was completely restored in two thousand and nine. It is run by the owner's family, and you can feel that in the scale of it: rooms, a few suites, and a handful of apartments in the old town nearby, rather than a long anonymous corridor.\n\nThe gift is out the back. The rooms on the inside of the block look over a walled garden with a pool, and the hotel describes it, quite fairly as far as I can tell, as the only garden with a swimming pool in the city centre. In a town where most of the old streets are barely wider than a car, a private green courtyard with water in it feels close to extravagant.\n\nAnd here's the thing. Girona's centre is full of these hidden backs. The street gives you one face, the courtyard gives you another, and the city keeps its best rooms out of sight. This is simply one of the few where a stranger gets to sit in one.\n\nFrom here, walk east to the river and cross by the Pont de Sant Agustí, the pedestrian bridge just upstream. Halfway across, turn around and look back at the west bank. You will see how the whole of this side of town sits low and flat, waiting for you to climb the hill opposite."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 96,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9850838,
+      "centroidLongitude": 2.8226445,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04"
+      ],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Notable Building",
+        "History",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "487bf600-03a0-53d4-80c5-8ef604da11aa",
+      "createdAt": "2026-11-30",
+      "title": "Legends of Girona Museum Hotel | Hotel Museu Llegendes de Girona",
+      "shortDescription": "Every old city has its stories, and this one decided to sleep inside them.",
+      "longDescription": "Every old city has its stories, and this one decided to sleep inside them.\n\nThe theme is the folklore of the city, and Girona has plenty. The most famous is the legend of the flies of Saint Narcís. The story goes that when a French army besieged the city in twelve eighty five, soldiers broke open the tomb of the saint, and a cloud of flies poured out and drove them away. The fly has been Girona's mascot ever since, and you will see it on everything from sweets to street decorations.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-hotel-museu-llegendes_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-hotel-museu-llegendes_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-hotel-museu-llegendes_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-hotel-museu-llegendes_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "8af12486-c09b-59b5-8b54-03197b3a05d2",
+          "order": 0,
+          "title": "Legends of Girona Museum Hotel | Hotel Museu Llegendes de Girona",
+          "caption": "On Portal de la Barca, below Sant Pere de Galligants, outside the restored eighteenth century hotel.",
+          "latitude": 41.9888244,
+          "longitude": 2.8246234,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-hotel-museu-llegendes.mp3",
+          "audioDurationSeconds": 100,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-hotel-museu-llegendes_hero.webp",
+          "transcriptText": "Every old city has its stories, and this one decided to sleep inside them.\n\nYou are at the top end of the old town, on the street called Portal de la Barca, a short walk below the monastery of Sant Pere de Galligants. The hotel is in a restored eighteenth century building of fifteen rooms. Its full name, the Museum Hotel of the Legends of Girona, tells you exactly what it is about.\n\nThe theme is the folklore of the city, and Girona has plenty. The most famous is the legend of the flies of Saint Narcís. The story goes that when a French army besieged the city in twelve eighty five, soldiers broke open the tomb of the saint, and a cloud of flies poured out and drove them away. The fly has been Girona's mascot ever since, and you will see it on everything from sweets to street decorations.\n\nThen there is the lioness, a small stone figure climbing a column by the basilica of Sant Feliu, a short walk south of here. Tradition says that if you kiss her bottom, you will come back to Girona. People queue to do it.\n\nHere is what I find interesting about a hotel like this. In most cities legends are something you are told on a walking tour and then forget. Girona actually lives by them. The flies, the lioness, the giant who supposedly founded the city: they turn up in festivals, in shop windows and on the menus. A hotel built on them is not a gimmick so much as an accurate reading of the place.\n\nFrom the door, walk uphill to the church of Sant Pere de Galligants, just round the corner. Its cloister is full of carved stone creatures from the twelfth century, and they are every bit as strange as the legends."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 100,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9888244,
+      "centroidLongitude": 2.8246234,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Notable Building",
+        "History",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+      "createdAt": "2026-11-30",
+      "title": "Pensió Bellmirall",
+      "shortDescription": "This is a guesthouse with thick stone walls and a painter's eye, tucked into one of the quietest lanes of the old town.",
+      "longDescription": "This is a guesthouse with thick stone walls and a painter's eye, tucked into one of the quietest lanes of the old town.\n\nThe guesthouse was set up in the nineteen sixties by the painter Isidre Vicens, who lived from nineteen eighteen to two thousand and sixteen and was, by most accounts, something of a free spirit. It has kept its own character for more than fifty years, and his paintings still hang in its rooms. The rooms themselves keep their original stone walls and old furniture. It feels less like a hotel than a house that happens to take in guests.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pensio-bellmirall_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pensio-bellmirall_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pensio-bellmirall_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pensio-bellmirall_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pensio-bellmirall_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "7759b1eb-0c22-5784-a83f-b8d03173db5b",
+          "order": 0,
+          "title": "Pensió Bellmirall",
+          "caption": "On Carrer de Bellmirall, behind the cathedral, outside the plain stone front of number three.",
+          "latitude": 41.9864155,
+          "longitude": 2.8264492,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-pensio-bellmirall.mp3",
+          "audioDurationSeconds": 96,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pensio-bellmirall_hero.webp",
+          "transcriptText": "This is a guesthouse with thick stone walls and a painter's eye, tucked into one of the quietest lanes of the old town.\n\nYou are on Carrer de Bellmirall, a narrow street just behind the cathedral and on the edge of the old Jewish quarter, the Call. Look for number three. The front is old, plain stone, which is exactly the point.\n\nThe guesthouse was set up in the nineteen sixties by the painter Isidre Vicens, who lived from nineteen eighteen to two thousand and sixteen and was, by most accounts, something of a free spirit. It has kept its own character for more than fifty years, and his paintings still hang in its rooms. The rooms themselves keep their original stone walls and old furniture. It feels less like a hotel than a house that happens to take in guests.\n\nHave a look at the street around you. These lanes were laid out in the Middle Ages, and they twist because they were built to fit the hill rather than to be easy to walk. The houses are tall, the light comes down in slices, and the stone is warm in colour. Staying here, you wake up inside the very fabric the rest of the city comes to look at.\n\nWhat I like about a place like this is that it has not been smoothed over. A lot of old town hotels strip a building back to bare stone and add a designer's touch. This one simply carries on being what it was, a small family guesthouse with a painter's pictures on the walls.\n\nBefore you move on, walk to the end of the street and up to the city wall. A stretch of the wall walk runs very close by, and from up there you can look straight across the cathedral roof to the hills beyond."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 96,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9864155,
+      "centroidLongitude": 2.8264492,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd"
+      ],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Notable Building",
+        "Art",
+        "History",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "78a51416-0a83-502f-9bdc-19bd6178af2b",
+      "createdAt": "2026-11-30",
+      "title": "El Celler de Can Roca",
+      "shortDescription": "On a quiet residential street on the edge of Girona sits a restaurant that has twice been named the best in the world.",
+      "longDescription": "On a quiet residential street on the edge of Girona sits a restaurant that has twice been named the best in the world.\n\nThe story starts about a hundred metres from here. In nineteen sixty seven the Roca parents opened a family restaurant called Can Roca, serving everyday food to the neighbourhood. In nineteen eighty six their three sons opened El Celler next door. Joan is the head chef, Josep the sommelier, and Jordi is in charge of desserts. The restaurant earned its first Michelin star in nineteen ninety five, its second in two thousand and two, and its third in two thousand and nine. In two thousand and thirteen, and again in two thousand and fifteen, it was ranked number one on the World's Fifty Best Restaurants list.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-el-celler-de-can-roca_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-el-celler-de-can-roca_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-el-celler-de-can-roca_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-el-celler-de-can-roca_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-el-celler-de-can-roca_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c4fe1282-a0b3-5255-98c3-230d2af90a29",
+          "order": 0,
+          "title": "El Celler de Can Roca",
+          "caption": "On Can Sunyer street in Taialà, outside number forty-eight, set back behind its garden.",
+          "latitude": 41.9935472,
+          "longitude": 2.8076606,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-el-celler-de-can-roca.mp3",
+          "audioDurationSeconds": 111,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-el-celler-de-can-roca_hero.webp",
+          "transcriptText": "On a quiet residential street on the edge of Girona sits a restaurant that has twice been named the best in the world.\n\nYou are in Taialà, a neighbourhood on the western edge of the city, on Can Sunyer street. Find the house at number forty-eight, set back behind its garden. There is no great fanfare at the gate, and that rather sets the tone.\n\nThe story starts about a hundred metres from here. In nineteen sixty seven the Roca parents opened a family restaurant called Can Roca, serving everyday food to the neighbourhood. In nineteen eighty six their three sons opened El Celler next door. Joan is the head chef, Josep the sommelier, and Jordi is in charge of desserts. The restaurant earned its first Michelin star in nineteen ninety five, its second in two thousand and two, and its third in two thousand and nine. In two thousand and thirteen, and again in two thousand and fifteen, it was ranked number one on the World's Fifty Best Restaurants list.\n\nIn two thousand and seven they moved into this house. Inside, the Barcelona interior designers Isabel López Vilalta and Sandra Tarruella, working with Ricard Trenchs, organised the dining room in a triangle around a small courtyard of silver birch trees, with glass walls on every side. So you eat around a little forest. The light comes through the leaves, and the seasons are part of the room.\n\nAnd here's the thing. For all the stars, the family never left the street they grew up on. The parents' restaurant is still around the corner, still serving a set daily menu at ordinary prices. Few places in the world let you see the whole arc of a cooking family in a single stroll.\n\nIf you have a few minutes, walk the short distance to the original Can Roca and look in. Same family, same neighbourhood, a very different bill, and it is the best way to understand where all of this came from."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 111,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9935472,
+      "centroidLongitude": 2.8076606,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+      "createdAt": "2026-11-30",
+      "title": "Restaurant Normal",
+      "shortDescription": "The Roca brothers called this restaurant Normal, which is a fairly bold thing to do when you have three Michelin stars.",
+      "longDescription": "The Roca brothers called this restaurant Normal, which is a fairly bold thing to do when you have three Michelin stars.\n\nNormal opened on the ninth of July, twenty twenty one, as a celebration of everyday Catalan cooking, with Josep Roca directing it and Elisabet Nolla as head chef when it opened. The food is the kind of thing a Catalan family might cook at home, done very well.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-restaurant-normal_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-restaurant-normal_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-restaurant-normal_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-restaurant-normal_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-restaurant-normal_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f667cb9d-7935-540c-ac84-9c627fac9770",
+          "order": 0,
+          "title": "Restaurant Normal",
+          "caption": "In the Plaça de l'Oli, outside the seventeenth century stone building at number one.",
+          "latitude": 41.9847968,
+          "longitude": 2.8256021,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-restaurant-normal.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-restaurant-normal_hero.webp",
+          "transcriptText": "The Roca brothers called this restaurant Normal, which is a fairly bold thing to do when you have three Michelin stars.\n\nYou are in the Plaça de l'Oli, the square of oil, in the old town. Find number one, a stone building from the seventeenth century, with the restaurant on the ground floor.\n\nNormal opened on the ninth of July, twenty twenty one, as a celebration of everyday Catalan cooking, with Josep Roca directing it and Elisabet Nolla as head chef when it opened. The food is the kind of thing a Catalan family might cook at home, done very well.\n\nThe interior is worth a look on its own. It was designed by Andreu Carulla, a Girona designer who has worked with the brothers since two thousand and nine, and he made every piece of furniture for it. There are booths of French oak, and leather dining chairs based on the traditional lattice backed chairs of Spanish kitchens. Ceramic lamps were made by local potters. Then there's the detail I love: the countertops are terrazzo made from recycled glass from the brothers' own restaurant, El Celler. The signs are cut by hand into the limestone floor. Local ceramicists, carpenters and basket weavers all worked on it.\n\nWhat's worth knowing is that this is a statement as much as a menu. After years of avant garde cooking, the most famous restaurant family in Spain opened a place devoted to the ordinary, and built it with craftspeople from the same corner of Catalonia. The furniture makes the same argument as the food. Normal, here, means made nearby, made carefully, and made to last.\n\nFrom the square, wander a few steps north into the streets around the cathedral. The stone walls you see there are the same stone that lines the dining room, and the old town is the restaurant's real reference."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9847968,
+      "centroidLongitude": 2.8256021,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+      "createdAt": "2026-11-30",
+      "title": "Divinum",
+      "shortDescription": "Here is a restaurant with no hotel and no famous brand behind it, and that is exactly what makes its Michelin star interesting.",
+      "longDescription": "Here is a restaurant with no hotel and no famous brand behind it, and that is exactly what makes its Michelin star interesting.\n\nDivinum is run by two people: Joan Morillo in the kitchen and Laura Tejero in the dining room, where she is also the sommelier. In November twenty twenty four the restaurant received its first Michelin star. When it was announced, they made a point of saying they had no hotel, no group and no brand behind them, just the two of them and their team. Joan Morillo's next remark was that they would now fight for a second.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-divinum_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-divinum_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-divinum_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-divinum_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-divinum_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "4bd6b7c9-633c-5d1e-a35d-a21519ff3213",
+          "order": 0,
+          "title": "Divinum",
+          "caption": "On Carrer de l'Albereda, outside number seven, just off the river near Plaça de Catalunya.",
+          "latitude": 41.9823752,
+          "longitude": 2.824102,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-divinum.mp3",
+          "audioDurationSeconds": 92,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-divinum_hero.webp",
+          "transcriptText": "Here is a restaurant with no hotel and no famous brand behind it, and that is exactly what makes its Michelin star interesting.\n\nYou are on Carrer de l'Albereda, a short, smart street just off the river near the Plaça de Catalunya. Find number seven, with the restaurant at street level.\n\nDivinum is run by two people: Joan Morillo in the kitchen and Laura Tejero in the dining room, where she is also the sommelier. In November twenty twenty four the restaurant received its first Michelin star. When it was announced, they made a point of saying they had no hotel, no group and no brand behind them, just the two of them and their team. Joan Morillo's next remark was that they would now fight for a second.\n\nThe cooking leans on Catalan tradition with a slightly French accent, and reviewers tend to single out the wine as a real strength, which you would hope for in a place whose name is a pun on wine. Booking ahead is wise, particularly at weekends.\n\nAnd here's the thing. Girona is famous for one restaurant family, and it is easy to imagine the city's food begins and ends with them. It doesn't. This is a small, independent kitchen that earned its star the long way, by being very good every single night, and it is part of the reason the whole province now counts as one of Spain's serious food destinations.\n\nWhen you leave, walk two minutes north to the river and take any of the bridges across to the old town. The kitchens in these streets keep a remarkably high standard, and there is good food on almost every corner."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 92,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9823752,
+      "centroidLongitude": 2.824102,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+      "createdAt": "2026-11-30",
+      "title": "Cal Ros",
+      "shortDescription": "This is one of the oldest restaurant names in the city, under some of its oldest arches.",
+      "longDescription": "This is one of the oldest restaurant names in the city, under some of its oldest arches.\n\nThis building has a long history of feeding people. It is described as an old inn and a meeting place for merchants, and by most accounts the name Cal Ros has been served here for more than a century. In April twenty twenty five it began a new chapter, when the Gascons family, who run the Michelin starred Els Tinars, opened it as Fonda Cal Ros. Marc Gascons runs the kitchen, and his sister Elena runs the dining room.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cal-ros_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cal-ros_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cal-ros_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cal-ros_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cal-ros_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "3774d1e5-dd6c-56f4-a39f-f1c1008c474e",
+          "order": 0,
+          "title": "Cal Ros",
+          "caption": "Under the stone arcades of the Voltes d'en Rosés, at Carrer de la Cort Reial nine.",
+          "latitude": 41.9845568,
+          "longitude": 2.824821,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-cal-ros.mp3",
+          "audioDurationSeconds": 101,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cal-ros_hero.webp",
+          "transcriptText": "This is one of the oldest restaurant names in the city, under some of its oldest arches.\n\nYou are in the old town just behind the river, where Carrer de la Cort Reial meets the stone arcades known as the Voltes d'en Rosés. Look for Cal Ros at number nine, tucked under the arches. Take a moment with the stone around you, because the arches are the point.\n\nThis building has a long history of feeding people. It is described as an old inn and a meeting place for merchants, and by most accounts the name Cal Ros has been served here for more than a century. In April twenty twenty five it began a new chapter, when the Gascons family, who run the Michelin starred Els Tinars, opened it as Fonda Cal Ros. Marc Gascons runs the kitchen, and his sister Elena runs the dining room.\n\nThe idea is very simple and very Catalan. The food comes in courses meant for sharing. Tomatoes hang from the ceiling, ready to be rubbed onto bread. Wine, and even beer, arrives in a porrón, the glass jug with a long spout that you pour straight into your mouth from a height. The house butifarra, the Catalan sausage, is made from Duroc pork, and there are dishes on a blackboard that change with the market each week.\n\nWhat I like is that the family describes it as reviving something they did back in the nineteen nineties, and keeping the porrón because it was part of how they grew up. In a city now famous for its tasting menus, this is the other half of Catalan eating: loud, generous, shared, and a bit messy.\n\nBefore you go in, or after, walk the length of the arcade. The vaulted walkway runs along the backs of the river houses, and it shows you how merchants once did business out of the rain."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 101,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9845568,
+      "centroidLongitude": 2.824821,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "4a45d5eb-0341-562f-a563-a6f72013a726"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+      "createdAt": "2026-11-30",
+      "title": "Rocambolesc",
+      "shortDescription": "A pastry chef with three Michelin stars opened an ice cream shop, and he did it with a sense of mischief.",
+      "longDescription": "A pastry chef with three Michelin stars opened an ice cream shop, and he did it with a sense of mischief.\n\nRocambolesc opened in April twenty twelve. Jordi Roca, the pastry chef of El Celler de Can Roca, created it with Ale Rivas. The idea began as a dessert trolley. The plan was to take the restaurant's little cart of sweets out onto the streets of Girona. In the end they gave it a permanent home instead.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-rocambolesc_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-rocambolesc_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-rocambolesc_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-rocambolesc_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c7b381b7-1a65-5e80-84cc-398c926d65c6",
+          "order": 0,
+          "title": "Rocambolesc",
+          "caption": "On Carrer de Santa Clara, outside number fifty, right by the red iron bridge.",
+          "latitude": 41.9849169,
+          "longitude": 2.8235098,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-rocambolesc.mp3",
+          "audioDurationSeconds": 89,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-rocambolesc_hero.webp",
+          "transcriptText": "A pastry chef with three Michelin stars opened an ice cream shop, and he did it with a sense of mischief.\n\nYou are on Carrer de Santa Clara, on the west bank of the Onyar, right by the red iron bridge. Find number fifty. There will very likely be a queue, and that is a fair sign you are in the right place.\n\nRocambolesc opened in April twenty twelve. Jordi Roca, the pastry chef of El Celler de Can Roca, created it with Ale Rivas. The idea began as a dessert trolley. The plan was to take the restaurant's little cart of sweets out onto the streets of Girona. In the end they gave it a permanent home instead.\n\nHave a look at the interior. It was designed by the Barcelona studio of Sandra Tarruella as a sort of theatre, with tubes and taps that make the counter look rather like a laboratory. That's no accident. Everything is developed in Jordi Roca's own pastry workshop, where they mix old techniques with new ones. Some of the toppings and shapes come straight from his restaurant desserts.\n\nAnd here's the thing. A shop like this is the easiest way to taste what El Celler is about. You don't need a reservation months ahead or a serious bill, just a few minutes in a queue on a pavement by the river. It is the most democratic thing the family makes.\n\nWith your ice cream in hand, step onto the red iron bridge a few paces away. From the middle you have the river houses on both sides and the cathedral above, which makes it one of the best spots in town to stand still and eat."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 89,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9849169,
+      "centroidLongitude": 2.8235098,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+      "createdAt": "2026-11-30",
+      "title": "La Fábrica",
+      "shortDescription": "If you have ever wondered why there are so many people in Lycra drinking flat whites in this city, it begins here.",
+      "longDescription": "If you have ever wondered why there are so many people in Lycra drinking flat whites in this city, it begins here.\n\nLa Fábrica opened in twenty fifteen. It was the first specialty coffee shop in Girona, set up by Christian Meier, a Canadian professional cyclist, and his wife Amber. They had moved here from Vancouver when Christian signed his first professional contract, because Girona had quietly become a training base for racing cyclists from all over the world. The mountains are close, the roads are quiet, and the weather is kind for most of the year.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-la-fabrica_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-la-fabrica_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-la-fabrica_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-la-fabrica_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "6f16f9b6-0e1c-53c0-b9d2-cac0cbd13322",
+          "order": 0,
+          "title": "La Fábrica",
+          "caption": "On Carrer de la Llebre, outside number three, with the bicycles leaning by the door.",
+          "latitude": 41.9841034,
+          "longitude": 2.8259475,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-la-fabrica.mp3",
+          "audioDurationSeconds": 100,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-la-fabrica_hero.webp",
+          "transcriptText": "If you have ever wondered why there are so many people in Lycra drinking flat whites in this city, it begins here.\n\nYou are on Carrer de la Llebre, a short lane in the old town, just up from the river. Find number three, and you will probably find a row of very expensive bicycles leaning outside before you find the door.\n\nLa Fábrica opened in twenty fifteen. It was the first specialty coffee shop in Girona, set up by Christian Meier, a Canadian professional cyclist, and his wife Amber. They had moved here from Vancouver when Christian signed his first professional contract, because Girona had quietly become a training base for racing cyclists from all over the world. The mountains are close, the roads are quiet, and the weather is kind for most of the year.\n\nHave a look at the walls when you go in. They are hung with cycling photographs by the Belgian photographer Kristof Ramon, and inside it feels cosy and fairly dark, a proper refuge after a long morning in the hills. The menu is substantial, because people who have just ridden a hundred kilometres are very hungry.\n\nAnd here's the thing. This one small café helped to set the tone for a whole part of the city's life. Before it, Girona was a historic town that happened to have cyclists. After it, cycling culture had a home in the old town, with coffee to match, and other places followed. It is a reminder that a city's character can be changed by one couple with a good idea.\n\nWhen you leave, walk a few minutes to Espresso Mafia on Carrer de la Cort Reial. It belongs to the same couple and it is where they roast the coffee, so the two together tell you the whole story."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 100,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9841034,
+      "centroidLongitude": 2.8259475,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4a45d5eb-0341-562f-a563-a6f72013a726",
+      "createdAt": "2026-11-30",
+      "title": "Espresso Mafia",
+      "shortDescription": "The name sounds like a joke, and the coffee is taken extremely seriously.",
+      "longDescription": "The name sounds like a joke, and the coffee is taken extremely seriously.\n\nThis is the second café from Christian and Amber Meier, the Canadian couple behind La Fábrica round the corner. The founders' story is that it all started with a small roaster, three kilos at a time, and the search for somewhere to put it. That search became Espresso Mafia. They describe it as the first coffee roaster ever to work inside the city, and today it is where they roast for both cafés.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-espresso-mafia_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-espresso-mafia_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-espresso-mafia_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-espresso-mafia_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "00ac9ec3-3022-54de-8c67-55eb69275704",
+          "order": 0,
+          "title": "Espresso Mafia",
+          "caption": "On Carrer de la Cort Reial, outside the small bright room at number five.",
+          "latitude": 41.9848571,
+          "longitude": 2.8250666,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-espresso-mafia.mp3",
+          "audioDurationSeconds": 90,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-espresso-mafia_hero.webp",
+          "transcriptText": "The name sounds like a joke, and the coffee is taken extremely seriously.\n\nYou are on Carrer de la Cort Reial, in the old town a short walk from the river, outside number five. It is a small, bright room. Look through the window and notice the colours: gold, white and wood.\n\nThis is the second café from Christian and Amber Meier, the Canadian couple behind La Fábrica round the corner. The founders' story is that it all started with a small roaster, three kilos at a time, and the search for somewhere to put it. That search became Espresso Mafia. They describe it as the first coffee roaster ever to work inside the city, and today it is where they roast for both cafés.\n\nThe design is deliberately spare. The owners say it is inspired by Japan, minimal and calm, and focused on nothing but coffee. La Fábrica is the one for a long breakfast. This one is for standing at the counter and paying attention to what is in the cup.\n\nWhat's worth knowing is how unusual this is in an old town. Most cafés in a historic centre sell atmosphere; the coffee is almost an afterthought. Here the room is pared right back so the coffee can do the talking, and inside these medieval walls that restraint feels rather refreshing.\n\nFrom here, walk downhill to the river and onto the Pont de Sant Agustí, just to the south. With the cup still warm, it is the classic spot for the coloured houses along the Onyar."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 90,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9848571,
+      "centroidLongitude": 2.8250666,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+      "createdAt": "2026-11-30",
+      "title": "Federal Café",
+      "shortDescription": "This street was once part of a Roman road, and these days it is where Girona comes for brunch.",
+      "longDescription": "This street was once part of a Roman road, and these days it is where Girona comes for brunch.\n\nFederal opened here, by its own account, in twenty fifteen, and it has become one of the most recommended breakfast spots in the city. Its draw is a full day of brunch, from eggs to pastries, with plenty of vegetarian and vegan options, served in a light, airy room. It is the kind of place you fall into after a morning of museums and stay for longer than you planned.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-federal-cafe_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-federal-cafe_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-federal-cafe_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-federal-cafe_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d4c8092b-5f84-5d34-8ef5-6137403a0c6b",
+          "order": 0,
+          "title": "Federal Café",
+          "caption": "On Carrer de la Força, outside number nine, on the old Roman road up to the cathedral.",
+          "latitude": 41.9858596,
+          "longitude": 2.8252085,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-federal-cafe.mp3",
+          "audioDurationSeconds": 89,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-federal-cafe_hero.webp",
+          "transcriptText": "This street was once part of a Roman road, and these days it is where Girona comes for brunch.\n\nYou are on Carrer de la Força, the long, narrow street that climbs through the old town towards the cathedral. Find number nine, with a bright café on the ground floor and, on a good day, a few tables outside.\n\nFederal opened here, by its own account, in twenty fifteen, and it has become one of the most recommended breakfast spots in the city. Its draw is a full day of brunch, from eggs to pastries, with plenty of vegetarian and vegan options, served in a light, airy room. It is the kind of place you fall into after a morning of museums and stay for longer than you planned.\n\nNow look along the street in both directions. Carrer de la Força follows the line of the Via Augusta, the great Roman road that ran down the coast of Spain, and for centuries this was the main way through Girona. It also runs through the heart of the Call, the old Jewish quarter. Almost opposite is the Museum of Jewish History.\n\nAnd here's the thing. You are having breakfast on one of the oldest streets in Catalonia, a street that has carried legions, merchants and pilgrims. The café itself is very much of now, but the setting is about two thousand years old, and that contrast is half the pleasure.\n\nWhen you've eaten, carry on uphill along the same street. Within a couple of minutes you will reach the foot of the great stairway up to the cathedral, which is quite a sight on a full stomach."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 89,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9858596,
+      "centroidLongitude": 2.8252085,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "b58a25fe-0668-5f15-b24f-882bede16f4f",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3e690d32-d53c-531a-b233-520598e82a05",
+      "createdAt": "2026-11-30",
+      "title": "Cafè Le Bistrot",
+      "shortDescription": "These are some of the best seats in the city, and they are on a staircase.",
+      "longDescription": "These are some of the best seats in the city, and they are on a staircase.\n\nLe Bistrot has been here since the late nineteen seventies, and it is one of the city's true classics. The thing to order is the pizza de pagès. It is made on a slice of the round country loaf of Catalonia, the pa de pagès, toasted on one side and baked with its topping on the other. There are about twenty variations.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cafe-le-bistrot_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cafe-le-bistrot_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cafe-le-bistrot_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cafe-le-bistrot_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "72503018-708e-57a6-a7b6-9c2b6434f692",
+          "order": 0,
+          "title": "Cafè Le Bistrot",
+          "caption": "Halfway up the stone steps of the Pujada de Sant Domènec, among the café's tables.",
+          "latitude": 41.9850429,
+          "longitude": 2.8260396,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-cafe-le-bistrot.mp3",
+          "audioDurationSeconds": 95,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-cafe-le-bistrot_hero.webp",
+          "transcriptText": "These are some of the best seats in the city, and they are on a staircase.\n\nYou are on the Pujada de Sant Domènec, the broad flight of stone steps in the old town that climbs towards the church of Sant Martí Sacosta. Halfway up, the café's tables spill out across the steps. Look up the stairs to the church front at the top, and down towards the old shops below.\n\nLe Bistrot has been here since the late nineteen seventies, and it is one of the city's true classics. The thing to order is the pizza de pagès. It is made on a slice of the round country loaf of Catalonia, the pa de pagès, toasted on one side and baked with its topping on the other. There are about twenty variations.\n\nNow have a look around you. You are sitting in the middle of a theatre set. The stairs climb to a seventeenth century church, the old walls rise on either side, and almost everyone who walks through the old town ends up passing these tables. It's one of the most photographed corners of Girona, and once you have sat here you understand why.\n\nAnd here's the thing. Girona is a hill town, and a hill town is a town of stairs. Most cities treat a staircase as something to get up as quickly as possible. Here they put tables on it and turned it into a room. That might be the most Catalan piece of urban design in the whole city.\n\nBefore you leave, look at the old theatre building next door, now a bicycle shop. Then carry on to the top of the steps, where the old university buildings begin. That corner is one of the quietest and loveliest in the old town."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 95,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9850429,
+      "centroidLongitude": 2.8260396,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "48ca6bee-bad1-57a4-9bf3-4a1d3bf19e63",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "003cb329-f177-5d22-9f1b-9dc1aa0f19d2",
+      "createdAt": "2026-11-30",
+      "title": "Llibreria 22",
+      "shortDescription": "This bookshop is named after its own street number, which is the least pretentious name a bookshop has ever had.",
+      "longDescription": "This bookshop is named after its own street number, which is the least pretentious name a bookshop has ever had.\n\nIt was founded in nineteen seventy eight, in the first years after Franco, when Catalan culture was finding its voice again. One of its founders, Guillem Terribas, ran it for decades until two thousand and fifteen, and became one of the best known booksellers in Catalonia. The shop specialises in the humanities, and it is a meeting place as much as a shop. It has hosted so many book launches that it may well hold the record in Spain. Since nineteen eighty one it has run its own literary prize, the Just M. Casero prize for short novels.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-llibreria-22_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-llibreria-22_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "9c8e3229-869d-5210-9e76-5d36309e394d",
+          "order": 0,
+          "title": "Llibreria 22",
+          "caption": "On Carrer de les Hortes, on the west bank, outside number twenty-two.",
+          "latitude": 41.9846437,
+          "longitude": 2.82219,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-llibreria-22.mp3",
+          "audioDurationSeconds": 91,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-llibreria-22_hero.webp",
+          "transcriptText": "This bookshop is named after its own street number, which is the least pretentious name a bookshop has ever had.\n\nYou are on Carrer de les Hortes, on the west bank of the river, outside number twenty-two. Locals simply call it La Vint i Dos, the Twenty Two.\n\nIt was founded in nineteen seventy eight, in the first years after Franco, when Catalan culture was finding its voice again. One of its founders, Guillem Terribas, ran it for decades until two thousand and fifteen, and became one of the best known booksellers in Catalonia. The shop specialises in the humanities, and it is a meeting place as much as a shop. It has hosted so many book launches that it may well hold the record in Spain. Since nineteen eighty one it has run its own literary prize, the Just M. Casero prize for short novels.\n\nHave a look at the shelves when you go in, particularly the Catalan literature and local history. This is where the city's writers come to launch their books and where their readers come to meet them.\n\nWhat's worth knowing is that independent bookshops are a fragile thing everywhere, and this one has found a way to carry on. It recently joined forces with Abacus, the large Catalan cooperative, which now holds a majority stake. The shop has given up some of its independence to secure its future, and so far it still feels very much like its old self.\n\nFrom here, walk a couple of minutes east to the river and cross to the old town. If you've bought a book, the steps of the Pujada de Sant Domènec are a fine place to read the first chapter."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 91,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9846437,
+      "centroidLongitude": 2.82219,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "7fd6b9a9-f997-555b-92cc-e087df352ac3",
+        "00b0f205-5245-58a1-82a3-6b47cc7261d9"
+      ],
+      "primaryCategory": "literature",
+      "tags": [
+        "Venue",
+        "Literature",
+        "History",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5a20db35-fef4-5b9f-8213-239e24093f65",
+      "createdAt": "2026-11-30",
+      "title": "Lion Market | Mercat del Lleó",
+      "shortDescription": "If you want to know what Girona actually eats, rather than what it serves visitors, this is where you look.",
+      "longDescription": "If you want to know what Girona actually eats, rather than what it serves visitors, this is where you look.\n\nIt opened in the mid nineteen forties as the first municipal market in the city, and it has been feeding the town ever since. Inside you will find the produce of the region: fruit and vegetables from the market gardens, fish from the Costa Brava, cured meats and cheeses from the hills, and seasonal things like wild mushrooms in the autumn.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-mercat-del-lleo_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-mercat-del-lleo_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-mercat-del-lleo_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-mercat-del-lleo_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-mercat-del-lleo_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "be61e82a-605b-52ec-a608-62f5cebcf1bd",
+          "order": 0,
+          "title": "Lion Market | Mercat del Lleó",
+          "caption": "On the Plaça Calvet i Rubalcaba, outside the covered market on the west bank.",
+          "latitude": 41.9798547,
+          "longitude": 2.8227782,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-mercat-del-lleo.mp3",
+          "audioDurationSeconds": 85,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-mercat-del-lleo_hero.webp",
+          "transcriptText": "If you want to know what Girona actually eats, rather than what it serves visitors, this is where you look.\n\nYou are on the west bank of the river, at the Plaça Calvet i Rubalcaba, outside the city's covered market. That is the Mercat del Lleó, the Lion Market.\n\nIt opened in the mid nineteen forties as the first municipal market in the city, and it has been feeding the town ever since. Inside you will find the produce of the region: fruit and vegetables from the market gardens, fish from the Costa Brava, cured meats and cheeses from the hills, and seasonal things like wild mushrooms in the autumn.\n\nHave a look for the market bar when you go in. Bars inside the market have been serving traders and shoppers for most of its life, and they are the best place to eat something hot at the counter early in the day. This is the opposite of a tasting menu. You point at something, it is cooked, and you eat it standing up next to someone doing their weekly shop.\n\nAnd here's the thing. Girona has become famous for its restaurants, but every one of the cooks you have heard of depends on what comes through markets like this one. The great kitchens rest on the stalls. If you want to understand the food scene here, a morning at the market will tell you more than a dinner.\n\nCome in the morning, when it is busiest. Then walk north along the river to the Plaça de Catalunya and up into the old town, and you will see the same produce turning up on menus all the way up the hill."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 85,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9798547,
+      "centroidLongitude": 2.8227782,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Market",
+        "Food",
+        "Commerce",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "042090fe-8526-58ee-8857-0a2965462ad2",
+      "createdAt": "2026-11-30",
+      "title": "Velodrom",
+      "shortDescription": "This was a nineteenth century theatre, then a dance hall, then a workshop, and now it is a temple to the bicycle.",
+      "longDescription": "This was a nineteenth century theatre, then a dance hall, then a workshop, and now it is a temple to the bicycle.\n\nA Girona businessman, Miquel Casals, bought it and spent about two million euros and four years restoring it. The architect, Bruna Vila, kept the original character. She preserved part of the painted ceiling, the oval structure of wrought iron, and the old sofas. In May twenty twenty five the Velodrom group, a cycling brand from Girona, opened its shop across both floors, timed for a big gravel race called The Traka.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-velodrom_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-velodrom_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-velodrom_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-velodrom_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-velodrom_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "b96aed22-ca19-50c0-ade7-c406d1d79e41",
+          "order": 0,
+          "title": "Velodrom",
+          "caption": "By the steps of the Pujada de Sant Domènec, outside the old Odeon at number six.",
+          "latitude": 41.9850791,
+          "longitude": 2.8262578,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-velodrom.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-velodrom_hero.webp",
+          "transcriptText": "This was a nineteenth century theatre, then a dance hall, then a workshop, and now it is a temple to the bicycle.\n\nYou are on the Pujada de Sant Domènec, by the broad steps in the old town, next door to the tables of Café Le Bistrot. Look at the building at number six, the old Odeon. It has been a place of leisure in Girona since the nineteenth century, first as a theatre and then as a dance hall. In more recent years it was a carpentry and chrome workshop. Then it closed, and for more than a decade it sat in decline.\n\nA Girona businessman, Miquel Casals, bought it and spent about two million euros and four years restoring it. The architect, Bruna Vila, kept the original character. She preserved part of the painted ceiling, the oval structure of wrought iron, and the old sofas. In May twenty twenty five the Velodrom group, a cycling brand from Girona, opened its shop across both floors, timed for a big gravel race called The Traka.\n\nHave a look inside if you can. You have an old performance hall full of beautiful bikes and kit, with a café and sofas, and plans for concerts, podcasts and book launches, all on the theme of cycling. Outside, the steps next door have been fitted with racks for bicycles.\n\nWhat I like is how naturally it suits the city. Girona has become one of the best known cycling towns in Europe, and the riders needed a gathering place. Rather than build a new one, the city found an old hall that had always been about entertainment and gave it a new kind of audience.\n\nNow turn round and look up the steps towards Sant Martí Sacosta. On a summer morning you'll often see riders setting off from here into the hills, and it's worth a moment to watch them go."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9850791,
+      "centroidLongitude": 2.8262578,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "48ca6bee-bad1-57a4-9bf3-4a1d3bf19e63",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Notable Building",
+        "History",
+        "Designed by a Master",
+        "Bruna Vila"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "66349ff2-b2ad-51d1-89c1-d291d1d2ecb8",
+      "createdAt": "2026-11-30",
+      "title": "Arab Baths | Banys Àrabs",
+      "shortDescription": "These are called the Arab Baths, and they were built by Christians, centuries after Girona had stopped being a Muslim city.",
+      "longDescription": "These are called the Arab Baths, and they were built by Christians, centuries after Girona had stopped being a Muslim city.\n\nThe baths are first mentioned in eleven ninety four, when the king granted the cathedral an income from them. So these are Romanesque, a Christian building, but laid out on the pattern of the bathhouses of the Islamic world, which were themselves descended from Roman ones. Hence the name, and hence the slight confusion. They were damaged in twelve eighty five, when a French army besieged the city, and they worked as public baths until around the fourteenth century.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-banys-arabs_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-banys-arabs_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-banys-arabs_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-banys-arabs_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-banys-arabs_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-banys-arabs_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "afb435aa-f7df-5c4b-8350-b616fec7908c",
+          "order": 0,
+          "title": "Arab Baths | Banys Àrabs",
+          "caption": "Below the cathedral, at the entrance to the baths, looking up at the little round lantern.",
+          "latitude": 41.9883353,
+          "longitude": 2.8256865,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-banys-arabs.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-banys-arabs_hero.webp",
+          "transcriptText": "These are called the Arab Baths, and they were built by Christians, centuries after Girona had stopped being a Muslim city.\n\nYou are at the north end of the old town, just below the cathedral, by the entrance to the baths. From outside, look for a small, squat building with a little round lantern rising from its roof. That lantern is the thing you have really come to see, and from inside it is even better.\n\nThe baths are first mentioned in eleven ninety four, when the king granted the cathedral an income from them. So these are Romanesque, a Christian building, but laid out on the pattern of the bathhouses of the Islamic world, which were themselves descended from Roman ones. Hence the name, and hence the slight confusion. They were damaged in twelve eighty five, when a French army besieged the city, and they worked as public baths until around the fourteenth century.\n\nGo inside and the first proper room is the changing room, the apodyterium. In the middle is an eight sided pool ringed by eight slim columns with carved capitals, and above them that little lantern, letting down a soft circle of light. It is one of the most beautiful small rooms in Catalonia. From there you pass through the cold room, the warm room and the hot room, exactly as a Roman would have done.\n\nAnd here's the thing. This single room carries three traditions at once. Roman bathing, the Islamic bathhouse and the Jewish ritual bath all fed into the way it was built. In a city where Christians, Jews and Muslims lived for centuries, a bathhouse turns out to be a very good portrait of the place.\n\nWhen you come out, look for the little gardens and the steps that climb towards the city wall nearby. From higher up, the view back down over that lantern is the best one you'll get."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9883353,
+      "centroidLongitude": 2.8256865,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "b58a25fe-0668-5f15-b24f-882bede16f4f",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+      "createdAt": "2026-11-30",
+      "title": "Girona Cathedral | Catedral de Girona",
+      "shortDescription": "Look up. That is roughly ninety steps between you and the door, and behind the door is the widest Gothic nave in the world.",
+      "longDescription": "Look up. That is roughly ninety steps between you and the door, and behind the door is the widest Gothic nave in the world.\n\nThe stairway was finished in sixteen oh seven, and the Baroque front was begun at around the same time, though its top was only completed in nineteen sixty one. So the face you see took more than three and a half centuries to finish. If the scene feels familiar, it may be because the cathedral and these steps stood in for the Great Sept of Baelor in the sixth series of Game of Thrones.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-catedral-de-girona_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-catedral-de-girona_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "25850693-09cc-5605-942a-7aeed311bbcc",
+          "order": 0,
+          "title": "Girona Cathedral | Catedral de Girona",
+          "caption": "At the foot of the great stairway in the Plaça de la Catedral, looking up at the Baroque front.",
+          "latitude": 41.9875638,
+          "longitude": 2.8259144,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-catedral-de-girona.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-catedral-de-girona_hero.webp",
+          "transcriptText": "Look up. That is roughly ninety steps between you and the door, and behind the door is the widest Gothic nave in the world.\n\nYou are at the foot of the great stairway in the Plaça de la Catedral, in the old town. In front of you the steps rise to a tall Baroque front, with a bell tower above it. Take your time with the climb. Everyone does.\n\nThe stairway was finished in sixteen oh seven, and the Baroque front was begun at around the same time, though its top was only completed in nineteen sixty one. So the face you see took more than three and a half centuries to finish. If the scene feels familiar, it may be because the cathedral and these steps stood in for the Great Sept of Baelor in the sixth series of Game of Thrones.\n\nNow, the inside. In fourteen sixteen the builders, led by Guillem Bofill and Antoni Canet, took a bold decision. Instead of a nave with two aisles, they covered the whole church with one single span. The result is a nave almost twenty three metres wide, the widest Gothic nave anywhere, and the vault rises about thirty five metres above the floor. When you walk in, there are no rows of columns. There is just one enormous room.\n\nOne more thing to find later, from the cloister: an older, plainer tower on the north side. That is the tower of Charlemagne, begun in the early eleventh century, the survivor of the Romanesque cathedral that stood here before. The builders kept it and used it to help brace the new one.\n\nInside, find the museum and its Tapestry of Creation, a Romanesque embroidery about nine hundred years old, and one of the great treasures of Catalonia. Then come back out to the top of the steps and look down. The whole of the old town is laid out at your feet."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9875638,
+      "centroidLongitude": 2.8259144,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "Gothic",
+        "Baroque",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Guillem Bofill"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+      "createdAt": "2026-11-30",
+      "title": "Sant Pere de Galligants | Església de Sant Pere de Galligants",
+      "shortDescription": "This monastery was built outside the city walls, by a stream, and it has outlasted almost everything inside them.",
+      "longDescription": "This monastery was built outside the city walls, by a stream, and it has outlasted almost everything inside them.\n\nThe monastery dates back to nine ninety two, when the count of Barcelona handed control of this little quarter to its abbot. The church you see was finished around eleven thirty one. It ran as a monastery for centuries until the monks left in the eighteen thirties. Later it became a museum, and in nineteen thirty one it was declared a national monument.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-sant-pere-de-galligants_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-sant-pere-de-galligants_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-sant-pere-de-galligants_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-sant-pere-de-galligants_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-sant-pere-de-galligants_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "0ed08288-20a3-5bfb-93ca-28e2efb09adb",
+          "order": 0,
+          "title": "Sant Pere de Galligants | Església de Sant Pere de Galligants",
+          "caption": "Outside the Romanesque church beside the Galligants stream, under the round window.",
+          "latitude": 41.9889572,
+          "longitude": 2.8265334,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-sant-pere-de-galligants.mp3",
+          "audioDurationSeconds": 103,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-sant-pere-de-galligants_hero.webp",
+          "transcriptText": "This monastery was built outside the city walls, by a stream, and it has outlasted almost everything inside them.\n\nYou are at the north end of the old town, outside a plain Romanesque church with a squat bell tower, beside the little Galligants stream. Look for the round window high in the front. That is Sant Pere de Galligants, and today it houses the Girona branch of the Museum of Archaeology of Catalonia.\n\nThe monastery dates back to nine ninety two, when the count of Barcelona handed control of this little quarter to its abbot. The church you see was finished around eleven thirty one. It ran as a monastery for centuries until the monks left in the eighteen thirties. Later it became a museum, and in nineteen thirty one it was declared a national monument.\n\nGo in and find the cloister. Its double columns carry more than fifty carved capitals, with lions, sirens, strange beasts and scenes from the life of Christ. They are close cousins of the carvings in the cathedral cloister up the hill. The archaeology collection fills the church and cloister around them, objects from prehistory to the Middle Ages laid out among the arches.\n\nWhat's worth knowing is why the building looks so solid. Outside the walls a monastery was exposed, and it needed to look after itself. It's tempting to read that into the church, which feels rather like a small fortress. It has survived sieges, the loss of its monks and two centuries of changing use, and it has done so by being very, very sturdy.\n\nFrom the front door, follow the stream uphill and away from the town. Within a few minutes you are in the valley of Sant Daniel, all streams and woods, and the city simply disappears behind you."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 103,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9889572,
+      "centroidLongitude": 2.8265334,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Museum",
+        "Faith",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "b58a25fe-0668-5f15-b24f-882bede16f4f",
+      "createdAt": "2026-11-30",
+      "title": "Museum of Jewish History | Museu d'Història dels Jueus",
+      "shortDescription": "For about six hundred years Girona had one of the most important Jewish communities in Europe, and it ended with a single document.",
+      "longDescription": "For about six hundred years Girona had one of the most important Jewish communities in Europe, and it ended with a single document.\n\nGo in through the courtyard. The building is a set of old houses, and it is thought to stand on the site of the last synagogue of the Jewish community and the rooms around it. In twenty fourteen, archaeologists from the University of Girona lifted the floor of a space next to the courtyard and found a mikveh, a ritual bath, belonging to that synagogue, which was in use from fourteen thirty five until fourteen ninety two.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-historia-jueus_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-historia-jueus_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-historia-jueus_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-historia-jueus_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e8abdfb6-c540-5786-bd78-0be26b14c82a",
+          "order": 0,
+          "title": "Museum of Jewish History | Museu d'Història dels Jueus",
+          "caption": "On Carrer de la Força, outside number eight, the Bonastruc ça Porta Centre in the Call.",
+          "latitude": 41.9861479,
+          "longitude": 2.8253319,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-museu-historia-jueus.mp3",
+          "audioDurationSeconds": 106,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-historia-jueus_hero.webp",
+          "transcriptText": "For about six hundred years Girona had one of the most important Jewish communities in Europe, and it ended with a single document.\n\nYou are on Carrer de la Força, in the old town, outside number eight. This is the Bonastruc ça Porta Centre, named after the scholar better known as Nahmanides, one of the great Jewish thinkers of the thirteenth century, who was born in Girona. The building houses the Museum of Jewish History. All around you is the Call, the old Jewish quarter, a tangle of steep, narrow lanes.\n\nGo in through the courtyard. The building is a set of old houses, and it is thought to stand on the site of the last synagogue of the Jewish community and the rooms around it. In twenty fourteen, archaeologists from the University of Girona lifted the floor of a space next to the courtyard and found a mikveh, a ritual bath, belonging to that synagogue, which was in use from fourteen thirty five until fourteen ninety two.\n\nThen there is the document. In fourteen ninety two the Catholic Monarchs ordered all Jews to convert or leave, and the order was copied into the city's own register. The museum displays it, and the original is still kept in the city archive. Six centuries of shared life came to an end with it.\n\nAnd here's the thing. For centuries afterwards the Call was simply forgotten, with houses built over the old streets. Only from the nineteen eighties did the city begin to uncover it again. So walking these lanes is, in a small way, an act of remembering.\n\nWhen you come out, wander up the narrow lane called Carrer de Sant Llorenç, just beside the museum. It's the steepest and narrowest part of the Call, and it feels much as it must have done in the Middle Ages."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 106,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9861479,
+      "centroidLongitude": 2.8253319,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "66349ff2-b2ad-51d1-89c1-d291d1d2ecb8",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Museum",
+        "History",
+        "Faith",
+        "Remembrance"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+      "createdAt": "2026-11-30",
+      "title": "Bòlit Sant Nicolau",
+      "shortDescription": "A tiny twelfth century chapel, and inside it, art that might have been made last month.",
+      "longDescription": "A tiny twelfth century chapel, and inside it, art that might have been made last month.\n\nThe Bòlit was set up by the city in two thousand and eight to research, produce and show contemporary work. It doesn't have one big gallery; instead it uses several spaces around Girona, and this chapel is the most surprising of them. The exhibitions change through the year, and they are often installations made for this one room. In recent seasons artists have filled it with video, sculpture and new pieces that respond to questions of heritage and memory.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-bolit-sant-nicolau_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-bolit-sant-nicolau_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-bolit-sant-nicolau_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-bolit-sant-nicolau_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e40e4bd2-d2a5-5c9a-9a2d-92df299c43e6",
+          "order": 0,
+          "title": "Bòlit Sant Nicolau",
+          "caption": "Outside the low Romanesque chapel of Sant Nicolau, a few steps from Sant Pere de Galligants.",
+          "latitude": 41.9893183,
+          "longitude": 2.8264823,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-bolit-sant-nicolau.mp3",
+          "audioDurationSeconds": 100,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-bolit-sant-nicolau_hero.webp",
+          "transcriptText": "A tiny twelfth century chapel, and inside it, art that might have been made last month.\n\nYou are at the north end of the old town, a few steps from the monastery of Sant Pere de Galligants. Look for a small, low Romanesque chapel with a rounded end. That is the chapel of Sant Nicolau. Today it is one of the spaces of the Bòlit, Girona's centre for contemporary art.\n\nThe Bòlit was set up by the city in two thousand and eight to research, produce and show contemporary work. It doesn't have one big gallery; instead it uses several spaces around Girona, and this chapel is the most surprising of them. The exhibitions change through the year, and they are often installations made for this one room. In recent seasons artists have filled it with video, sculpture and new pieces that respond to questions of heritage and memory.\n\nHave a look at the building itself first. The walls are thick, the windows small, and the end of the chapel curves round in the classic Romanesque apse. It was built to hold the dark, the candlelight and the quiet, and that is exactly what makes it so good for art today. There is nothing else to look at.\n\nWhat I like is the boldness of the idea. A city this old could have treated a twelfth century chapel as something to be kept behind a rope. Instead it hands it to living artists and asks them to have a conversation with it. Some of the pieces work and some don't, but the building always gives as good as it gets.\n\nAfterwards, step next door into the cloister of Sant Pere de Galligants. Its carved capitals were the cutting edge of their own day, and it's a nice way to see that every age's art was once new."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 100,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9893183,
+      "centroidLongitude": 2.8264823,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Religious Building",
+        "Art",
+        "Contemporary",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "983ce3b3-610b-5a66-8354-9c23ef6df197",
+      "createdAt": "2026-11-30",
+      "title": "Cinema Museum | Museu del Cinema",
+      "shortDescription": "This museum tells the story of the moving image from long before anyone had a film camera.",
+      "longDescription": "This museum tells the story of the moving image from long before anyone had a film camera.\n\nIt opened on the eighth of April, nineteen ninety eight, after the city bought a remarkable private collection in nineteen ninety four. That collection belonged to Tomàs Mallol, a filmmaker and collector from Girona, and it holds around twenty thousand pieces. There are shadow puppets, magic lanterns, optical toys, early cameras and projectors, posters and films, the whole prehistory and history of cinema.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-del-cinema_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-del-cinema_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-del-cinema_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-del-cinema_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "0139e055-d47a-5451-a014-3e5296e78bc7",
+          "order": 0,
+          "title": "Cinema Museum | Museu del Cinema",
+          "caption": "On the west bank, outside the old water company building, the Casa de les Aigües.",
+          "latitude": 41.9838184,
+          "longitude": 2.8220271,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-museu-del-cinema.mp3",
+          "audioDurationSeconds": 97,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-del-cinema_hero.webp",
+          "transcriptText": "This museum tells the story of the moving image from long before anyone had a film camera.\n\nYou are on the west bank of the Onyar, outside the old headquarters of the city water company. Look up for the tower on its roof. Locals still call the building the Casa de les Aigües, the House of the Waters. That's the Museu del Cinema.\n\nIt opened on the eighth of April, nineteen ninety eight, after the city bought a remarkable private collection in nineteen ninety four. That collection belonged to Tomàs Mallol, a filmmaker and collector from Girona, and it holds around twenty thousand pieces. There are shadow puppets, magic lanterns, optical toys, early cameras and projectors, posters and films, the whole prehistory and history of cinema.\n\nHave a look for the shadow theatres and the magic lanterns. Long before films, people sat in the dark and watched light play on a wall. Those objects show that the desire to see pictures move is centuries older than the cinema itself. Some of the devices can be tried, so you can make an image move with your own hands.\n\nWhat's worth knowing is how personal all of this is. It began with one man's obsession, built up over decades, and it ended up in a building designed to store water. It is a quietly eccentric museum, and its strength is that it was collected by someone who simply loved how pictures came alive.\n\nOnce you're done, walk the few minutes north to the river and stand on the Pont de Sant Agustí. The coloured house fronts reflected in the Onyar are a moving picture of their own, and the best show in town."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 97,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9838184,
+      "centroidLongitude": 2.8220271,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Museum",
+        "Art",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+      "createdAt": "2026-11-30",
+      "title": "Girona Art Museum | Museu d'Art de Girona",
+      "shortDescription": "The art museum of Girona lives in the palace of its bishops, right next door to the cathedral.",
+      "longDescription": "The art museum of Girona lives in the palace of its bishops, right next door to the cathedral.\n\nThe museum began life in the monastery of Sant Pere de Galligants, before the bishops gave it this palace as its permanent home. Its collection is one of the most important in Catalonia for Romanesque and Gothic art, gathered from the churches and monasteries of the region.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-dart_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-dart_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-dart_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-dart_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "66f70672-d981-5c51-bdb0-8bda3f09fbb2",
+          "order": 0,
+          "title": "Girona Art Museum | Museu d'Art de Girona",
+          "caption": "Beside the cathedral, at the entrance to the old Episcopal Palace.",
+          "latitude": 41.9871284,
+          "longitude": 2.8263715,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-museu-dart.mp3",
+          "audioDurationSeconds": 84,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-museu-dart_hero.webp",
+          "transcriptText": "The art museum of Girona lives in the palace of its bishops, right next door to the cathedral.\n\nYou are at the top of the old town, beside the cathedral, at the entrance to the old Episcopal Palace. That is the Museu d'Art. If you have just climbed the cathedral steps, you only need to turn and look along the square.\n\nThe museum began life in the monastery of Sant Pere de Galligants, before the bishops gave it this palace as its permanent home. Its collection is one of the most important in Catalonia for Romanesque and Gothic art, gathered from the churches and monasteries of the region.\n\nLook out for its star piece, a portable altar from the monastery of Sant Pere de Rodes on the coast. It's a stone and wood altar clad in silver, more than a thousand years old, designed to be carried and set up wherever a service needed to be held. Look out too for a painted wooden beam from the monastery of Sant Miquel de Cruïlles, a rare painted survivor from the Romanesque centuries.\n\nAnd here's the thing. Most of what is in this building was made to be seen in a small country church by candlelight, not on a museum wall. So when you look at it, try to picture it back in place, in a village chapel up in the hills. That's where it was meant to work its magic.\n\nThe palace windows look out over the cathedral and the roofs of the old town, so do find one before you leave. Then walk round the side of the cathedral to the city wall, which is just behind it."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 84,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9871284,
+      "centroidLongitude": 2.8263715,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Museum",
+        "Art",
+        "Faith",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "874e16c4-808b-5e01-be6e-42116f232112",
+      "createdAt": "2026-11-30",
+      "title": "Sant Agustí Bridge | Pont de Sant Agustí",
+      "shortDescription": "Forty years ago these houses were grey. Somebody decided they shouldn't be.",
+      "longDescription": "Forty years ago these houses were grey. Somebody decided they shouldn't be.\n\nThese are the Cases de l'Onyar, the river houses, and they are the picture on every postcard of Girona. Many of them grew up against the old line of the city wall, which is why they rise straight out of the water like a cliff. For a long time their river fronts were simply grey and neglected.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pont-de-sant-agusti_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pont-de-sant-agusti_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "788002b4-f1af-5e0f-8279-524ccb176fe8",
+          "order": 0,
+          "title": "Sant Agustí Bridge | Pont de Sant Agustí",
+          "caption": "Halfway across the footbridge, facing upstream at the coloured river houses.",
+          "latitude": 41.9855785,
+          "longitude": 2.8243783,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-pont-de-sant-agusti.mp3",
+          "audioDurationSeconds": 113,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pont-de-sant-agusti_hero.webp",
+          "transcriptText": "Forty years ago these houses were grey. Somebody decided they shouldn't be.\n\nYou are on the Pont de Sant Agustí, the slim pedestrian bridge that crosses the Onyar from the Plaça de la Independència. Stop halfway across and face upstream. On your right, the old town climbs the hill. Along the water, a row of tall, narrow houses in ochre, rust, cream and pink, with their windows hanging out over the river, and the cathedral and the bell tower of Sant Feliu above them.\n\nThese are the Cases de l'Onyar, the river houses, and they are the picture on every postcard of Girona. Many of them grew up against the old line of the city wall, which is why they rise straight out of the water like a cliff. For a long time their river fronts were simply grey and neglected.\n\nIn the mid nineteen eighties, the city restored them. The architects Josep Maria Fuses and Joan Maria Viader worked on eighty three properties, and two local artists, Enric Ansesa and Jaume Faixó, drew up a palette of thirty nine colours for the fronts. They gave the colours names like Fog Grey, Escudella Earth, after the Catalan stew, and Church Ash. Choosing to paint them at all was, by their account, a very difficult decision at the time.\n\nAnd here's the thing. What looks like the oldest, most natural view in the city is in fact a piece of late twentieth century design. The houses are old, but the colours are a decision made forty years ago by a handful of people with taste and a great deal of nerve. It worked so well that nobody can now picture Girona without them.\n\nLook downstream next, to the red iron bridge a little way along. Then walk across to the old town side and find Casa Masó, the white house among the colours. It's the only one of these river houses that you can go inside."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 113,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9855785,
+      "centroidLongitude": 2.8243783,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "cef5564d-feba-501f-9f8c-2da0a1786b58"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Bridge",
+        "Waterfront",
+        "Viewpoint",
+        "Art",
+        "Iconic Landmark",
+        "Free to Visit",
+        "Designed by a Master",
+        "Fuses-Viader"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "cef5564d-feba-501f-9f8c-2da0a1786b58",
+      "createdAt": "2026-11-30",
+      "title": "Eiffel Bridge | Pont de les Peixateries Velles",
+      "shortDescription": "This red iron bridge was built by Gustave Eiffel's company, about a dozen years before his tower in Paris.",
+      "longDescription": "This red iron bridge was built by Gustave Eiffel's company, about a dozen years before his tower in Paris.\n\nAccording to the city's own archive, the bridge was built in eighteen seventy seven. It was made by the French firm Eiffel and Company, and if you look carefully you may find the name G. Eiffel and Compagnie pressed into the iron. Locals call it the Iron Bridge or simply the Red Bridge, and visitors tend to call it the Eiffel Bridge. Its proper name means the bridge of the old fish markets, after the old fish market that once stood beside it.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pont-de-les-peixateries-velles_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pont-de-les-peixateries-velles_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pont-de-les-peixateries-velles_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "4659d691-10a4-5caf-83c6-b18b4fb4960e",
+          "order": 0,
+          "title": "Eiffel Bridge | Pont de les Peixateries Velles",
+          "caption": "In the middle of the red iron bridge across the Onyar, among the lattice of ironwork.",
+          "latitude": 41.9847464,
+          "longitude": 2.8238813,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-pont-de-les-peixateries-velles.mp3",
+          "audioDurationSeconds": 97,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-pont-de-les-peixateries-velles_hero.webp",
+          "transcriptText": "This red iron bridge was built by Gustave Eiffel's company, about a dozen years before his tower in Paris.\n\nYou are on the Pont de les Peixateries Velles, the red bridge across the Onyar, between the old town and the west bank. Stand in the middle and look down at the ironwork around you. It's a lattice of red painted iron, criss-crossing like a trellis.\n\nAccording to the city's own archive, the bridge was built in eighteen seventy seven. It was made by the French firm Eiffel and Company, and if you look carefully you may find the name G. Eiffel and Compagnie pressed into the iron. Locals call it the Iron Bridge or simply the Red Bridge, and visitors tend to call it the Eiffel Bridge. Its proper name means the bridge of the old fish markets, after the old fish market that once stood beside it.\n\nHave a look at how light it is. The old stone bridges of the city are heavy and solid; this one is mostly air. In eighteen seventy seven that was the newest technology in the world, prefabricated iron, made in a factory and assembled on site. It must have looked startlingly modern against the medieval houses.\n\nWhat I like is that Girona doesn't seem to mind the clash. The river houses are centuries old, the colours are from the nineteen eighties, and this bridge is a piece of nineteenth century engineering. Somehow it all sits together, and the red of the bridge has become part of the palette of the river.\n\nBefore you move on, look upstream from the middle of the bridge. Then step off on the west bank, where you'll find Rocambolesc, the Roca family's ice cream shop, just a few paces away."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 97,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9847464,
+      "centroidLongitude": 2.8238813,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "89a46a3a-4e06-48c8-a27b-c1da6d376bf2",
+        "f764d704-7116-5198-a01a-540a97860d81",
+        "f7e9e489-f276-4681-9efa-b8064340d18b",
+        "ea203c0e-217d-5345-baad-e161b2cc2f66",
+        "c101c01c-1c40-5ecb-85d1-1b291635b6e1",
+        "24d7a8cc-63bf-5e6e-9252-a7375a53b854",
+        "3b2c3297-4f4f-5816-ac0c-f592faaca829"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Bridge",
+        "Engineering",
+        "Waterfront",
+        "Free to Visit",
+        "Designed by a Master",
+        "Gustave Eiffel"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+      "createdAt": "2026-11-30",
+      "title": "Masó House | Casa Masó",
+      "shortDescription": "Among all the coloured houses on the river, the white one is where Girona's great architect was born.",
+      "longDescription": "Among all the coloured houses on the river, the white one is where Girona's great architect was born.\n\nThis is the birthplace of Rafael Masó, who lived from eighteen eighty to nineteen thirty five and was the leading architect of Noucentisme in Girona. That was the Catalan movement of the early twentieth century, which turned away from the swirling, extravagant lines of Modernisme towards something calmer, more classical and more Mediterranean. The house was made by joining four houses that his family bought between the mid nineteenth and early twentieth centuries, and what you see today follows the last changes he made, in nineteen nineteen.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-maso_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-maso_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-maso_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-maso_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-maso_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-maso_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e86ccf00-2edf-5935-9164-692c66458416",
+          "order": 0,
+          "title": "Masó House | Casa Masó",
+          "caption": "On Carrer de les Ballesteries, outside number twenty-nine, the white house on the Onyar.",
+          "latitude": 41.9863027,
+          "longitude": 2.8248186,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-casa-maso.mp3",
+          "audioDurationSeconds": 100,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-casa-maso_hero.webp",
+          "transcriptText": "Among all the coloured houses on the river, the white one is where Girona's great architect was born.\n\nYou are on Carrer de les Ballesteries, in the old town, outside number twenty-nine. On the street side it is fairly modest. To see it properly, though, you need its river front, so either picture it from the bridges or go in, because the house runs right through to the water. It's the white house in the row of colours on the Onyar.\n\nThis is the birthplace of Rafael Masó, who lived from eighteen eighty to nineteen thirty five and was the leading architect of Noucentisme in Girona. That was the Catalan movement of the early twentieth century, which turned away from the swirling, extravagant lines of Modernisme towards something calmer, more classical and more Mediterranean. The house was made by joining four houses that his family bought between the mid nineteenth and early twentieth centuries, and what you see today follows the last changes he made, in nineteen nineteen.\n\nInside, the furniture and decoration of the period are still in place, with views right over the river and the city. Since two thousand and six it has belonged to the city council, and it's run by the Rafael Masó Foundation. Visits are by guided tour and must be booked ahead.\n\nAnd here's the thing. Almost every one of those river houses is a private home, seen only from the outside. This is the one chance to stand at a window, looking out over the Onyar, from inside the most famous view in Girona.\n\nAfterwards, look for Masó's other work around the city. The Farinera Teixidor, his flour mill on Carrer de Santa Eugènia on the west bank, is the most striking, and it is a good fifteen minutes' walk away."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 100,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9863027,
+      "centroidLongitude": 2.8248186,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "fb34db00-4b36-5db0-aea7-cb29ab1f741f",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Museum",
+        "Waterfront",
+        "Designed by a Master",
+        "Rafael Masó"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "fb34db00-4b36-5db0-aea7-cb29ab1f741f",
+      "createdAt": "2026-11-30",
+      "title": "Teixidor Flour Mill | Farinera Teixidor",
+      "shortDescription": "A flour mill is not supposed to look like this.",
+      "longDescription": "A flour mill is not supposed to look like this.\n\nIt was designed by Rafael Masó, Girona's great architect, for the industrialist Alfons Teixidor. Work began in nineteen ten and nineteen eleven and carried on in stages until nineteen twenty three. It was a working factory, built to grind wheat, and Masó gave it the dignity of a public building.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-farinera-teixidor_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-farinera-teixidor_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-farinera-teixidor_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-farinera-teixidor_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "df7fbf33-27c3-5a3f-a57b-5673ff2852af",
+          "order": 0,
+          "title": "Teixidor Flour Mill | Farinera Teixidor",
+          "caption": "On Carrer de Santa Eugènia, facing the pale front and ceramic pinnacles of the mill.",
+          "latitude": 41.9814069,
+          "longitude": 2.8161994,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-farinera-teixidor.mp3",
+          "audioDurationSeconds": 95,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-farinera-teixidor_hero.webp",
+          "transcriptText": "A flour mill is not supposed to look like this.\n\nYou are on Carrer de Santa Eugènia, on the west side of the city, a little way from the river. Look across at the building with the pale front, the bright ceramic details and the sharp pinnacles along the top. That is the Farinera Teixidor, the Teixidor flour mill.\n\nIt was designed by Rafael Masó, Girona's great architect, for the industrialist Alfons Teixidor. Work began in nineteen ten and nineteen eleven and carried on in stages until nineteen twenty three. It was a working factory, built to grind wheat, and Masó gave it the dignity of a public building.\n\nLook up at the top of the front. The main pinnacle is said to take the form of an ear of wheat, the very thing the mill was built to turn into flour. Then look at the glazed ceramic pieces set into the walls. When the building was restored between nineteen ninety seven and nineteen ninety nine, a ceramicist remade and reglazed pieces to match. For years after that it was home to the newspaper El Punt.\n\nAnd here's the thing. In the early twentieth century, Catalan industrialists often wanted their factories to say something about them, and their architects took them at their word. Masó treated a mill as a chance to show that ordinary work deserved beauty. That idea, that a factory could be a piece of art, is very much of its time, and you won't see it done better in this city.\n\nFrom here, walk back east towards the river and on into the old town. Masó was born in a white house on the Onyar, and you can find it from the bridges, which makes a satisfying end to the story."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 95,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9814069,
+      "centroidLongitude": 2.8161994,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "874e16c4-808b-5e01-be6e-42116f232112"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Engineering",
+        "Hidden Gem",
+        "Designed by a Master",
+        "Rafael Masó"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+      "createdAt": "2026-11-30",
+      "title": "The Eagles Building | Edifici de les Àligues",
+      "shortDescription": "The University of Girona is quite young, and it lives in one of the oldest university buildings in Catalonia.",
+      "longDescription": "The University of Girona is quite young, and it lives in one of the oldest university buildings in Catalonia.\n\nThe name comes from the eagle with two heads, the emblem of the Habsburg dynasty, who ruled Spain at the time. The first stone was laid in December fifteen sixty one, and by fifteen seventy two the old university of Girona had begun to teach here. Its roots went back further, to the fifteenth century, when a royal decree had set up a place of study in the city.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-edifici-de-les-aligues_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-edifici-de-les-aligues_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-edifici-de-les-aligues_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-edifici-de-les-aligues_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ac027048-7d2e-5925-b2fc-47b7f95e6dc6",
+          "order": 0,
+          "title": "The Eagles Building | Edifici de les Àligues",
+          "caption": "In the Plaça de Sant Domènec, facing the carved Renaissance doorway of Les Àligues.",
+          "latitude": 41.986169,
+          "longitude": 2.8273753,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-edifici-de-les-aligues.mp3",
+          "audioDurationSeconds": 103,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-edifici-de-les-aligues_hero.webp",
+          "transcriptText": "The University of Girona is quite young, and it lives in one of the oldest university buildings in Catalonia.\n\nYou are in the Plaça de Sant Domènec, at the top of the old town. Face the long building with the carved Renaissance doorway and the stone front. That is Les Àligues, the Eagles, and today it is the seat of the university's rector.\n\nThe name comes from the eagle with two heads, the emblem of the Habsburg dynasty, who ruled Spain at the time. The first stone was laid in December fifteen sixty one, and by fifteen seventy two the old university of Girona had begun to teach here. Its roots went back further, to the fifteenth century, when a royal decree had set up a place of study in the city.\n\nLook at the doorway and the front above it. That carved stone is the only part left from the sixteenth century. Over the following centuries the old university closed and the building declined, and by the late twentieth century much of it was in ruins. When the modern University of Girona was founded in December nineteen ninety one, the local architects Josep Fuses and Joan Maria Viader restored it, putting back its original L shape and treating the courtyard almost like a public square.\n\nWhat's worth knowing is that this restoration is a big part of the reason the old town feels alive. Instead of building a campus out in the suburbs, the university came back into these old buildings. Students now fill the steps and the squares, and an old quarter that might have become a museum is still a place where people learn.\n\nTake a look at the university's own crest when you see one around town. Its design is based on this very front. Then cross the square to the old convent of Sant Domènec, just opposite."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 103,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.986169,
+      "centroidLongitude": 2.8273753,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Notable Building",
+        "History",
+        "Architecture",
+        "Designed by a Master",
+        "Fuses-Viader"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+      "createdAt": "2026-11-30",
+      "title": "Sant Domènec Square | Plaça de Sant Domènec",
+      "shortDescription": "This is the quietest square at the top of the old town, and it is the university's front room.",
+      "longDescription": "This is the quietest square at the top of the old town, and it is the university's front room.\n\nThe convent was founded by the Dominican friars in the middle of the thirteenth century, and its church was consecrated in thirteen thirty nine. It has two cloisters, a church and the convent buildings, all Gothic. In the nineteenth century the army took it over and turned it into barracks, which is how a lot of the great religious buildings of Spain survived and suffered at the same time.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-placa-de-sant-domenec_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-placa-de-sant-domenec_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "29144fd0-ccc8-53bd-aa4f-8008d087134f",
+          "order": 0,
+          "title": "Sant Domènec Square | Plaça de Sant Domènec",
+          "caption": "In the square at the top of the old town, at the foot of the steps up to the convent.",
+          "latitude": 41.9857716,
+          "longitude": 2.8273714,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-placa-de-sant-domenec.mp3",
+          "audioDurationSeconds": 91,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-placa-de-sant-domenec_hero.webp",
+          "transcriptText": "This is the quietest square at the top of the old town, and it is the university's front room.\n\nYou are in the Plaça de Sant Domènec, at the top of the old town. On one side is Les Àligues, the Renaissance university building. On the other, a long flight of steps leads up to the old Gothic convent of Sant Domènec, now part of the university.\n\nThe convent was founded by the Dominican friars in the middle of the thirteenth century, and its church was consecrated in thirteen thirty nine. It has two cloisters, a church and the convent buildings, all Gothic. In the nineteenth century the army took it over and turned it into barracks, which is how a lot of the great religious buildings of Spain survived and suffered at the same time.\n\nAround the turn of the millennium it became the home of the university's Faculty of Arts. So the friars' cloisters now hold lecture rooms and seminar rooms, and the stairs where friars once walked are where students sit to talk between classes.\n\nAnd here's the thing. Look at how the city has used what it inherited. A Dominican convent, a Renaissance college, an army barracks, and now a university quarter. Girona didn't replace these buildings. It found new tenants for them, again and again, and the square has stayed alive because of it.\n\nIf the convent is open, climb the steps and look into the Gothic cloister. Then walk to the back of the square and find a way up onto the city wall, which runs right behind these buildings and gives you a view over the whole of the old town."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 91,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9857716,
+      "centroidLongitude": 2.8273714,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "afa27edf-fbb8-57e1-9194-44b47024473c",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Public Square",
+        "History",
+        "Gothic",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+      "createdAt": "2026-11-30",
+      "title": "Gironella Tower | Torre Gironella",
+      "shortDescription": "This is the highest point of the old city walls, and it is where the story of Girona's defence began and ended.",
+      "longDescription": "This is the highest point of the old city walls, and it is where the story of Girona's defence began and ended.\n\nThe tower sits at the very top of the Roman wall. When the Romans strengthened the walls in the late third century, they added square towers, and one of them stood here. Around the year one thousand it became part of a castle, the castle of Gironella. Legend says the city was founded by a giant called Gerió, which is one story for where the name Girona comes from.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-torre-gironella_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-torre-gironella_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-torre-gironella_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "88801e82-bbc2-56c6-8ddb-e32694bc4a39",
+          "order": 0,
+          "title": "Gironella Tower | Torre Gironella",
+          "caption": "At the top of the wall walk, among the ruins of the Gironella tower.",
+          "latitude": 41.9867592,
+          "longitude": 2.8284232,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-torre-gironella.mp3",
+          "audioDurationSeconds": 97,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-torre-gironella_hero.webp",
+          "transcriptText": "This is the highest point of the old city walls, and it is where the story of Girona's defence began and ended.\n\nYou are at the top of the wall walk, at the eastern edge of the old town, among the ruins of the Gironella tower. Look out over the stone walls and towers falling away down the hill to the river, with the cathedral and the roofs below you.\n\nThe tower sits at the very top of the Roman wall. When the Romans strengthened the walls in the late third century, they added square towers, and one of them stood here. Around the year one thousand it became part of a castle, the castle of Gironella. Legend says the city was founded by a giant called Gerió, which is one story for where the name Girona comes from.\n\nThere's a darker chapter too. In thirteen ninety one, when anti Jewish riots swept through the cities of Catalonia, the Jews of Girona took refuge in this tower, and some were held here to be pressed into converting. The tower later fell into ruin, and in eighteen fourteen, at the end of the French occupation, Napoleon's troops blew up the main fortifications, Gironella among them.\n\nWhat I find moving about this spot is that it holds both the city's strength and its failures. The walls that kept Girona safe through siege after siege are the same walls where one of its own communities could only hide. Up here, with the view at your feet, it is worth remembering both.\n\nFrom here, follow the wall walk back down the hill towards the cathedral. It runs for a good stretch along the old defences, and at every turn you get a different view over the roofs."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 97,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9867592,
+      "centroidLongitude": 2.8284232,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "874e16c4-808b-5e01-be6e-42116f232112"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Monument",
+        "History",
+        "War",
+        "Viewpoint",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "08f0ee35-ac45-5e93-82ce-b42917549c25",
+      "createdAt": "2026-11-30",
+      "title": "Basilica of Sant Feliu | Basílica de Sant Feliu",
+      "shortDescription": "Before Girona had a cathedral, it had this church, and it still guards the city's favourite saints.",
+      "longDescription": "Before Girona had a cathedral, it had this church, and it still guards the city's favourite saints.\n\nSant Feliu was the first cathedral of Girona, until the tenth century. It's named after Saint Felix, a martyr who died here at the start of the fourth century, and it grew from a funerary church over his tomb. It was built in stages from the twelfth to the seventeenth century, so it mixes a Romanesque core, a Gothic nave and a Baroque front. In twenty eleven the Pope made it a minor basilica.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-basilica-de-sant-feliu_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-basilica-de-sant-feliu_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-basilica-de-sant-feliu_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-basilica-de-sant-feliu_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-basilica-de-sant-feliu_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a1cc7bd8-1137-5f4d-a775-5c6259fcf337",
+          "order": 0,
+          "title": "Basilica of Sant Feliu | Basílica de Sant Feliu",
+          "caption": "In the Plaça de Sant Feliu, looking up at the bell tower that stops short of a spire.",
+          "latitude": 41.9878886,
+          "longitude": 2.8247862,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-basilica-de-sant-feliu.mp3",
+          "audioDurationSeconds": 106,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-basilica-de-sant-feliu_hero.webp",
+          "transcriptText": "Before Girona had a cathedral, it had this church, and it still guards the city's favourite saints.\n\nYou are in the Plaça de Sant Feliu, at the northern end of the old town, outside the basilica. Look up at the bell tower. It rises tall and pointed and then simply stops, short of a finished spire, which gives the skyline of Girona its slightly unfinished look.\n\nSant Feliu was the first cathedral of Girona, until the tenth century. It's named after Saint Felix, a martyr who died here at the start of the fourth century, and it grew from a funerary church over his tomb. It was built in stages from the twelfth to the seventeenth century, so it mixes a Romanesque core, a Gothic nave and a Baroque front. In twenty eleven the Pope made it a minor basilica.\n\nGo inside and look at the walls around the altar. Set into them are eight Roman and early Christian stone coffins, from the third and fourth centuries, their carving including scenes of the hunt and stories from the Bible. Then look for the Gothic tomb of Saint Narcís, the city's patron saint. This is the tomb from the legend of the flies, which says that in twelve eighty five a swarm poured out of it to drive off a French army.\n\nAnd here's the thing. This is a church built on a grave, over a Roman cemetery, outside the city's oldest walls. Christianity in Girona didn't start up the hill in the cathedral. It started here, among the dead, and the coffins on the walls are a plain reminder of it.\n\nWhen you come out, look nearby, close to the square, for the small stone lioness climbing a column. Tradition says that if you kiss her bottom you will return to Girona, and there's usually a little queue. It's up to you."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 106,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9878886,
+      "centroidLongitude": 2.8247862,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "Gothic",
+        "History",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "afa27edf-fbb8-57e1-9194-44b47024473c",
+      "createdAt": "2026-11-30",
+      "title": "Independence Square | Plaça de la Independència",
+      "shortDescription": "This square was built on the ruins of a convent, and it is named after a siege.",
+      "longDescription": "This square was built on the ruins of a convent, and it is named after a siege.\n\nThe square was designed by Martí Sureda on the site of the old convent of Sant Agustí, which was pulled down in eighteen forty one. That is why locals still call it the Plaça de Sant Agustí, and why the footbridge next to it has the same name. Its name was changed more than once over the century, and in eighteen sixty eight it became the Plaça de la Independència.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-placa-de-la-independencia_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-placa-de-la-independencia_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-placa-de-la-independencia_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-placa-de-la-independencia_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "1332d852-34ea-5ab5-bd1d-cca24daaa483",
+          "order": 0,
+          "title": "Independence Square | Plaça de la Independència",
+          "caption": "By the monument in the middle of the square, inside its ring of arcades.",
+          "latitude": 41.9859036,
+          "longitude": 2.8234027,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-placa-de-la-independencia.mp3",
+          "audioDurationSeconds": 96,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-placa-de-la-independencia_hero.webp",
+          "transcriptText": "This square was built on the ruins of a convent, and it is named after a siege.\n\nYou are in the Plaça de la Independència, on the west bank of the river, right by the Pont de Sant Agustí. Stand by the monument in the middle. Around you, an even ring of arcades with restaurants and café tables under the arches, all in the same calm, neo classical style.\n\nThe square was designed by Martí Sureda on the site of the old convent of Sant Agustí, which was pulled down in eighteen forty one. That is why locals still call it the Plaça de Sant Agustí, and why the footbridge next to it has the same name. Its name was changed more than once over the century, and in eighteen sixty eight it became the Plaça de la Independència.\n\nNow look at the monument. It remembers the defenders of Girona during the long siege of eighteen oh nine, when the city held out for months against Napoleon's armies before it finally fell. It was one of the most famous episodes of the Peninsular War, and it is still a source of great local pride.\n\nWhat I like about this square is the contrast with the old town across the river. Over there everything is twisting and uphill. Here, everything is level, symmetrical and orderly. It's the nineteenth century city, laying out a square as a statement of reason and civic pride, and then filling it with restaurant tables, which is exactly what squares are for.\n\nFor a final view, walk onto the Pont de Sant Agustí next to the square and look back at the coloured houses along the river. Then come back here for dinner under the arches, as Girona has done for well over a century."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 96,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9859036,
+      "centroidLongitude": 2.8234027,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Public Square",
+        "History",
+        "Neoclassical",
+        "Food",
+        "Free to Visit",
+        "Designed by a Master",
+        "Martí Sureda"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3bddbb7a-6858-5dd5-be20-61894d32427c",
+      "createdAt": "2026-11-30",
+      "title": "Devesa Park | Parc de la Devesa",
+      "shortDescription": "Look up. Some of these plane trees are taller than the cathedral's vault is high.",
+      "longDescription": "Look up. Some of these plane trees are taller than the cathedral's vault is high.\n\nThis is the largest urban park in Catalonia, about forty hectares, and it is filled with roughly two thousand six hundred London plane trees. Most of them were planted in the eighteen fifties, so many are now around a hundred and seventy years old. By most accounts the tallest are more than fifty metres high, which makes them taller than the thirty five metre vault of the cathedral across the river. The park is protected as a site of national interest.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-parc-de-la-devesa_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-parc-de-la-devesa_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-parc-de-la-devesa_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-parc-de-la-devesa_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "85733df8-0b19-5063-9729-e585931b9061",
+          "order": 0,
+          "title": "Devesa Park | Parc de la Devesa",
+          "caption": "At the edge of the park by the Passeig del Ter, among the plane tree avenues.",
+          "latitude": 41.9876676,
+          "longitude": 2.8155931,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-parc-de-la-devesa.mp3",
+          "audioDurationSeconds": 99,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-parc-de-la-devesa_hero.webp",
+          "transcriptText": "Look up. Some of these plane trees are taller than the cathedral's vault is high.\n\nYou are in the Parc de la Devesa, on the western edge of the city centre, beside the river Ter, close to where the Onyar flows into it. Stand in one of the long straight avenues and look up into the canopy, a grid of grey and cream trunks rising as far as you can see.\n\nThis is the largest urban park in Catalonia, about forty hectares, and it is filled with roughly two thousand six hundred London plane trees. Most of them were planted in the eighteen fifties, so many are now around a hundred and seventy years old. By most accounts the tallest are more than fifty metres high, which makes them taller than the thirty five metre vault of the cathedral across the river. The park is protected as a site of national interest.\n\nHave a look at how it's laid out. The trees stand in strict rows, forming high green avenues, rather like the nave of a church. In summer the shade here is total, and the park is where the city escapes the heat. You'll often find a local story that Napoleon ordered them planted, but there's no record that he did.\n\nAnd here's the thing. Girona's old town gets all the attention, but this is its other great monument, and it was made by gardeners, not by masons. The plane trees are a living structure, a building that grows. The city looks after them with great care, replanting as the oldest begin to fail.\n\nFrom here, walk to the edge of the park, where the Ter flows past. A path runs along the riverbank, and it's one of the best walks in the city on a summer evening."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 99,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9876676,
+      "centroidLongitude": 2.8155931,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "48ca6bee-bad1-57a4-9bf3-4a1d3bf19e63",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3"
+      ],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Park",
+        "Green Escape",
+        "History",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "48ca6bee-bad1-57a4-9bf3-4a1d3bf19e63",
+      "createdAt": "2026-11-30",
+      "title": "Girona Auditorium | Auditori de Girona",
+      "shortDescription": "On the edge of the old plane-tree park stands the city's concert hall, and it is named after one of Girona's own composers.",
+      "longDescription": "On the edge of the old plane-tree park stands the city's concert hall, and it is named after one of Girona's own composers.\n\nIts main room is the Sala Montsalvatge, which holds one thousand two hundred and thirty six people, with space for up to three hundred more on stage. It's named after the composer Xavier Montsalvatge, who was born in Girona in nineteen twelve. There are smaller halls for chamber music and lectures too, so the building can host anything from a symphony to a congress.",
+      "makerId": "8cf74322-9e04-5dab-a675-9420255e2d51",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-auditori-de-girona_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-auditori-de-girona_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-auditori-de-girona_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-auditori-de-girona_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c42a6246-d0c4-557d-a1ae-64252b8f0329",
+          "order": 0,
+          "title": "Girona Auditorium | Auditori de Girona",
+          "caption": "On the edge of the Parc de la Devesa, outside the modern concert hall among the trees.",
+          "latitude": 41.9857193,
+          "longitude": 2.8115108,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/gro-auditori-de-girona.mp3",
+          "audioDurationSeconds": 90,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gro-auditori-de-girona_hero.webp",
+          "transcriptText": "On the edge of the old plane-tree park stands the city's concert hall, and it is named after one of Girona's own composers.\n\nYou are on the edge of the Parc de la Devesa, outside the Auditori, which is also Girona's conference centre, the Palau de Congressos. Look at the building in front of you, a modern hall set among the trees of the park.\n\nIts main room is the Sala Montsalvatge, which holds one thousand two hundred and thirty six people, with space for up to three hundred more on stage. It's named after the composer Xavier Montsalvatge, who was born in Girona in nineteen twelve. There are smaller halls for chamber music and lectures too, so the building can host anything from a symphony to a congress.\n\nHave a look at the programme if you're in town in the autumn. This is one of the main venues of the Temporada Alta festival, which brings theatre, music and dance to Girona and the towns around it every year. On a concert night the doors open onto the dark avenues of the park, and the walk in through the trees is half the occasion.\n\nWhat I like is where the city chose to put it. Instead of squeezing a concert hall into the old town, it set it at the edge of its great park, among the plane trees. Nineteenth century gardeners made the avenues and twenty first century architects made the hall, and the two get along rather well.\n\nAfter a concert, walk back through the Devesa towards the river and across to the old town. With the cathedral lit up on the hill, it's one of the loveliest night walks in Girona."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 90,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.9857193,
+      "centroidLongitude": 2.8115108,
+      "city": "Girona",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "3bddbb7a-6858-5dd5-be20-61894d32427c",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e"
+      ],
+      "primaryCategory": "musicAndPerformance",
+      "tags": [
+        "Venue",
+        "Performance",
+        "Contemporary",
+        "Park"
       ],
       "priceUSD": 0
     }
