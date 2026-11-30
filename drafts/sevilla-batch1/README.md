@@ -87,3 +87,18 @@ sites, Wikipedia (EN/ES), Metalocus, Arquitectura Viva, eldiario.es, Time Out an
 Where a page refused the fetch (Frommer's, Atlas Obscura, Archello: 403; Michelin: empty), the facts were
 taken from the search excerpt and cross-checked against a second source. Anything that could not be
 confirmed was cut from the script.
+
+## Images (picker published 2026-11-30, waiting for the owner's picks)
+Picker: https://claude.ai/artifact/1pEC83Uj5KEv64ELkgbwud. 97 photos across 14 of the 37 tours, from Unsplash, Pexels and
+public-domain Commons only. `image-candidates.json` is the picker's `data.json`, with each photo's `src_page`.
+The pipeline was: ~1,300 candidates → Claude looked through every one → 113 shortlisted → two separate Gemini calls each
+(Gate B subject with look-alikes named, then Gate A modern colour photo) → 99 passed → 2 more dropped on a final look.
+Scripts are in `tools/images/`. Keys come from the environment and are never stored.
+⚠️ `gemini-2.5-flash-lite` is retired for new keys; use `gemini-3.5-flash-lite`. Its free tier allows **15 requests a
+minute**, so look through the candidates by eye first and gate only the shortlist.
+
+**No usable photo found (23 tours):** every bar, restaurant and shop except El Rinconcillo and Bar Alfalfa, plus Corral del
+Rey, Mercer, Casa 1800, Mercado de Feria, Cerámica Santa Ana, Populart, Mercado de Triana, Calle Sierpes, Dueñas, Lebrija,
+Venerables, Caridad, CAAC, Navegación, CaixaForum and the Alameda. Stock libraries rarely name these venues, and
+look-alike pictures were refused rather than guessed. Wikimedia Commons rate-limited the session (429), so about 12
+public-domain photos (Salvador church interior, more Villapanés) were never checked. They are worth a retry.

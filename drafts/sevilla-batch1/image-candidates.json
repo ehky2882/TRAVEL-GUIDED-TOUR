@@ -1,0 +1,1167 @@
+[
+ {
+  "num": "01",
+  "slug": "hotel-alfonso-xiii",
+  "title": "Hotel Alfonso XIII",
+  "imgs": [
+   {
+    "code": "01-1",
+    "f": "img/01-1.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "alleksana",
+    "src_page": "https://www.pexels.com/photo/flowers-and-trees-near-palace-6076198/",
+    "cand": 0
+   },
+   {
+    "code": "01-2",
+    "f": "img/01-2.jpg",
+    "w": 4284,
+    "h": 5712,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Yolier Izquierdo Cuellar",
+    "src_page": "https://www.pexels.com/photo/entrance-to-hotel-alfonso-xiii-in-seville-41323736/",
+    "cand": 1
+   },
+   {
+    "code": "01-3",
+    "f": "img/01-3.jpg",
+    "w": 3267,
+    "h": 4900,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Daka",
+    "src_page": "https://www.pexels.com/photo/historic-architecture-in-seville-spain-37894588/",
+    "cand": 4
+   },
+   {
+    "code": "01-4",
+    "f": "img/01-4.jpg",
+    "w": 5292,
+    "h": 3528,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Daka",
+    "src_page": "https://www.pexels.com/photo/historic-building-in-seville-spain-at-sunset-37894592/",
+    "cand": 5
+   },
+   {
+    "code": "01-5",
+    "f": "img/01-5.jpg",
+    "w": 5438,
+    "h": 3625,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Daka",
+    "src_page": "https://www.pexels.com/photo/historic-architecture-in-seville-s-sunshine-37894589/",
+    "cand": 6
+   },
+   {
+    "code": "01-6",
+    "f": "img/01-6.jpg",
+    "w": 5152,
+    "h": 7728,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Daka",
+    "src_page": "https://www.pexels.com/photo/elegant-architecture-of-seville-spain-with-blue-sky-37894593/",
+    "cand": 8
+   }
+  ]
+ },
+ {
+  "num": "04",
+  "slug": "palacio-de-villapanes",
+  "title": "Palacio de Villapanés",
+  "imgs": [
+   {
+    "code": "04-1",
+    "f": "img/04-1.jpg",
+    "w": 2044,
+    "h": 1394,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Zarateman",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Hotel_Palacio_de_Villapan%C3%A9s_4.jpg",
+    "cand": 2
+   }
+  ]
+ },
+ {
+  "num": "11",
+  "slug": "el-rinconcillo",
+  "title": "El Rinconcillo",
+  "imgs": [
+   {
+    "code": "11-1",
+    "f": "img/11-1.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Stefano Vigorelli",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Restaurante_El_Rinconcillo,_Sevilla_SP.jpg",
+    "cand": 0
+   }
+  ]
+ },
+ {
+  "num": "14",
+  "slug": "bar-alfalfa",
+  "title": "Bar Alfalfa",
+  "imgs": [
+   {
+    "code": "14-1",
+    "f": "img/14-1.jpg",
+    "w": 4471,
+    "h": 5961,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Emre Bilgiç",
+    "src_page": "https://www.pexels.com/photo/street-scene-in-seville-with-bar-alfalfa-36289618/",
+    "cand": 0
+   }
+  ]
+ },
+ {
+  "num": "20",
+  "slug": "real-alcazar-de-sevilla",
+  "title": "Real Alcázar de Sevilla",
+  "imgs": [
+   {
+    "code": "20-1",
+    "f": "img/20-1.jpg",
+    "w": 3504,
+    "h": 4906,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Tânia Mousinho",
+    "src_page": "https://unsplash.com/photos/a-building-with-a-courtyard-and-trees-hMw0US0NCpI",
+    "cand": 1
+   },
+   {
+    "code": "20-2",
+    "f": "img/20-2.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Despina Galani",
+    "src_page": "https://unsplash.com/photos/a-long-tunnel-with-a-reflection-in-the-water-iiBv5Eu2vS8",
+    "cand": 4
+   },
+   {
+    "code": "20-3",
+    "f": "img/20-3.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Andrea Huls Pareja",
+    "src_page": "https://unsplash.com/photos/ornate-palace-courtyard-with-a-tranquil-reflecting-pool-2EMwCmFOqfY",
+    "cand": 5
+   },
+   {
+    "code": "20-4",
+    "f": "img/20-4.jpg",
+    "w": 2608,
+    "h": 4624,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Fadi Al Shami",
+    "src_page": "https://unsplash.com/photos/a-large-building-with-a-pool-in-front-of-it-Lam1rDwlF9o",
+    "cand": 7
+   },
+   {
+    "code": "20-5",
+    "f": "img/20-5.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Andrea Huls Pareja",
+    "src_page": "https://unsplash.com/photos/ornate-columns-overlook-a-lush-garden-with-palm-trees-h5ddGVsRyO8",
+    "cand": 8
+   },
+   {
+    "code": "20-6",
+    "f": "img/20-6.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Andrea Huls Pareja",
+    "src_page": "https://unsplash.com/photos/palm-trees-and-manicured-hedges-in-a-formal-garden-ArRisq3ytts",
+    "cand": 10
+   },
+   {
+    "code": "20-7",
+    "f": "img/20-7.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Andrea Huls Pareja",
+    "src_page": "https://unsplash.com/photos/ornate-historic-building-with-a-fountain-and-pond-ij626SvxeaI",
+    "cand": 19
+   },
+   {
+    "code": "20-8",
+    "f": "img/20-8.jpg",
+    "w": 2679,
+    "h": 4011,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Timur Seyfelmlyukov",
+    "src_page": "https://unsplash.com/photos/intricate-archway-frames-two-people-in-a-decorative-courtyard-iL-Kka5R_Es",
+    "cand": 24
+   },
+   {
+    "code": "20-9",
+    "f": "img/20-9.jpg",
+    "w": 2672,
+    "h": 4001,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Timur Seyfelmlyukov",
+    "src_page": "https://unsplash.com/photos/intricate-moorish-courtyard-with-a-central-pool-and-historic-architecture-RP9UpPYRlFk",
+    "cand": 25
+   },
+   {
+    "code": "20-10",
+    "f": "img/20-10.jpg",
+    "w": 3432,
+    "h": 5148,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Alex Quezada",
+    "src_page": "https://unsplash.com/photos/a-building-with-a-large-balcony-QDyLJl0dgoA",
+    "cand": 31
+   },
+   {
+    "code": "20-11",
+    "f": "img/20-11.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Lothar Boris Piltz",
+    "src_page": "https://unsplash.com/photos/a-decorative-ceiling-in-a-building-with-a-circular-design-zwiyk8Ga9aE",
+    "cand": 40
+   },
+   {
+    "code": "20-12",
+    "f": "img/20-12.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Alex",
+    "src_page": "https://unsplash.com/photos/a-courtyard-with-a-fountain-and-a-clock-tower-in-the-background-WzYgih2JkxA",
+    "cand": 41
+   },
+   {
+    "code": "20-13",
+    "f": "img/20-13.jpg",
+    "w": 5245,
+    "h": 3497,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Igor Passchier",
+    "src_page": "https://www.pexels.com/photo/majestic-courtyard-of-real-alcazar-in-seville-37490983/",
+    "cand": 60
+   },
+   {
+    "code": "20-14",
+    "f": "img/20-14.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Emilio Sánchez  Hernández",
+    "src_page": "https://www.pexels.com/photo/beige-concrete-building-under-the-blue-sky-13349762/",
+    "cand": 65
+   },
+   {
+    "code": "20-15",
+    "f": "img/20-15.jpg",
+    "w": 1836,
+    "h": 2448,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Ayşenur",
+    "src_page": "https://www.pexels.com/photo/royal-alcazar-of-seville-architectural-archway-36884599/",
+    "cand": 66
+   },
+   {
+    "code": "20-16",
+    "f": "img/20-16.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "AXP Photography",
+    "src_page": "https://www.pexels.com/photo/alcazar-in-seville-16549990/",
+    "cand": 69
+   }
+  ]
+ },
+ {
+  "num": "21",
+  "slug": "setas-de-sevilla",
+  "title": "Setas de Sevilla",
+  "imgs": [
+   {
+    "code": "21-1",
+    "f": "img/21-1.jpg",
+    "w": 3475,
+    "h": 1952,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Marcelo Kunze",
+    "src_page": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-LpgYwmpmN_U",
+    "cand": 5
+   },
+   {
+    "code": "21-2",
+    "f": "img/21-2.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Andrea Fontalvo",
+    "src_page": "https://unsplash.com/photos/a-large-courtyard-with-buildings-in-the-background-HwpQIJVQVHU",
+    "cand": 13
+   },
+   {
+    "code": "21-3",
+    "f": "img/21-3.jpg",
+    "w": 3936,
+    "h": 2624,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Fabian Navarro",
+    "src_page": "https://unsplash.com/photos/a-group-of-people-on-a-building-sG8xF97QLtQ",
+    "cand": 19
+   },
+   {
+    "code": "21-4",
+    "f": "img/21-4.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Tim G",
+    "src_page": "https://unsplash.com/photos/a-very-large-building-with-a-clock-tower-in-the-background-MiwMLlpoSWs",
+    "cand": 29
+   },
+   {
+    "code": "21-5",
+    "f": "img/21-5.jpg",
+    "w": 4723,
+    "h": 3439,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Alexander Vasilchikov",
+    "src_page": "https://unsplash.com/photos/people-walking-on-street-during-daytime-fF6DPl1qQeM",
+    "cand": 31
+   },
+   {
+    "code": "21-6",
+    "f": "img/21-6.jpg",
+    "w": 5848,
+    "h": 3899,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Joan Oger",
+    "src_page": "https://unsplash.com/photos/people-around-brown-building-ZK_v7Uc7sqQ",
+    "cand": 35
+   },
+   {
+    "code": "21-7",
+    "f": "img/21-7.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Siem",
+    "src_page": "https://unsplash.com/photos/a-tall-building-with-a-curved-roof-tgtAnIJ_lGw",
+    "cand": 41
+   },
+   {
+    "code": "21-8",
+    "f": "img/21-8.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Laura Abellán García",
+    "src_page": "https://unsplash.com/photos/unique-wooden-grid-architecture-of-metropol-parasol-under-blue-sky-gq5pfWLQZU0",
+    "cand": 57
+   },
+   {
+    "code": "21-9",
+    "f": "img/21-9.jpg",
+    "w": 3241,
+    "h": 3285,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Hanieh Hosseinlow",
+    "src_page": "https://unsplash.com/photos/modern-architectural-structure-with-palm-trees-and-blue-sky-_ruexKt-LFk",
+    "cand": 58
+   },
+   {
+    "code": "21-10",
+    "f": "img/21-10.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Irene Lin",
+    "src_page": "https://www.pexels.com/photo/brown-concrete-buildings-2893381/",
+    "cand": 69
+   },
+   {
+    "code": "21-11",
+    "f": "img/21-11.jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Javier Balseiro",
+    "src_page": "https://www.pexels.com/photo/metropol-parasol-at-night-with-seville-skyline-40085746/",
+    "cand": 75
+   },
+   {
+    "code": "21-12",
+    "f": "img/21-12.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Marian Florinel Condruz",
+    "src_page": "https://www.pexels.com/photo/metropol-parasol-structure-in-seville-30741286/",
+    "cand": 92
+   },
+   {
+    "code": "21-13",
+    "f": "img/21-13.jpg",
+    "w": 3543,
+    "h": 2362,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Nikita Anders",
+    "src_page": "https://www.pexels.com/photo/las-setas-in-seville-11538219/",
+    "cand": 103
+   },
+   {
+    "code": "21-14",
+    "f": "img/21-14.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Marian Florinel Condruz",
+    "src_page": "https://www.pexels.com/photo/metropol-parasol-and-seville-cityscape-at-sunset-30741289/",
+    "cand": 106
+   },
+   {
+    "code": "21-15",
+    "f": "img/21-15.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Irene Lin",
+    "src_page": "https://www.pexels.com/photo/people-on-brifge-2893451/",
+    "cand": 114
+   },
+   {
+    "code": "21-16",
+    "f": "img/21-16.jpg",
+    "w": 3264,
+    "h": 1968,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Rainerkruckenberg",
+    "src_page": "https://commons.wikimedia.org/wiki/File:SEVILLA_METROPOL-PARASOL_MEYER-H_20120530_174928.jpg",
+    "cand": 118
+   }
+  ]
+ },
+ {
+  "num": "22",
+  "slug": "plaza-de-espana",
+  "title": "Plaza de España",
+  "imgs": [
+   {
+    "code": "22-1",
+    "f": "img/22-1.jpg",
+    "w": 5131,
+    "h": 3406,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Tânia Mousinho",
+    "src_page": "https://unsplash.com/photos/a-large-brick-building-with-pillars-dMi3pqiqhsw",
+    "cand": 1
+   },
+   {
+    "code": "22-2",
+    "f": "img/22-2.jpg",
+    "w": 3816,
+    "h": 5717,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Tânia Mousinho",
+    "src_page": "https://unsplash.com/photos/plaza-de-espana-architecture-in-seville-a96wj8idE_I",
+    "cand": 2
+   },
+   {
+    "code": "22-3",
+    "f": "img/22-3.jpg",
+    "w": 3864,
+    "h": 5788,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Tânia Mousinho",
+    "src_page": "https://unsplash.com/photos/a-canal-with-a-boat-and-buildings-0QQzCZbBbuw",
+    "cand": 3
+   },
+   {
+    "code": "22-4",
+    "f": "img/22-4.jpg",
+    "w": 4407,
+    "h": 2942,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Marwan Aboul-Zelof",
+    "src_page": "https://unsplash.com/photos/a-couple-of-people-riding-on-the-back-of-a-horse-drawn-carriage-5Po2kEjeS3g",
+    "cand": 4
+   },
+   {
+    "code": "22-5",
+    "f": "img/22-5.jpg",
+    "w": 3309,
+    "h": 5637,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Joan Oger",
+    "src_page": "https://unsplash.com/photos/white-tower-across-courrtyard-5VcOP7wVBcs",
+    "cand": 7
+   },
+   {
+    "code": "22-6",
+    "f": "img/22-6.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Tim G",
+    "src_page": "https://unsplash.com/photos/a-large-building-with-a-clock-tower-in-the-middle-of-it-DLIzTIISYCc",
+    "cand": 16
+   },
+   {
+    "code": "22-7",
+    "f": "img/22-7.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Hernan Gonzalez",
+    "src_page": "https://unsplash.com/photos/a-tall-building-with-a-clock-on-the-top-of-it-fsHGEaQpI4U",
+    "cand": 19
+   },
+   {
+    "code": "22-8",
+    "f": "img/22-8.jpg",
+    "w": 2048,
+    "h": 3090,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Lina Renken",
+    "src_page": "https://unsplash.com/photos/a-bridge-with-a-tower-and-a-bridge-with-people-on-it-yAMj1N3iAbU",
+    "cand": 24
+   },
+   {
+    "code": "22-9",
+    "f": "img/22-9.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Cristian iordan",
+    "src_page": "https://unsplash.com/photos/a-group-of-people-in-a-boat-in-a-river-in-front-of-a-large-building-i1SjoO4C_PY",
+    "cand": 26
+   },
+   {
+    "code": "22-10",
+    "f": "img/22-10.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Ayşenur",
+    "src_page": "https://www.pexels.com/photo/vibrant-plaza-de-espana-architecture-in-seville-36882689/",
+    "cand": 33
+   },
+   {
+    "code": "22-11",
+    "f": "img/22-11.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Jose Rodriguez Ortega",
+    "src_page": "https://www.pexels.com/photo/old-castle-on-plaza-de-espana-16778471/",
+    "cand": 39
+   },
+   {
+    "code": "22-12",
+    "f": "img/22-12.jpg",
+    "w": 8192,
+    "h": 5464,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Rino Adamo",
+    "src_page": "https://www.pexels.com/photo/aerial-view-of-plaza-de-espana-seville-35021466/",
+    "cand": 42
+   },
+   {
+    "code": "22-13",
+    "f": "img/22-13.jpg",
+    "w": 4895,
+    "h": 2963,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Reinhard Bruckner",
+    "src_page": "https://www.pexels.com/photo/scenic-view-of-spain-square-under-blue-sky-with-white-clouds-at-daytime-4605666/",
+    "cand": 47
+   },
+   {
+    "code": "22-14",
+    "f": "img/22-14.jpg",
+    "w": 3992,
+    "h": 3005,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Smail Dahmani",
+    "src_page": "https://www.pexels.com/photo/the-plaza-in-seville-spain-27379390/",
+    "cand": 53
+   },
+   {
+    "code": "22-15",
+    "f": "img/22-15.jpg",
+    "w": 9444,
+    "h": 5312,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Jérémy Glineur",
+    "src_page": "https://www.pexels.com/photo/government-building-on-plaza-de-espana-in-seville-16643962/",
+    "cand": 57
+   },
+   {
+    "code": "22-16",
+    "f": "img/22-16.jpg",
+    "w": 6960,
+    "h": 4640,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://www.pexels.com/photo/plaza-de-espana-in-seville-on-a-sunny-day-40339389/",
+    "cand": 62
+   },
+   {
+    "code": "22-17",
+    "f": "img/22-17.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Javier Balseiro",
+    "src_page": "https://www.pexels.com/photo/spanish-square-in-seville-22191978/",
+    "cand": 67
+   }
+  ]
+ },
+ {
+  "num": "23",
+  "slug": "casa-de-pilatos",
+  "title": "Casa de Pilatos",
+  "imgs": [
+   {
+    "code": "23-1",
+    "f": "img/23-1.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Tim G",
+    "src_page": "https://unsplash.com/photos/a-white-pillar-sitting-in-front-of-a-doorway-4-dlLdiEaXQ",
+    "cand": 0
+   },
+   {
+    "code": "23-2",
+    "f": "img/23-2.jpg",
+    "w": 3837,
+    "h": 5756,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "AXP Photography",
+    "src_page": "https://www.pexels.com/photo/casa-de-pilatos-in-seville-16549992/",
+    "cand": 1
+   },
+   {
+    "code": "23-3",
+    "f": "img/23-3.jpg",
+    "w": 5719,
+    "h": 3813,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "AXP Photography",
+    "src_page": "https://www.pexels.com/photo/casa-de-pilatos-in-seville-16549991/",
+    "cand": 2
+   },
+   {
+    "code": "23-4",
+    "f": "img/23-4.jpg",
+    "w": 8192,
+    "h": 5464,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Rino Adamo",
+    "src_page": "https://www.pexels.com/photo/majestic-courtyard-of-palacio-de-las-duenas-35021474/",
+    "cand": 7
+   },
+   {
+    "code": "23-5",
+    "f": "img/23-5.jpg",
+    "w": 4046,
+    "h": 6069,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Audrey Bory",
+    "src_page": "https://www.pexels.com/photo/elegant-mudejar-architecture-in-seville-spain-37407067/",
+    "cand": 9
+   },
+   {
+    "code": "23-6",
+    "f": "img/23-6.jpg",
+    "w": 2592,
+    "h": 3872,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Micha Höfer",
+    "src_page": "https://www.pexels.com/photo/andalusian-moorish-arches-at-sevilla-landmark-34336855/",
+    "cand": 11
+   },
+   {
+    "code": "23-7",
+    "f": "img/23-7.jpg",
+    "w": 4898,
+    "h": 3265,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Antonio Macías",
+    "src_page": "https://www.pexels.com/photo/decorative-patterns-of-alcazar-royal-palace-12838145/",
+    "cand": 14
+   },
+   {
+    "code": "23-8",
+    "f": "img/23-8.jpg",
+    "w": 2969,
+    "h": 4032,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Kulbir",
+    "src_page": "https://www.pexels.com/photo/wooden-door-on-concrete-wall-8247292/",
+    "cand": 40
+   }
+  ]
+ },
+ {
+  "num": "31",
+  "slug": "puente-de-isabel-ii",
+  "title": "Puente de Isabel II",
+  "imgs": [
+   {
+    "code": "31-1",
+    "f": "img/31-1.jpg",
+    "w": 5974,
+    "h": 3960,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Taisia Karaseva",
+    "src_page": "https://unsplash.com/photos/a-bridge-over-a-body-of-water-at-night-OopAso5Uye4",
+    "cand": 0
+   },
+   {
+    "code": "31-2",
+    "f": "img/31-2.jpg",
+    "w": 6960,
+    "h": 4640,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://unsplash.com/photos/motorboat-on-guadalquivir-river-in-seville-MAejNAE_9no",
+    "cand": 1
+   },
+   {
+    "code": "31-3",
+    "f": "img/31-3.jpg",
+    "w": 3840,
+    "h": 5120,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Maria Carmona",
+    "src_page": "https://www.pexels.com/photo/bridge-over-water-12200727/",
+    "cand": 3
+   },
+   {
+    "code": "31-4",
+    "f": "img/31-4.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Julias  Torten und Törtchen",
+    "src_page": "https://www.pexels.com/photo/riverside-view-of-triana-district-in-seville-31023845/",
+    "cand": 4
+   },
+   {
+    "code": "31-5",
+    "f": "img/31-5.jpg",
+    "w": 4640,
+    "h": 6960,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://www.pexels.com/photo/elegant-view-of-triana-bridge-in-seville-40339897/",
+    "cand": 5
+   },
+   {
+    "code": "31-6",
+    "f": "img/31-6.jpg",
+    "w": 2178,
+    "h": 3877,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Daka",
+    "src_page": "https://www.pexels.com/photo/seville-s-iconic-triana-bridge-in-springtime-37910945/",
+    "cand": 7
+   },
+   {
+    "code": "31-7",
+    "f": "img/31-7.jpg",
+    "w": 4160,
+    "h": 6240,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Ayco World",
+    "src_page": "https://www.pexels.com/photo/nightview-of-illuminated-bridge-over-river-34540260/",
+    "cand": 8
+   },
+   {
+    "code": "31-8",
+    "f": "img/31-8.jpg",
+    "w": 6960,
+    "h": 4640,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://www.pexels.com/photo/triana-bridge-over-guadalquivir-river-in-seville-40520398/",
+    "cand": 48
+   }
+  ]
+ },
+ {
+  "num": "32",
+  "slug": "calle-betis",
+  "title": "Calle Betis",
+  "imgs": [
+   {
+    "code": "32-1",
+    "f": "img/32-1.jpg",
+    "w": 5979,
+    "h": 3986,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Taisia Karaseva",
+    "src_page": "https://unsplash.com/photos/a-body-of-water-with-buildings-in-the-background-tgZOjt5FWcE",
+    "cand": 1
+   },
+   {
+    "code": "32-2",
+    "f": "img/32-2.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Amal Bourkhis",
+    "src_page": "https://unsplash.com/photos/a-boat-traveling-down-a-river-next-to-a-bridge-Ug67jTAFiyw",
+    "cand": 8
+   },
+   {
+    "code": "32-3",
+    "f": "img/32-3.jpg",
+    "w": 5946,
+    "h": 3914,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Taisia Karaseva",
+    "src_page": "https://unsplash.com/photos/a-body-of-water-with-buildings-in-the-background-eg41Ah6oj4k",
+    "cand": 13
+   },
+   {
+    "code": "32-4",
+    "f": "img/32-4.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Isabella Smith",
+    "src_page": "https://unsplash.com/photos/buildings-near-body-of-water-zJYCbtDLNTA",
+    "cand": 15
+   },
+   {
+    "code": "32-5",
+    "f": "img/32-5.jpg",
+    "w": 4240,
+    "h": 2832,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Timur Seyfelmlyukov",
+    "src_page": "https://unsplash.com/photos/colorful-buildings-line-a-river-with-a-striped-wall-jhxNoRTkodA",
+    "cand": 17
+   },
+   {
+    "code": "32-6",
+    "f": "img/32-6.jpg",
+    "w": 6000,
+    "h": 3375,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Emilio Sánchez  Hernández",
+    "src_page": "https://www.pexels.com/photo/white-and-brown-concrete-building-under-blue-sky-13377605/",
+    "cand": 30
+   },
+   {
+    "code": "32-7",
+    "f": "img/32-7.jpg",
+    "w": 6960,
+    "h": 4640,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://www.pexels.com/photo/scenic-riverside-view-of-seville-s-triana-district-40520396/",
+    "cand": 31
+   },
+   {
+    "code": "32-8",
+    "f": "img/32-8.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Jose Rodriguez Ortega",
+    "src_page": "https://www.pexels.com/photo/waterfront-view-of-houses-in-seville-spain-16778487/",
+    "cand": 72
+   },
+   {
+    "code": "32-9",
+    "f": "img/32-9.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Julias  Torten und Törtchen",
+    "src_page": "https://www.pexels.com/photo/riverside-view-of-triana-district-in-seville-31023845/",
+    "cand": 73
+   },
+   {
+    "code": "32-10",
+    "f": "img/32-10.jpg",
+    "w": 1830,
+    "h": 2740,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Alec Doualetas",
+    "src_page": "https://www.pexels.com/photo/river-in-city-21404332/",
+    "cand": 74
+   }
+  ]
+ },
+ {
+  "num": "33",
+  "slug": "parque-de-maria-luisa",
+  "title": "Parque de María Luisa",
+  "imgs": [
+   {
+    "code": "33-1",
+    "f": "img/33-1.jpg",
+    "w": 2743,
+    "h": 4108,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Timur Seyfelmlyukov",
+    "src_page": "https://unsplash.com/photos/serene-pond-reflecting-green-trees-viewed-through-an-arch-BVoMPHnMqYA",
+    "cand": 0
+   },
+   {
+    "code": "33-2",
+    "f": "img/33-2.jpg",
+    "w": 2832,
+    "h": 4240,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Timur Seyfelmlyukov",
+    "src_page": "https://unsplash.com/photos/white-domed-building-green-trees-and-a-patterned-fountain-IqxNssg9ebI",
+    "cand": 2
+   },
+   {
+    "code": "33-3",
+    "f": "img/33-3.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Emilio Sánchez  Hernández",
+    "src_page": "https://www.pexels.com/photo/statue-of-woman-near-green-trees-13366603/",
+    "cand": 3
+   },
+   {
+    "code": "33-4",
+    "f": "img/33-4.jpg",
+    "w": 5926,
+    "h": 3881,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Raquel Caro Samada",
+    "src_page": "https://www.pexels.com/photo/trees-and-gazebo-around-pond-in-park-20140241/",
+    "cand": 20
+   },
+   {
+    "code": "33-5",
+    "f": "img/33-5.jpg",
+    "w": 5378,
+    "h": 3585,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Peter Vercoelen",
+    "src_page": "https://www.pexels.com/photo/gebouwen-spanje-27946539/",
+    "cand": 24
+   }
+  ]
+ },
+ {
+  "num": "35",
+  "slug": "iglesia-de-san-luis-de-los-franceses",
+  "title": "Iglesia de San Luis de los Franceses",
+  "imgs": [
+   {
+    "code": "35-1",
+    "f": "img/35-1.jpg",
+    "w": 3543,
+    "h": 2357,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "José Maldonado Díaz",
+    "src_page": "https://www.pexels.com/photo/baroque-interior-of-iglesia-de-san-luis-de-los-franceses-31561445/",
+    "cand": 1
+   }
+  ]
+ },
+ {
+  "num": "36",
+  "slug": "plaza-del-salvador",
+  "title": "Plaza del Salvador",
+  "imgs": [
+   {
+    "code": "36-1",
+    "f": "img/36-1.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Petra Nesti",
+    "src_page": "https://www.pexels.com/photo/seville-s-historic-el-salvador-church-tower-34205789/",
+    "cand": 2
+   },
+   {
+    "code": "36-2",
+    "f": "img/36-2.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Benoît Prieur",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Juan_Mart%C3%ADnez_Monta%C3%B1%C3%A9s_-_Plaza_del_Salvador_-_Seville_(2).jpg",
+    "cand": 13
+   }
+  ]
+ },
+ {
+  "num": "37",
+  "slug": "puente-del-alamillo",
+  "title": "Puente del Alamillo",
+  "imgs": [
+   {
+    "code": "37-1",
+    "f": "img/37-1.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Fede Roveda",
+    "src_page": "https://www.pexels.com/photo/a-bridge-over-a-body-of-water-with-a-white-cable-27532589/",
+    "cand": 31
+   },
+   {
+    "code": "37-2",
+    "f": "img/37-2.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Elena Selaru",
+    "src_page": "https://www.pexels.com/photo/modern-suspension-bridge-in-sunlight-35386836/",
+    "cand": 38
+   },
+   {
+    "code": "37-3",
+    "f": "img/37-3.jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Pirado",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Parque_del_Alamillo_-_vista_del_puente.jpg",
+    "cand": 89
+   },
+   {
+    "code": "37-4",
+    "f": "img/37-4.jpg",
+    "w": 1800,
+    "h": 1196,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Wikimedia Commons",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Puente_del_Alamillo.jpg",
+    "cand": 90
+   },
+   {
+    "code": "37-5",
+    "f": "img/37-5.jpg",
+    "w": 3083,
+    "h": 2052,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Jebulon",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Puente_del_Alamillo_Guadalquivir_Seville_Spain.jpg",
+    "cand": 91
+   }
+  ]
+ }
+]
