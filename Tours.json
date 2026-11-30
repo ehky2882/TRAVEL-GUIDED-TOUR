@@ -9109,6 +9109,106 @@
       "avatarEmoji": "📷",
       "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
       "websiteURL": "https://www.instagram.com/cvlager/"
+    },
+    {
+      "id": "2DC159D0-73C9-5B5B-B287-D8685BB70114",
+      "displayName": "Instagram @fullbellytravels",
+      "platform": "instagram",
+      "handle": "fullbellytravels",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/fullbellytravels/"
+    },
+    {
+      "id": "239C1797-01AF-541B-A631-FF907EF7CCDF",
+      "displayName": "Instagram @jiro.explorer",
+      "platform": "instagram",
+      "handle": "jiro.explorer",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/jiro.explorer/"
+    },
+    {
+      "id": "EFA7F26D-2CFC-5760-B737-AEC7A98C271D",
+      "displayName": "Instagram @samikindness",
+      "platform": "instagram",
+      "handle": "samikindness",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/samikindness/"
+    },
+    {
+      "id": "5C47CE83-AE51-5EA6-8C56-A73765851222",
+      "displayName": "Instagram @architecture_hunter",
+      "platform": "instagram",
+      "handle": "architecture_hunter",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/architecture_hunter/"
+    },
+    {
+      "id": "8C496C9C-32C9-5AAE-9204-63956E579EDC",
+      "displayName": "Instagram @hunterhas.adhd",
+      "platform": "instagram",
+      "handle": "hunterhas.adhd",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/hunterhas.adhd/"
+    },
+    {
+      "id": "E7E084EC-62BB-5E38-960E-E5B5DCB8D767",
+      "displayName": "Instagram @the.thing.magazine",
+      "platform": "instagram",
+      "handle": "the.thing.magazine",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/the.thing.magazine/"
+    },
+    {
+      "id": "214067A5-5263-5861-A76F-9EB51944978A",
+      "displayName": "Instagram @neu____raum",
+      "platform": "instagram",
+      "handle": "neu____raum",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/neu____raum/"
+    },
+    {
+      "id": "F5E0DD46-8B4C-5E5D-A58E-258547EEEE12",
+      "displayName": "Instagram @badoarchitect",
+      "platform": "instagram",
+      "handle": "badoarchitect",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/badoarchitect/"
+    },
+    {
+      "id": "2FD54BC5-00E7-5F32-87CE-F17D1DC793EC",
+      "displayName": "Instagram @vienna",
+      "platform": "instagram",
+      "handle": "vienna",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/vienna/"
+    },
+    {
+      "id": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "displayName": "Instagram @philosophicallyinaccurate",
+      "platform": "instagram",
+      "handle": "philosophicallyinaccurate",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/philosophicallyinaccurate/"
     }
   ],
   "tours": [
@@ -13560,10 +13660,10 @@
         "203DE419-0056-58D0-8A97-A0357E1808D6",
         "CCA55540-D608-5275-A25B-E06803AB708D",
         "0128056F-C30B-5DA1-865B-334AF49AF818",
+        "4762CB94-951F-55D4-8ED0-E739973C80C0",
         "d1692f72-8e9c-5cf8-aea2-1576a83a0ea1",
         "902d265e-753c-5d9a-bd63-a3e2c9ade741",
-        "8f8cabb3-ad8c-5ebb-990b-48166e827932",
-        "89dc3341-252a-5fdd-821c-eab4848bee4d"
+        "8f8cabb3-ad8c-5ebb-990b-48166e827932"
       ],
       "walkingDistanceMeters": null
     },
@@ -15046,7 +15146,7 @@
         "5E6047F6-12BD-4BFB-A2F1-D74622EFAB62",
         "83090c8c-ab5d-4311-a881-519b1e36183e",
         "2EF5A5C2-29DC-5C02-8693-A3950B02A151",
-        "B63F5AE1-3D8D-4AA3-8D1B-9A82862D1AE6"
+        "4762CB94-951F-55D4-8ED0-E739973C80C0"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -20298,14 +20398,14 @@
       "city": "Lisbon",
       "country": "Portugal",
       "relatedTourIds": [
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
         "1459E55C-E9BB-5AA0-8E3D-2BFEF6BA0115",
         "5F39B500-3A5D-528D-84D8-A476943D0592",
         "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E",
         "2A8A35E2-09D8-5089-81A2-FBC17918ADB7",
         "8ED8CB10-3E8A-4C09-AFFD-356102F75948",
         "3B78F99C-A031-4EF7-A55B-10D9D7C550A4",
-        "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2",
-        "C4F1A8D6-3E92-4B47-8C05-2A7D69E1F3B0"
+        "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -20363,7 +20463,7 @@
         "E70E2320-EAA5-41A6-ACE4-2C21D6EDFDDA",
         "9C1AE735-FD91-5C13-8D96-3AC695A9839E",
         "02DDDD4C-4A56-48B8-8326-185746E8837B",
-        "08FA5214-28A6-4678-9AD9-6B9F1E13F9CF"
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -23784,8 +23884,8 @@
         "868AE974-7EE5-4C95-9259-005771357CBA",
         "B2A1573B-88F2-4235-864B-21AB2DAE9F73",
         "421D7599-EBF8-4898-9F80-14B63783C74E",
-        "4488A2E8-4FB2-48D6-9EF8-72C892627298",
-        "BE32E1B7-FCBA-4ED8-B599-92F9FE09BB3D"
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
+        "4488A2E8-4FB2-48D6-9EF8-72C892627298"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -24120,8 +24220,8 @@
         "B2729A26-BBE0-4934-8966-E4D2C1D3D8E5",
         "447F5C9B-583F-4EF9-990E-BD2923E25EA0",
         "B2A1573B-88F2-4235-864B-21AB2DAE9F73",
-        "8ED8CB10-3E8A-4C09-AFFD-356102F75948",
-        "F30B5657-82AD-4AC0-BD10-A10F7396297B"
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
+        "8ED8CB10-3E8A-4C09-AFFD-356102F75948"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -25708,9 +25808,9 @@
         "0e044571-e715-4b5b-a2c3-785e184e1379",
         "D45302A2-12CC-56DD-9CC8-C8F2F2B6CEBE",
         "c1f8b6e3-4d29-4a75-9e08-3b5a7d2c8f61",
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
         "75154AFB-F856-5C10-85D8-B4637DEEC400",
-        "d3da65f8-885c-4807-a1f8-50dc2bb0494b",
-        "b829e156-a654-493a-a8c8-bc9d18855ba1"
+        "d3da65f8-885c-4807-a1f8-50dc2bb0494b"
       ],
       "walkingDistanceMeters": null
     },
@@ -48188,7 +48288,7 @@
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
         "C7775855-C915-534D-9B39-530AC025702A",
         "89fa0677-9165-5507-9d25-a769338ed8df",
-        "d7bee72e-70d6-518f-acb3-ce3dd2babee4"
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -48749,13 +48849,13 @@
       "country": "South Korea",
       "relatedTourIds": [
         "FED40890-5ADF-5CD0-8751-732232799E8A",
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "407f8416-3a6d-54c3-af84-775b448fd96f",
         "6b48cbd2-3f97-5887-9060-fde4750001d0",
         "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
         "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
-        "dc3ac0b7-aa92-5036-a93b-64dc80dee56d",
-        "C0FB8DC8-27F8-516C-9630-191AB3AB0262"
+        "dc3ac0b7-aa92-5036-a93b-64dc80dee56d"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -49154,7 +49254,7 @@
         "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
         "28427603-2539-5712-8d8f-33e5261fdc2a",
         "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
-        "38D67931-3B30-5B52-B93F-59A83F7BB19E"
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -49266,9 +49366,9 @@
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "bc042fda-60f8-560f-92d4-3d478816d9ee",
         "407f8416-3a6d-54c3-af84-775b448fd96f",
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
         "8B0CB3EE-89AF-50E7-BD3F-338375FC4AB8",
-        "C7775855-C915-534D-9B39-530AC025702A",
-        "B5A2F665-FE68-5593-AAD7-57AC872FD8B0"
+        "C7775855-C915-534D-9B39-530AC025702A"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -71867,10 +71967,10 @@
         "cde97f1e-4c16-5ab7-8fe4-1988a8aa1815",
         "1e537941-b95b-5f3f-aa1a-555955030aba",
         "5e488c43-b26d-53b7-b3ad-65f29e2e11c2",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
-        "86b157c4-a83f-5a89-b08b-565d9e4b74e9",
-        "6f3441e6-2730-59d6-a309-0126eb1aca16"
+        "86b157c4-a83f-5a89-b08b-565d9e4b74e9"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -72186,14 +72286,14 @@
       "city": "Rio de Janeiro",
       "country": "Brazil",
       "relatedTourIds": [
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "5404b9ea-2908-5786-a909-52be5647a954",
         "5e488c43-b26d-53b7-b3ad-65f29e2e11c2",
         "0304c02f-9af8-580b-9848-a63410ec9664",
         "43f8c2f6-8ed6-5263-8985-83432eca75a1",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
-        "6f3441e6-2730-59d6-a309-0126eb1aca16",
-        "b013f9f2-9ff5-5b47-8e0f-4206628626a7"
+        "6f3441e6-2730-59d6-a309-0126eb1aca16"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -72242,12 +72342,12 @@
       "relatedTourIds": [
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
         "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "43f8c2f6-8ed6-5263-8985-83432eca75a1",
         "5404b9ea-2908-5786-a909-52be5647a954",
         "758481c1-1925-5d9a-8377-638c51c74ffb",
         "0304c02f-9af8-580b-9848-a63410ec9664",
-        "346e343c-a9fd-5542-99db-126e36904781",
-        "013c2a30-fb7c-54b9-89ee-ba2570737d95"
+        "346e343c-a9fd-5542-99db-126e36904781"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -72354,14 +72454,14 @@
       "city": "Rio de Janeiro",
       "country": "Brazil",
       "relatedTourIds": [
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "013c2a30-fb7c-54b9-89ee-ba2570737d95",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
         "43f8c2f6-8ed6-5263-8985-83432eca75a1",
         "0304c02f-9af8-580b-9848-a63410ec9664",
         "B902296F-CD7E-5549-BDF6-27812335127E",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
-        "5404b9ea-2908-5786-a909-52be5647a954",
-        "6f3441e6-2730-59d6-a309-0126eb1aca16"
+        "5404b9ea-2908-5786-a909-52be5647a954"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -72419,9 +72519,9 @@
         "43f8c2f6-8ed6-5263-8985-83432eca75a1",
         "013c2a30-fb7c-54b9-89ee-ba2570737d95",
         "b013f9f2-9ff5-5b47-8e0f-4206628626a7",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
-        "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24",
-        "e39e5daf-3604-5cad-982b-1c2fe7701ad2"
+        "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -72474,12 +72574,12 @@
       "relatedTourIds": [
         "86b157c4-a83f-5a89-b08b-565d9e4b74e9",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "013c2a30-fb7c-54b9-89ee-ba2570737d95",
         "c3ddaab3-461e-5665-81cb-428132e60f9a",
         "5e488c43-b26d-53b7-b3ad-65f29e2e11c2",
         "7d2995aa-48bf-51c7-8cf3-5cbcf12f90e1",
-        "346e343c-a9fd-5542-99db-126e36904781",
-        "b2fc43ad-dfe1-511f-a6c6-9755f84ed95f"
+        "346e343c-a9fd-5542-99db-126e36904781"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -73082,8 +73182,8 @@
         "62ce120d-8f20-514c-b657-fcf679eab005",
         "b2fc43ad-dfe1-511f-a6c6-9755f84ed95f",
         "29e6193e-a17b-5ccd-928b-689f589ac62a",
-        "1a470802-995c-5ed3-8a97-112025180458",
-        "e62674d3-eec1-52c5-8a05-c8164533fd05"
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
+        "1a470802-995c-5ed3-8a97-112025180458"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -73251,11 +73351,11 @@
         "346e343c-a9fd-5542-99db-126e36904781",
         "0304c02f-9af8-580b-9848-a63410ec9664",
         "b013f9f2-9ff5-5b47-8e0f-4206628626a7",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
         "43f8c2f6-8ed6-5263-8985-83432eca75a1",
         "5e488c43-b26d-53b7-b3ad-65f29e2e11c2",
-        "83217c10-5953-53d9-92b3-10381e8720c2",
-        "cde97f1e-4c16-5ab7-8fe4-1988a8aa1815"
+        "83217c10-5953-53d9-92b3-10381e8720c2"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -73360,11 +73460,11 @@
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
         "b013f9f2-9ff5-5b47-8e0f-4206628626a7",
         "7d2995aa-48bf-51c7-8cf3-5cbcf12f90e1",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "0304c02f-9af8-580b-9848-a63410ec9664",
         "b2fc43ad-dfe1-511f-a6c6-9755f84ed95f",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
-        "83217c10-5953-53d9-92b3-10381e8720c2",
-        "6f3441e6-2730-59d6-a309-0126eb1aca16"
+        "83217c10-5953-53d9-92b3-10381e8720c2"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -73759,11 +73859,11 @@
         "b2fc43ad-dfe1-511f-a6c6-9755f84ed95f",
         "5404b9ea-2908-5786-a909-52be5647a954",
         "43f8c2f6-8ed6-5263-8985-83432eca75a1",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
         "0304c02f-9af8-580b-9848-a63410ec9664",
         "c3ddaab3-461e-5665-81cb-428132e60f9a",
-        "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24",
-        "013c2a30-fb7c-54b9-89ee-ba2570737d95"
+        "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -73923,13 +74023,13 @@
       "country": "Brazil",
       "relatedTourIds": [
         "43f8c2f6-8ed6-5263-8985-83432eca75a1",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "013c2a30-fb7c-54b9-89ee-ba2570737d95",
         "c3ddaab3-461e-5665-81cb-428132e60f9a",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
         "346e343c-a9fd-5542-99db-126e36904781",
         "7d2995aa-48bf-51c7-8cf3-5cbcf12f90e1",
-        "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24",
-        "b013f9f2-9ff5-5b47-8e0f-4206628626a7"
+        "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24"
       ],
       "primaryCategory": "literature",
       "tags": [
@@ -74205,10 +74305,10 @@
         "3f835ead-9829-5521-97f1-00d9ad78cfb0",
         "c3ddaab3-461e-5665-81cb-428132e60f9a",
         "b2fc43ad-dfe1-511f-a6c6-9755f84ed95f",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "45906845-63d5-529a-afb3-928eb323303b",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
-        "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24",
-        "83217c10-5953-53d9-92b3-10381e8720c2"
+        "eb9ed66c-0ca8-59fb-9141-0d56ab6c5c24"
       ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
@@ -74319,13 +74419,13 @@
       "country": "Brazil",
       "relatedTourIds": [
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "58ad0ebe-8426-512b-a6a9-4272c76ef748",
         "b2fc43ad-dfe1-511f-a6c6-9755f84ed95f",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
         "346e343c-a9fd-5542-99db-126e36904781",
         "6f3441e6-2730-59d6-a309-0126eb1aca16",
-        "cde97f1e-4c16-5ab7-8fe4-1988a8aa1815",
-        "013c2a30-fb7c-54b9-89ee-ba2570737d95"
+        "cde97f1e-4c16-5ab7-8fe4-1988a8aa1815"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -94442,8 +94542,8 @@
         "D882F272-9734-59D1-8DD3-B662E591DED6",
         "093113CC-6A3E-50F0-B8C5-0AC3B04F61E3",
         "30cd96fc-8b3d-566a-bc88-f7d02f8873fb",
-        "6169243c-cc0b-5e2c-839a-608d63268c90",
-        "16729030-54d1-5d85-a169-262bbd7ccce8"
+        "06D7B0FA-1B5B-5A07-877B-9DB277F4A6B8",
+        "6169243c-cc0b-5e2c-839a-608d63268c90"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -95281,12 +95381,12 @@
       "relatedTourIds": [
         "fd5f496b-16ee-56c4-83c2-0050cf4c8957",
         "66944438-2c5b-5f4a-9c58-0cd74c05c062",
+        "06D7B0FA-1B5B-5A07-877B-9DB277F4A6B8",
         "3a204992-9c15-5d46-849a-8b5ec49e3729",
         "03023be8-eaa8-50c4-a879-27755a370487",
         "221df301-bbf0-5288-be84-4a8da8410e32",
         "b1fb37af-feb1-5d87-be76-7540c2768cc1",
-        "6169243c-cc0b-5e2c-839a-608d63268c90",
-        "95f420f0-645a-52c7-8723-23ab385830df"
+        "6169243c-cc0b-5e2c-839a-608d63268c90"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -96466,11 +96566,11 @@
         "4a2a2c6c-1274-5be4-b873-cfd4a18979ce",
         "66944438-2c5b-5f4a-9c58-0cd74c05c062",
         "03023be8-eaa8-50c4-a879-27755a370487",
+        "06D7B0FA-1B5B-5A07-877B-9DB277F4A6B8",
         "aaa7a518-6a57-516d-83fc-7ad3f75324d9",
         "aa04a89a-8231-54db-984b-198e33c14ffd",
         "95f420f0-645a-52c7-8723-23ab385830df",
-        "b1fb37af-feb1-5d87-be76-7540c2768cc1",
-        "221df301-bbf0-5288-be84-4a8da8410e32"
+        "b1fb37af-feb1-5d87-be76-7540c2768cc1"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -96753,9 +96853,9 @@
         "03023be8-eaa8-50c4-a879-27755a370487",
         "3a204992-9c15-5d46-849a-8b5ec49e3729",
         "16729030-54d1-5d85-a169-262bbd7ccce8",
+        "06D7B0FA-1B5B-5A07-877B-9DB277F4A6B8",
         "221df301-bbf0-5288-be84-4a8da8410e32",
-        "fd5f496b-16ee-56c4-83c2-0050cf4c8957",
-        "12FA3550-1C7E-523A-88D9-7E818937F3E5"
+        "fd5f496b-16ee-56c4-83c2-0050cf4c8957"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -99055,14 +99155,14 @@
       "city": "Stockholm",
       "country": "Sweden",
       "relatedTourIds": [
+        "27FEE92C-21C0-55AE-B586-D5F71DB0103E",
         "5D9D9139-8181-5CA6-8B62-3856318D50D5",
         "4bd8a50a-fea1-5d58-ae1b-4ecb33ae11b2",
         "892148cf-4b76-5c1e-a5a0-1d3b61677a01",
         "689f3932-3463-5543-adf8-3f57ff149bc9",
         "5a18ace6-9e6f-51ef-917c-138a405c521e",
         "a1a50146-90b4-5f52-8f23-0bc6699c77f7",
-        "3352A793-95F0-4C16-B96B-3A7AFAB05CA3",
-        "bd6cb95b-0f40-5929-94b4-e8d88b8b1b4b"
+        "3352A793-95F0-4C16-B96B-3A7AFAB05CA3"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -100201,8 +100301,8 @@
         "2f5ad875-4166-58fb-b1a3-8967ab6be2d4",
         "0eb6ec6f-cc39-4016-861b-8fee4ac64e07",
         "cafa79ed-4c0f-5f19-b4f2-b9901523eddf",
-        "7A2C9E14-6B85-4F02-A1D3-8E4760B9C2F1",
-        "FE2C76C3-3A27-46B8-8DB5-89C718B311AA"
+        "E24089A8-4E13-5563-9310-9F713A8208B4",
+        "7A2C9E14-6B85-4F02-A1D3-8E4760B9C2F1"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -100547,14 +100647,14 @@
       "city": "Copenhagen",
       "country": "Denmark",
       "relatedTourIds": [
+        "E24089A8-4E13-5563-9310-9F713A8208B4",
         "3a9e9052-4a97-580a-95ec-317952ea5044",
         "6c4581a9-2d5e-5089-a5af-7bcb86820351",
         "a25df491-7cb5-5aea-bf3e-21efae47956a",
         "B3CC1B62-7371-5BA2-AE69-E3C4F9BD284A",
         "b6c95313-0eef-5e15-933f-acd5ef08ebe1",
         "5c3fd907-141d-5d71-97bb-f3c4a542ebc7",
-        "bd6cb95b-0f40-5929-94b4-e8d88b8b1b4b",
-        "abfba41f-5a76-5e21-af32-53d5462109c9"
+        "bd6cb95b-0f40-5929-94b4-e8d88b8b1b4b"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -100946,9 +101046,9 @@
         "b97319cb-e1cf-5d09-b58d-df94d19a8713",
         "8424AB53-BBB4-5082-8570-4856E2DECC16",
         "d45d4faf-6a60-5a26-bd54-ce7e7447a1ba",
+        "E24089A8-4E13-5563-9310-9F713A8208B4",
         "3310B7FB-17CD-56A1-B2E4-FE2E7A0E766B",
-        "34B8BDCF-F26B-5420-B6E0-725345D82EA5",
-        "b64abb45-ca9f-5d0b-bb7e-707efef29fa7"
+        "34B8BDCF-F26B-5420-B6E0-725345D82EA5"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -100999,11 +101099,11 @@
         "25C6FAA5-6A52-556A-A61F-9F9CD15B7118",
         "8424AB53-BBB4-5082-8570-4856E2DECC16",
         "3e79c19b-65fb-5b3e-8da1-7d8ceaaed787",
+        "E24089A8-4E13-5563-9310-9F713A8208B4",
         "acf95c71-7b95-51ae-89f0-804cf99b4e0c",
         "4f5eb672-dc6e-5d4d-a807-9f79771ba281",
         "9C9F7941-FD4A-5EFE-AA43-F2038E059EA3",
-        "9999A156-4350-5D84-ABB2-A64146FB4FFB",
-        "68d19f6a-8ce3-5f8f-b038-52dbee13a72f"
+        "9999A156-4350-5D84-ABB2-A64146FB4FFB"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -132176,9 +132276,9 @@
         "058e446a-0d75-52a2-b775-cbf746f8edb9",
         "00ec26d9-9e7e-50e8-ad0d-b6509fb9413a",
         "8F14C3F2-F85E-573F-881D-A074D1F24847",
+        "AD19A4FB-323A-5083-9903-2A8EAABF8175",
         "e2839c00-a694-56a8-bd9b-e1c2c4072736",
-        "618e3268-b878-5e1f-837b-b5530f56c737",
-        "8B2D5923-6544-52F0-80C0-180D5E986D1E"
+        "618e3268-b878-5e1f-837b-b5530f56c737"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -164134,9 +164234,9 @@
         "244d9961-3c36-5950-960c-38de6b7e3d92",
         "52e98312-2fc5-5714-a1a8-7f344f4dbd7a",
         "14e01635-4715-545b-bb64-ddaffda41f82",
+        "C1D3BEFB-AF38-5DC1-A4ED-3F3D619D1936",
         "3b0808ae-0324-57e1-bdc0-5352abbd4897",
-        "88BE67C8-7E9E-520C-B4D3-8C5E81E3B07A",
-        "0fc566b0-b131-54ce-9088-5bb4df2068c0"
+        "88BE67C8-7E9E-520C-B4D3-8C5E81E3B07A"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -209670,12 +209770,12 @@
       "relatedTourIds": [
         "58FFD56F-68C5-5E7A-A3A6-14348A9DFCCB",
         "02B70DF9-E6E0-5EEC-B4D0-E68F743596E4",
+        "C1D3BEFB-AF38-5DC1-A4ED-3F3D619D1936",
         "88BE67C8-7E9E-520C-B4D3-8C5E81E3B07A",
         "30CF0118-B1D0-506A-BFD6-FD82707D2A29",
         "c12be314-082d-5864-a541-b088b3e92d09",
         "3b0808ae-0324-57e1-bdc0-5352abbd4897",
-        "bf74e1d6-d495-5988-9874-50ff39d6b7df",
-        "c878b9be-ac0c-54b4-9d72-d85f77ac12fc"
+        "bf74e1d6-d495-5988-9874-50ff39d6b7df"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -235233,6 +235333,9 @@
       "centroidLongitude": 3.7231875,
       "city": "Ghent",
       "country": "Belgium",
+      "relatedTourIds": [
+        "F3096AFE-1BA6-5198-86CA-D089A8646296"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Venue",
@@ -236786,6 +236889,7 @@
       "country": "Germany",
       "relatedTourIds": [
         "B8D5B36D-CFC3-582F-BB4A-7D580E6AE5E0",
+        "2C1EEF2C-1090-5F59-86DD-9F24C39400A9",
         "D87E4F94-DD1F-542A-9FAA-A6EB2D59EF82"
       ],
       "primaryCategory": "sacredSites",
@@ -236838,7 +236942,8 @@
       "country": "Germany",
       "relatedTourIds": [
         "D87E4F94-DD1F-542A-9FAA-A6EB2D59EF82",
-        "1785D0DC-EFD4-56EF-8B75-699CA398B0C7"
+        "1785D0DC-EFD4-56EF-8B75-699CA398B0C7",
+        "2C1EEF2C-1090-5F59-86DD-9F24C39400A9"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -240304,8 +240409,8 @@
         "0128056F-C30B-5DA1-865B-334AF49AF818",
         "EEB2FA1B-501C-5B64-BA2D-8AE67E100D74",
         "1B62FA84-2346-5771-B155-9DF65757BE26",
-        "FA8DC5F0-1A0D-535D-B137-9943E8701DA2",
-        "3722D8CA-AC92-5525-8BD6-4BC7A1E49BE4"
+        "4762CB94-951F-55D4-8ED0-E739973C80C0",
+        "FA8DC5F0-1A0D-535D-B137-9943E8701DA2"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -242155,14 +242260,14 @@
       "city": "Copenhagen",
       "country": "Denmark",
       "relatedTourIds": [
+        "E24089A8-4E13-5563-9310-9F713A8208B4",
         "0A6EED99-1771-5220-9CCC-59FF7C7803E0",
         "2f5ad875-4166-58fb-b1a3-8967ab6be2d4",
         "5DC05AA4-5778-5C55-807A-82535CA11EDE",
         "cdefd343-5849-51d5-bd99-5a9399656006",
         "9999A156-4350-5D84-ABB2-A64146FB4FFB",
         "9CC3E982-E5EA-593B-95FB-D4DA66BAE47C",
-        "b97319cb-e1cf-5d09-b58d-df94d19a8713",
-        "310fac17-247d-507b-9637-503685b7af85"
+        "b97319cb-e1cf-5d09-b58d-df94d19a8713"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -254701,7 +254806,7 @@
         "4e8b2a91-6d3c-4f57-8a1e-9c0b5d7e2f43",
         "9d95a895-3464-4719-9d8c-4bb41003a163",
         "D2112F93-FDF7-5B32-960F-41EABF20463C",
-        "ACAA56A8-1D7C-55D5-A65B-4D28DBB7A5E6"
+        "544588B1-0448-5064-B6F1-8A923FB4A32A"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -269227,14 +269332,14 @@
       "city": "Stockholm",
       "country": "Sweden",
       "relatedTourIds": [
+        "27FEE92C-21C0-55AE-B586-D5F71DB0103E",
         "dddaf7ae-e829-52e0-9f4d-0ad8d2d76939",
         "4bd8a50a-fea1-5d58-ae1b-4ecb33ae11b2",
         "5AB49D7C-0158-54B4-93DB-AD26905896F7",
         "250ABEB1-599A-50EA-A37A-3C307F43FB4B",
         "8156A32B-EE00-5ACF-8463-68E1A832D11A",
         "8A2A9DB1-A9FA-5D80-8677-718941BE2A1F",
-        "892148cf-4b76-5c1e-a5a0-1d3b61677a01",
-        "cb02350a-3b71-53c1-afc6-439356196f59"
+        "892148cf-4b76-5c1e-a5a0-1d3b61677a01"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -275923,9 +276028,9 @@
         "9A2D1B28-3AF3-5F96-8220-5D92D9B9AEF6",
         "D2112F93-FDF7-5B32-960F-41EABF20463C",
         "C2833E4A-405E-5788-8952-ACE0B1F78611",
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
         "EF41CFCC-79D9-5549-AB85-2705A9D380A7",
-        "ACAA56A8-1D7C-55D5-A65B-4D28DBB7A5E6",
-        "48550AFE-E4E2-56E6-8107-391D3227FE69"
+        "ACAA56A8-1D7C-55D5-A65B-4D28DBB7A5E6"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -276034,9 +276139,9 @@
         "9932791e-1c59-4c12-8616-31bd0db64a94",
         "7fa917ae-1898-4f8c-a5b7-de75f8fa54bb",
         "3ADD1890-B882-52E6-A63C-B02C2D898E90",
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
         "5dae724d-b494-4886-b056-e2e276b40ded",
-        "9D1DBFB4-AAC3-5B06-BCEF-53A1AB3F8E8F",
-        "9A2D1B28-3AF3-5F96-8220-5D92D9B9AEF6"
+        "9D1DBFB4-AAC3-5B06-BCEF-53A1AB3F8E8F"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -279775,14 +279880,14 @@
       "city": "London",
       "country": "United Kingdom",
       "relatedTourIds": [
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
         "85D023FD-0E21-59B6-A621-2E2B2132EB16",
         "9D1DBFB4-AAC3-5B06-BCEF-53A1AB3F8E8F",
         "7fa917ae-1898-4f8c-a5b7-de75f8fa54bb",
         "b689e044-e156-4bb4-9ee3-09dc3f6c7f31",
         "39A2BCF0-12A1-5225-9D1A-24F08824B0EB",
         "D45302A2-12CC-56DD-9CC8-C8F2F2B6CEBE",
-        "9FE0FC12-0930-567A-82C1-F97AFA8A8450",
-        "E16440DF-6177-5D98-B2CA-05483B2445D7"
+        "9FE0FC12-0930-567A-82C1-F97AFA8A8450"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -286554,8 +286659,8 @@
         "3EE590DE-AF5B-5194-9D02-8EA11637E8A1",
         "C2833E4A-405E-5788-8952-ACE0B1F78611",
         "8C8EC604-3F5F-5F82-A00B-A1AECC28FC6D",
-        "39A2BCF0-12A1-5225-9D1A-24F08824B0EB",
-        "D2112F93-FDF7-5B32-960F-41EABF20463C"
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
+        "39A2BCF0-12A1-5225-9D1A-24F08824B0EB"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -286716,8 +286821,8 @@
         "1fccf908-4bf6-4ce9-823d-a5145ec320e3",
         "E16440DF-6177-5D98-B2CA-05483B2445D7",
         "3EE590DE-AF5B-5194-9D02-8EA11637E8A1",
-        "3D739E82-5C7D-541E-B9AF-A1EDD2969682",
-        "9932791e-1c59-4c12-8616-31bd0db64a94"
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
+        "3D739E82-5C7D-541E-B9AF-A1EDD2969682"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -291465,12 +291570,12 @@
       "relatedTourIds": [
         "BF959358-F583-53DE-B608-312E42CB3910",
         "868AE974-7EE5-4C95-9259-005771357CBA",
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
         "1459E55C-E9BB-5AA0-8E3D-2BFEF6BA0115",
         "3B78F99C-A031-4EF7-A55B-10D9D7C550A4",
         "2A8A35E2-09D8-5089-81A2-FBC17918ADB7",
         "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E",
-        "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2",
-        "8ED8CB10-3E8A-4C09-AFFD-356102F75948"
+        "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -293817,9 +293922,9 @@
         "56C9B6DD-38B8-5227-8E11-AE6EAFFC083C",
         "34C7F2FA-77CF-5280-BC69-DF231D6E2BF4",
         "A105CEF1-6A1C-508B-8D60-7026F595D962",
+        "4D1B4281-FF47-5084-B94A-F8B32A9906DA",
         "01b9b8d8-7e73-576d-b9e4-04bc358d7d68",
-        "681064F2-52CE-54C7-A846-2A77A3173889",
-        "acf1d709-1b60-5069-8e5d-bc001e1587fd"
+        "681064F2-52CE-54C7-A846-2A77A3173889"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -294369,12 +294474,12 @@
       "relatedTourIds": [
         "9AC2E1C4-A8D9-5D37-80AC-BBD07E660345",
         "D89DE4C5-7873-5F06-81A7-10ECC84AE618",
+        "4D1B4281-FF47-5084-B94A-F8B32A9906DA",
         "6CFED25E-8A82-5AF0-A7FF-4744DC3CB216",
         "ccda9933-558b-5739-9162-16cc68721d8b",
         "A105CEF1-6A1C-508B-8D60-7026F595D962",
         "07ED40DD-54E8-524E-9C40-CCCACE3FBB02",
-        "4DB3A10E-69BD-56E8-854E-ACCC1BA1BA0B",
-        "58913225-C5C3-57D3-B230-BA436EF5550F"
+        "4DB3A10E-69BD-56E8-854E-ACCC1BA1BA0B"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -306799,8 +306904,8 @@
         "5CCA3277-F9D4-5695-9CE7-2DE662121DF0",
         "64F436F3-FF30-55F0-8D24-7C6717A250EF",
         "E0142550-AC28-5780-970B-7BC24DEA421B",
-        "7A1C0457-4CB1-5A33-96E9-646757EDF285",
-        "2C66D7DB-9534-55C2-B3BC-BBE0CF649EF9"
+        "F9F4F5ED-6B8D-50CC-B6BA-F9254F670F94",
+        "7A1C0457-4CB1-5A33-96E9-646757EDF285"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -307073,14 +307178,14 @@
       "city": "Osaka",
       "country": "Japan",
       "relatedTourIds": [
+        "F9F4F5ED-6B8D-50CC-B6BA-F9254F670F94",
         "3BFB241D-2649-5318-8EDB-7CC00E7D5435",
         "20899139-EC03-5B8F-9FCA-03CCFB286039",
         "5CCA3277-F9D4-5695-9CE7-2DE662121DF0",
         "A9E9FAA5-C650-5E9A-B064-2111E3A9FC54",
         "E0142550-AC28-5780-970B-7BC24DEA421B",
         "7A1C0457-4CB1-5A33-96E9-646757EDF285",
-        "64F436F3-FF30-55F0-8D24-7C6717A250EF",
-        "DD4C7F25-3E0B-5C83-AD10-ADF9C865D8BB"
+        "64F436F3-FF30-55F0-8D24-7C6717A250EF"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -307470,9 +307575,9 @@
         "7A1C0457-4CB1-5A33-96E9-646757EDF285",
         "2CDF11D3-CDD0-5CBD-BC29-FB79D8FB5B8B",
         "64F436F3-FF30-55F0-8D24-7C6717A250EF",
+        "F9F4F5ED-6B8D-50CC-B6BA-F9254F670F94",
         "2C66D7DB-9534-55C2-B3BC-BBE0CF649EF9",
-        "E0142550-AC28-5780-970B-7BC24DEA421B",
-        "D5ABB283-F307-5593-816F-846B4759D7DA"
+        "E0142550-AC28-5780-970B-7BC24DEA421B"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -308644,6 +308749,7 @@
       "country": "Brazil",
       "relatedTourIds": [
         "61820D80-E811-5196-9569-39398E95092B",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "5e488c43-b26d-53b7-b3ad-65f29e2e11c2",
         "013c2a30-fb7c-54b9-89ee-ba2570737d95",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664"
@@ -310238,10 +310344,10 @@
         "C70C7BF7-32D3-57FA-85D5-FB722094CD8F",
         "9C1AE735-FD91-5C13-8D96-3AC695A9839E",
         "868AE974-7EE5-4C95-9259-005771357CBA",
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
         "2A8A35E2-09D8-5089-81A2-FBC17918ADB7",
         "D8B0A233-57B2-5F10-977D-7A0F9FECB799",
-        "1459E55C-E9BB-5AA0-8E3D-2BFEF6BA0115",
-        "3B78F99C-A031-4EF7-A55B-10D9D7C550A4"
+        "1459E55C-E9BB-5AA0-8E3D-2BFEF6BA0115"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -310827,13 +310933,13 @@
       "country": "Brazil",
       "relatedTourIds": [
         "B902296F-CD7E-5549-BDF6-27812335127E",
+        "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
         "43f8c2f6-8ed6-5263-8985-83432eca75a1",
         "013c2a30-fb7c-54b9-89ee-ba2570737d95",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
         "072961ee-05fb-5ff8-a5f8-f7d11de71664",
         "b2fc43ad-dfe1-511f-a6c6-9755f84ed95f",
-        "3f835ead-9829-5521-97f1-00d9ad78cfb0",
-        "86b157c4-a83f-5a89-b08b-565d9e4b74e9"
+        "3f835ead-9829-5521-97f1-00d9ad78cfb0"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -316412,6 +316518,9 @@
       "centroidLongitude": -118.1178768,
       "city": "Downey",
       "country": "United States",
+      "relatedTourIds": [
+        "2A9E76F7-A88F-59FB-8E6C-D27CEFE8FBFA"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Iconic Landmark",
@@ -330963,14 +331072,14 @@
       "city": "Lisbon",
       "country": "Portugal",
       "relatedTourIds": [
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
         "868AE974-7EE5-4C95-9259-005771357CBA",
         "1459E55C-E9BB-5AA0-8E3D-2BFEF6BA0115",
         "4869C445-B103-5494-A5D3-22C47A83B781",
         "C550CE51-CB31-59B9-89CB-7A539B7ACFED",
         "BF959358-F583-53DE-B608-312E42CB3910",
         "8ED8CB10-3E8A-4C09-AFFD-356102F75948",
-        "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E",
-        "5F39B500-3A5D-528D-84D8-A476943D0592"
+        "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -334000,10 +334109,10 @@
         "66944438-2c5b-5f4a-9c58-0cd74c05c062",
         "093113CC-6A3E-50F0-B8C5-0AC3B04F61E3",
         "53132EDF-A0B1-5657-8665-E4783982190D",
+        "06D7B0FA-1B5B-5A07-877B-9DB277F4A6B8",
         "4a2a2c6c-1274-5be4-b873-cfd4a18979ce",
         "12FA3550-1C7E-523A-88D9-7E818937F3E5",
-        "A8025FB7-569E-5E7E-AB82-EE0509A49D28",
-        "FAF12D4A-2926-5D6D-BBA7-E285FAFC21B8"
+        "A8025FB7-569E-5E7E-AB82-EE0509A49D28"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -342858,12 +342967,12 @@
       "relatedTourIds": [
         "38DF0452-689A-5463-AEC8-D1DB7DE29E2A",
         "B57A53C9-B280-51F2-BFC4-7D784C479BEB",
+        "2F375856-2DA4-5E0D-A33F-8DACE10834E0",
         "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
         "60B62C32-DBD7-5275-8305-6985E68B8375",
         "711C471E-54C9-5BC0-89EE-B8D2FF5E99AA",
         "7930383E-9ABF-5A00-8DF1-D60AD0104A56",
-        "A5AB08B2-58B8-5173-95FB-6607312CF3FE",
-        "3BA1A797-5FC3-5E45-9B1A-ED16BDF6011C"
+        "A5AB08B2-58B8-5173-95FB-6607312CF3FE"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -344032,12 +344141,12 @@
       "relatedTourIds": [
         "8E2327D9-D81F-5ECF-A025-A1FA5FFC723D",
         "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB",
+        "B4EFE64F-DEDD-5696-8893-408F70E8A91D",
         "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
         "0C0044EC-E6BC-5080-B91F-5B2ED9E57B12",
         "8C9EB729-7632-5D5C-87E7-F17DB35C5D48",
         "D9D1B0A7-8BC1-5B52-865E-11CB6941A14C",
-        "866506B7-FE3A-5B81-9211-B2934A0391DC",
-        "3BA1A797-5FC3-5E45-9B1A-ED16BDF6011C"
+        "866506B7-FE3A-5B81-9211-B2934A0391DC"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -345139,12 +345248,12 @@
       "relatedTourIds": [
         "7fa917ae-1898-4f8c-a5b7-de75f8fa54bb",
         "9399B8A5-6543-531D-8694-92AA2E7AAB97",
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
         "F0A53ABF-BA6B-5B13-8D1B-901A4A8118BD",
         "9932791e-1c59-4c12-8616-31bd0db64a94",
         "85009773-DC8A-51E1-96AB-D1751AEBC168",
         "36656E92-3D5D-51CB-9019-B4E8CDF8DBCE",
-        "574C8CE9-1708-50C4-8A64-81318E8987B8",
-        "D8E33E8F-7C42-59DA-A072-62F8467CAFAD"
+        "574C8CE9-1708-50C4-8A64-81318E8987B8"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -345252,9 +345361,9 @@
         "0ACA0AA4-88DA-5F30-975B-0CA335518612",
         "8A8CB43F-0432-524E-87D0-2EB9306BCA0F",
         "023B1C82-BBCB-5A33-847E-547328FA10B1",
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
         "6a2bf4c0-24b1-44e8-a494-6e0499822dbb",
-        "15B8D796-27E0-5A11-BA64-AEE99C3D41B4",
-        "14f26785-46df-42cb-a280-5be806d70b93"
+        "15B8D796-27E0-5A11-BA64-AEE99C3D41B4"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -345743,12 +345852,12 @@
       "relatedTourIds": [
         "7DD8FCCE-0712-5560-96BF-74B8674741D3",
         "d8f2a6c1-7b39-4e64-8a05-3c9e7b1d4f82",
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
         "7fa917ae-1898-4f8c-a5b7-de75f8fa54bb",
         "E10B005C-4234-588E-A488-79388D285B97",
         "f3b8d27a-5c61-4e94-8a07-2d9b6c4e1f85",
         "aa22f015-7b43-41ca-9fe3-282519b7f5d3",
-        "26826453-4AC0-5D78-A942-C82189EAE53C",
-        "2B3330D2-4F43-5120-A306-59FCDA15B837"
+        "26826453-4AC0-5D78-A942-C82189EAE53C"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -346361,14 +346470,14 @@
       "city": "Paris",
       "country": "France",
       "relatedTourIds": [
+        "F6679C3C-D0BC-5ABE-97C1-4F7865CD47DA",
         "4FCF119D-B2EB-5C12-A572-9127045B4994",
         "5A33F232-E07D-51BA-89C5-589B897EA1AB",
         "09CAF690-1A8F-59D8-B054-E064AC8F102A",
         "0F278313-E88E-5A29-A6C7-EE145234206C",
         "33a95e17-5676-5a41-89e1-69114fd03a40",
         "0C75A7BA-FADF-5DC6-AA0D-13969DFAE36B",
-        "67F8D1E1-6CF0-555E-88BC-0F4D51CD547D",
-        "39e4f325-e903-51dd-8032-aea6bb824ed1"
+        "67F8D1E1-6CF0-555E-88BC-0F4D51CD547D"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -346809,7 +346918,7 @@
         "83CEA062-F898-5860-B8CD-2691E1294CAD",
         "66E1EC28-4E51-527B-BB8E-854F1319E83A",
         "78C02AE2-E103-5426-AA76-6827AEE246BA",
-        "b1fb37af-feb1-5d87-be76-7540c2768cc1"
+        "06D7B0FA-1B5B-5A07-877B-9DB277F4A6B8"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -348821,9 +348930,9 @@
         "1fccf908-4bf6-4ce9-823d-a5145ec320e3",
         "9932791e-1c59-4c12-8616-31bd0db64a94",
         "9FE0FC12-0930-567A-82C1-F97AFA8A8450",
+        "544588B1-0448-5064-B6F1-8A923FB4A32A",
         "F0A53ABF-BA6B-5B13-8D1B-901A4A8118BD",
-        "c1f8b6e3-4d29-4a75-9e08-3b5a7d2c8f61",
-        "44CE9E59-31E5-5688-82B8-8A1BD6F89944"
+        "c1f8b6e3-4d29-4a75-9e08-3b5a7d2c8f61"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -349433,11 +349542,11 @@
         "43F880E2-71B3-58BF-B43C-6F5B3B9CEC1B",
         "592F0737-559E-5077-B4BB-A5F5739D77D2",
         "3BE8ED61-A8DB-593A-B2B3-B5D31A795644",
+        "AD19A4FB-323A-5083-9903-2A8EAABF8175",
         "f748fea4-fee0-5ad1-ad40-52bc21575422",
         "e2839c00-a694-56a8-bd9b-e1c2c4072736",
         "8B2D5923-6544-52F0-80C0-180D5E986D1E",
-        "8F14C3F2-F85E-573F-881D-A074D1F24847",
-        "C9A81D9E-07E8-560A-97B6-818637550E57"
+        "8F14C3F2-F85E-573F-881D-A074D1F24847"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -349968,10 +350077,10 @@
         "3BE8ED61-A8DB-593A-B2B3-B5D31A795644",
         "43F880E2-71B3-58BF-B43C-6F5B3B9CEC1B",
         "97D4D042-9C5F-583B-B20F-196D2FA6EBEA",
+        "AD19A4FB-323A-5083-9903-2A8EAABF8175",
         "f748fea4-fee0-5ad1-ad40-52bc21575422",
         "F0DB29F0-C16C-56E9-9B24-E76C5B02C44B",
-        "2A1EFC1C-DC6B-5DD4-B5C4-83DC812D6A83",
-        "e2839c00-a694-56a8-bd9b-e1c2c4072736"
+        "2A1EFC1C-DC6B-5DD4-B5C4-83DC812D6A83"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -350545,11 +350654,11 @@
         "592F0737-559E-5077-B4BB-A5F5739D77D2",
         "97D4D042-9C5F-583B-B20F-196D2FA6EBEA",
         "f748fea4-fee0-5ad1-ad40-52bc21575422",
+        "AD19A4FB-323A-5083-9903-2A8EAABF8175",
         "D5E507B9-E670-5A65-9E82-CC36F3E6E54C",
         "3FD970E0-DE37-5D13-9E5C-4639E7C5742B",
         "92fd22a4-08dc-574a-ad6b-c39bc7a987fb",
-        "EC982594-3799-568D-87A1-E98145A0F730",
-        "61CB8A21-DCB1-5D46-BCD1-917E96F3FB14"
+        "EC982594-3799-568D-87A1-E98145A0F730"
       ],
       "primaryCategory": "literature",
       "tags": [
@@ -350803,7 +350912,7 @@
         "97D4D042-9C5F-583B-B20F-196D2FA6EBEA",
         "A8A70D65-CBAD-5250-B2A9-9E08D51DE7D0",
         "592F0737-559E-5077-B4BB-A5F5739D77D2",
-        "216BC040-CC24-5F80-8DA2-2C18AF4B8A80"
+        "AD19A4FB-323A-5083-9903-2A8EAABF8175"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -350959,7 +351068,7 @@
         "97D4D042-9C5F-583B-B20F-196D2FA6EBEA",
         "8F14C3F2-F85E-573F-881D-A074D1F24847",
         "592F0737-559E-5077-B4BB-A5F5739D77D2",
-        "9C26A8B5-6B06-5964-828B-E28E7AC276B6"
+        "AD19A4FB-323A-5083-9903-2A8EAABF8175"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -355627,13 +355736,13 @@
       "country": "South Korea",
       "relatedTourIds": [
         "bc042fda-60f8-560f-92d4-3d478816d9ee",
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "C7775855-C915-534D-9B39-530AC025702A",
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
         "dc3ac0b7-aa92-5036-a93b-64dc80dee56d",
         "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
-        "407f8416-3a6d-54c3-af84-775b448fd96f",
-        "C0FB8DC8-27F8-516C-9630-191AB3AB0262"
+        "407f8416-3a6d-54c3-af84-775b448fd96f"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -374560,12 +374669,12 @@
       "relatedTourIds": [
         "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2",
         "C550CE51-CB31-59B9-89CB-7A539B7ACFED",
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
         "82823681-E708-50EC-8FDD-689371E92A8F",
         "868AE974-7EE5-4C95-9259-005771357CBA",
         "2A8A35E2-09D8-5089-81A2-FBC17918ADB7",
         "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E",
-        "03A50FE4-0B29-470E-820F-95EA3905A7D1",
-        "BE32E1B7-FCBA-4ED8-B599-92F9FE09BB3D"
+        "03A50FE4-0B29-470E-820F-95EA3905A7D1"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -374668,12 +374777,12 @@
       "relatedTourIds": [
         "C550CE51-CB31-59B9-89CB-7A539B7ACFED",
         "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2",
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
         "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E",
         "E0B1BA3B-6515-5289-874A-3C269C19CD98",
         "51BB962E-016A-4ABD-8E61-7E83D45E59FF",
         "868AE974-7EE5-4C95-9259-005771357CBA",
-        "F30B5657-82AD-4AC0-BD10-A10F7396297B",
-        "CC461174-DE63-5502-88A8-8255B35BC099"
+        "F30B5657-82AD-4AC0-BD10-A10F7396297B"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -374778,10 +374887,10 @@
         "8ED8CB10-3E8A-4C09-AFFD-356102F75948",
         "C550CE51-CB31-59B9-89CB-7A539B7ACFED",
         "4488A2E8-4FB2-48D6-9EF8-72C892627298",
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
         "868AE974-7EE5-4C95-9259-005771357CBA",
         "421D7599-EBF8-4898-9F80-14B63783C74E",
-        "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E",
-        "3B78F99C-A031-4EF7-A55B-10D9D7C550A4"
+        "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -391740,14 +391849,14 @@
       "city": "New York",
       "country": "United States",
       "relatedTourIds": [
+        "4762CB94-951F-55D4-8ED0-E739973C80C0",
         "4890241F-C4EB-5B44-8282-8A13A3F4F8F4",
         "74338039-7AA9-5073-A1E8-933576D8D0BE",
         "90B78864-5CD5-5473-9AAB-0C75DF2D77B8",
         "FA8DC5F0-1A0D-535D-B137-9943E8701DA2",
         "D4B20FCC-8A00-5048-A4F9-CB7ED253DFFA",
         "1F17BE53-4450-53B6-84BC-4DC79B0ECB73",
-        "D013BE7E-C21B-5934-AE3D-C95E0103E5C4",
-        "7814D079-B9A2-5810-B4B5-CD1826886B19"
+        "D013BE7E-C21B-5934-AE3D-C95E0103E5C4"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -391955,14 +392064,14 @@
       "city": "Lisbon",
       "country": "Portugal",
       "relatedTourIds": [
+        "0252AA28-218C-54FD-B6B2-EC0330E4741D",
         "868AE974-7EE5-4C95-9259-005771357CBA",
         "5F39B500-3A5D-528D-84D8-A476943D0592",
         "2A8A35E2-09D8-5089-81A2-FBC17918ADB7",
         "BF959358-F583-53DE-B608-312E42CB3910",
         "3B78F99C-A031-4EF7-A55B-10D9D7C550A4",
         "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2",
-        "82823681-E708-50EC-8FDD-689371E92A8F",
-        "FE2C76C3-3A27-46B8-8DB5-89C718B311AA"
+        "82823681-E708-50EC-8FDD-689371E92A8F"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -394149,14 +394258,14 @@
       "city": "London",
       "country": "United Kingdom",
       "relatedTourIds": [
+        "35A05679-53FD-5D13-82FC-F322304E0E20",
         "8A8CB43F-0432-524E-87D0-2EB9306BCA0F",
         "83356656-462B-57BB-B036-61C0BA01EA51",
         "5EC5978D-66DF-5052-8F76-885575224A61",
         "df1b9acf-5fb5-4ef0-b186-be992e69fb8f",
         "7DD8FCCE-0712-5560-96BF-74B8674741D3",
         "3ADD1890-B882-52E6-A63C-B02C2D898E90",
-        "58C97163-EBB2-5ECC-A36E-BE72F5B46357",
-        "52c5e3dd-828a-4316-b841-1325f7ccb122"
+        "58C97163-EBB2-5ECC-A36E-BE72F5B46357"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -397751,9 +397860,9 @@
         "B6FFE1B1-3DC1-50D7-82CC-F029807CB922",
         "0538DFD8-C7CB-54DA-9487-8429AC9D2899",
         "FED40890-5ADF-5CD0-8751-732232799E8A",
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
         "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
-        "B5A2F665-FE68-5593-AAD7-57AC872FD8B0",
-        "c758134d-e7a7-51e5-8e5b-fb2027b6fc0c"
+        "B5A2F665-FE68-5593-AAD7-57AC872FD8B0"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -397807,7 +397916,7 @@
         "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
         "FED40890-5ADF-5CD0-8751-732232799E8A",
         "B5A2F665-FE68-5593-AAD7-57AC872FD8B0",
-        "9FCF0920-A716-596C-8E36-0B45A0A026A0"
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -397860,8 +397969,8 @@
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
         "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
         "FED40890-5ADF-5CD0-8751-732232799E8A",
-        "5B3A5411-41EE-5CDE-A482-B8CD1FEEC949",
-        "29F2C096-25DC-5A5B-B8F3-A244C4934561"
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
+        "5B3A5411-41EE-5CDE-A482-B8CD1FEEC949"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -399876,9 +399985,9 @@
         "B6FFE1B1-3DC1-50D7-82CC-F029807CB922",
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
         "FED40890-5ADF-5CD0-8751-732232799E8A",
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
         "407f8416-3a6d-54c3-af84-775b448fd96f",
-        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
-        "cfbcb0a7-d377-5846-bca8-8073d3b36796"
+        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -401485,10 +401594,10 @@
         "8B42129E-7831-5F35-A453-2DFA3F0E05BD",
         "bedf6d2d-ebdb-4b2e-b3e3-ba160f18d2d1",
         "bd4d95e6-403e-4b9b-a894-efbc205668a5",
+        "4762CB94-951F-55D4-8ED0-E739973C80C0",
         "04EC9F2D-61CC-5753-BD5C-E22507CC0E50",
         "4890241F-C4EB-5B44-8282-8A13A3F4F8F4",
-        "c0bf2e44-8ce4-481f-bc9f-561237fbb21c",
-        "EA33657E-E198-5BBF-9ADC-7D7F57C87447"
+        "c0bf2e44-8ce4-481f-bc9f-561237fbb21c"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -402495,7 +402604,7 @@
         "540613ee-b72f-4460-95ff-a03d921681ae",
         "EF553174-20DE-5B18-B80D-9CF3940A6243",
         "C4179D5E-A494-5ED8-A5F3-55D8E2079737",
-        "FA8DC5F0-1A0D-535D-B137-9943E8701DA2"
+        "4762CB94-951F-55D4-8ED0-E739973C80C0"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -412406,14 +412515,14 @@
       "city": "Vienna",
       "country": "Austria",
       "relatedTourIds": [
+        "AD19A4FB-323A-5083-9903-2A8EAABF8175",
         "8857393C-E4B2-5199-883A-9C73C7A53689",
         "77A0C66E-2530-5F56-9D32-73B139B5FA64",
         "FD3BD9A8-9D7B-5667-85C2-24CC92E8CB7B",
         "13E903BD-E545-535E-BD48-A024B4385102",
         "4B6F45B7-98AD-5271-8ECD-F8F3D0A577D3",
         "8FCA3808-7FD3-5692-8330-501E68468D3C",
-        "DB3B616F-7F0D-5285-BC50-07F2645A23EC",
-        "3BE8ED61-A8DB-593A-B2B3-B5D31A795644"
+        "DB3B616F-7F0D-5285-BC50-07F2645A23EC"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -417707,10 +417816,10 @@
         "C0FB8DC8-27F8-516C-9630-191AB3AB0262",
         "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
         "29F2C096-25DC-5A5B-B8F3-A244C4934561",
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
         "BFAF22DF-34CE-5D0D-891A-0A26D926D892",
         "38D67931-3B30-5B52-B93F-59A83F7BB19E",
-        "6BA4E7DB-6CA9-59F9-A2FD-E9412EEC2D01",
-        "8A645DCB-68DE-5133-8DD6-31B3515A3E19"
+        "6BA4E7DB-6CA9-59F9-A2FD-E9412EEC2D01"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -418250,8 +418359,8 @@
         "C0FB8DC8-27F8-516C-9630-191AB3AB0262",
         "63AD77C6-5C0E-5262-8418-8576CF8E550F",
         "DC7E122A-A4FD-5306-AF45-8B485E8C2668",
-        "A1662A00-D1A7-5764-967A-798CADEBAB90",
-        "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A"
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
+        "A1662A00-D1A7-5764-967A-798CADEBAB90"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -418305,7 +418414,7 @@
         "FED40890-5ADF-5CD0-8751-732232799E8A",
         "C7775855-C915-534D-9B39-530AC025702A",
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
-        "9FCF0920-A716-596C-8E36-0B45A0A026A0"
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -421403,7 +421512,7 @@
         "02B70DF9-E6E0-5EEC-B4D0-E68F743596E4",
         "244d9961-3c36-5950-960c-38de6b7e3d92",
         "bf74e1d6-d495-5988-9874-50ff39d6b7df",
-        "A94E4477-2234-5766-B07C-5FD2A7E3B214"
+        "C1D3BEFB-AF38-5DC1-A4ED-3F3D619D1936"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -441070,11 +441179,11 @@
         "BA966FE3-99F1-4CCB-8507-492BA9BFCA0C",
         "203DE419-0056-58D0-8A97-A0357E1808D6",
         "CCA55540-D608-5275-A25B-E06803AB708D",
+        "4762CB94-951F-55D4-8ED0-E739973C80C0",
         "2D0AD7AE-9053-5E90-A316-C42CA3FA844E",
         "0128056F-C30B-5DA1-865B-334AF49AF818",
         "5782C759-50FA-57A2-883A-0A25DD984DAC",
-        "A3EF2693-A7FB-54E3-A042-AE0E2F582D84",
-        "32d39027-caf6-4b14-96c4-8ab8981f1675"
+        "A3EF2693-A7FB-54E3-A042-AE0E2F582D84"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -442221,7 +442330,7 @@
         "64F436F3-FF30-55F0-8D24-7C6717A250EF",
         "2CDF11D3-CDD0-5CBD-BC29-FB79D8FB5B8B",
         "3BFB241D-2649-5318-8EDB-7CC00E7D5435",
-        "20EBDBF9-FC51-5AEB-BA3D-BD72508C409B"
+        "F9F4F5ED-6B8D-50CC-B6BA-F9254F670F94"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -442561,6 +442670,9 @@
       "centroidLongitude": -2.64354,
       "city": "Wells",
       "country": "United Kingdom",
+      "relatedTourIds": [
+        "9FC9B9AB-94A4-592B-AE83-2A6C1F7114D8"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -443904,7 +444016,7 @@
         "4CC98F15-08E5-5E75-8D59-AC65C27AB0F2",
         "3B62F7E4-4340-50C8-87F9-DA48DE135A71",
         "C0D195EE-C976-578D-9331-643574F84C12",
-        "C4764693-0C40-5B5F-B06F-39489F18D147"
+        "7A00BD1B-D896-5E1F-83E9-BAA74F1D5321"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -445911,6 +446023,1843 @@
         "History",
         "Gilded Age",
         "Notable Building"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
+      "createdAt": "2026-11-30",
+      "title": "Gwanghwamun Jip | 광화문집",
+      "shortDescription": "A post by @fullbellytravels on Instagram.",
+      "longDescription": "SEOUL CLASSICS EP. 04 | Serving Since 1980 🇰🇷 Tucked away in a narrow alley surrounded by skyscrapers, Gwanghwamun Jip has been serving simple, affordable Korean comfort food for decades. Come for the kimchi jjigae and gyeran mari, and stay for the kind of atmosphere that makes these old restaurants worth preserving. 📍 광화문집 서울 종로구 새문안로5길 12 #FullBellyTravels #SeoulClassics #광화문집 #김치찌개 #광화문맛집",
+      "makerId": "2DC159D0-73C9-5B5B-B287-D8685BB70114",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gwanghwamun-jip-fullbellytravels_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgFDtBqBhIy/",
+      "sourceAuthor": "@fullbellytravels",
+      "stops": [
+        {
+          "id": "F63325B1-BA3D-54DC-9E2D-C858C8ADD8D5",
+          "order": 0,
+          "title": "Gwanghwamun Jip | 광화문집",
+          "caption": "SEOUL CLASSICS EP. 04 | Serving Since 1980 🇰🇷 Tucked away in a narrow alley surrounded by skyscrapers, Gwanghwamun Jip has been serving simple, affordable Korean comfort food for decades. Come for the kimchi jjigae and gyeran mari, and stay for the kind of atmosphere that makes these old restaurants worth preserving. 📍 광화문집 서울 종로구 새문안로5길 12 #FullBellyTravels #SeoulClassics #광화문집 #김치찌개 #광화문맛집",
+          "latitude": 37.571214,
+          "longitude": 126.974991,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gwanghwamun-jip-fullbellytravels_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 37.571214,
+      "centroidLongitude": 126.974991,
+      "city": "Seoul",
+      "country": "South Korea",
+      "relatedTourIds": [
+        "FED40890-5ADF-5CD0-8751-732232799E8A",
+        "bc042fda-60f8-560f-92d4-3d478816d9ee",
+        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
+        "B5A2F665-FE68-5593-AAD7-57AC872FD8B0",
+        "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
+        "29F2C096-25DC-5A5B-B8F3-A244C4934561",
+        "C7775855-C915-534D-9B39-530AC025702A",
+        "cfbcb0a7-d377-5846-bca8-8073d3b36796"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Food",
+        "Venue",
+        "Hidden Gem",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "E640A6C3-1D11-566D-8B1D-9FB5D733BFF6",
+      "createdAt": "2026-11-30",
+      "title": "The Slim Shady LP Cover, Paradise Cove Pier",
+      "shortDescription": "A post by @liambedfordyt on Instagram.",
+      "longDescription": "Here is everything you need to know about The Slim Shady LP - Eminem (1999) 📍Paradise Cove Beach, Malibu, California This is Behind The Cover • @eminem • #music #bestalbum #eminem #slimshady",
+      "makerId": "1AA6355C-0E19-5FD5-AC20-6D7A41519390",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/slim-shady-lp-paradise-cove-liambedfordyt_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgGBaXNByPx/",
+      "sourceAuthor": "@liambedfordyt",
+      "stops": [
+        {
+          "id": "091BDCCB-15C0-5A72-A3D3-5FA3C8AD4E48",
+          "order": 0,
+          "title": "The Slim Shady LP Cover, Paradise Cove Pier",
+          "caption": "Here is everything you need to know about The Slim Shady LP - Eminem (1999) 📍Paradise Cove Beach, Malibu, California This is Behind The Cover • @eminem • #music #bestalbum #eminem #slimshady",
+          "latitude": 34.020263,
+          "longitude": -118.786308,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/slim-shady-lp-paradise-cove-liambedfordyt_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.020263,
+      "centroidLongitude": -118.786308,
+      "city": "Malibu",
+      "country": "United States",
+      "primaryCategory": "musicAndPerformance",
+      "tags": [
+        "Performance",
+        "Waterfront"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4D1B4281-FF47-5084-B94A-F8B32A9906DA",
+      "createdAt": "2026-11-30",
+      "title": "Extinct Media Museum | 絶滅メディア博物館",
+      "shortDescription": "A post by @canoopsy on Instagram.",
+      "longDescription": "i found retro tech heaven. rare Apple products, unique devices, Japanese tech designs... this is the Extinct Media Museum. the ultimate place to see, touch, and experience the most incredible tech & electronic design products of the past, present... and maybe a look at the future?? so next time you're in tokyo defintiley check it out! #tech #apple #design #retrotech #japan",
+      "makerId": "4CD158AF-2490-5120-8085-9985E5133532",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/extinct-media-museum-canoopsy_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgIj2sFKYI1/",
+      "sourceAuthor": "@canoopsy",
+      "stops": [
+        {
+          "id": "14B1099A-1082-5870-9A26-FF0C4D7E8C3F",
+          "order": 0,
+          "title": "Extinct Media Museum | 絶滅メディア博物館",
+          "caption": "i found retro tech heaven. rare Apple products, unique devices, Japanese tech designs... this is the Extinct Media Museum. the ultimate place to see, touch, and experience the most incredible tech & electronic design products of the past, present... and maybe a look at the future?? so next time you're in tokyo defintiley check it out! #tech #apple #design #retrotech #japan",
+          "latitude": 35.689564,
+          "longitude": 139.767914,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/extinct-media-museum-canoopsy_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 35.689564,
+      "centroidLongitude": 139.767914,
+      "city": "Tokyo",
+      "country": "Japan",
+      "relatedTourIds": [
+        "6CFED25E-8A82-5AF0-A7FF-4744DC3CB216",
+        "6E492576-6765-5CAA-9D38-FE8A14A68B51",
+        "303DA889-828E-5325-AF4F-568656CA4F89",
+        "6F21D117-359C-517D-A8E0-3203F45DA1BB",
+        "2946afff-1ff9-597d-aadc-4a43cc9b79bc",
+        "f2605a06-195a-59b3-9b52-ab380b96023c",
+        "7c53e4fa-c0ed-5016-a731-ea51a3828866",
+        "06CF8D6E-050F-5EBA-8BB8-101AEAA287D3"
+      ],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Museum",
+        "Hidden Gem",
+        "Engineering"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "9FC9B9AB-94A4-592B-AE83-2A6C1F7114D8",
+      "createdAt": "2026-11-30",
+      "title": "Vicars' Close",
+      "shortDescription": "A post by @englishpilgrim on Instagram.",
+      "longDescription": "What a heritage treasure Vicars’ Close is. Currently works are underway @wells_cathedral to preserve the close through the Vicars’ Close Project, which aims to: Conserve 27 historic houses, the Chapel, Vicars’ Hall, medieval kitchen, and Treasury Block. Halt water ingress and structural deterioration. Improve environmental efficiency and sustainability. Open hidden spaces – such as the untouched medieval Treasury – to the public for the first time. Create a new visitor experience that brings to life centuries of musical, architectural, and social history. Champion community engagement through a bold new creative programme created with and for local communities. #medieval #England",
+      "makerId": "136B517E-E2B8-5A2D-93BA-17BBE46A981C",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/vicars-close-englishpilgrim_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgIatvxxOf8/",
+      "sourceAuthor": "@englishpilgrim",
+      "stops": [
+        {
+          "id": "FD0A753C-6F20-5793-8AEF-9E1A23B38481",
+          "order": 0,
+          "title": "Vicars' Close",
+          "caption": "What a heritage treasure Vicars’ Close is. Currently works are underway @wells_cathedral to preserve the close through the Vicars’ Close Project, which aims to: Conserve 27 historic houses, the Chapel, Vicars’ Hall, medieval kitchen, and Treasury Block. Halt water ingress and structural deterioration. Improve environmental efficiency and sustainability. Open hidden spaces – such as the untouched medieval Treasury – to the public for the first time. Create a new visitor experience that brings to life centuries of musical, architectural, and social history. Champion community engagement through a bold new creative programme created with and for local communities. #medieval #England",
+          "latitude": 51.211525,
+          "longitude": -2.643703,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/vicars-close-englishpilgrim_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 51.211525,
+      "centroidLongitude": -2.643703,
+      "city": "Wells",
+      "country": "United Kingdom",
+      "relatedTourIds": [
+        "5E4F1DBC-854F-5EDA-8520-2203CB64ED1E"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "History",
+        "District",
+        "Gothic",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "B4EFE64F-DEDD-5696-8893-408F70E8A91D",
+      "createdAt": "2026-11-30",
+      "title": "Kincsem Palace | Kincsem-palota",
+      "shortDescription": "A post by @jenniferdeborahwalker on Instagram.",
+      "longDescription": "Kincsem Palace is a hidden but special place in the backstreets of the V District. I visited once for a party in 2019 and then a couple of weeks ago with @imagine_budapest as part of their #Millennium130 programs. This was part of their walk that looked at horses in daily life in 1896, the year when the millennium celebrations commemorating the arrival of the Magyar tribes in the Carpathian Basin. The city is full of clues to a life when horses replaced cars, but Kincsem Palace shows a very different side, as racing was a big thing around the turn of the century. The horse riding shots were taken at Kincsem Park, where much of this racing took place at the time, but that’s a different story.",
+      "makerId": "E8D0A906-2EFD-5116-90E8-5B054FF61789",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/kincsem-palace-jenniferdeborahwalker_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgHnvdotgLR/",
+      "sourceAuthor": "@jenniferdeborahwalker",
+      "stops": [
+        {
+          "id": "7182C847-D690-57A2-92C2-E33053D36FB6",
+          "order": 0,
+          "title": "Kincsem Palace | Kincsem-palota",
+          "caption": "Kincsem Palace is a hidden but special place in the backstreets of the V District. I visited once for a party in 2019 and then a couple of weeks ago with @imagine_budapest as part of their #Millennium130 programs. This was part of their walk that looked at horses in daily life in 1896, the year when the millennium celebrations commemorating the arrival of the Magyar tribes in the Carpathian Basin. The city is full of clues to a life when horses replaced cars, but Kincsem Palace shows a very different side, as racing was a big thing around the turn of the century. The horse riding shots were taken at Kincsem Park, where much of this racing took place at the time, but that’s a different story.",
+          "latitude": 47.493104,
+          "longitude": 19.058845,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/kincsem-palace-jenniferdeborahwalker_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 47.493104,
+      "centroidLongitude": 19.058845,
+      "city": "Budapest",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "0AEF9178-7A42-50E4-BC28-042A06DB1C17",
+        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
+        "56B4B123-F707-5A78-A710-D4BDC79DE233",
+        "BB19E245-E0AF-54F6-AA5A-121E3DB58041",
+        "0C0044EC-E6BC-5080-B91F-5B2ED9E57B12",
+        "3BA1A797-5FC3-5E45-9B1A-ED16BDF6011C",
+        "8331C09E-A7F0-578C-BB89-39AC6E4AC6C1"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Notable Building",
+        "History",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5848F285-37A6-51A8-878A-CB30FDBAE8F9",
+      "createdAt": "2026-11-30",
+      "title": "Kawai Shokudo | 川合食堂",
+      "shortDescription": "A post by @jiro.explorer on Instagram.",
+      "longDescription": "Only 30 bowls of ramen a day! 🍜🇯🇵 I found this old-school local restaurant in Wakayama, Japan! 📍Kawai Shokudo (川合食堂) 680-1 Iseki, Hirogawa, Arida District, Wakayama, Japan #Wakayama #JapanTravel #JapaneseRamen #HiddenJapan #LocalJapan",
+      "makerId": "239C1797-01AF-541B-A631-FF907EF7CCDF",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/kawai-shokudo-jiroexplorer_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgCphSaRawt/",
+      "sourceAuthor": "@jiro.explorer",
+      "stops": [
+        {
+          "id": "CBF146B2-C8F1-518B-BA22-7D3ED7CF75F4",
+          "order": 0,
+          "title": "Kawai Shokudo | 川合食堂",
+          "caption": "Only 30 bowls of ramen a day! 🍜🇯🇵 I found this old-school local restaurant in Wakayama, Japan! 📍Kawai Shokudo (川合食堂) 680-1 Iseki, Hirogawa, Arida District, Wakayama, Japan #Wakayama #JapanTravel #JapaneseRamen #HiddenJapan #LocalJapan",
+          "latitude": 34.005221,
+          "longitude": 135.191798,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/kawai-shokudo-jiroexplorer_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.005221,
+      "centroidLongitude": 135.191798,
+      "city": "Hirogawa",
+      "country": "Japan",
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "F9F4F5ED-6B8D-50CC-B6BA-F9254F670F94",
+      "createdAt": "2026-11-30",
+      "title": "Kotaro | 幸太樓",
+      "shortDescription": "A post by @jiro.explorer on Instagram.",
+      "longDescription": "58 years of history, passed down from father to son. No written recipes, just years of watching and learning. 📍 Kotaro (幸太樓) 1-37-15 Oimazato, Higashinari-ku, Osaka, Japan #OsakaJapan #HiddenJapan #JapaneseFood #LocalJapan #OsakaFood",
+      "makerId": "239C1797-01AF-541B-A631-FF907EF7CCDF",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/kotaro-jiroexplorer_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgFOSuvRrcp/",
+      "sourceAuthor": "@jiro.explorer",
+      "stops": [
+        {
+          "id": "B190F1F1-EB02-50B8-A37D-BDA2C6685844",
+          "order": 0,
+          "title": "Kotaro | 幸太樓",
+          "caption": "58 years of history, passed down from father to son. No written recipes, just years of watching and learning. 📍 Kotaro (幸太樓) 1-37-15 Oimazato, Higashinari-ku, Osaka, Japan #OsakaJapan #HiddenJapan #JapaneseFood #LocalJapan #OsakaFood",
+          "latitude": 34.671349,
+          "longitude": 135.543732,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/kotaro-jiroexplorer_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.671349,
+      "centroidLongitude": 135.543732,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [
+        "2CDF11D3-CDD0-5CBD-BC29-FB79D8FB5B8B",
+        "3BFB241D-2649-5318-8EDB-7CC00E7D5435",
+        "7A1C0457-4CB1-5A33-96E9-646757EDF285",
+        "A9E9FAA5-C650-5E9A-B064-2111E3A9FC54",
+        "E0142550-AC28-5780-970B-7BC24DEA421B",
+        "20899139-EC03-5B8F-9FCA-03CCFB286039",
+        "64F436F3-FF30-55F0-8D24-7C6717A250EF"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "35A05679-53FD-5D13-82FC-F322304E0E20",
+      "createdAt": "2026-11-30",
+      "title": "James Smith & Sons Umbrellas",
+      "shortDescription": "A post by @samikindness on Instagram.",
+      "longDescription": "Buying my first proper British umbrella 🌂 £1,950 Later… Huge thanks to Dean at James Smith & Sons for the incredible experience #social #socialexperiment #umbrella",
+      "makerId": "EFA7F26D-2CFC-5760-B737-AEC7A98C271D",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/james-smith-sons-umbrellas-samikindness_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DfVKH7TBBgv/",
+      "sourceAuthor": "@samikindness",
+      "stops": [
+        {
+          "id": "BA13DEF4-8D66-5227-B3E7-C27BDCE85509",
+          "order": 0,
+          "title": "James Smith & Sons Umbrellas",
+          "caption": "Buying my first proper British umbrella 🌂 £1,950 Later… Huge thanks to Dean at James Smith & Sons for the incredible experience #social #socialexperiment #umbrella",
+          "latitude": 51.51683,
+          "longitude": -0.126612,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/james-smith-sons-umbrellas-samikindness_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 51.51683,
+      "centroidLongitude": -0.126612,
+      "city": "London",
+      "country": "United Kingdom",
+      "relatedTourIds": [
+        "CBC48511-1A38-564E-962A-648F6E534E17"
+      ],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Commerce",
+        "History",
+        "Victorian"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "544588B1-0448-5064-B6F1-8A923FB4A32A",
+      "createdAt": "2026-11-30",
+      "title": "Canary Wharf Underground Station",
+      "shortDescription": "A post by @thedesignssuite on Instagram.",
+      "longDescription": "You’ve probably walked through Canary Wharf station… but have you ever actually looked at it? A 300m-long station built inside the old West India Dock, with exposed concrete structure, daylight pulled deep underground and architecture designed around the movement of thousands of people. It’s basically a cathedral buried underneath Canary Wharf. Next time you’re there, look up. 👀 What London station should I break down next? #architecture #londonarchitecture #canarywharf #londonunderground #thedesignssuite",
+      "makerId": "3198A503-1E7B-55B6-9FC6-BFB50647B75B",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/canary-wharf-station-thedesignssuite_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgGG7ocP_P3/",
+      "sourceAuthor": "@thedesignssuite",
+      "stops": [
+        {
+          "id": "11CD12ED-67A1-59BB-9730-D0B0113AD2DA",
+          "order": 0,
+          "title": "Canary Wharf Underground Station",
+          "caption": "You’ve probably walked through Canary Wharf station… but have you ever actually looked at it? A 300m-long station built inside the old West India Dock, with exposed concrete structure, daylight pulled deep underground and architecture designed around the movement of thousands of people. It’s basically a cathedral buried underneath Canary Wharf. Next time you’re there, look up. 👀 What London station should I break down next? #architecture #londonarchitecture #canarywharf #londonunderground #thedesignssuite",
+          "latitude": 51.504447,
+          "longitude": -0.018608,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/canary-wharf-station-thedesignssuite_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 51.504447,
+      "centroidLongitude": -0.018608,
+      "city": "London",
+      "country": "United Kingdom",
+      "relatedTourIds": [
+        "9D1DBFB4-AAC3-5B06-BCEF-53A1AB3F8E8F",
+        "F0A53ABF-BA6B-5B13-8D1B-901A4A8118BD",
+        "7fa917ae-1898-4f8c-a5b7-de75f8fa54bb",
+        "d8f2a6c1-7b39-4e64-8a05-3c9e7b1d4f82",
+        "b689e044-e156-4bb4-9ee3-09dc3f6c7f31",
+        "574C8CE9-1708-50C4-8A64-81318E8987B8",
+        "B2340D29-2C0E-5730-92DE-6C1742BBCA2E",
+        "603B4E85-458F-5577-B3D2-9C04B415DDB1"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Architecture",
+        "Engineering",
+        "Contemporary",
+        "Designed by a Master",
+        "Norman Foster"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5C1E334C-B9D1-505F-886B-C2F289BC048D",
+      "createdAt": "2026-11-30",
+      "title": "The Policeman Bollard, Gerald Road",
+      "shortDescription": "A post by @secret.london on Instagram.",
+      "longDescription": "Tucked away on a quiet residential street in Belgravia, you’ll find one of London’s strangest landmarks: a bollard shaped like a Victorian police officer. Standing guard outside the former Belgravia police station, this little bobby has been keeping watch since the station closed in 1993. And he’s thought to be the only bollard of his kind in London.⁠ ⁠ 📸 Antony McCallum⁠ ⁠ 📹 Video by @thatstomforte ⁠ #smn",
+      "makerId": "9DCCC0C7-76AA-574F-B2C2-302954ECAE46",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/policeman-bollard-gerald-road-secretlondon_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DfPpMx7CaOJ/",
+      "sourceAuthor": "@secret.london",
+      "stops": [
+        {
+          "id": "A4549FC3-F12C-55C4-9C35-B047612F2AD3",
+          "order": 0,
+          "title": "The Policeman Bollard, Gerald Road",
+          "caption": "Tucked away on a quiet residential street in Belgravia, you’ll find one of London’s strangest landmarks: a bollard shaped like a Victorian police officer. Standing guard outside the former Belgravia police station, this little bobby has been keeping watch since the station closed in 1993. And he’s thought to be the only bollard of his kind in London.⁠ ⁠ 📸 Antony McCallum⁠ ⁠ 📹 Video by @thatstomforte ⁠ #smn",
+          "latitude": 51.493546,
+          "longitude": -0.151325,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/policeman-bollard-gerald-road-secretlondon_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 51.493546,
+      "centroidLongitude": -0.151325,
+      "city": "London",
+      "country": "United Kingdom",
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Public Art",
+        "Hidden Gem",
+        "Free to Visit",
+        "Crime"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4762CB94-951F-55D4-8ED0-E739973C80C0",
+      "createdAt": "2026-11-30",
+      "title": "Brooklyn Army Terminal",
+      "shortDescription": "A post by @archiwhisperer on Instagram.",
+      "longDescription": "Episode 28 — Collective Memory • Brooklyn Army Terminal Can architecture make us remember a past we never experienced? Hidden along the Sunset Park waterfront, the Brooklyn Army Terminal is a four-million-square-foot military complex designed by Cass Gilbert. Built during the First World War in just sixteen months, it became one of the world’s largest poured-concrete structures. Freight trains entered directly into Building B, where cranes transferred military cargo onto its staggered concrete balconies. Walking through it today feels like stepping into another era. The monumental scale, endless repetition and bare concrete seem strangely familiar—even to those of us who never experienced the World Wars. Historical photographs, textbooks and films have created a shared mental image of that period. Encountering this architecture firsthand gives physical form to those associations: the building feels familiar because it resembles a past we have learned to imagine. — Location: Brooklyn Army Terminal, Brooklyn, New York, USA @brooklynarmyterminal Architecture: Cass Gilbert (1918–1919) Related Research: • Lewicka, M. (2008). Place attachment, place identity, and place memory: Restoring the forgotten city past. Journal of Environmental Psychology, 28(3), 209–231. • Scannell, L., & Gifford, R. (2010). Defining place attachment: A tripartite organizing framework. Journal of Environmental Psychology, 30(1), 1–10. #archiwhisperer #neuroarchitecture #brooklynarmyterminal #architecture #historicarchitecture",
+      "makerId": "6A3F5761-C3CF-552B-895E-8FEDEF8B62D7",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/brooklyn-army-terminal-archiwhisperer_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgLq43ohfXf/",
+      "sourceAuthor": "@archiwhisperer",
+      "stops": [
+        {
+          "id": "ADCA37BA-DF5A-529C-B107-31EB6E503D6A",
+          "order": 0,
+          "title": "Brooklyn Army Terminal",
+          "caption": "Episode 28 — Collective Memory • Brooklyn Army Terminal Can architecture make us remember a past we never experienced? Hidden along the Sunset Park waterfront, the Brooklyn Army Terminal is a four-million-square-foot military complex designed by Cass Gilbert. Built during the First World War in just sixteen months, it became one of the world’s largest poured-concrete structures. Freight trains entered directly into Building B, where cranes transferred military cargo onto its staggered concrete balconies. Walking through it today feels like stepping into another era. The monumental scale, endless repetition and bare concrete seem strangely familiar—even to those of us who never experienced the World Wars. Historical photographs, textbooks and films have created a shared mental image of that period. Encountering this architecture firsthand gives physical form to those associations: the building feels familiar because it resembles a past we have learned to imagine. — Location: Brooklyn Army Terminal, Brooklyn, New York, USA @brooklynarmyterminal Architecture: Cass Gilbert (1918–1919) Related Research: • Lewicka, M. (2008). Place attachment, place identity, and place memory: Restoring the forgotten city past. Journal of Environmental Psychology, 28(3), 209–231. • Scannell, L., & Gifford, R. (2010). Defining place attachment: A tripartite organizing framework. Journal of Environmental Psychology, 30(1), 1–10. #archiwhisperer #neuroarchitecture #brooklynarmyterminal #architecture #historicarchitecture",
+          "latitude": 40.64506,
+          "longitude": -74.02549,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/brooklyn-army-terminal-archiwhisperer_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.64506,
+      "centroidLongitude": -74.02549,
+      "city": "New York",
+      "country": "United States",
+      "relatedTourIds": [
+        "EEB2FA1B-501C-5B64-BA2D-8AE67E100D74",
+        "540613ee-b72f-4460-95ff-a03d921681ae",
+        "ABF67360-B47B-5E83-BB68-2454A2692394",
+        "71558E6F-A2A6-56EF-92C7-142BC6A48CE3",
+        "6AD2C00B-A865-4C8D-A300-3BF5BC62AED0",
+        "D7797624-EA83-57DD-ADE4-09540672DEB0",
+        "9c079059-84a6-4a3f-8286-9e410c75dfe6",
+        "bedf6d2d-ebdb-4b2e-b3e3-ba160f18d2d1"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Architecture",
+        "Notable Building",
+        "War",
+        "Maritime",
+        "Designed by a Master",
+        "Cass Gilbert"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "0018E889-4C59-5CBA-B1B0-68F4BE89BDDE",
+      "createdAt": "2026-11-30",
+      "title": "Rio de Janeiro Metropolitan Cathedral",
+      "shortDescription": "A post by @world.arch.insp on Instagram.",
+      "longDescription": "Rio’s Cathedral: Finding the Cross in Unexpected Places There’s no cross rising above its roof. Yet inside Rio’s Metropolitan Cathedral, four monumental stained-glass windows draw your eyes toward a cross-shaped skylight. Designed by Edgar de Oliveira da Fonseca, its conical form takes inspiration from Mayan pyramids. Reinforced concrete creates a vast open interior, while the circular plan symbolizes everyone’s equal closeness to God. During my visit, I was fascinated by how colour, structure and symbolism shape the experience. That story continues in the skyline: seen from Sugarloaf Mountain, the space between the nearby Ventura towers reveals another cross. Exploring this place reminded me to look beyond a building’s silhouette and discover what its spaces reveal. Filmed on site in collaboration with Domus. #architecture #brasil #riodejaneiro #brutalism",
+      "makerId": "A3737618-0F3E-5F16-8FC3-70AE5266ADE7",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/rio-metropolitan-cathedral-worldarchinsp_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgNScYrpCww/",
+      "sourceAuthor": "@world.arch.insp",
+      "stops": [
+        {
+          "id": "E63A6A49-11FA-592F-B451-D670BABA98B5",
+          "order": 0,
+          "title": "Rio de Janeiro Metropolitan Cathedral",
+          "caption": "Rio’s Cathedral: Finding the Cross in Unexpected Places There’s no cross rising above its roof. Yet inside Rio’s Metropolitan Cathedral, four monumental stained-glass windows draw your eyes toward a cross-shaped skylight. Designed by Edgar de Oliveira da Fonseca, its conical form takes inspiration from Mayan pyramids. Reinforced concrete creates a vast open interior, while the circular plan symbolizes everyone’s equal closeness to God. During my visit, I was fascinated by how colour, structure and symbolism shape the experience. That story continues in the skyline: seen from Sugarloaf Mountain, the space between the nearby Ventura towers reveals another cross. Exploring this place reminded me to look beyond a building’s silhouette and discover what its spaces reveal. Filmed on site in collaboration with Domus. #architecture #brasil #riodejaneiro #brutalism",
+          "latitude": -22.910925,
+          "longitude": -43.180711,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/rio-metropolitan-cathedral-worldarchinsp_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": -22.910925,
+      "centroidLongitude": -43.180711,
+      "city": "Rio de Janeiro",
+      "country": "Brazil",
+      "relatedTourIds": [
+        "5e488c43-b26d-53b7-b3ad-65f29e2e11c2",
+        "013c2a30-fb7c-54b9-89ee-ba2570737d95",
+        "072961ee-05fb-5ff8-a5f8-f7d11de71664",
+        "21cee03a-e920-5018-adff-7b2f10f5ff91",
+        "0304c02f-9af8-580b-9848-a63410ec9664",
+        "b2fc43ad-dfe1-511f-a6c6-9755f84ed95f",
+        "346e343c-a9fd-5542-99db-126e36904781",
+        "43f8c2f6-8ed6-5263-8985-83432eca75a1"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "Brutalist",
+        "Modernist",
+        "Designed by a Master",
+        "Edgar de Oliveira da Fonseca"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2F375856-2DA4-5E0D-A33F-8DACE10834E0",
+      "createdAt": "2026-11-30",
+      "title": "Puskin Cinema | Puskin mozi",
+      "shortDescription": "A post by @jenniferdeborahwalker on Instagram.",
+      "longDescription": "Happy 100th birthday to the Puskin Cinema, which opened its doors on November 26, 1926 as the Forum Cinema. The building it occupies predates the cinema, built as an apartment block, so its owners had to undertake quite a complex renovation to install the 650 person auditorium. Today, it’s an art house cinema and worth visiting for independent and international films.",
+      "makerId": "E8D0A906-2EFD-5116-90E8-5B054FF61789",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/puskin-cinema-jenniferdeborahwalker_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgNQQjVtXyW/",
+      "sourceAuthor": "@jenniferdeborahwalker",
+      "stops": [
+        {
+          "id": "CA3DAEF8-83D6-5DB8-821E-5C139CA329F6",
+          "order": 0,
+          "title": "Puskin Cinema | Puskin mozi",
+          "caption": "Happy 100th birthday to the Puskin Cinema, which opened its doors on November 26, 1926 as the Forum Cinema. The building it occupies predates the cinema, built as an apartment block, so its owners had to undertake quite a complex renovation to install the 650 person auditorium. Today, it’s an art house cinema and worth visiting for independent and international films.",
+          "latitude": 47.494057,
+          "longitude": 19.058263,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/puskin-cinema-jenniferdeborahwalker_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 47.494057,
+      "centroidLongitude": 19.058263,
+      "city": "Budapest",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "8331C09E-A7F0-578C-BB89-39AC6E4AC6C1"
+      ],
+      "primaryCategory": "musicAndPerformance",
+      "tags": [
+        "Venue",
+        "Performance",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "0252AA28-218C-54FD-B6B2-EC0330E4741D",
+      "createdAt": "2026-11-30",
+      "title": "Centro de Arte Moderna Gulbenkian (CAM)",
+      "shortDescription": "A post by @architecture_hunter on Instagram.",
+      "longDescription": "Originally designed by British architect Sir Leslie Martin and inaugurated in 1983, the Centro de Arte Moderna Gulbenkian (CAM) in Lisbon reopened in 2024 following an extensive transformation by Kengo Kuma & Associates, OODA, and VDLA. Marking Kuma’s first completed project in Portugal, the redesign establishes a closer relationship between the museum, its surrounding gardens, and the city. The project’s defining element is a 100-meter-long canopy covered with locally manufactured ceramic tiles. Inspired by the engawa, a transitional space characteristic of traditional Japanese architecture, the structure creates a sheltered meeting point between interior and exterior. The redesigned interiors and expanded gardens reinforce this spatial continuity, encouraging visitors to slow down and explore the relationship between art, architecture, and nature. A special thank you to OTIIMA for being part of this opportunity. _project: Centro de Arte Moderna Gulbenkian (CAM) (@camgulbenkian @fcgulbenkian) _architecture: Kengo Kuma & Associates + OODA (@kkaa_official @ooda.eu) _location: Lisbon, Portugal _cover image: Fernando Guerra (@fernandogguerra)",
+      "makerId": "5C47CE83-AE51-5EA6-8C56-A73765851222",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cam-gulbenkian-architecturehunter_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgNKZ7jBtVv/",
+      "sourceAuthor": "@architecture_hunter",
+      "stops": [
+        {
+          "id": "4A39F33A-764E-5CFE-85C6-383CF21254C2",
+          "order": 0,
+          "title": "Centro de Arte Moderna Gulbenkian (CAM)",
+          "caption": "Originally designed by British architect Sir Leslie Martin and inaugurated in 1983, the Centro de Arte Moderna Gulbenkian (CAM) in Lisbon reopened in 2024 following an extensive transformation by Kengo Kuma & Associates, OODA, and VDLA. Marking Kuma’s first completed project in Portugal, the redesign establishes a closer relationship between the museum, its surrounding gardens, and the city. The project’s defining element is a 100-meter-long canopy covered with locally manufactured ceramic tiles. Inspired by the engawa, a transitional space characteristic of traditional Japanese architecture, the structure creates a sheltered meeting point between interior and exterior. The redesigned interiors and expanded gardens reinforce this spatial continuity, encouraging visitors to slow down and explore the relationship between art, architecture, and nature. A special thank you to OTIIMA for being part of this opportunity. _project: Centro de Arte Moderna Gulbenkian (CAM) (@camgulbenkian @fcgulbenkian) _architecture: Kengo Kuma & Associates + OODA (@kkaa_official @ooda.eu) _location: Lisbon, Portugal _cover image: Fernando Guerra (@fernandogguerra)",
+          "latitude": 38.735674,
+          "longitude": -9.154383,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cam-gulbenkian-architecturehunter_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 38.735674,
+      "centroidLongitude": -9.154383,
+      "city": "Lisbon",
+      "country": "Portugal",
+      "relatedTourIds": [
+        "868AE974-7EE5-4C95-9259-005771357CBA",
+        "1459E55C-E9BB-5AA0-8E3D-2BFEF6BA0115",
+        "2A8A35E2-09D8-5089-81A2-FBC17918ADB7",
+        "5F39B500-3A5D-528D-84D8-A476943D0592",
+        "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2",
+        "82823681-E708-50EC-8FDD-689371E92A8F",
+        "8ED8CB10-3E8A-4C09-AFFD-356102F75948",
+        "BF959358-F583-53DE-B608-312E42CB3910"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Architecture",
+        "Museum",
+        "Contemporary",
+        "Designed by a Master",
+        "Kengo Kuma"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "F3096AFE-1BA6-5198-86CA-D089A8646296",
+      "createdAt": "2026-11-30",
+      "title": "The Ghent Altarpiece, St Bavo's Cathedral",
+      "shortDescription": "A post by @hunterhas.adhd on Instagram.",
+      "longDescription": "Hyper-fixation | Ep. 2: The Mystic Lamb A 600-year-old masterpiece with a history involving stolen panels, Napoleon, the Nazis and one of the greatest unsolved art thefts in history. Hyper-Fixation is a series that follows where my ADHD leads. This time, it led me to Saint Bavo’s Cathedral in Ghent, Belgium. #belgium #story #arthistory #mysticlamb #storytelling",
+      "makerId": "8C496C9C-32C9-5AAE-9204-63956E579EDC",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/ghent-altarpiece-st-bavos-hunterhasadhd_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgNfWxMyoxI/",
+      "sourceAuthor": "@hunterhas.adhd",
+      "stops": [
+        {
+          "id": "D5FF2F71-CA12-50E6-83A9-ABD6A4F0C247",
+          "order": 0,
+          "title": "The Ghent Altarpiece, St Bavo's Cathedral",
+          "caption": "Hyper-fixation | Ep. 2: The Mystic Lamb A 600-year-old masterpiece with a history involving stolen panels, Napoleon, the Nazis and one of the greatest unsolved art thefts in history. Hyper-Fixation is a series that follows where my ADHD leads. This time, it led me to Saint Bavo’s Cathedral in Ghent, Belgium. #belgium #story #arthistory #mysticlamb #storytelling",
+          "latitude": 51.052979,
+          "longitude": 3.727161,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/ghent-altarpiece-st-bavos-hunterhasadhd_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 51.052979,
+      "centroidLongitude": 3.727161,
+      "city": "Ghent",
+      "country": "Belgium",
+      "relatedTourIds": [
+        "45B437FA-5D5B-5909-B0C5-227BECA0F6F2"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Religious Building",
+        "Gothic",
+        "Crime"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7A00BD1B-D896-5E1F-83E9-BAA74F1D5321",
+      "createdAt": "2026-11-30",
+      "title": "SKAC, Skwat Kameari Art Centre",
+      "shortDescription": "A post by @the.thing.magazine on Instagram.",
+      "longDescription": "Can an underused urban space become a new model for cultural collaboration? Beneath the railway tracks in Tokyo’s Kameari district, SKAC brings together art books (@twelvebooksdistribution), records (@vinyl_delivery_service), exhibitions, and a café (@tawks___). Opened in 2024, the cultural center is a project by SKWAT (@skwat.site), an initiative founded by architect Keisuke Nakamura of Daikei Mills (@daikei_mills) and inspired by squatting—the practice of occupying vacant spaces without permission. Rather than occupying buildings illegally, SKWAT explores new cultural uses for overlooked urban spaces. At SKAC, this also means bringing together independent initiatives from different creative fields and experimenting with how cultural projects can be organized and sustained beyond traditional institutions. Special thanks to Djeason Valerio (@djeasonvalerio) and the SKWAT team for showing us around. #thething #studiovisit #tokyo #museum #culture",
+      "makerId": "E7E084EC-62BB-5E38-960E-E5B5DCB8D767",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/skac-kameari-thethingmagazine_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/Df6mjv5hrys/",
+      "sourceAuthor": "@the.thing.magazine",
+      "stops": [
+        {
+          "id": "69563E7B-DC0D-5976-BD60-41B5CD016731",
+          "order": 0,
+          "title": "SKAC, Skwat Kameari Art Centre",
+          "caption": "Can an underused urban space become a new model for cultural collaboration? Beneath the railway tracks in Tokyo’s Kameari district, SKAC brings together art books (@twelvebooksdistribution), records (@vinyl_delivery_service), exhibitions, and a café (@tawks___). Opened in 2024, the cultural center is a project by SKWAT (@skwat.site), an initiative founded by architect Keisuke Nakamura of Daikei Mills (@daikei_mills) and inspired by squatting—the practice of occupying vacant spaces without permission. Rather than occupying buildings illegally, SKWAT explores new cultural uses for overlooked urban spaces. At SKAC, this also means bringing together independent initiatives from different creative fields and experimenting with how cultural projects can be organized and sustained beyond traditional institutions. Special thanks to Djeason Valerio (@djeasonvalerio) and the SKWAT team for showing us around. #thething #studiovisit #tokyo #museum #culture",
+          "latitude": 35.763374,
+          "longitude": 139.839935,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/skac-kameari-thethingmagazine_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 35.763374,
+      "centroidLongitude": 139.839935,
+      "city": "Tokyo",
+      "country": "Japan",
+      "relatedTourIds": [
+        "7c53e4fa-c0ed-5016-a731-ea51a3828866",
+        "6F21D117-359C-517D-A8E0-3203F45DA1BB",
+        "2BCDAC9B-44D9-54FB-862F-D8F0DBA30948",
+        "acf1d709-1b60-5069-8e5d-bc001e1587fd",
+        "0ea1f129-f9d7-53aa-a07d-a65011697be1",
+        "f2605a06-195a-59b3-9b52-ab380b96023c",
+        "F298ECD1-84CA-5806-A234-5C2707E294CA",
+        "55CCC2CC-9AA4-55F7-AC22-0848B2580BF0"
+      ],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Contemporary",
+        "Art",
+        "Venue",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "23F85228-8BA1-5479-A055-128782EBF43B",
+      "createdAt": "2026-11-30",
+      "title": "Eames Institute of Infinite Curiosity",
+      "shortDescription": "A post by @the.thing.magazine on Instagram.",
+      "longDescription": "Llisa Demetrios (@llisademetrios) is not only the chief curator and co-founder of the Eames Institute of Infinite Curiosity (@eamesinstitute), but also a member of the Eames family. Her mother, Lucia Eames, was the daughter of Charles Eames and the stepdaughter of Ray Eames. Before her death in 1988, Ray entrusted Lucia with the Eames legacy by leaving her the Eames Office and the Eames House in Pacific Palisades. Llisa Demetrios followed in her mother’s footsteps while also establishing her own career as an artist. Today, she cares for more than 40,000 objects, books, sketches, and other archival materials that reflect not only the work of Charles and Ray Eames, but also Lucia Eames’ contributions and the family’s shared approach to the world — one guided by a holistic and optimistic sense of curiosity. We visited this hidden design gem in the San Francisco Bay Area, where Llisa Demetrios, alongside building the Eames Institute and its archive, is leading the creation of a new museum on the former Birkenstock campus in Novato, California. The campus is being transformed by the renowned architecture firm Herzog & de Meuron whose adaptive reuse of the site will provide a permanent home for the Eames collection. #thething #visit #eames #design",
+      "makerId": "E7E084EC-62BB-5E38-960E-E5B5DCB8D767",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eames-institute-thethingmagazine_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DaTFluhI0ae/",
+      "sourceAuthor": "@the.thing.magazine",
+      "stops": [
+        {
+          "id": "11239933-A78C-5BD5-8984-1B64EEDD5547",
+          "order": 0,
+          "title": "Eames Institute of Infinite Curiosity",
+          "caption": "Llisa Demetrios (@llisademetrios) is not only the chief curator and co-founder of the Eames Institute of Infinite Curiosity (@eamesinstitute), but also a member of the Eames family. Her mother, Lucia Eames, was the daughter of Charles Eames and the stepdaughter of Ray Eames. Before her death in 1988, Ray entrusted Lucia with the Eames legacy by leaving her the Eames Office and the Eames House in Pacific Palisades. Llisa Demetrios followed in her mother’s footsteps while also establishing her own career as an artist. Today, she cares for more than 40,000 objects, books, sketches, and other archival materials that reflect not only the work of Charles and Ray Eames, but also Lucia Eames’ contributions and the family’s shared approach to the world — one guided by a holistic and optimistic sense of curiosity. We visited this hidden design gem in the San Francisco Bay Area, where Llisa Demetrios, alongside building the Eames Institute and its archive, is leading the creation of a new museum on the former Birkenstock campus in Novato, California. The campus is being transformed by the renowned architecture firm Herzog & de Meuron whose adaptive reuse of the site will provide a permanent home for the Eames collection. #thething #visit #eames #design",
+          "latitude": 37.913451,
+          "longitude": -122.325785,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eames-institute-thethingmagazine_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 37.913451,
+      "centroidLongitude": -122.325785,
+      "city": "Richmond, California",
+      "country": "United States",
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Museum",
+        "Art",
+        "Modernist",
+        "Designed by a Master",
+        "Charles and Ray Eames"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "912F4035-8ABE-5BA8-9AAE-9745AF6159B6",
+      "createdAt": "2026-11-30",
+      "title": "Nihonbashi Bridge | 日本橋",
+      "shortDescription": "A post by @urbanistariel on Instagram.",
+      "longDescription": "This Tokyo bridge survived the deadliest air raid in history, then a highway buried it. Nihonbashi has been Japan’s kilometer zero since 1603. It came through the March 1945 firestorm, then lost its sky to a 1964 Olympics expressway that still sits overhead today. Should Tokyo spend ¥320 billion to pull a highway off the Nihonbashi bridge?",
+      "makerId": "E3E0B6F1-6AF4-59BB-A843-53914EB840F9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/nihonbashi-bridge-urbanistariel_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgOXfpIzRfC/",
+      "sourceAuthor": "@urbanistariel",
+      "stops": [
+        {
+          "id": "D5F4EF39-AFC1-5A89-A989-89D9D17EA2AA",
+          "order": 0,
+          "title": "Nihonbashi Bridge | 日本橋",
+          "caption": "This Tokyo bridge survived the deadliest air raid in history, then a highway buried it. Nihonbashi has been Japan’s kilometer zero since 1603. It came through the March 1945 firestorm, then lost its sky to a 1964 Olympics expressway that still sits overhead today. Should Tokyo spend ¥320 billion to pull a highway off the Nihonbashi bridge?",
+          "latitude": 35.684068,
+          "longitude": 139.774503,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/nihonbashi-bridge-urbanistariel_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 35.684068,
+      "centroidLongitude": 139.774503,
+      "city": "Tokyo",
+      "country": "Japan",
+      "relatedTourIds": [
+        "3f765059-78fa-5390-9a69-83e9e5496556",
+        "355420fc-fa6e-5ed9-b824-d50eef75ee75",
+        "fd904b3b-e189-547b-9f73-6f95374a55d3",
+        "e6eea53e-7962-5e49-bbf5-88f91c5cf63a",
+        "4bd853a3-3482-5cd5-acec-e0cb4cc894a4",
+        "92ecb58b-672d-5f1b-8a57-9364a45b42f5",
+        "ab710cea-40f9-5ecd-a03b-a1e8bb96c9d4",
+        "2946afff-1ff9-597d-aadc-4a43cc9b79bc"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Bridge",
+        "History",
+        "Engineering",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "E24089A8-4E13-5563-9310-9F713A8208B4",
+      "createdAt": "2026-11-30",
+      "title": "KAI Water Culture House",
+      "shortDescription": "A post by @neu____raum on Instagram.",
+      "longDescription": "Designed by Kengo Kuma & Associates, KAI is set to open on 5 December 2026 on Paper Island in Copenhagen harbour, a water culture house shaped by its pools. Five towers of around 300,000 handmade bricks seem to float above a light glass base, each one following the outline of the pool beneath it. Between the tops of the towers, the outdoor Valley Pool opens to the sky, and an onsen looks out over the harbour. Both outdoor pools are heated all year by a ground-source system with ten boreholes, each 250 metres deep. The 5,800-square-metre house holds ten pools and three saunas, and from early 2027 a timber boardwalk will lead to swimming zones in the harbour itself. The project grew out of a 2015 call for ideas from Copenhagen's residents; Vilhelm Lauritzen Architects are the executive architects. The name joins both languages: kai is Japanese for sea, and kaj is Danish for quay. Follow @neu____raum for more architecture news. Photography: Rasmus Hjortshøj, courtesy of KAI / Wonderful Copenhagen. #architecture #kengokuma #copenhagen #brickarchitecture #waterculture",
+      "makerId": "214067A5-5263-5861-A76F-9EB51944978A",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/kai-water-culture-house-neuraum_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/Df73ruPKpct/",
+      "sourceAuthor": "@neu____raum",
+      "stops": [
+        {
+          "id": "3AA16462-D6D4-5A15-8D0A-8ABC303813AD",
+          "order": 0,
+          "title": "KAI Water Culture House",
+          "caption": "Designed by Kengo Kuma & Associates, KAI is set to open on 5 December 2026 on Paper Island in Copenhagen harbour, a water culture house shaped by its pools. Five towers of around 300,000 handmade bricks seem to float above a light glass base, each one following the outline of the pool beneath it. Between the tops of the towers, the outdoor Valley Pool opens to the sky, and an onsen looks out over the harbour. Both outdoor pools are heated all year by a ground-source system with ten boreholes, each 250 metres deep. The 5,800-square-metre house holds ten pools and three saunas, and from early 2027 a timber boardwalk will lead to swimming zones in the harbour itself. The project grew out of a 2015 call for ideas from Copenhagen's residents; Vilhelm Lauritzen Architects are the executive architects. The name joins both languages: kai is Japanese for sea, and kaj is Danish for quay. Follow @neu____raum for more architecture news. Photography: Rasmus Hjortshøj, courtesy of KAI / Wonderful Copenhagen. #architecture #kengokuma #copenhagen #brickarchitecture #waterculture",
+          "latitude": 55.679178,
+          "longitude": 12.598325,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/kai-water-culture-house-neuraum_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 55.679178,
+      "centroidLongitude": 12.598325,
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "relatedTourIds": [
+        "4f5eb672-dc6e-5d4d-a807-9f79771ba281",
+        "0A6EED99-1771-5220-9CCC-59FF7C7803E0",
+        "cdefd343-5849-51d5-bd99-5a9399656006",
+        "B3CC1B62-7371-5BA2-AE69-E3C4F9BD284A",
+        "6c4581a9-2d5e-5089-a5af-7bcb86820351",
+        "2f5ad875-4166-58fb-b1a3-8967ab6be2d4",
+        "821773B8-2218-52EC-A67E-BCA7EA1DE069",
+        "b97319cb-e1cf-5d09-b58d-df94d19a8713"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Architecture",
+        "Contemporary",
+        "Waterfront",
+        "Designed by a Master",
+        "Kengo Kuma"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2A9E76F7-A88F-59FB-8E6C-D27CEFE8FBFA",
+      "createdAt": "2026-11-30",
+      "title": "The Oldest McDonald's, Downey",
+      "shortDescription": "A post by @garyhe on Instagram.",
+      "longDescription": "The oldest @mcdonalds in the world",
+      "makerId": "64ECC0B3-7ABD-546E-A0C6-89D10DD99DE2",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/oldest-mcdonalds-downey-garyhe_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgQl5fEvEaD/",
+      "sourceAuthor": "@garyhe",
+      "stops": [
+        {
+          "id": "C4A0A10C-70C4-5820-93A0-7C1D7BA554E0",
+          "order": 0,
+          "title": "The Oldest McDonald's, Downey",
+          "caption": "The oldest @mcdonalds in the world",
+          "latitude": 33.94741,
+          "longitude": -118.117877,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/oldest-mcdonalds-downey-garyhe_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 33.94741,
+      "centroidLongitude": -118.117877,
+      "city": "Downey",
+      "country": "United States",
+      "relatedTourIds": [
+        "2A72DAF2-5832-5BBB-8CF6-A1E5A51C3BB3"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Food",
+        "History",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "80CC2332-42C4-55BE-9F81-230DE56433AD",
+      "createdAt": "2026-11-30",
+      "title": "Santa Maria degli Angeli e dei Martiri",
+      "shortDescription": "A post by @badoarchitect on Instagram.",
+      "longDescription": "This and many more hidden gems will be inside my app (Monumap) which will be released within weeks. In 1561, an 86-year-old Michelangelo Buonarroti designed the Basilica of Santa Maria degli Angeli e dei Martiri inside the ruins of Rome’s 4th-century Baths of Diocletian. He preserved the baths’ raw, concave brick exterior while transforming its vast vaulted frigidarium (cold hall) into a soaring transept anchored by eight colossal red granite columns, later enriched with Baroque details by Luigi Vanvitelli in 1750. The basilica was dedicated to “All the Angels and Martyrs” because Catholic tradition holds that up to 40,000 enslaved Christians died from forced labor and persecution while building the original imperial baths between 298 and 306 AD. Today, the interior also features the Clementine Meridian, a 45-meter solar line installed on the floor in 1702 to track the sun’s rays.",
+      "makerId": "F5E0DD46-8B4C-5E5D-A58E-258547EEEE12",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/santa-maria-degli-angeli-badoarchitect_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/Df-ABRUhdGi/",
+      "sourceAuthor": "@badoarchitect",
+      "stops": [
+        {
+          "id": "7D4F7260-7E00-5DC9-B9AA-68D1D6C70BD1",
+          "order": 0,
+          "title": "Santa Maria degli Angeli e dei Martiri",
+          "caption": "This and many more hidden gems will be inside my app (Monumap) which will be released within weeks. In 1561, an 86-year-old Michelangelo Buonarroti designed the Basilica of Santa Maria degli Angeli e dei Martiri inside the ruins of Rome’s 4th-century Baths of Diocletian. He preserved the baths’ raw, concave brick exterior while transforming its vast vaulted frigidarium (cold hall) into a soaring transept anchored by eight colossal red granite columns, later enriched with Baroque details by Luigi Vanvitelli in 1750. The basilica was dedicated to “All the Angels and Martyrs” because Catholic tradition holds that up to 40,000 enslaved Christians died from forced labor and persecution while building the original imperial baths between 298 and 306 AD. Today, the interior also features the Clementine Meridian, a 45-meter solar line installed on the floor in 1702 to track the sun’s rays.",
+          "latitude": 41.903424,
+          "longitude": 12.497331,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/santa-maria-degli-angeli-badoarchitect_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.903424,
+      "centroidLongitude": 12.497331,
+      "city": "Rome",
+      "country": "Italy",
+      "relatedTourIds": [
+        "b22666df-064a-58ae-9bd2-9e1d6d1a566f",
+        "0201b5ce-14e6-5d66-8924-5c55e6f24d55",
+        "7ed84c6e-2698-572e-901f-4fc13969845a",
+        "d6359d60-1698-564f-8c3e-e97d68eba791",
+        "4e9bdfc7-2490-5a85-8120-83b8daf2c885",
+        "422ef78c-4407-5609-aeca-6e885ae727b7",
+        "137146d0-0398-5074-8c5c-484d1244172d",
+        "6b12c6ef-e8f9-574e-87bf-2e46f2008238"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "History",
+        "Designed by a Master",
+        "Michelangelo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "AD19A4FB-323A-5083-9903-2A8EAABF8175",
+      "createdAt": "2026-11-30",
+      "title": "Amalienbad",
+      "shortDescription": "A post by @vienna on Instagram.",
+      "longDescription": "Winter swimming in Vienna? Yes, it's a thing, and it might be the best thing you do this season. ❄️🏊‍♀️ There's something magical about gliding through warm water while the city outside is cold, grey and wrapped in fog. At the Amalienbad in Favoriten, the winter air, the steam, and the echo of the pool make every lap feel like a small adventure. Grab a towel, forget your to-do list for an hour, and enjoy the calm. Amalienbad at a glance: 📍 Reumannplatz 23, 1100 Wien (10th district, Favoriten) 🏊 Indoor pool with a multi-purpose pool, a swimmers' pool, and a teaching pool 🧖 Sauna area with Finnish sauna, bio sauna, steam bath, whirlpool, and warm and cold pools 🕗 Winter hours (September to April): Thursday and Saturday are the longest days, Sunday runs until 17:30, and the pool is closed on Mondays 🌅 Early swimming (Frühschwimmen) on Tuesday, Wednesday, and Friday from 06:45 to 07:50. Buy this ticket online in advance, because the counter is closed during early swimming. Please check opening hours and prices before you go, since they can change and holiday closures apply. More Vienna winter tips for your trip: ☕ Coffee house culture: Warm up after your swim at a classic Viennese café. Order a Melange and a slice of Apfelstrudel. 🎄 Christmas markets: Visit the markets at Rathausplatz and Schönbrunn for mulled wine (Punsch) and roasted chestnuts. 🚇 Get around easily: The U-Bahn and trams are fast and reliable. Compare the 24- and 72-hour tickets on the Wiener Linien website to find the best value. 🧥 Dress in layers: Vienna winters are damp and windy, so a warm coat and a scarf go a long way. 🏛️ Museum hopping: Rainy afternoons are perfect for a long day at the museum. 🎶 Evening culture: Check the Staatsoper or a Konzerthaus concert for an unforgettable night out. Save this post for your next winter trip to Vienna, and tell me in the comments: do you swim in winter or would you rather stay in a warm café? ❤️ 📷 Vienna Tourist Bord | @lydia.wienliebe",
+      "makerId": "2FD54BC5-00E7-5F32-87CE-F17D1DC793EC",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/amalienbad-vienna_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/Df13vuQhaPj/",
+      "sourceAuthor": "@vienna",
+      "stops": [
+        {
+          "id": "AFDC2277-FCD4-58AC-A9E7-83BF9758B829",
+          "order": 0,
+          "title": "Amalienbad",
+          "caption": "Winter swimming in Vienna? Yes, it's a thing, and it might be the best thing you do this season. ❄️🏊‍♀️ There's something magical about gliding through warm water while the city outside is cold, grey and wrapped in fog. At the Amalienbad in Favoriten, the winter air, the steam, and the echo of the pool make every lap feel like a small adventure. Grab a towel, forget your to-do list for an hour, and enjoy the calm. Amalienbad at a glance: 📍 Reumannplatz 23, 1100 Wien (10th district, Favoriten) 🏊 Indoor pool with a multi-purpose pool, a swimmers' pool, and a teaching pool 🧖 Sauna area with Finnish sauna, bio sauna, steam bath, whirlpool, and warm and cold pools 🕗 Winter hours (September to April): Thursday and Saturday are the longest days, Sunday runs until 17:30, and the pool is closed on Mondays 🌅 Early swimming (Frühschwimmen) on Tuesday, Wednesday, and Friday from 06:45 to 07:50. Buy this ticket online in advance, because the counter is closed during early swimming. Please check opening hours and prices before you go, since they can change and holiday closures apply. More Vienna winter tips for your trip: ☕ Coffee house culture: Warm up after your swim at a classic Viennese café. Order a Melange and a slice of Apfelstrudel. 🎄 Christmas markets: Visit the markets at Rathausplatz and Schönbrunn for mulled wine (Punsch) and roasted chestnuts. 🚇 Get around easily: The U-Bahn and trams are fast and reliable. Compare the 24- and 72-hour tickets on the Wiener Linien website to find the best value. 🧥 Dress in layers: Vienna winters are damp and windy, so a warm coat and a scarf go a long way. 🏛️ Museum hopping: Rainy afternoons are perfect for a long day at the museum. 🎶 Evening culture: Check the Staatsoper or a Konzerthaus concert for an unforgettable night out. Save this post for your next winter trip to Vienna, and tell me in the comments: do you swim in winter or would you rather stay in a warm café? ❤️ 📷 Vienna Tourist Bord | @lydia.wienliebe",
+          "latitude": 48.17423,
+          "longitude": 16.379129,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/amalienbad-vienna_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 48.17423,
+      "centroidLongitude": 16.379129,
+      "city": "Vienna",
+      "country": "Austria",
+      "relatedTourIds": [
+        "592F0737-559E-5077-B4BB-A5F5739D77D2",
+        "61CB8A21-DCB1-5D46-BCD1-917E96F3FB14",
+        "97D4D042-9C5F-583B-B20F-196D2FA6EBEA",
+        "3BE8ED61-A8DB-593A-B2B3-B5D31A795644",
+        "8F14C3F2-F85E-573F-881D-A074D1F24847",
+        "9428619c-5c72-52b4-b3a8-1c29082cfc06",
+        "77A0C66E-2530-5F56-9D32-73B139B5FA64",
+        "43F880E2-71B3-58BF-B43C-6F5B3B9CEC1B"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Venue",
+        "Art Deco",
+        "Architecture",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "06D7B0FA-1B5B-5A07-877B-9DB277F4A6B8",
+      "createdAt": "2026-11-30",
+      "title": "Milan Cathedral",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "Nearly 600 years in the making, Milan's Duomo is a Gothic giant in pink-white Candoglia marble, with 135 spires, about 3,400 statues and a golden Madonna watching over the city. From toll-free marble boats to Napoleon's coronation, here's the story behind a cathedral that still leaves people speechless. #MilanCathedral #DuomoDiMilano #GothicCathedral",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/milan-cathedral-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgS5I-8BOzx/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "1D478C05-24E1-597D-BB2A-A37F29CEF493",
+          "order": 0,
+          "title": "Milan Cathedral",
+          "caption": "Nearly 600 years in the making, Milan's Duomo is a Gothic giant in pink-white Candoglia marble, with 135 spires, about 3,400 statues and a golden Madonna watching over the city. From toll-free marble boats to Napoleon's coronation, here's the story behind a cathedral that still leaves people speechless. #MilanCathedral #DuomoDiMilano #GothicCathedral",
+          "latitude": 45.46428,
+          "longitude": 9.191909,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/milan-cathedral-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 45.46428,
+      "centroidLongitude": 9.191909,
+      "city": "Milan",
+      "country": "Italy",
+      "relatedTourIds": [
+        "fd5f496b-16ee-56c4-83c2-0050cf4c8957",
+        "4a2a2c6c-1274-5be4-b873-cfd4a18979ce",
+        "66944438-2c5b-5f4a-9c58-0cd74c05c062",
+        "03023be8-eaa8-50c4-a879-27755a370487",
+        "6169243c-cc0b-5e2c-839a-608d63268c90",
+        "95f420f0-645a-52c7-8723-23ab385830df",
+        "221df301-bbf0-5288-be84-4a8da8410e32",
+        "53132EDF-A0B1-5657-8665-E4783982190D"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Gothic",
+        "Iconic Landmark",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "AB78F26F-A64F-590F-B89C-ECE5DCCB4CA7",
+      "createdAt": "2026-11-30",
+      "title": "Michelangelo's Pietà, St. Peter's Basilica",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "She's been behind glass since 1972, and this is why. The day Michelangelo's Pietà was attacked. In 1972, Michelangelo’s Pietà was attacked with a hammer, leaving restorers with the challenge of piecing her back together. The restoration took 10 months, and the statue has remained behind protective glass ever since. A shocking moment in art history that explains why we can no longer get up close to one of the world’s most famous sculptures. #michelangelo #pieta #MichelangelosPieta",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/michelangelos-pieta-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgLD38sthD1/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "B4CB2AE3-5F8A-5388-A713-2DA6CD595A89",
+          "order": 0,
+          "title": "Michelangelo's Pietà, St. Peter's Basilica",
+          "caption": "She's been behind glass since 1972, and this is why. The day Michelangelo's Pietà was attacked. In 1972, Michelangelo’s Pietà was attacked with a hammer, leaving restorers with the challenge of piecing her back together. The restoration took 10 months, and the statue has remained behind protective glass ever since. A shocking moment in art history that explains why we can no longer get up close to one of the world’s most famous sculptures. #michelangelo #pieta #MichelangelosPieta",
+          "latitude": 41.902157,
+          "longitude": 12.45371,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/michelangelos-pieta-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.902157,
+      "centroidLongitude": 12.45371,
+      "city": "Vatican City",
+      "country": "Vatican City",
+      "relatedTourIds": [
+        "4CC5146E-1426-5229-A175-A2BBB86BECC9"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Faith",
+        "Crime",
+        "Michelangelo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7E1685BC-D83F-50B0-8356-4259589A8BED",
+      "createdAt": "2026-11-30",
+      "title": "Cave Canem, House of the Tragic Poet",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "The world's oldest \"Beware of Dog\" sign 🐕, has been guarding a doorway for about 2,000 years. It's in the entrance hall of the House of the Tragic Poet in Pompeii, where a mosaic of a snarling, chained dog in a red collar reads cave canem, \"beware of the dog.\" #Pompeii #AncientRome #CaveCanem",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cave-canem-house-of-tragic-poet-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgIwqpvt_q4/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "28162044-F5F2-525E-AD36-4E2492B8E0CF",
+          "order": 0,
+          "title": "Cave Canem, House of the Tragic Poet",
+          "caption": "The world's oldest \"Beware of Dog\" sign 🐕, has been guarding a doorway for about 2,000 years. It's in the entrance hall of the House of the Tragic Poet in Pompeii, where a mosaic of a snarling, chained dog in a red collar reads cave canem, \"beware of the dog.\" #Pompeii #AncientRome #CaveCanem",
+          "latitude": 40.75073,
+          "longitude": 14.483784,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cave-canem-house-of-tragic-poet-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.75073,
+      "centroidLongitude": 14.483784,
+      "city": "Pompeii",
+      "country": "Italy",
+      "primaryCategory": "history",
+      "tags": [
+        "History",
+        "Art"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5C34B6B1-E993-51AC-85C4-AFA74215018E",
+      "createdAt": "2026-11-30",
+      "title": "Lion Monument | Löwendenkmal",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "Hidden in the beautiful city of Lucerne, Switzerland, the Lion Monument commemorates approximately 760 Swiss Guards who lost their lives during the French Revolution in 1792. Every detail of this incredible sculpture tells a story of loyalty, courage, sacrifice, and loss. Lion Monument (Löwendenkmal), Lucerne, Switzerland. #LionMonument #LucerneSwitzerland #Sculpture",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lion-monument-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgIknRuRry7/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "425FF24F-EA73-5DB4-8835-B47632698A12",
+          "order": 0,
+          "title": "Lion Monument | Löwendenkmal",
+          "caption": "Hidden in the beautiful city of Lucerne, Switzerland, the Lion Monument commemorates approximately 760 Swiss Guards who lost their lives during the French Revolution in 1792. Every detail of this incredible sculpture tells a story of loyalty, courage, sacrifice, and loss. Lion Monument (Löwendenkmal), Lucerne, Switzerland. #LionMonument #LucerneSwitzerland #Sculpture",
+          "latitude": 47.058444,
+          "longitude": 8.310868,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lion-monument-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 47.058444,
+      "centroidLongitude": 8.310868,
+      "city": "Lucerne",
+      "country": "Switzerland",
+      "primaryCategory": "history",
+      "tags": [
+        "Monument",
+        "Remembrance",
+        "War",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "B9F008D6-FAD1-57C6-8F3B-40BD002C4A03",
+      "createdAt": "2026-11-30",
+      "title": "Heroic Arms Trophy, Medici Chapels",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "An extraordinary Renaissance sculpture, an ambitious collaboration connected to Michelangelo, and a story interrupted by political revolution. Discover the Heroic Arms Trophy by Silvio Cosini at the Medici Chapels in Florence. #renaissanceart #florence #michelangelo #sculpture",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/heroic-arms-trophy-medici-chapels-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgBb_nMBoIR/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "F7FB92F0-D5BA-5960-B7BF-163900ADD026",
+          "order": 0,
+          "title": "Heroic Arms Trophy, Medici Chapels",
+          "caption": "An extraordinary Renaissance sculpture, an ambitious collaboration connected to Michelangelo, and a story interrupted by political revolution. Discover the Heroic Arms Trophy by Silvio Cosini at the Medici Chapels in Florence. #renaissanceart #florence #michelangelo #sculpture",
+          "latitude": 43.77502,
+          "longitude": 11.25337,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/heroic-arms-trophy-medici-chapels-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.77502,
+      "centroidLongitude": 11.25337,
+      "city": "Florence",
+      "country": "Italy",
+      "relatedTourIds": [
+        "C1D3BEFB-AF38-5DC1-A4ED-3F3D619D1936",
+        "E02B7011-DFFF-5EA0-9A0A-A776B515F3CA",
+        "B2495278-DEEA-5D59-B655-65523FFF4DC4",
+        "c12be314-082d-5864-a541-b088b3e92d09",
+        "98D29A22-8F9D-5B7D-BE3B-B06B62323328"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Museum",
+        "Power"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "9B6C4FB6-7444-5038-BF18-49C6F794EC22",
+      "createdAt": "2026-11-30",
+      "title": "Joseph Geefs' Lucifer, KMSKA",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "In 19th-century Belgium, sculptor Joseph Geefs created a statue of Lucifer so striking that church officials reportedly found it too distracting. But there’s a fascinating twist: Lucifer was traditionally described as the most beautiful of all angels before his fall. So perhaps Geefs understood something the church didn't want people thinking about… #Lucifer #TheFallenAngel #DarkHistory #ArtHistory",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/geefs-lucifer-kmska-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/Df7kDa_SfXi/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "4677EF06-C42C-5B0F-9010-65C704EC7DFC",
+          "order": 0,
+          "title": "Joseph Geefs' Lucifer, KMSKA",
+          "caption": "In 19th-century Belgium, sculptor Joseph Geefs created a statue of Lucifer so striking that church officials reportedly found it too distracting. But there’s a fascinating twist: Lucifer was traditionally described as the most beautiful of all angels before his fall. So perhaps Geefs understood something the church didn't want people thinking about… #Lucifer #TheFallenAngel #DarkHistory #ArtHistory",
+          "latitude": 51.208593,
+          "longitude": 4.394631,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/geefs-lucifer-kmska-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 51.208593,
+      "centroidLongitude": 4.394631,
+      "city": "Antwerp",
+      "country": "Belgium",
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Museum",
+        "Faith"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "C1D3BEFB-AF38-5DC1-A4ED-3F3D619D1936",
+      "createdAt": "2026-11-30",
+      "title": "Michelangelo's David, Galleria dell'Accademia",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "Michelangelo’s David is far more incredible than photographs make it seem. Standing 17 feet tall and weighing around six tons, this Renaissance masterpiece was carved from a single block of marble that two other sculptors had abandoned. Even more astonishing, Michelangelo was just 26 years old when he took on the challenge. From its incredible anatomical details to the clever proportions designed to be viewed from below, every part of David tells a story of extraordinary artistic vision. And when it came time to decide where this giant masterpiece would stand, even Renaissance legends Leonardo da Vinci and Sandro Botticelli were part of the discussion! #Michelangelo #David #ArtHistory #Renaissance #Florence",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/michelangelos-david-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/Df3LxUqBco5/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "72E8A1E4-A093-53F7-AB2C-6860F79645AF",
+          "order": 0,
+          "title": "Michelangelo's David, Galleria dell'Accademia",
+          "caption": "Michelangelo’s David is far more incredible than photographs make it seem. Standing 17 feet tall and weighing around six tons, this Renaissance masterpiece was carved from a single block of marble that two other sculptors had abandoned. Even more astonishing, Michelangelo was just 26 years old when he took on the challenge. From its incredible anatomical details to the clever proportions designed to be viewed from below, every part of David tells a story of extraordinary artistic vision. And when it came time to decide where this giant masterpiece would stand, even Renaissance legends Leonardo da Vinci and Sandro Botticelli were part of the discussion! #Michelangelo #David #ArtHistory #Renaissance #Florence",
+          "latitude": 43.776917,
+          "longitude": 11.258758,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/michelangelos-david-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.776917,
+      "centroidLongitude": 11.258758,
+      "city": "Florence",
+      "country": "Italy",
+      "relatedTourIds": [
+        "1f17e306-6bf8-545e-8b91-150b721ef9b8",
+        "c12be314-082d-5864-a541-b088b3e92d09",
+        "E02B7011-DFFF-5EA0-9A0A-A776B515F3CA",
+        "88BE67C8-7E9E-520C-B4D3-8C5E81E3B07A",
+        "bf74e1d6-d495-5988-9874-50ff39d6b7df",
+        "0fc566b0-b131-54ce-9088-5bb4df2068c0",
+        "B9F008D6-FAD1-57C6-8F3B-40BD002C4A03",
+        "3b0808ae-0324-57e1-bdc0-5352abbd4897"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Museum",
+        "Iconic Landmark",
+        "Michelangelo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "DB819F6B-3D95-5864-AB97-7FCB0E5CAD1C",
+      "createdAt": "2026-11-30",
+      "title": "Poynter's The Ides of March, Manchester Art Gallery",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "This painting depicts one of the most famous moments in Roman history: the events leading up to the assassination of Julius Caesar on March 15, 44 BC. Edward Poynter’s The Ides of March (1883) imagines the night before Julius Caesar’s assassination in 44 BC. Following Shakespeare’s play more than the ancient sources, it shows Caesar and his wife Calpurnia watching a comet, which she reads as an omen. Ancient writers do record that Calpurnia was troubled by dreams and urged Caesar to stay home, and that he was persuaded to attend the Senate meeting, where he was killed by a group of senators. In the painting, Calpurnia appears to plead with him while Caesar seems composed, a contrast that gives the scene its tension. #juliuscaesar #idesofmarch #arthistory #ancientrome",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/poynter-ides-of-march-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DfswQ1KOC8a/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "E42EAF4B-DF2F-5B36-862D-3AABA98AF6FB",
+          "order": 0,
+          "title": "Poynter's The Ides of March, Manchester Art Gallery",
+          "caption": "This painting depicts one of the most famous moments in Roman history: the events leading up to the assassination of Julius Caesar on March 15, 44 BC. Edward Poynter’s The Ides of March (1883) imagines the night before Julius Caesar’s assassination in 44 BC. Following Shakespeare’s play more than the ancient sources, it shows Caesar and his wife Calpurnia watching a comet, which she reads as an omen. Ancient writers do record that Calpurnia was troubled by dreams and urged Caesar to stay home, and that he was persuaded to attend the Senate meeting, where he was killed by a group of senators. In the painting, Calpurnia appears to plead with him while Caesar seems composed, a contrast that gives the scene its tension. #juliuscaesar #idesofmarch #arthistory #ancientrome",
+          "latitude": 53.478641,
+          "longitude": -2.241417,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/poynter-ides-of-march-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 53.478641,
+      "centroidLongitude": -2.241417,
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Museum",
+        "Power"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "27FEE92C-21C0-55AE-B586-D5F71DB0103E",
+      "createdAt": "2026-11-30",
+      "title": "Vasa Museum",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "The Vasa is a famous Swedish warship built in the 17th century under the direction of King Gustavus Adolphus. It sank on its maiden voyage in Stockholm in 1628, just minutes after setting sail. The ship was later recovered in 1961 and is now preserved at the Vasa Museum in Sweden, where visitors can see its detailed carvings and learn about its history. #thevasa #ShipwreckHistory #swedishhistory #stockholmsweden",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/vasa-museum-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DfhuXeBhP1S/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "4708B141-10BC-5299-A7D8-DB1B55EC344B",
+          "order": 0,
+          "title": "Vasa Museum",
+          "caption": "The Vasa is a famous Swedish warship built in the 17th century under the direction of King Gustavus Adolphus. It sank on its maiden voyage in Stockholm in 1628, just minutes after setting sail. The ship was later recovered in 1961 and is now preserved at the Vasa Museum in Sweden, where visitors can see its detailed carvings and learn about its history. #thevasa #ShipwreckHistory #swedishhistory #stockholmsweden",
+          "latitude": 59.328059,
+          "longitude": 18.091366,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/vasa-museum-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 59.328059,
+      "centroidLongitude": 18.091366,
+      "city": "Stockholm",
+      "country": "Sweden",
+      "relatedTourIds": [
+        "5D9D9139-8181-5CA6-8B62-3856318D50D5",
+        "dddaf7ae-e829-52e0-9f4d-0ad8d2d76939",
+        "4bd8a50a-fea1-5d58-ae1b-4ecb33ae11b2",
+        "892148cf-4b76-5c1e-a5a0-1d3b61677a01"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Maritime",
+        "Museum",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6D80F2F0-653D-5F10-A127-27B1DAC30F13",
+      "createdAt": "2026-11-30",
+      "title": "Strasbourg Cathedral",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "Standing 142 meters tall, this Gothic masterpiece took more than 400 years to complete. Built from beautiful pink Vosges sandstone, it’s famous for its intricate details, its striking single spire (the second tower was never completed), and an astronomical clock that tracks everything from planetary movements to eclipses. For 227 years, Strasbourg Cathedral held the title of the tallest building in the world! Today, it remains one of Europe’s most remarkable Gothic landmarks and a centerpiece of Strasbourg’s UNESCO-listed Grande Île. #strasbourgcathedral #gothicarchitecture #strasbourg",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/strasbourg-cathedral-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DfdRDGeBmuN/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "5E8B583E-0B58-5A5A-AFB5-6C27860F37C3",
+          "order": 0,
+          "title": "Strasbourg Cathedral",
+          "caption": "Standing 142 meters tall, this Gothic masterpiece took more than 400 years to complete. Built from beautiful pink Vosges sandstone, it’s famous for its intricate details, its striking single spire (the second tower was never completed), and an astronomical clock that tracks everything from planetary movements to eclipses. For 227 years, Strasbourg Cathedral held the title of the tallest building in the world! Today, it remains one of Europe’s most remarkable Gothic landmarks and a centerpiece of Strasbourg’s UNESCO-listed Grande Île. #strasbourgcathedral #gothicarchitecture #strasbourg",
+          "latitude": 48.581888,
+          "longitude": 7.751052,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/strasbourg-cathedral-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 48.581888,
+      "centroidLongitude": 7.751052,
+      "city": "Strasbourg",
+      "country": "France",
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Gothic",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2C1EEF2C-1090-5F59-86DD-9F24C39400A9",
+      "createdAt": "2026-11-30",
+      "title": "Cologne Cathedral",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "Cologne Cathedral is a famous Gothic church located in Cologne, Germany. It is known for its two tall towers, beautiful stained-glass windows, and detailed architecture. Construction began in 1248 and took over 600 years to complete. It has somehow survived being bombed 14 times. Today, it is one of Germany’s most popular landmarks and a UNESCO World Heritage Site. #CologneCathedral #GothicArchitecture #medieval",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cologne-cathedral-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DfInw2DBxtR/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "840E7E51-D31C-5AFE-8091-DA03C2B60D8F",
+          "order": 0,
+          "title": "Cologne Cathedral",
+          "caption": "Cologne Cathedral is a famous Gothic church located in Cologne, Germany. It is known for its two tall towers, beautiful stained-glass windows, and detailed architecture. Construction began in 1248 and took over 600 years to complete. It has somehow survived being bombed 14 times. Today, it is one of Germany’s most popular landmarks and a UNESCO World Heritage Site. #CologneCathedral #GothicArchitecture #medieval",
+          "latitude": 50.941303,
+          "longitude": 6.958138,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cologne-cathedral-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 50.941303,
+      "centroidLongitude": 6.958138,
+      "city": "Cologne",
+      "country": "Germany",
+      "relatedTourIds": [
+        "B8D5B36D-CFC3-582F-BB4A-7D580E6AE5E0",
+        "1785D0DC-EFD4-56EF-8B75-699CA398B0C7"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Gothic",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "F985BE47-3064-5465-903B-53F315106706",
+      "createdAt": "2026-11-30",
+      "title": "Gérôme's Éminence Grise, Museum of Fine Arts",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "A monk, a room full of aristocrats, and the hidden mechanics of power. Jean-Léon Gérôme’s Éminence Grise (1873) is a masterclass in reading between the lines of history. Power isn’t always loud. #PaintingAnalysis #JeanLéonGérôme #Richelieu",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gerome-eminence-grise-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/De7WvVzMCLT/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "DDA8B4A3-B596-5F46-983A-39987AD34ABC",
+          "order": 0,
+          "title": "Gérôme's Éminence Grise, Museum of Fine Arts",
+          "caption": "A monk, a room full of aristocrats, and the hidden mechanics of power. Jean-Léon Gérôme’s Éminence Grise (1873) is a masterclass in reading between the lines of history. Power isn’t always loud. #PaintingAnalysis #JeanLéonGérôme #Richelieu",
+          "latitude": 42.339457,
+          "longitude": -71.093897,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/gerome-eminence-grise-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 42.339457,
+      "centroidLongitude": -71.093897,
+      "city": "Boston",
+      "country": "United States",
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Museum",
+        "Power"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4CC5146E-1426-5229-A175-A2BBB86BECC9",
+      "createdAt": "2026-11-30",
+      "title": "The Sistine Chapel Ceiling",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "Michelangelo was commissioned by Pope Julius II to paint the ceiling of the Sistine Chapel. He began the project in 1508 and largely completed it by 1512. Interestingly, Michelangelo considered himself primarily a sculptor, not a painter. He was initially reluctant to take on the enormous ceiling project. Michelangelo worked in fresco, meaning he applied pigment to wet plaster. This meant he had to paint sections of the ceiling while the plaster was still fresh. He also had to work high above the chapel floor, using scaffolding. A common misconception is that he painted while lying flat on his back. He did work overhead, but historical evidence suggests he generally stood or worked at an angle on scaffolding, rather than simply lying down.",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/sistine-chapel-ceiling-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DeKB3ITPu61/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "5D2FE65E-2DB8-5B72-9C67-5B7963932BDF",
+          "order": 0,
+          "title": "The Sistine Chapel Ceiling",
+          "caption": "Michelangelo was commissioned by Pope Julius II to paint the ceiling of the Sistine Chapel. He began the project in 1508 and largely completed it by 1512. Interestingly, Michelangelo considered himself primarily a sculptor, not a painter. He was initially reluctant to take on the enormous ceiling project. Michelangelo worked in fresco, meaning he applied pigment to wet plaster. This meant he had to paint sections of the ceiling while the plaster was still fresh. He also had to work high above the chapel floor, using scaffolding. A common misconception is that he painted while lying flat on his back. He did work overhead, but historical evidence suggests he generally stood or worked at an angle on scaffolding, rather than simply lying down.",
+          "latitude": 41.90293,
+          "longitude": 12.4544,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/sistine-chapel-ceiling-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.90293,
+      "centroidLongitude": 12.4544,
+      "city": "Vatican City",
+      "country": "Vatican City",
+      "relatedTourIds": [
+        "AB78F26F-A64F-590F-B89C-ECE5DCCB4CA7"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Faith",
+        "Iconic Landmark",
+        "Michelangelo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "F6679C3C-D0BC-5ABE-97C1-4F7865CD47DA",
+      "createdAt": "2026-11-30",
+      "title": "The Mona Lisa Theft, Louvre",
+      "shortDescription": "A post by @philosophicallyinaccurate on Instagram.",
+      "longDescription": "You’ve seen her a thousand times… but you probably don’t know what happened to the Mona Lisa in 1911. The Louvre was investigated. Newspapers covered the story. And suddenly, millions of people who had never even seen the painting became obsessed with her. Already famous, she became a worldwide sensation after someone walked into the Louvre and stole her. But who stole her and why? #MonaLisa #LeonardoDaVinci #ArtHistory #History #Museum #Renaissance",
+      "makerId": "408EC9DF-E886-5D90-A79E-291C77B90B08",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/mona-lisa-louvre-philosophicallyinaccurate_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DcuC-XaxRYI/",
+      "sourceAuthor": "@philosophicallyinaccurate",
+      "stops": [
+        {
+          "id": "212EF394-DD99-5567-B656-7955CC1A8AB9",
+          "order": 0,
+          "title": "The Mona Lisa Theft, Louvre",
+          "caption": "You’ve seen her a thousand times… but you probably don’t know what happened to the Mona Lisa in 1911. The Louvre was investigated. Newspapers covered the story. And suddenly, millions of people who had never even seen the painting became obsessed with her. Already famous, she became a worldwide sensation after someone walked into the Louvre and stole her. But who stole her and why? #MonaLisa #LeonardoDaVinci #ArtHistory #History #Museum #Renaissance",
+          "latitude": 48.86082,
+          "longitude": 2.3358,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/mona-lisa-louvre-philosophicallyinaccurate_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 48.86082,
+      "centroidLongitude": 2.3358,
+      "city": "Paris",
+      "country": "France",
+      "relatedTourIds": [
+        "8A8B6EB7-E686-5AA3-A850-62796F1FDAEF",
+        "33a95e17-5676-5a41-89e1-69114fd03a40",
+        "39e4f325-e903-51dd-8032-aea6bb824ed1",
+        "4FCF119D-B2EB-5C12-A572-9127045B4994"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Museum",
+        "Crime",
+        "Iconic Landmark"
       ],
       "priceUSD": 0
     }
