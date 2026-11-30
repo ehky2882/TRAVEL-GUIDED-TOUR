@@ -102,3 +102,9 @@ Rey, Mercer, Casa 1800, Mercado de Feria, Cerámica Santa Ana, Populart, Mercado
 Venerables, Caridad, CAAC, Navegación, CaixaForum and the Alameda. Stock libraries rarely name these venues, and
 look-alike pictures were refused rather than guessed. Wikimedia Commons rate-limited the session (429), so about 12
 public-domain photos (Salvador church interior, more Villapanés) were never checked. They are worth a retry.
+**Retried 2026-11-30, still blocked.** The Commons API, `upload.wikimedia.org` (even when building the
+standard 1280 px thumbnail URL directly, spaced 20 s apart) and anonymous Openverse all returned 429 for this
+container's shared egress. Wikimedia also enforces its robot policy: use a User-Agent of the form
+`Tool/1.0 (https://contact-url) library/version`, because the older `AtlasCatalog/1.0 (...)` string is refused outright.
+The only file that came through, the Alameda columns, is an engraving (Gate A: rejected). Retry from a different network or
+another day, or ask Edward for his own photos of the Salvador and Villapanés.
