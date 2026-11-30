@@ -1,0 +1,70 @@
+RUN check-coordinates.py · rev 02bd1f9f · 2026-11-30T14:07:43Z · args: --drop <unzipped drop, folder names decoded> --city Girona, Spain --out coordinate-audit.txt
+auditing 34 coordinate(s) against 'Girona, Spain'  (~1.2 min at Nominatim's rate limit)
+
+  [  1/34] Bòlit Sant Nicolau                 fwd     44m  at: -
+  [  2/34] Església de Sant Pere de Galligant fwd     25m  at: Creu de Sant Pere de Galligant
+  [  3/34] Pont de Sant Agustí                fwd     16m  at: Pont de Sant Agustí
+  [  4/34] Museu d'Història dels Jueus        fwd     17m  at: -
+  [  5/34] Pensió Bellmirall                  fwd     19m  at: -
+  [  6/34] Museu del Cinema                   fwd     40m  at: -
+  [  7/34] Mercat del Lleó                    fwd     28m  at: -
+  [  8/34] Farinera Teixidor                  fwd     12m  at: Gironahub
+  [  9/34] Parc de la Devesa                  fwd    231m  at: Passeig del Ter
+  [ 10/34] Cal Ros                            fwd  16198m  at: -
+  [ 11/34] Torre Gironella                    fwd     85m  at: Passeig de la Muralla
+  [ 12/34] Rocambolesc                        fwd     14m  at: -
+  [ 13/34] Hotel Museu Llegendes de Girona    fwd     27m  at: Bòlit & Arxiu - Pou Rodò
+  [ 14/34] Pont de les Peixateries Velles     fwd     22m  at: Pont de les Peixateries Velles
+  [ 15/34] Edifici de les Aligues             fwd     31m  at: -
+  [ 16/34] Plaça de la Independència          fwd     12m  at: -
+  [ 17/34] Museu d'Art                        fwd     30m  at: Catedral de Girona
+  [ 18/34] Banys Àrabs                        fwd     31m  at: -
+  [ 19/34] Casa Cacao                         fwd     18m  at: -
+  [ 20/34] Catedral de Girona                 fwd     30m  at: Catedral de Girona
+  [ 21/34] Basilica de Sant Feliu             fwd     11m  at: -
+  [ 22/34] Plaça de Sant Domènec              fwd     38m  at: -
+  [ 23/34] Auditori de Girona                 fwd     11m  at: Auditori de Girona
+  [ 24/34] Espresso Mafia                     fwd     23m  at: -
+  [ 25/34] Cafè Le Bistrot                    fwd     22m  at: -
+  [ 26/34] Nord 1901                          fwd     20m  at: -
+  [ 27/34] Velodrom                           fwd     26m  at: Pujada de Sant Domènec
+  [ 28/34] Divinum                            fwd    314m  at: -
+  [ 29/34] Restaurant Normal                  fwd     12m  at: Draps
+  [ 30/34] Casa Masó                          fwd     28m  at: -
+  [ 31/34] El Celler de Can Roca              fwd     18m  at: El Celler de Can Roca
+  [ 32/34] Llibreria 22                       fwd     26m  at: -
+  [ 33/34] Federal Cafe                       fwd     16m  at: -
+  [ 34/34] La Fàbrica                         fwd  33063m  at: -
+
+========================================================================
+GROSS - 2 coordinate(s) may not be at their venue
+Check each by hand. Reverse-geocoding the SUPPLIED point is what
+settles it: a motorway or an unrelated office means it is wrong;
+a neighbour on the right street means it is fine.
+
+  Parc de la Devesa
+    supplied      41.9876676, 2.8155931
+    sits on       Passeig del Ter  [highway]
+    venue geocode 231 m away - parc la devesa, Eixample, Girona, Gironès, Girona, Catalunya
+
+  Divinum
+    supplied      41.9823752, 2.8241020
+    sits on       (unnamed)  [place]
+    venue geocode 314 m away - Divinum, Carrer del General Fournàs, Barri Vell, Girona, Gir
+
+UNVERIFIABLE - 2: no automatic verdict, and that is
+not the same as a pass. A towpath, a square and a long street have no
+single point to measure against; read the script and judge by hand.
+    Cal Ros                                  geocoder found something else (16 km away)
+    La Fàbrica                               match is 33 km away - probably a different place
+  (a GROSS verdict needs the geocoder to have found the venue itself;
+   where it did not, the distance is reported and not acted on)
+
+========================================================================
+BIAS - 8/12 north of true position, median +4.2 m, p = 0.39
+  reference, measured 2026-08-22:
+    old-sourced cities (NYC, London)   24/51   -0.9 m   p = 1.0
+    drop-pipeline cities (BCN, MIL)    41/50  +10.3 m   p = 5.6e-06
+
+  >> Sample too small (n=12) to call either way. This is NOT a
+  >> clean bill of health - run the full city, not a --limit subset.
