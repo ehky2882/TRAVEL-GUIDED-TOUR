@@ -23610,9 +23610,9 @@
         "3A61D9A3-8787-4AD2-B754-F33B3FFB03EB",
         "EC39474D-A865-4751-84B5-27F7895109AA",
         "8ED8CB10-3E8A-4C09-AFFD-356102F75948",
+        "003cb329-f177-5d22-9f1b-9dc1aa0f19d2",
         "668f0e85-d032-57a2-b906-1654caf1f6c2",
-        "00b0f205-5245-58a1-82a3-6b47cc7261d9",
-        "7fd6b9a9-f997-555b-92cc-e087df352ac3"
+        "00b0f205-5245-58a1-82a3-6b47cc7261d9"
       ],
       "primaryCategory": "literature",
       "tags": [
@@ -46196,11 +46196,11 @@
         "463962a5-669f-5d58-9c35-7be9a99dfe1b",
         "de8989de-b757-5ffd-82cc-82f6ee3d17f6",
         "f8c2a6e1-9b43-4e54-8a06-3c9e7b2d1f98",
+        "afa27edf-fbb8-57e1-9194-44b47024473c",
         "c9eb87c3-d8d6-5a8b-9ef1-e959a7495d30",
         "6428989c-e2b1-5c2b-8b4e-f7e017918af6",
         "F36BF447-B03A-5C48-986C-0F9F2C68E7CD",
-        "b794fa21-1665-4f09-bf8f-ce6ce68fff9b",
-        "675cff67-7f73-543a-8339-61b55d4a8ec8"
+        "b794fa21-1665-4f09-bf8f-ce6ce68fff9b"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -79336,8 +79336,8 @@
         "54fd0804-2858-5002-82f4-8f27a02b24fe",
         "9f48ffaf-5128-5c14-b945-630978f6e185",
         "04429cad-7f7e-52d5-9f1c-ca7c77b26471",
-        "b57293ab-8421-54c1-b750-580af0a53a30",
-        "75db02b7-50c7-59fa-9dac-1a400182cadc"
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "b57293ab-8421-54c1-b750-580af0a53a30"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -86533,10 +86533,10 @@
         "9b67b300-1f87-570f-96e4-c77186d445ed",
         "24a3b3ef-9ae7-5d1f-bcc3-e28cb0aa65a2",
         "1acbaeeb-ba40-5c80-88a2-a7e51c060d10",
+        "983ce3b3-610b-5a66-8354-9c23ef6df197",
         "506a89b5-7917-5ddd-a17a-fe97a9e5850a",
         "73a7f84f-5eb3-570b-9d0c-ba613f7f2d1d",
-        "346e343c-a9fd-5542-99db-126e36904781",
-        "6428989c-e2b1-5c2b-8b4e-f7e017918af6"
+        "346e343c-a9fd-5542-99db-126e36904781"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -92256,13 +92256,13 @@
       "country": "Spain",
       "relatedTourIds": [
         "b4f87483-ebae-567e-896f-b7b4042ca34a",
+        "3bddbb7a-6858-5dd5-be20-61894d32427c",
         "e98bc0b4-2984-51a7-8bf9-d247d1d1d4f2",
         "64d99140-a75c-5332-8f2c-171b8f344c4e",
         "1fc56f3c-0d32-5a0c-8ebe-a52844d28cf2",
         "92f37b11-9516-53ee-8255-1303c088a097",
         "45fc4e96-4d9c-5a6a-9d8f-aae30897aaff",
-        "fd836835-98e7-5174-b87c-5d4b63fa08e9",
-        "79A79A2C-DC49-4C42-8FD0-4C2B0ADF54E5"
+        "fd836835-98e7-5174-b87c-5d4b63fa08e9"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -92701,8 +92701,8 @@
         "42927d59-4ee8-5f54-85b1-5cd07bfcdb40",
         "8a734239-474d-56a3-ab5f-16f502d48def",
         "e205b670-1574-5402-9f44-6bb2122d91e7",
-        "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
-        "19452F7C-FDF6-5BF2-881E-3688C0594C1B"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "734e5f61-f82f-52b1-ab20-4639a5c99d3a"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -92864,10 +92864,10 @@
         "0165232e-3d55-5685-a448-a7bf5afece8f",
         "ab09a95e-e50a-52fa-b42b-9800bffe8d09",
         "42927d59-4ee8-5f54-85b1-5cd07bfcdb40",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
         "5e78d185-f167-5bb9-bfe2-9106957897ac",
-        "003f73f6-456d-5a12-ba47-e3558f7eb277",
-        "b1fb37af-feb1-5d87-be76-7540c2768cc1",
-        "43421C52-997D-567B-B860-C0EC0B72BE8F"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "003f73f6-456d-5a12-ba47-e3558f7eb277"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -93484,10 +93484,10 @@
         "c9f3078e-7d07-5530-aef1-e4cf255b9e09",
         "89f876ec-c28d-5a1f-9603-31c4706bdf65",
         "42927d59-4ee8-5f54-85b1-5cd07bfcdb40",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
         "8e8cfd3d-279e-5d8c-ac59-0134465d123e",
         "34887987-540B-4388-839D-D0CD4BD5BBCE",
-        "726c0fd2-ae39-5ed5-b84c-20c6783e67f5",
-        "ed91593f-60d4-597c-86c5-cd8e6efaf207"
+        "726c0fd2-ae39-5ed5-b84c-20c6783e67f5"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -101054,11 +101054,11 @@
         "ACE22085-56A5-538F-8F6C-713074E072A1",
         "fe8af15c-f542-5dd2-be52-a39a052052da",
         "04429cad-7f7e-52d5-9f1c-ca7c77b26471",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
         "30ddfe99-5f42-56dc-8bea-fd05a38724f2",
         "2e0198e7-55ff-5f65-a197-6c1be6d7319a",
         "194398fe-4c19-5c96-8ab4-60f690c06f1d",
-        "2864f0e2-951e-54bb-afe1-bcc732f69d95",
-        "8f5cab88-5bbf-5232-9cca-9f0a678ed055"
+        "2864f0e2-951e-54bb-afe1-bcc732f69d95"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -117052,11 +117052,11 @@
         "70cf47eb-947f-5f56-bfa2-8b3177886871",
         "b2d278dc-b373-5b6a-8082-bd0fc44766e7",
         "46ae1b3d-591c-513f-bb30-318a1333c60b",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
         "79FED394-1311-4446-A55C-9BEC9C772081",
         "CF1FAC10-88A3-51D1-AFC9-4CA6CF5569F5",
         "9776d9ce-94c5-490d-a0d8-cb5a0241d83f",
-        "44435929-e4f2-5dbd-a6d7-d96b42d25097",
-        "98f0406d-f7fa-531f-8db0-540bcb932621"
+        "44435929-e4f2-5dbd-a6d7-d96b42d25097"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -118953,8 +118953,8 @@
         "1c1b956a-4b83-5a3f-8f89-c29965091c1f",
         "eea68c3b-8c58-58bb-bb18-830b9d984ee4",
         "80a47940-55b3-506f-b20c-e734de5e589f",
-        "98f0406d-f7fa-531f-8db0-540bcb932621",
-        "bc6ad19d-3355-5a1b-9fb5-f2317d266d7e"
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "98f0406d-f7fa-531f-8db0-540bcb932621"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -125320,11 +125320,11 @@
         "03c18be5-fa1d-502c-bee2-da87aca34151",
         "ada17ad9-8c2d-5e74-b104-88c92eec5299",
         "d96f4611-cbf7-56c4-9e9b-2f1c5cbb0900",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
         "54acd589-bb34-57ca-98df-4f220870468f",
         "e1c6669c-67b2-5c1c-ac8a-76db540d86bd",
         "1c1b956a-4b83-5a3f-8f89-c29965091c1f",
-        "7efd2038-8b5d-5652-ac25-e5b644b83371",
-        "B8BDA2BF-FA8E-5902-809E-F6AE24E7EEEE"
+        "7efd2038-8b5d-5652-ac25-e5b644b83371"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -134575,8 +134575,8 @@
         "30ddfe99-5f42-56dc-8bea-fd05a38724f2",
         "1af8c5fc-a882-580b-9ab7-7c68ffd9c19f",
         "867fc656-e20a-569f-a0a5-297e6fbc00a6",
-        "194398fe-4c19-5c96-8ab4-60f690c06f1d",
-        "9f48ffaf-5128-5c14-b945-630978f6e185"
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "194398fe-4c19-5c96-8ab4-60f690c06f1d"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -140341,7 +140341,7 @@
         "5fe721f4-2bf9-5d47-afcf-6eda222ac5a3",
         "92041407-6b30-5d78-a03e-8802b4161918",
         "824c0c6e-c104-511d-bc83-131831982977",
-        "aa220274-aadd-51cd-88c7-60654c1c13f1"
+        "5a20db35-fef4-5b9f-8213-239e24093f65"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -144301,10 +144301,10 @@
         "19ca1ab2-8a69-5931-9fe8-ac64e6143565",
         "b36072b2-2d64-505c-aa5e-93f8b72c4fa3",
         "b6723c09-a77e-51ca-8ccd-0065488e1438",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
         "8244e8c6-2039-5866-be1b-1887d22ac56d",
         "ae20b167-fe77-51bf-ac3f-96499b418250",
-        "aac3a9e4-7a9e-5476-b40c-bbe3bf6495ef",
-        "3caaeeb7-b8b3-5dc2-a2ad-a4a326362405"
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -145389,12 +145389,12 @@
       "relatedTourIds": [
         "13f598f3-b6e5-5653-9481-daab905ff60d",
         "9db246ee-f617-5efa-ae09-988b9b448806",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
         "f67f6de1-e449-5b31-bb9c-8be2905e7b9a",
         "FAEC55D1-8D65-5063-9A28-E46C0187E274",
         "f0ff8c57-b498-53d5-9738-58f3f4904243",
         "37f20d89-88ab-523e-a780-59653982d91b",
-        "7efd2038-8b5d-5652-ac25-e5b644b83371",
-        "dd2fb227-ec66-5e26-a4ec-e65dc08f61fb"
+        "7efd2038-8b5d-5652-ac25-e5b644b83371"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -146936,10 +146936,10 @@
         "42369150-d506-5e79-bc30-052ba3600a3e",
         "ae3102d8-45ad-5490-8e7f-8ea66d83254b",
         "75db02b7-50c7-59fa-9dac-1a400182cadc",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
         "867fc656-e20a-569f-a0a5-297e6fbc00a6",
         "35189aad-9ad8-58c4-966d-6bad58b7c2fa",
-        "30ddfe99-5f42-56dc-8bea-fd05a38724f2",
-        "26b9009e-f823-5649-9183-9d7efe0e28be"
+        "30ddfe99-5f42-56dc-8bea-fd05a38724f2"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -161929,13 +161929,13 @@
       "country": "France",
       "relatedTourIds": [
         "f5fbccad-9389-501a-96e6-f9a322f7ec6a",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
         "6a48b1a8-2896-58d6-af40-4af1c584eac2",
         "9f048578-4538-5dec-ab87-406d4eed58c7",
         "bc6ad19d-3355-5a1b-9fb5-f2317d266d7e",
         "5E8454BF-D088-5A05-8621-9BA2CFB1C78E",
         "e1c6669c-67b2-5c1c-ac8a-76db540d86bd",
-        "4053D78D-C33B-54DC-805A-3C09E26CB3EB",
-        "e1e5e09b-36e0-51ff-bde3-e8b2b7f65187"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -167132,14 +167132,14 @@
       "city": "Arquà Petrarca",
       "country": "Italy",
       "relatedTourIds": [
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
         "7efd2038-8b5d-5652-ac25-e5b644b83371",
         "d96f4611-cbf7-56c4-9e9b-2f1c5cbb0900",
         "7b4f5f61-16c2-5c61-aa3d-527c4fc99d5e",
         "0c87b47e-8ebb-5b41-a177-cc620c3ef6c4",
         "8a734239-474d-56a3-ab5f-16f502d48def",
         "e0566808-f11e-53bb-9beb-0f853d45f3be",
-        "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27",
-        "34b8104f-318d-5276-bf7d-04e933deebe9"
+        "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27"
       ],
       "primaryCategory": "literature",
       "tags": [
@@ -167974,7 +167974,7 @@
         "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
         "e6bd876c-7210-5d45-a806-b109bb5522d0",
         "9ce70403-81e1-566e-8288-349f2be37e9c",
-        "15b6cba8-daa1-501b-b1ce-2b207df9350b"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -168208,7 +168208,7 @@
         "9d8991ce-07d9-5938-99fd-efe3258886f9",
         "27eea851-bb35-5012-8076-f825aaf991cf",
         "e205b670-1574-5402-9f44-6bb2122d91e7",
-        "734793f0-1df7-51c2-ac12-6506dd88681e"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -169388,9 +169388,9 @@
         "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
         "e6bd876c-7210-5d45-a806-b109bb5522d0",
         "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
         "7ed84c6e-2698-572e-901f-4fc13969845a",
-        "b22666df-064a-58ae-9bd2-9e1d6d1a566f",
-        "734793f0-1df7-51c2-ac12-6506dd88681e"
+        "b22666df-064a-58ae-9bd2-9e1d6d1a566f"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -169565,11 +169565,11 @@
         "f7e9e489-f276-4681-9efa-b8064340d18b",
         "89a46a3a-4e06-48c8-a27b-c1da6d376bf2",
         "3b2c3297-4f4f-5816-ac0c-f592faaca829",
+        "cef5564d-feba-501f-9f8c-2da0a1786b58",
         "c101c01c-1c40-5ecb-85d1-1b291635b6e1",
         "24d7a8cc-63bf-5e6e-9252-a7375a53b854",
         "0af5ad78-98ec-5e5f-b2a5-70867bd69a3c",
-        "FF1CD921-3EA7-458C-99D9-0411BC932FA7",
-        "f1f1d615-c789-5075-8b21-440d490c89b6"
+        "FF1CD921-3EA7-458C-99D9-0411BC932FA7"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -170319,14 +170319,14 @@
       "city": "Troia",
       "country": "Italy",
       "relatedTourIds": [
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
         "fb9c16a1-8a99-585a-abee-c5869052f50f",
         "ee0f9fbe-25b2-4aa6-ba15-590e1e26402c",
         "40a5cbe9-fb42-5101-9655-127f8f9d803c",
         "3b83c694-3a45-53b0-8208-99fe2dcac30e",
         "ebbc8517-e4db-516f-8644-16a4f0c45db6",
         "70cf47eb-947f-5f56-bfa2-8b3177886871",
-        "9d7c66f0-1c4a-4f00-966c-4f5bb41615de",
-        "6fc552fb-643a-5fe8-a7b8-328e90d031ac"
+        "9d7c66f0-1c4a-4f00-966c-4f5bb41615de"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -170562,8 +170562,8 @@
         "6165be6c-ff3b-581f-95cb-71686ab5a3ba",
         "21dad720-d2dd-5fb1-b263-d37752c18c5f",
         "27eea851-bb35-5012-8076-f825aaf991cf",
-        "1163c8d4-a4f8-594d-9e87-75fdc7f42aee",
-        "e205b670-1574-5402-9f44-6bb2122d91e7"
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "1163c8d4-a4f8-594d-9e87-75fdc7f42aee"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -171025,7 +171025,7 @@
         "ee4e3363-0e29-55df-a5f5-de531a6d6cae",
         "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3",
         "eda5db91-cc53-5e92-bbe5-24def5cc18a5",
-        "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27"
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -171138,11 +171138,11 @@
         "7b4f5f61-16c2-5c61-aa3d-527c4fc99d5e",
         "33abafb1-404b-5078-abbb-fbd97132fbba",
         "e9740319-7b4f-5e89-ac29-7471dd0f3881",
+        "3bddbb7a-6858-5dd5-be20-61894d32427c",
         "a1e5db7c-abfd-5e45-840e-ab93db84c92b",
         "16729030-54d1-5d85-a169-262bbd7ccce8",
         "21e731da-0bdd-59b9-a125-5a19ce0d0589",
-        "198f2d6f-f024-5a98-a9cf-d88d300c5f63",
-        "e5051402-b0c7-5bbb-9e66-421e4a3b5c9d"
+        "198f2d6f-f024-5a98-a9cf-d88d300c5f63"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -171599,8 +171599,8 @@
         "b4a638a4-81fd-4876-90f5-60949a742c5f",
         "fb9c16a1-8a99-585a-abee-c5869052f50f",
         "3b0808ae-0324-57e1-bdc0-5352abbd4897",
-        "b22666df-064a-58ae-9bd2-9e1d6d1a566f",
-        "2283b2b6-90d5-5037-a72e-56ba35ef019e"
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "b22666df-064a-58ae-9bd2-9e1d6d1a566f"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -171710,7 +171710,16 @@
       "centroidLongitude": 2.8226803,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "4a45d5eb-0341-562f-a563-a6f72013a726"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -171756,7 +171765,16 @@
       "centroidLongitude": 2.8226445,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Notable Building",
@@ -171802,7 +171820,16 @@
       "centroidLongitude": 2.8246234,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Notable Building",
@@ -171849,7 +171876,16 @@
       "centroidLongitude": 2.8264492,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Notable Building",
@@ -171897,7 +171933,16 @@
       "centroidLongitude": 2.8076606,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -171945,7 +171990,16 @@
       "centroidLongitude": 2.8256021,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -171992,7 +172046,16 @@
       "centroidLongitude": 2.824102,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -172040,7 +172103,16 @@
       "centroidLongitude": 2.824821,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "4a45d5eb-0341-562f-a563-a6f72013a726"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -172086,7 +172158,16 @@
       "centroidLongitude": 2.8235098,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -172132,7 +172213,16 @@
       "centroidLongitude": 2.8259475,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -172179,7 +172269,16 @@
       "centroidLongitude": 2.8250666,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -172226,7 +172325,16 @@
       "centroidLongitude": 2.8252085,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "b58a25fe-0668-5f15-b24f-882bede16f4f",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -172272,7 +172380,16 @@
       "centroidLongitude": 2.8260396,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "48ca6bee-bad1-57a4-9bf3-4a1d3bf19e63",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -172316,7 +172433,16 @@
       "centroidLongitude": 2.82219,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9",
+        "5a20db35-fef4-5b9f-8213-239e24093f65",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "7fd6b9a9-f997-555b-92cc-e087df352ac3",
+        "00b0f205-5245-58a1-82a3-6b47cc7261d9"
+      ],
       "primaryCategory": "literature",
       "tags": [
         "Venue",
@@ -172364,7 +172490,16 @@
       "centroidLongitude": 2.8227782,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Market",
@@ -172412,7 +172547,16 @@
       "centroidLongitude": 2.8262578,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "48ca6bee-bad1-57a4-9bf3-4a1d3bf19e63",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -172463,7 +172607,16 @@
       "centroidLongitude": 2.8256865,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "b58a25fe-0668-5f15-b24f-882bede16f4f",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -172508,7 +172661,16 @@
       "centroidLongitude": 2.8259144,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -172559,7 +172721,16 @@
       "centroidLongitude": 2.8265334,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -172606,7 +172777,16 @@
       "centroidLongitude": 2.8253319,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "66349ff2-b2ad-51d1-89c1-d291d1d2ecb8",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Museum",
@@ -172653,7 +172833,16 @@
       "centroidLongitude": 2.8264823,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Religious Building",
@@ -172700,7 +172889,16 @@
       "centroidLongitude": 2.8220271,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Museum",
@@ -172746,7 +172944,16 @@
       "centroidLongitude": 2.8263715,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Museum",
@@ -172791,7 +172998,16 @@
       "centroidLongitude": 2.8243783,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "cef5564d-feba-501f-9f8c-2da0a1786b58"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Bridge",
@@ -172841,7 +173057,16 @@
       "centroidLongitude": 2.8238813,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "89a46a3a-4e06-48c8-a27b-c1da6d376bf2",
+        "f764d704-7116-5198-a01a-540a97860d81",
+        "f7e9e489-f276-4681-9efa-b8064340d18b",
+        "ea203c0e-217d-5345-baad-e161b2cc2f66",
+        "c101c01c-1c40-5ecb-85d1-1b291635b6e1",
+        "24d7a8cc-63bf-5e6e-9252-a7375a53b854",
+        "3b2c3297-4f4f-5816-ac0c-f592faaca829"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Bridge",
@@ -172892,7 +173117,16 @@
       "centroidLongitude": 2.8248186,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "fb34db00-4b36-5db0-aea7-cb29ab1f741f",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "2903ea79-0c31-5006-a638-f2b3d4f64f0c",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -172941,7 +173175,16 @@
       "centroidLongitude": 2.8161994,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "c15b456e-9fcc-5bae-ae6a-b3a9e6a0c9ae",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "76e62817-d2b6-58cc-8756-aa9ab3f5997a",
+        "4a45d5eb-0341-562f-a563-a6f72013a726",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "874e16c4-808b-5e01-be6e-42116f232112"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -172990,7 +173233,16 @@
       "centroidLongitude": 2.8273753,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -173036,7 +173288,16 @@
       "centroidLongitude": 2.8273714,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "afa27edf-fbb8-57e1-9194-44b47024473c",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Public Square",
@@ -173082,7 +173343,16 @@
       "centroidLongitude": 2.8284232,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "874e16c4-808b-5e01-be6e-42116f232112"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Monument",
@@ -173131,7 +173401,16 @@
       "centroidLongitude": 2.8247862,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "9967b3bb-fdca-5d77-978f-45af8d231eb1",
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -173179,7 +173458,16 @@
       "centroidLongitude": 2.8234027,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "cbdd7a3b-77c5-594e-a8b4-4697c6cb707c",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "47ea99a3-df3b-5101-b4b0-8aad62bcde04",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "08f0ee35-ac45-5e93-82ce-b42917549c25",
+        "c197b2ac-13fa-5c6a-8894-d5a26aadb58e",
+        "3e690d32-d53c-531a-b233-520598e82a05"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Public Square",
@@ -173229,7 +173517,16 @@
       "centroidLongitude": 2.8155931,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "48ca6bee-bad1-57a4-9bf3-4a1d3bf19e63",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "38075a37-7fc9-5e8f-bb3f-76129ced4044",
+        "fc409a63-409d-5e53-a0a2-a3c3341c45a6",
+        "874e16c4-808b-5e01-be6e-42116f232112",
+        "5d202e50-6ea2-58a7-9464-9c43c425e5a3"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Park",
@@ -173276,7 +173573,16 @@
       "centroidLongitude": 2.8115108,
       "city": "Girona",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "042090fe-8526-58ee-8857-0a2965462ad2",
+        "487bf600-03a0-53d4-80c5-8ef604da11aa",
+        "3bddbb7a-6858-5dd5-be20-61894d32427c",
+        "94c72373-90ef-5e5e-bf92-51fab4d9161e",
+        "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
+        "1975f4bf-c0d5-5ab8-96ed-913e88377085",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e"
+      ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
         "Venue",
