@@ -258,6 +258,7 @@ enum Tag {
             "Flavio Scano", "Jacques Couëlle",
             "Emilio Stramucci", "Domenico Fontana",
             "Rafael Masó", "Guillem Bofill", "Fuses-Viader", "Martí Sureda", "Bruna Vila",
+            "William Merrell Vories", "Togo Murano", "Hiroshi Hara", "Friedensreich Hundertwasser", "Takeo Yasui", "Hyōzō Sō", "Katsuhiko Endo", "Shinichiro Okada", "Tachū Naitō", "Nikken Sekkei", "Kajima Design",
         ]),
     ]
 
