@@ -421,5 +421,7 @@ Full text for every one of them is in
 - [HANDOFF-261126-lombardy.md](HANDOFF-261126-lombardy.md) — **Lombardy batch:** Atlas Studio LOM (74th studio) launches with 16 singles, MIL +3; 7 new architect tags; one place question (Villa Necchi).
 - [HANDOFF-261129-pin-batch.md](HANDOFF-261129-pin-batch.md) — **39-pin triage batch** from 36 creators (23 new), first Saint Lucia content; 14 place questions + 7 held posts for Edward.
 - [HANDOFF-261130-girona.md](HANDOFF-261130-girona.md) — **Girona batch:** Atlas Studio GRO (84th studio) launches with 34 singles; 5 new architect tags (Masó, Guillem Bofill, Fuses-Viader, Sureda, Bruna Vila); no place questions.
+- [HANDOFF-261203-osaka.md](HANDOFF-261203-osaka.md) — **Osaka batch:** Atlas Studio OSA (85th studio) launches with 35 singles; 11 new architect tags; one place question (Tower of the Sun) for Edward.
 - [HANDOFF-261130-pin-batch.md](HANDOFF-261130-pin-batch.md) — **36-pin triage batch** from 23 Instagram creators (10 new); 12 place questions + 1 held post for Edward.
-- [HANDOFF-261203-pin-batch.md](HANDOFF-261203-pin-batch.md) — **37-pin triage batch** (34 @scalienn architecture, 2 @innainlux, 1 @blessedarch); 9 new architect tags; 20 place questions + 2 pins held for map pins.
+- [HANDOFF-261203-pin-batch.md](HANDOFF-261203-pin-batch.md) — **11-pin triage batch** from 10 creators (3 new); 3 place questions for Edward.
+- [HANDOFF-261203-pin-batch-2.md](HANDOFF-261203-pin-batch-2.md) — **37-pin triage batch** (34 @scalienn architecture, 2 @innainlux, 1 @blessedarch); 9 new architect tags; 20 place questions + 2 pins held for map pins.
