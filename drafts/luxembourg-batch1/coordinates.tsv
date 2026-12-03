@@ -1,0 +1,34 @@
+num	slug	tag	google_maps_name	lat	lon
+01	le-place-darmes	Stay	Le Place d'Armes	49.611694	6.128799
+02	hotel-simoncini	Stay	Hôtel Simoncini	49.610116	6.129805
+03	sofitel-le-grand-ducal	Stay	Sofitel Luxembourg Le Grand Ducal	49.605743	6.137723
+04	les-jardins-danais	Stay	Les Jardins d'Anaïs	49.614962	6.142733
+05	ake-by-kamakura	Dine	Aké by Kamakura	49.608917	6.136073
+06	um-plateau	Dine	Um Plateau	49.612518	6.140074
+07	mudam-cafe	Dine	Mudam Café	49.617080	6.139766
+08	ma-langue-sourit	Dine	Ma Langue Sourit	49.597736	6.249619
+09	cafe-des-artistes	Drink	Café des Artistes	49.608536	6.134812
+10	scotts-pub	Drink	Scott's	49.608639	6.136108
+11	de-gudde-wellen	Drink	De Gudde Wëllen	49.609283	6.133474
+12	golden-bean	Drink	Golden Bean	49.610190	6.129723
+13	chocolate-house	Shop	Chocolate House	49.610718	6.132495
+14	oberweis	Shop	Oberweis	49.612075	6.131276
+15	ernster	Shop	Ernster	49.610248	6.132350
+16	villeroy-boch-outlet	Shop	Villeroy & Boch (Magasin d'Usine)	49.627510	6.107603
+17	mudam	Visit	MUDAM	49.616861	6.140283
+18	philharmonie	Visit	Philharmonie Luxembourg	49.618423	6.142449
+19	bibliotheque-nationale	Visit	Bibliothèque Nationale	49.629757	6.165239
+20	neimenster	Visit	Centre culturel de rencontre Abbaye de Neumünster	49.610340	6.136526
+21	nationalmusee	Visit	Musée national d'histoire et d'art Luxembourg	49.611704	6.133702
+22	bock-casemates	Visit	Casemates du Bock	49.611663	6.136689
+23	luca	Visit	Luca - Luxembourg Center for Architecture	49.613356	6.144859
+24	rotondes	Visit	Rotondes	49.601404	6.136469
+25	luxembourg-learning-centre	Visit	Luxembourg Learning Centre	49.502251	5.947448
+26	chemin-de-la-corniche	Observe	Chemin de la Corniche	49.610768	6.134735
+27	pfaffenthal-panoramic-elevator	Observe	Panorama-Aufzug Pfaffenthal	49.615592	6.130647
+28	pont-adolphe	Observe	Pont Adolphe	49.608462	6.126924
+29	pfaffenthal-kirchberg-funicular	Observe	Pfaffenthal-Kirchberg	49.618951	6.132927
+30	cercle-cite	Observe	Cercle Cité	49.61139	6.12972
+31	blast-furnace-a-belval	Observe	Haut fourneau A	49.501219	5.948205
+32	luxembourg-american-cemetery	Observe	Luxembourg American Cemetery and Memorial	49.611716	6.185879
+33	court-of-justice-eu	Observe	Court of Justice of the European Union	49.620896	6.141170
