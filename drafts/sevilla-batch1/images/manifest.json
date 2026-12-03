@@ -1,0 +1,442 @@
+[
+ {
+  "file": "sev-hotel-alfonso-xiii_hero.webp",
+  "code": "01-2",
+  "tour": "Hotel Alfonso XIII",
+  "source": "Pexels",
+  "by": "Yolier Izquierdo Cuellar",
+  "page": "https://www.pexels.com/photo/entrance-to-hotel-alfonso-xiii-in-seville-41323736/",
+  "src_px": "2400x3200",
+  "upscaled": false
+ },
+ {
+  "file": "sev-hotel-alfonso-xiii_2.webp",
+  "code": "01-5",
+  "tour": "Hotel Alfonso XIII",
+  "source": "Pexels",
+  "by": "Daka",
+  "page": "https://www.pexels.com/photo/historic-architecture-in-seville-s-sunshine-37894589/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-palacio-de-villapanes_hero.webp",
+  "code": "04-1",
+  "tour": "Palacio de Villapanés",
+  "source": "Public domain",
+  "by": "Zarateman",
+  "page": "https://commons.wikimedia.org/wiki/File:Sevilla_-_Hotel_Palacio_de_Villapan%C3%A9s_4.jpg",
+  "src_px": "900x614",
+  "upscaled": true
+ },
+ {
+  "file": "sev-el-rinconcillo_hero.webp",
+  "code": "11-1",
+  "tour": "El Rinconcillo",
+  "source": "Public domain",
+  "by": "Stefano Vigorelli",
+  "page": "https://commons.wikimedia.org/wiki/File:Restaurante_El_Rinconcillo,_Sevilla_SP.jpg",
+  "src_px": "900x599",
+  "upscaled": true
+ },
+ {
+  "file": "sev-bar-alfalfa_hero.webp",
+  "code": "14-1",
+  "tour": "Bar Alfalfa",
+  "source": "Pexels",
+  "by": "Emre Bilgiç",
+  "page": "https://www.pexels.com/photo/street-scene-in-seville-with-bar-alfalfa-36289618/",
+  "src_px": "2400x3200",
+  "upscaled": false
+ },
+ {
+  "file": "sev-real-alcazar-de-sevilla_hero.webp",
+  "code": "20-16",
+  "tour": "Real Alcázar de Sevilla",
+  "source": "Pexels",
+  "by": "AXP Photography",
+  "page": "https://www.pexels.com/photo/alcazar-in-seville-16549990/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-real-alcazar-de-sevilla_2.webp",
+  "code": "20-15",
+  "tour": "Real Alcázar de Sevilla",
+  "source": "Pexels",
+  "by": "Ayşenur",
+  "page": "https://www.pexels.com/photo/royal-alcazar-of-seville-architectural-archway-36884599/",
+  "src_px": "1836x2448",
+  "upscaled": false
+ },
+ {
+  "file": "sev-real-alcazar-de-sevilla_3.webp",
+  "code": "20-4",
+  "tour": "Real Alcázar de Sevilla",
+  "source": "Unsplash",
+  "by": "Fadi Al Shami",
+  "page": "https://unsplash.com/photos/a-large-building-with-a-pool-in-front-of-it-Lam1rDwlF9o",
+  "src_px": "2400x4255",
+  "upscaled": false
+ },
+ {
+  "file": "sev-real-alcazar-de-sevilla_4.webp",
+  "code": "20-2",
+  "tour": "Real Alcázar de Sevilla",
+  "source": "Unsplash",
+  "by": "Despina Galani",
+  "page": "https://unsplash.com/photos/a-long-tunnel-with-a-reflection-in-the-water-iiBv5Eu2vS8",
+  "src_px": "2400x3200",
+  "upscaled": false
+ },
+ {
+  "file": "sev-real-alcazar-de-sevilla_5.webp",
+  "code": "20-7",
+  "tour": "Real Alcázar de Sevilla",
+  "source": "Unsplash",
+  "by": "Andrea Huls Pareja",
+  "page": "https://unsplash.com/photos/ornate-historic-building-with-a-fountain-and-pond-ij626SvxeaI",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-real-alcazar-de-sevilla_6.webp",
+  "code": "20-3",
+  "tour": "Real Alcázar de Sevilla",
+  "source": "Unsplash",
+  "by": "Andrea Huls Pareja",
+  "page": "https://unsplash.com/photos/ornate-palace-courtyard-with-a-tranquil-reflecting-pool-2EMwCmFOqfY",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-setas-de-sevilla_hero.webp",
+  "code": "21-6",
+  "tour": "Setas de Sevilla",
+  "source": "Unsplash",
+  "by": "Joan Oger",
+  "page": "https://unsplash.com/photos/people-around-brown-building-ZK_v7Uc7sqQ",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-setas-de-sevilla_2.webp",
+  "code": "21-8",
+  "tour": "Setas de Sevilla",
+  "source": "Unsplash",
+  "by": "Laura Abellán García",
+  "page": "https://unsplash.com/photos/unique-wooden-grid-architecture-of-metropol-parasol-under-blue-sky-gq5pfWLQZU0",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-setas-de-sevilla_3.webp",
+  "code": "21-3",
+  "tour": "Setas de Sevilla",
+  "source": "Unsplash",
+  "by": "Fabian Navarro",
+  "page": "https://unsplash.com/photos/a-group-of-people-on-a-building-sG8xF97QLtQ",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-setas-de-sevilla_4.webp",
+  "code": "21-2",
+  "tour": "Setas de Sevilla",
+  "source": "Unsplash",
+  "by": "Andrea Fontalvo",
+  "page": "https://unsplash.com/photos/a-large-courtyard-with-buildings-in-the-background-HwpQIJVQVHU",
+  "src_px": "2400x1800",
+  "upscaled": false
+ },
+ {
+  "file": "sev-setas-de-sevilla_5.webp",
+  "code": "21-1",
+  "tour": "Setas de Sevilla",
+  "source": "Unsplash",
+  "by": "Marcelo Kunze",
+  "page": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-LpgYwmpmN_U",
+  "src_px": "2400x1348",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-de-espana_hero.webp",
+  "code": "22-11",
+  "tour": "Plaza de España",
+  "source": "Pexels",
+  "by": "Jose Rodriguez Ortega",
+  "page": "https://www.pexels.com/photo/old-castle-on-plaza-de-espana-16778471/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-de-espana_2.webp",
+  "code": "22-9",
+  "tour": "Plaza de España",
+  "source": "Unsplash",
+  "by": "Cristian iordan",
+  "page": "https://unsplash.com/photos/a-group-of-people-in-a-boat-in-a-river-in-front-of-a-large-building-i1SjoO4C_PY",
+  "src_px": "2400x1800",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-de-espana_3.webp",
+  "code": "22-15",
+  "tour": "Plaza de España",
+  "source": "Pexels",
+  "by": "Jérémy Glineur",
+  "page": "https://www.pexels.com/photo/government-building-on-plaza-de-espana-in-seville-16643962/",
+  "src_px": "2400x1350",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-de-espana_4.webp",
+  "code": "22-16",
+  "tour": "Plaza de España",
+  "source": "Pexels",
+  "by": "Ludovic Delot",
+  "page": "https://www.pexels.com/photo/plaza-de-espana-in-seville-on-a-sunny-day-40339389/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-de-espana_5.webp",
+  "code": "22-2",
+  "tour": "Plaza de España",
+  "source": "Unsplash",
+  "by": "Tânia Mousinho",
+  "page": "https://unsplash.com/photos/plaza-de-espana-architecture-in-seville-a96wj8idE_I",
+  "src_px": "2400x3596",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-de-espana_6.webp",
+  "code": "22-1",
+  "tour": "Plaza de España",
+  "source": "Unsplash",
+  "by": "Tânia Mousinho",
+  "page": "https://unsplash.com/photos/a-large-brick-building-with-pillars-dMi3pqiqhsw",
+  "src_px": "2400x1593",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-de-espana_7.webp",
+  "code": "22-10",
+  "tour": "Plaza de España",
+  "source": "Pexels",
+  "by": "Ayşenur",
+  "page": "https://www.pexels.com/photo/vibrant-plaza-de-espana-architecture-in-seville-36882689/",
+  "src_px": "2400x3200",
+  "upscaled": false
+ },
+ {
+  "file": "sev-casa-de-pilatos_hero.webp",
+  "code": "23-3",
+  "tour": "Casa de Pilatos",
+  "source": "Pexels",
+  "by": "AXP Photography",
+  "page": "https://www.pexels.com/photo/casa-de-pilatos-in-seville-16549991/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-casa-de-pilatos_2.webp",
+  "code": "23-4",
+  "tour": "Casa de Pilatos",
+  "source": "Pexels",
+  "by": "Rino Adamo",
+  "page": "https://www.pexels.com/photo/majestic-courtyard-of-palacio-de-las-duenas-35021474/",
+  "src_px": "2400x1601",
+  "upscaled": false
+ },
+ {
+  "file": "sev-casa-de-pilatos_3.webp",
+  "code": "23-1",
+  "tour": "Casa de Pilatos",
+  "source": "Unsplash",
+  "by": "Tim G",
+  "page": "https://unsplash.com/photos/a-white-pillar-sitting-in-front-of-a-doorway-4-dlLdiEaXQ",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-casa-de-pilatos_4.webp",
+  "code": "23-7",
+  "tour": "Casa de Pilatos",
+  "source": "Pexels",
+  "by": "Antonio Macías",
+  "page": "https://www.pexels.com/photo/decorative-patterns-of-alcazar-royal-palace-12838145/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-casa-de-pilatos_5.webp",
+  "code": "23-5",
+  "tour": "Casa de Pilatos",
+  "source": "Pexels",
+  "by": "Audrey Bory",
+  "page": "https://www.pexels.com/photo/elegant-mudejar-architecture-in-seville-spain-37407067/",
+  "src_px": "2400x3600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-puente-de-isabel-ii_hero.webp",
+  "code": "31-1",
+  "tour": "Puente de Isabel II",
+  "source": "Unsplash",
+  "by": "Taisia Karaseva",
+  "page": "https://unsplash.com/photos/a-bridge-over-a-body-of-water-at-night-OopAso5Uye4",
+  "src_px": "2400x1591",
+  "upscaled": false
+ },
+ {
+  "file": "sev-puente-de-isabel-ii_2.webp",
+  "code": "31-8",
+  "tour": "Puente de Isabel II",
+  "source": "Pexels",
+  "by": "Ludovic Delot",
+  "page": "https://www.pexels.com/photo/triana-bridge-over-guadalquivir-river-in-seville-40520398/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-puente-de-isabel-ii_3.webp",
+  "code": "31-7",
+  "tour": "Puente de Isabel II",
+  "source": "Pexels",
+  "by": "Ayco World",
+  "page": "https://www.pexels.com/photo/nightview-of-illuminated-bridge-over-river-34540260/",
+  "src_px": "2400x3600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-calle-betis_hero.webp",
+  "code": "32-8",
+  "tour": "Calle Betis",
+  "source": "Pexels",
+  "by": "Jose Rodriguez Ortega",
+  "page": "https://www.pexels.com/photo/waterfront-view-of-houses-in-seville-spain-16778487/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-calle-betis_2.webp",
+  "code": "32-10",
+  "tour": "Calle Betis",
+  "source": "Pexels",
+  "by": "Alec Doualetas",
+  "page": "https://www.pexels.com/photo/river-in-city-21404332/",
+  "src_px": "1830x2740",
+  "upscaled": false
+ },
+ {
+  "file": "sev-calle-betis_3.webp",
+  "code": "32-2",
+  "tour": "Calle Betis",
+  "source": "Unsplash",
+  "by": "Amal Bourkhis",
+  "page": "https://unsplash.com/photos/a-boat-traveling-down-a-river-next-to-a-bridge-Ug67jTAFiyw",
+  "src_px": "2400x1800",
+  "upscaled": false
+ },
+ {
+  "file": "sev-calle-betis_4.webp",
+  "code": "32-6",
+  "tour": "Calle Betis",
+  "source": "Pexels",
+  "by": "Emilio Sánchez  Hernández",
+  "page": "https://www.pexels.com/photo/white-and-brown-concrete-building-under-blue-sky-13377605/",
+  "src_px": "2400x1350",
+  "upscaled": false
+ },
+ {
+  "file": "sev-parque-de-maria-luisa_hero.webp",
+  "code": "33-1",
+  "tour": "Parque de María Luisa",
+  "source": "Unsplash",
+  "by": "Timur Seyfelmlyukov",
+  "page": "https://unsplash.com/photos/serene-pond-reflecting-green-trees-viewed-through-an-arch-BVoMPHnMqYA",
+  "src_px": "2400x3594",
+  "upscaled": false
+ },
+ {
+  "file": "sev-parque-de-maria-luisa_2.webp",
+  "code": "33-5",
+  "tour": "Parque de María Luisa",
+  "source": "Pexels",
+  "by": "Peter Vercoelen",
+  "page": "https://www.pexels.com/photo/gebouwen-spanje-27946539/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-parque-de-maria-luisa_3.webp",
+  "code": "33-4",
+  "tour": "Parque de María Luisa",
+  "source": "Pexels",
+  "by": "Raquel Caro Samada",
+  "page": "https://www.pexels.com/photo/trees-and-gazebo-around-pond-in-park-20140241/",
+  "src_px": "2400x1572",
+  "upscaled": false
+ },
+ {
+  "file": "sev-parque-de-maria-luisa_4.webp",
+  "code": "33-3",
+  "tour": "Parque de María Luisa",
+  "source": "Pexels",
+  "by": "Emilio Sánchez  Hernández",
+  "page": "https://www.pexels.com/photo/statue-of-woman-near-green-trees-13366603/",
+  "src_px": "2400x1600",
+  "upscaled": false
+ },
+ {
+  "file": "sev-iglesia-de-san-luis-de-los-franceses_hero.webp",
+  "code": "35-1",
+  "tour": "Iglesia de San Luis de los Franceses",
+  "source": "Pexels",
+  "by": "José Maldonado Díaz",
+  "page": "https://www.pexels.com/photo/baroque-interior-of-iglesia-de-san-luis-de-los-franceses-31561445/",
+  "src_px": "2400x1597",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-del-salvador_hero.webp",
+  "code": "36-1",
+  "tour": "Plaza del Salvador",
+  "source": "Pexels",
+  "by": "Petra Nesti",
+  "page": "https://www.pexels.com/photo/seville-s-historic-el-salvador-church-tower-34205789/",
+  "src_px": "2400x3200",
+  "upscaled": false
+ },
+ {
+  "file": "sev-plaza-del-salvador_2.webp",
+  "code": "36-2",
+  "tour": "Plaza del Salvador",
+  "source": "Public domain",
+  "by": "Benoît Prieur",
+  "page": "https://commons.wikimedia.org/wiki/File:Juan_Mart%C3%ADnez_Monta%C3%B1%C3%A9s_-_Plaza_del_Salvador_-_Seville_(2).jpg",
+  "src_px": "900x675",
+  "upscaled": true
+ },
+ {
+  "file": "sev-puente-del-alamillo_hero.webp",
+  "code": "37-2",
+  "tour": "Puente del Alamillo",
+  "source": "Pexels",
+  "by": "Elena Selaru",
+  "page": "https://www.pexels.com/photo/modern-suspension-bridge-in-sunlight-35386836/",
+  "src_px": "2400x3200",
+  "upscaled": false
+ },
+ {
+  "file": "sev-puente-del-alamillo_2.webp",
+  "code": "37-5",
+  "tour": "Puente del Alamillo",
+  "source": "Public domain",
+  "by": "Jebulon",
+  "page": "https://commons.wikimedia.org/wiki/File:Puente_del_Alamillo_Guadalquivir_Seville_Spain.jpg",
+  "src_px": "900x599",
+  "upscaled": true
+ }
+]

@@ -1,0 +1,47 @@
+Sevilla batch 1 images, 1200x900 WebP. Sources: Unsplash and Pexels (free licences, no credit required) and public-domain Wikimedia Commons.
+UPSCALED = only a 900 px copy could be fetched (Wikimedia blocked full size); replace with a full-size copy before shipping if possible.
+
+sev-hotel-alfonso-xiii_hero.webp	Pexels	Yolier Izquierdo Cuellar	https://www.pexels.com/photo/entrance-to-hotel-alfonso-xiii-in-seville-41323736/	2400x3200
+sev-hotel-alfonso-xiii_2.webp	Pexels	Daka	https://www.pexels.com/photo/historic-architecture-in-seville-s-sunshine-37894589/	2400x1600
+sev-palacio-de-villapanes_hero.webp	Public domain	Zarateman	https://commons.wikimedia.org/wiki/File:Sevilla_-_Hotel_Palacio_de_Villapan%C3%A9s_4.jpg	900x614	UPSCALED
+sev-el-rinconcillo_hero.webp	Public domain	Stefano Vigorelli	https://commons.wikimedia.org/wiki/File:Restaurante_El_Rinconcillo,_Sevilla_SP.jpg	900x599	UPSCALED
+sev-bar-alfalfa_hero.webp	Pexels	Emre Bilgiç	https://www.pexels.com/photo/street-scene-in-seville-with-bar-alfalfa-36289618/	2400x3200
+sev-real-alcazar-de-sevilla_hero.webp	Pexels	AXP Photography	https://www.pexels.com/photo/alcazar-in-seville-16549990/	2400x1600
+sev-real-alcazar-de-sevilla_2.webp	Pexels	Ayşenur	https://www.pexels.com/photo/royal-alcazar-of-seville-architectural-archway-36884599/	1836x2448
+sev-real-alcazar-de-sevilla_3.webp	Unsplash	Fadi Al Shami	https://unsplash.com/photos/a-large-building-with-a-pool-in-front-of-it-Lam1rDwlF9o	2400x4255
+sev-real-alcazar-de-sevilla_4.webp	Unsplash	Despina Galani	https://unsplash.com/photos/a-long-tunnel-with-a-reflection-in-the-water-iiBv5Eu2vS8	2400x3200
+sev-real-alcazar-de-sevilla_5.webp	Unsplash	Andrea Huls Pareja	https://unsplash.com/photos/ornate-historic-building-with-a-fountain-and-pond-ij626SvxeaI	2400x1600
+sev-real-alcazar-de-sevilla_6.webp	Unsplash	Andrea Huls Pareja	https://unsplash.com/photos/ornate-palace-courtyard-with-a-tranquil-reflecting-pool-2EMwCmFOqfY	2400x1600
+sev-setas-de-sevilla_hero.webp	Unsplash	Joan Oger	https://unsplash.com/photos/people-around-brown-building-ZK_v7Uc7sqQ	2400x1600
+sev-setas-de-sevilla_2.webp	Unsplash	Laura Abellán García	https://unsplash.com/photos/unique-wooden-grid-architecture-of-metropol-parasol-under-blue-sky-gq5pfWLQZU0	2400x1600
+sev-setas-de-sevilla_3.webp	Unsplash	Fabian Navarro	https://unsplash.com/photos/a-group-of-people-on-a-building-sG8xF97QLtQ	2400x1600
+sev-setas-de-sevilla_4.webp	Unsplash	Andrea Fontalvo	https://unsplash.com/photos/a-large-courtyard-with-buildings-in-the-background-HwpQIJVQVHU	2400x1800
+sev-setas-de-sevilla_5.webp	Unsplash	Marcelo Kunze	https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-LpgYwmpmN_U	2400x1348
+sev-plaza-de-espana_hero.webp	Pexels	Jose Rodriguez Ortega	https://www.pexels.com/photo/old-castle-on-plaza-de-espana-16778471/	2400x1600
+sev-plaza-de-espana_2.webp	Unsplash	Cristian iordan	https://unsplash.com/photos/a-group-of-people-in-a-boat-in-a-river-in-front-of-a-large-building-i1SjoO4C_PY	2400x1800
+sev-plaza-de-espana_3.webp	Pexels	Jérémy Glineur	https://www.pexels.com/photo/government-building-on-plaza-de-espana-in-seville-16643962/	2400x1350
+sev-plaza-de-espana_4.webp	Pexels	Ludovic Delot	https://www.pexels.com/photo/plaza-de-espana-in-seville-on-a-sunny-day-40339389/	2400x1600
+sev-plaza-de-espana_5.webp	Unsplash	Tânia Mousinho	https://unsplash.com/photos/plaza-de-espana-architecture-in-seville-a96wj8idE_I	2400x3596
+sev-plaza-de-espana_6.webp	Unsplash	Tânia Mousinho	https://unsplash.com/photos/a-large-brick-building-with-pillars-dMi3pqiqhsw	2400x1593
+sev-plaza-de-espana_7.webp	Pexels	Ayşenur	https://www.pexels.com/photo/vibrant-plaza-de-espana-architecture-in-seville-36882689/	2400x3200
+sev-casa-de-pilatos_hero.webp	Pexels	AXP Photography	https://www.pexels.com/photo/casa-de-pilatos-in-seville-16549991/	2400x1600
+sev-casa-de-pilatos_2.webp	Pexels	Rino Adamo	https://www.pexels.com/photo/majestic-courtyard-of-palacio-de-las-duenas-35021474/	2400x1601
+sev-casa-de-pilatos_3.webp	Unsplash	Tim G	https://unsplash.com/photos/a-white-pillar-sitting-in-front-of-a-doorway-4-dlLdiEaXQ	2400x1600
+sev-casa-de-pilatos_4.webp	Pexels	Antonio Macías	https://www.pexels.com/photo/decorative-patterns-of-alcazar-royal-palace-12838145/	2400x1600
+sev-casa-de-pilatos_5.webp	Pexels	Audrey Bory	https://www.pexels.com/photo/elegant-mudejar-architecture-in-seville-spain-37407067/	2400x3600
+sev-puente-de-isabel-ii_hero.webp	Unsplash	Taisia Karaseva	https://unsplash.com/photos/a-bridge-over-a-body-of-water-at-night-OopAso5Uye4	2400x1591
+sev-puente-de-isabel-ii_2.webp	Pexels	Ludovic Delot	https://www.pexels.com/photo/triana-bridge-over-guadalquivir-river-in-seville-40520398/	2400x1600
+sev-puente-de-isabel-ii_3.webp	Pexels	Ayco World	https://www.pexels.com/photo/nightview-of-illuminated-bridge-over-river-34540260/	2400x3600
+sev-calle-betis_hero.webp	Pexels	Jose Rodriguez Ortega	https://www.pexels.com/photo/waterfront-view-of-houses-in-seville-spain-16778487/	2400x1600
+sev-calle-betis_2.webp	Pexels	Alec Doualetas	https://www.pexels.com/photo/river-in-city-21404332/	1830x2740
+sev-calle-betis_3.webp	Unsplash	Amal Bourkhis	https://unsplash.com/photos/a-boat-traveling-down-a-river-next-to-a-bridge-Ug67jTAFiyw	2400x1800
+sev-calle-betis_4.webp	Pexels	Emilio Sánchez  Hernández	https://www.pexels.com/photo/white-and-brown-concrete-building-under-blue-sky-13377605/	2400x1350
+sev-parque-de-maria-luisa_hero.webp	Unsplash	Timur Seyfelmlyukov	https://unsplash.com/photos/serene-pond-reflecting-green-trees-viewed-through-an-arch-BVoMPHnMqYA	2400x3594
+sev-parque-de-maria-luisa_2.webp	Pexels	Peter Vercoelen	https://www.pexels.com/photo/gebouwen-spanje-27946539/	2400x1600
+sev-parque-de-maria-luisa_3.webp	Pexels	Raquel Caro Samada	https://www.pexels.com/photo/trees-and-gazebo-around-pond-in-park-20140241/	2400x1572
+sev-parque-de-maria-luisa_4.webp	Pexels	Emilio Sánchez  Hernández	https://www.pexels.com/photo/statue-of-woman-near-green-trees-13366603/	2400x1600
+sev-iglesia-de-san-luis-de-los-franceses_hero.webp	Pexels	José Maldonado Díaz	https://www.pexels.com/photo/baroque-interior-of-iglesia-de-san-luis-de-los-franceses-31561445/	2400x1597
+sev-plaza-del-salvador_hero.webp	Pexels	Petra Nesti	https://www.pexels.com/photo/seville-s-historic-el-salvador-church-tower-34205789/	2400x3200
+sev-plaza-del-salvador_2.webp	Public domain	Benoît Prieur	https://commons.wikimedia.org/wiki/File:Juan_Mart%C3%ADnez_Monta%C3%B1%C3%A9s_-_Plaza_del_Salvador_-_Seville_(2).jpg	900x675	UPSCALED
+sev-puente-del-alamillo_hero.webp	Pexels	Elena Selaru	https://www.pexels.com/photo/modern-suspension-bridge-in-sunlight-35386836/	2400x3200
+sev-puente-del-alamillo_2.webp	Public domain	Jebulon	https://commons.wikimedia.org/wiki/File:Puente_del_Alamillo_Guadalquivir_Seville_Spain.jpg	900x599	UPSCALED
