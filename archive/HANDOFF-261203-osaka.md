@@ -3,7 +3,7 @@
 **What shipped:** 35 single-stop audio tours from a contributor drop under a new studio, **Atlas Studio OSA** (Osaka),
 the 85th. No walks. The first Atlas studio in Osaka (24 creator pins were already there).
 - **Maker:** platform `dozent`, handle `atlas.osa`, uuid5 `atlas-maker:osa` = `acccc87a-bf7d-585d-b183-750cce1730b9`.
-- **Catalogue:** tours 2778 → 2813, makers 921 → 922, stops 3301, cities 1246 → 1247 (Kanan). Countries (107) and places
+- **Catalogue (re-derived after merging #1213):** tours 2778 → 2813, makers 924 → 925, stops 3266 → 3301, cities 1248 → 1249 (Kanan). Countries (107) and places
   (620) did not move.
 
 **Source:** Dropbox drop, 35 folders, scripts 01–35. Triaged first, then all 35 taken on the contributor's "go". One
