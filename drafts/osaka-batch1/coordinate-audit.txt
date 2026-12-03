@@ -1,0 +1,74 @@
+RUN check-coordinates.py · rev 02bd1f9f · 2026-12-03T13:41:34Z · args: --drop /tmp/claude-0/drop/x --city Osaka, Japan --out /tmp/claude-0/drop/coords.txt
+auditing 35 coordinate(s) against 'Osaka, Japan'  (~1.3 min at Nominatim's rate limit)
+
+  [  1/35] Conrad Osaka                       fwd     12m  at: -
+  [  2/35] VS.                                fwd     17m  at: -
+  [  3/35] Maishima Incineration Plant        fwd     21m  at: 舞洲工場
+  [  4/35] Kitahama Retro                     fwd     17m  at: 北浜レトロビルヂング
+  [  5/35] Bar Nayuta                         fwd     25m  at: PREVIEWビル
+  [  6/35] Zentis Osaka                       fwd    n/a  at: 野口次郎ラーメン
+  [  7/35] Sennichimae Doguyasuji Shopping St fwd    n/a  at: Aプライス
+  [  8/35] Nakazakicho                        fwd      3m  at: 中崎町
+  [  9/35] output                             fwd    n/a  at: ジャンボ釣船 つり吉
+  [ 10/35] Umeda Sky Building                 fwd     85m  at: 絹谷幸二 天空美術館
+  [ 11/35] Daimaru Shinsaibashi               fwd     23m  at: 大丸 心斎橋店 本館
+  [ 12/35] graf studio                        fwd     23m  at: 常安町通
+  [ 13/35] Namba Yasaka Shrine                fwd     30m  at: -
+  [ 14/35] Creative Center Osaka              fwd     75m  at: クリエイティブセンター大阪
+  [ 15/35] Sumiyoshi Taisha                   fwd     76m  at: -
+  [ 16/35] The National Museum of Art, Osaka  fwd    n/a  at: 国立国際美術館
+  [ 17/35] Namba Parks                        fwd     13m  at: Kua'aina
+  [ 18/35] Shin-Umeda Shokudogai              fwd    n/a  at: 新梅田食堂街
+  [ 19/35] Dotonbori Imai Honten              fwd    n/a  at: メインストリート
+  [ 20/35] Tower of the Sun                   fwd     21m  at: 太陽の塔
+  [ 21/35] Osaka City Central Public Hall     fwd     21m  at: タイムズ
+  [ 22/35] Tsutenkaku                         fwd     19m  at: 新世界２号線
+  [ 23/35] Osaka Gas Building                 fwd    120m  at: むらのクリニック
+  [ 24/35] Hotel Royal Classic Osaka          fwd     26m  at: ホテルロイヤルクラシック大阪
+  [ 25/35] Kuromon Market                     fwd    128m  at: 鳥貴族
+  [ 26/35] Nakanoshima Museum of Art, Osaka   fwd    n/a  at: -
+  [ 27/35] TRUCK                              fwd   8793m  at: 城北朝鮮初級学校
+  [ 28/35] LiLo Coffee Roasters               fwd     31m  at: 鰻谷南通
+  [ 29/35] HAJIME                             fwd  13659m  at: トラストパーク
+  [ 30/35] Ikoma Building                     fwd  19663m  at: 沢の鶴ビル
+  [ 31/35] Okonomiyaki Mizuno                 fwd     17m  at: 美津の
+  [ 32/35] Nakanoshima Children's Book Forest fwd    n/a  at: 大阪吹田自転車道線
+  [ 33/35] Chikatsu Asuka Museum              fwd    n/a  at: -
+  [ 34/35] Hotel Noum Osaka                   fwd     24m  at: 壷屋町筋
+  [ 35/35] Hozenji Yokocho                    fwd     74m  at: お好み焼三平
+
+========================================================================
+GROSS - 1 coordinate(s) may not be at their venue
+Check each by hand. Reverse-geocoding the SUPPLIED point is what
+settles it: a motorway or an unrelated office means it is wrong;
+a neighbour on the right street means it is fine.
+
+  TRUCK
+    supplied      34.7177859, 135.5628878
+    sits on       城北朝鮮初級学校  [amenity]
+    venue geocode 8793 m away - truck, 玉造筋, 南河堀町, 天王寺区, 大阪市, 大阪府, 543-8588, 日本
+
+UNVERIFIABLE - 11: no automatic verdict, and that is
+not the same as a pass. A towpath, a square and a long street have no
+single point to measure against; read the script and judge by hand.
+    Zentis Osaka                             venue could not be geocoded
+    Sennichimae Doguyasuji Shopping Street   venue could not be geocoded
+    output                                   venue could not be geocoded
+    The National Museum of Art, Osaka        venue could not be geocoded
+    Shin-Umeda Shokudogai                    venue could not be geocoded
+    Dotonbori Imai Honten                    venue could not be geocoded
+    Nakanoshima Museum of Art, Osaka         venue could not be geocoded
+    HAJIME                                   geocoder found something else (14 km away)
+    Ikoma Building                           geocoder found something else (20 km away)
+    Nakanoshima Children's Book Forest       venue could not be geocoded
+    Chikatsu Asuka Museum                    venue could not be geocoded
+  (a GROSS verdict needs the geocoder to have found the venue itself;
+   where it did not, the distance is reported and not acted on)
+
+========================================================================
+BIAS - 14/28 north of true position, median +0.5 m, p = 1
+  reference, measured 2026-08-22:
+    old-sourced cities (NYC, London)   24/51   -0.9 m   p = 1.0
+    drop-pipeline cities (BCN, MIL)    41/50  +10.3 m   p = 5.6e-06
+
+  >> No significant directional bias. Consistent with upstream fixed.

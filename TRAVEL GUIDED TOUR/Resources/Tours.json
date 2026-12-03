@@ -5961,6 +5961,16 @@
       "websiteURL": null
     },
     {
+      "id": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "displayName": "Atlas Studio OSA",
+      "platform": "dozent",
+      "handle": "atlas.osa",
+      "avatarURL": null,
+      "avatarEmoji": "🇯🇵",
+      "bio": "Atlas Studio's Osaka bureau: a shrine whose god lives in a lion's head; a rubbish incinerator dressed as a fairytale castle by Hundertwasser; Tadao Ando's concrete, from a children's library he paid for himself to a museum you can climb; two towers joined by a ring in the sky; and the city's kitchen, from a 1929 skewer counter to a griddle relit after the 1945 air raids.",
+      "websiteURL": null
+    },
+    {
       "id": "AC52DD77-1381-5650-8B5F-62BC5EF4D2B3",
       "displayName": "TikTok @agathusstudios",
       "platform": "tiktok",
@@ -173719,6 +173729,1684 @@
         "Performance",
         "Contemporary",
         "Park"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "bc831a81-1f19-5175-b098-c028d25677fb",
+      "createdAt": "2026-12-03",
+      "title": "Zentis Osaka",
+      "shortDescription": "It's a business district by the river, all office towers, and the hotel that opened here in July 2020 decided to be about as unlike an office as…",
+      "longDescription": "It's a business district by the river, all office towers, and the hotel that opened here in July 2020 decided to be about as unlike an office as it possibly could.\n\nStart with that grid. The outside was done by Kajima Design, and the brief was to fit in with the offices around it while making room for the greenery. So the frame looks almost corporate from a distance, and then it softens the closer you get. Brick, rather than glass, is the tell.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-zentis-osaka_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-zentis-osaka_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-zentis-osaka_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-zentis-osaka_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-zentis-osaka_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "96872a94-475a-5e56-8777-f222690bf807",
+          "order": 0,
+          "title": "Zentis Osaka",
+          "caption": "On Dojimahama, outside the dark brick hotel with a maple and a cherry tree by its door.",
+          "latitude": 34.6959293,
+          "longitude": 135.4964156,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-zentis-osaka.mp3",
+          "audioDurationSeconds": 123,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-zentis-osaka_hero.webp",
+          "transcriptText": "It's a business district by the river, all office towers, and the hotel that opened here in July 2020 decided to be about as unlike an office as it possibly could.\n\nStand on the pavement outside the entrance on Dojimahama, with the street behind you. In front of you is a building of dark brick laid in a strict grid, sixteen storeys of it, and at street level a small garden: a Japanese maple and a cherry tree where most of its neighbours would put a revolving door.\n\nStart with that grid. The outside was done by Kajima Design, and the brief was to fit in with the offices around it while making room for the greenery. So the frame looks almost corporate from a distance, and then it softens the closer you get. Brick, rather than glass, is the tell.\n\nInside is the work of the British designer Tara Bernerd, and she treated it like a converted warehouse that happens to be brand new. Exposed brick, timber beams, heavy ironwork, a staircase of blue limestone, and tall black-framed Crittall windows looking onto the garden. A fireplace opens on two sides, so the lounge and the garden terrace share the same fire.\n\nHave a look at the details if you go in. The bedside tables are Shigaraki pottery, from Shiga, just across the mountains. The charcoal brushwork over every bed is by an Osaka artist, Masami Ehara. Even the room plans were drawn up like a bento box, everything in its compartment.\n\nAnd here's the thing. This was the very first hotel under the Zentis name, the new label from the group that runs the Palace Hotel in Tokyo, and they chose a street of offices to launch it. It works because it doesn't pretend the offices aren't there. It just gives you a living room in the middle of them.\n\nIf you fancy a drink, the restaurant and bar, Upstairz, is on the second floor, with a covered terrace of its own. Or turn round and walk a couple of blocks north into Kitashinchi, Osaka's grown-up bar district, where the evenings start rather later than you'd expect."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 123,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6959293,
+      "centroidLongitude": 135.4964156,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Contemporary",
+        "Designed by a Master",
+        "Kajima Design"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "ad0f7395-ead9-5234-8f5e-91262f37148d",
+      "createdAt": "2026-12-03",
+      "title": "Hotel Royal Classic Osaka | ホテルロイヤルクラシック大阪",
+      "shortDescription": "This corner of Namba lost one of the city's best-loved buildings in 2009. What you're looking at is the way it was brought back.",
+      "longDescription": "This corner of Namba lost one of the city's best-loved buildings in 2009. What you're looking at is the way it was brought back.\n\nThose gables are the memory. From 1958 this was the Shin-Kabukiza, a theatre designed by Togo Murano, one of the great architects of post-war Japan, and its front was a whole cascade of karahafu, the swooping gable you see over temple gates and castle doorways. The theatre closed in 2009 and the building came down.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-royal-classic-osaka_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-royal-classic-osaka_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-royal-classic-osaka_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "49b4c07e-4887-583e-902b-76e8d2e4f13b",
+          "order": 0,
+          "title": "Hotel Royal Classic Osaka | ホテルロイヤルクラシック大阪",
+          "caption": "Across Midosuji from the hotel, looking back at its row of curving temple-style gables.",
+          "latitude": 34.6660932,
+          "longitude": 135.5000477,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-hotel-royal-classic-osaka.mp3",
+          "audioDurationSeconds": 130,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-royal-classic-osaka_hero.webp",
+          "transcriptText": "This corner of Namba lost one of the city's best-loved buildings in 2009. What you're looking at is the way it was brought back.\n\nCross to the far side of Midosuji, the big boulevard, and look back at the hotel. Down at the bottom, a long run of curving gables, one after another, like a row of rooftops on a temple. Above them, a tall tower wrapped in thin layers of aluminium fins.\n\nThose gables are the memory. From 1958 this was the Shin-Kabukiza, a theatre designed by Togo Murano, one of the great architects of post-war Japan, and its front was a whole cascade of karahafu, the swooping gable you see over temple gates and castle doorways. The theatre closed in 2009 and the building came down.\n\nWhen the new hotel went up, the architect was Kengo Kuma, who admired Murano enormously. So he rebuilt that gabled front across the lower floors, and put his own tower of fins on top. The hotel opened on the first of December 2019, and its logo is literally the two ideas together, Murano's gables under Kuma's fins.\n\nInside, it calls itself a museum hotel. Around a hundred and eighty works by twenty-nine artists, chosen by the curator Junji Ito, and at the heart of it the Gutai group, the radical Kansai artists of the fifties and sixties: Jiro Yoshihara, Kazuo Shiraga, Atsuko Tanaka. There's Yayoi Kusama too, if you're keeping count.\n\nWhat's worth thinking about, standing here, is that this is a copy. Murano's building is gone. Some people find that a bit sad, an old building dressed up as itself. I rather think it's honest. The street got its gables back, and nobody's pretending the tower behind them is from 1958.\n\nOn the ground floor, facing the boulevard, there's a café called Tsuchi, which Kuma designed as well, and it's open to anyone. For the view, go up to the bar on the twentieth floor, Kumokumo, and look east across the night skyline."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 130,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6660932,
+      "centroidLongitude": 135.5000477,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Contemporary",
+        "Designed by a Master",
+        "Kengo Kuma",
+        "Togo Murano"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "97b607a7-2c9b-5788-8f0b-91926b815e37",
+      "createdAt": "2026-12-03",
+      "title": "Hotel Noum Osaka",
+      "shortDescription": "Osaka used to call itself the city of water, and this is one of the few hotels that really lets you feel it.",
+      "longDescription": "Osaka used to call itself the city of water, and this is one of the few hotels that really lets you feel it.\n\nThat ground floor is the clever bit. The café and lounge by reception is open to anyone, from seven in the morning to eleven at night, so the lobby of the hotel works as a neighbourhood café. The coffee comes from Berth Coffee, a roaster in Tokyo.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-noum-osaka_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-noum-osaka_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-noum-osaka_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-noum-osaka_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a60a7857-19d2-5872-b1ce-179d3884910f",
+          "order": 0,
+          "title": "Hotel Noum Osaka",
+          "caption": "On the riverside path of the Okawa, in front of the plain, pale eight-storey hotel.",
+          "latitude": 34.6924454,
+          "longitude": 135.5145556,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-hotel-noum-osaka.mp3",
+          "audioDurationSeconds": 113,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hotel-noum-osaka_hero.webp",
+          "transcriptText": "Osaka used to call itself the city of water, and this is one of the few hotels that really lets you feel it.\n\nStand on the riverside path in front of the hotel, with the building behind you, and look out. That wide, slow river is the Okawa, which was once the main course of the Yodo River. Across the water and along the banks, trees and parkland. Then turn round: an eight-storey building, plain and pale, with a ground floor of big windows and people drinking coffee behind them.\n\nThat ground floor is the clever bit. The café and lounge by reception is open to anyone, from seven in the morning to eleven at night, so the lobby of the hotel works as a neighbourhood café. The coffee comes from Berth Coffee, a roaster in Tokyo.\n\nUpstairs there are fifty rooms, from bunk beds for people travelling cheaply to suites with big beds and river views. It's a hostel and a hotel in one, which makes the lobby a fairly mixed crowd. On the roof, a sauna, where they hold yoga classes as well.\n\nHere's what I like about it. Most of Osaka's hotels face the street, the stations or the shopping. This one faces the river, and so does the café, and so do many of the rooms. Rivers built this city. Rice, timber and goods came in by water for centuries, and the merchants' warehouses lined these banks. It's nice to stay somewhere that still treats the river as the front door.\n\nIf you fancy a walk, follow the river upstream, east past Tenmabashi bridge and then north along the park. In early April those banks are one long tunnel of cherry blossom. Or head downstream, west, and in a few minutes you reach the eastern tip of Nakanoshima island, where the river splits in two and the old commercial city begins."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 113,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6924454,
+      "centroidLongitude": 135.5145556,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Waterfront",
+        "Architecture",
+        "Hidden Gem",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "794f56c1-371f-561e-9be2-5952a1068361",
+      "createdAt": "2026-12-03",
+      "title": "Conrad Osaka | コンラッド大阪",
+      "shortDescription": "The reception desk here is about two hundred metres off the ground. You'll want to start at the bottom, though.",
+      "longDescription": "The reception desk here is about two hundred metres off the ground. You'll want to start at the bottom, though.\n\nNow take the lift to the fortieth floor. When the doors open, the first thing you'll see is a sculpture by Kohei Nawa called Fu and Rai. That's the wind god and the thunder god, Fujin and Raijin, the pair you'll find guarding temple gates all over Japan, usually with bulging eyes, a bag of wind and a ring of drums. Nawa has turned them into clusters of soft, glistening spheres. Gods made of bubbles.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-conrad-osaka_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-conrad-osaka_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-conrad-osaka_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-conrad-osaka_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-conrad-osaka_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a90fb9d0-c2a3-52f0-9c26-62ab97055fcd",
+          "order": 0,
+          "title": "Conrad Osaka | コンラッド大阪",
+          "caption": "In the ground-floor entrance of Nakanoshima Festival Tower West, by the drifting video artwork.",
+          "latitude": 34.693561,
+          "longitude": 135.4955924,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-conrad-osaka.mp3",
+          "audioDurationSeconds": 112,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-conrad-osaka_hero.webp",
+          "transcriptText": "The reception desk here is about two hundred metres off the ground. You'll want to start at the bottom, though.\n\nStart in the ground-floor entrance of Nakanoshima Festival Tower West, on the island of Nakanoshima, with the river a block away. The hotel takes the top eight floors of the tower, thirty-three to forty, and its lobby is right at the very top. Before you go up, look for the video piece in the entrance by the artist Takahiro Matsuo: millions of tiny particles drifting as if there's no gravity. The colour shifts through the day, from white to blue to gold.\n\nNow take the lift to the fortieth floor. When the doors open, the first thing you'll see is a sculpture by Kohei Nawa called Fu and Rai. That's the wind god and the thunder god, Fujin and Raijin, the pair you'll find guarding temple gates all over Japan, usually with bulging eyes, a bag of wind and a ring of drums. Nawa has turned them into clusters of soft, glistening spheres. Gods made of bubbles.\n\nThere are nearly four hundred works of art around the hotel, and most of them are about wind, water and light. And the reason is through the windows: the river, the bay, the mountains behind the city.\n\nHere's the thing about that lobby. A normal hotel puts its public rooms at the bottom and sells the view by the night, to whoever books a room. Putting the lobby, the restaurants and the bar on the fortieth floor means the best view in the building belongs to anyone who walks in.\n\nSo if you're not staying, have a drink anyway. The 40 Sky Bar and Lounge sits next to the lobby, looking out across the city. And when you come back down, the tower's twin to the east holds Festival Hall, one of the city's great concert halls, while the museums at the western end of Nakanoshima are a short walk along the river."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 112,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.693561,
+      "centroidLongitude": 135.4955924,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Tower",
+        "Architecture",
+        "Art",
+        "Viewpoint",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c99a2ea5-f5b1-540c-a6d3-40d9b09277ae",
+      "createdAt": "2026-12-03",
+      "title": "HAJIME",
+      "shortDescription": "The chef here started out as an engineer, designing parts for electronic devices. You can still taste it.",
+      "longDescription": "The chef here started out as an engineer, designing parts for electronic devices. You can still taste it.\n\nThe man behind it is Hajime Yoneda. Born in Osaka in 1972, he studied engineering at Kindai University and went to work as a design engineer, saving up for cookery school. He trained in Osaka and Kobe, went to France in 2002, and later cooked under Michel Bras, the great French chef of vegetables and landscapes, at his restaurant in Hokkaido.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hajime_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hajime_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hajime_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hajime_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hajime_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a085aad7-6e5e-5dc1-8309-3a221c97b4e5",
+          "order": 0,
+          "title": "HAJIME",
+          "caption": "On Edobori, outside the discreet ground-floor entrance with the restaurant's name on it.",
+          "latitude": 34.6889379,
+          "longitude": 135.4960236,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-hajime.mp3",
+          "audioDurationSeconds": 118,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hajime_hero.webp",
+          "transcriptText": "The chef here started out as an engineer, designing parts for electronic devices. You can still taste it.\n\nHajime is on the ground floor of a quiet building on Edobori, a few streets south of the river. From outside there's very little to see, which is rather the point. You should be on the pavement in front of a discreet entrance with the restaurant's name on it, in a neighbourhood of offices and small flats.\n\nThe man behind it is Hajime Yoneda. Born in Osaka in 1972, he studied engineering at Kindai University and went to work as a design engineer, saving up for cookery school. He trained in Osaka and Kobe, went to France in 2002, and later cooked under Michel Bras, the great French chef of vegetables and landscapes, at his restaurant in Hokkaido.\n\nHe opened here in May 2008. About a year and a half later the Michelin guide gave it three stars, which at the time made it the only three-star restaurant in Osaka.\n\nHave a look at how the restaurant describes itself. The motto is that the universe exists in a remarkably delicate harmony, and it measures its cooking in tenths: a tenth of a degree, a tenth of a millimetre, a tenth of a gram. That's an engineer's tolerance. But what arrives on the plate is meant to feel like nature, like a hillside or a garden, not like a circuit board.\n\nAnd that's the interesting bit. Precision and wildness usually pull in opposite directions. Here the precision is how you get the wildness. Every leaf on the plate is placed to look as if it simply fell there.\n\nYou'll need a reservation, made well ahead, and the long tasting menu is an evening's commitment. If you've come by day, walk a few minutes west to Utsubo Park, a long, leafy strip with a rose garden, where the office workers of this neighbourhood eat lunch on the benches."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 118,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6889379,
+      "centroidLongitude": 135.4960236,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c8d5836a-9b5b-5ff5-82ec-bd21c5a9c05a",
+      "createdAt": "2026-12-03",
+      "title": "Okonomiyaki Mizuno | 美津の",
+      "shortDescription": "Okonomiyaki is supposed to be pancake batter, cabbage and whatever you fancy. The best thing on the menu here doesn't use any flour at all.",
+      "longDescription": "Okonomiyaki is supposed to be pancake batter, cabbage and whatever you fancy. The best thing on the menu here doesn't use any flour at all.\n\nIt opened in 1945. The air raids that year had burned Minami, this whole southern district, almost flat, and the family started again with a single iron plate, selling yoshoku-yaki, the thin, cheap griddled pancake that came before okonomiyaki. It's still on the menu. The family has run it through three generations since.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-okonomiyaki-mizuno_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-okonomiyaki-mizuno_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-okonomiyaki-mizuno_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "65f9425d-0c60-562f-8f3a-6f5a221d5ee7",
+          "order": 0,
+          "title": "Okonomiyaki Mizuno | 美津の",
+          "caption": "In the covered arcade a few steps in from Dotonbori, wherever the queue starts.",
+          "latitude": 34.6683656,
+          "longitude": 135.5032247,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-okonomiyaki-mizuno.mp3",
+          "audioDurationSeconds": 114,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-okonomiyaki-mizuno_hero.webp",
+          "transcriptText": "Okonomiyaki is supposed to be pancake batter, cabbage and whatever you fancy. The best thing on the menu here doesn't use any flour at all.\n\nYou're in the covered arcade a few steps in from Dotonbori and the canal, in the thick of the neon. Look for the queue. Inside, everything is cooked on hot iron plates.\n\nIt opened in 1945. The air raids that year had burned Minami, this whole southern district, almost flat, and the family started again with a single iron plate, selling yoshoku-yaki, the thin, cheap griddled pancake that came before okonomiyaki. It's still on the menu. The family has run it through three generations since.\n\nNow, the dish to order. It's yamaimo-yaki, made with nothing but grated mountain yam, the slippery, sticky root you'll find all over Japanese cooking. No flour, no binding, just yam on the griddle. It starts soft, almost creamy, and as it sits on the hot plate the outside turns crisp. Eat it slowly and you get both. The house special, the Mizuno-yaki, is the other one people come for. And the shop is quite proud that it doesn't drown everything in sauce: the idea is that you taste what's in it.\n\nThe Michelin guide has given it a Bib Gourmand, its prize for good cooking at a fair price, several years running.\n\nHere's what's worth knowing. Dotonbori sells itself on spectacle, giant crabs and running men and lights. But the places that have lasted here are the ones that kept their heads down and their griddles hot. This one started on a bomb site with one iron plate. It's still, essentially, a pancake shop.\n\nAfterwards, find Hozenji Yokocho, two narrow stone lanes with a moss-covered statue at their heart. It's a couple of minutes' walk, and about as quiet as this neighbourhood gets."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 114,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6683656,
+      "centroidLongitude": 135.5032247,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "56762209-b4cd-5346-a5be-daf92a9db1f2",
+      "createdAt": "2026-12-03",
+      "title": "Dotonbori Imai Honten | 道頓堀 今井 本店",
+      "shortDescription": "This family has sold tea to theatregoers, trumpets to jazz musicians, and udon to everybody, all on the same street.",
+      "longDescription": "This family has sold tea to theatregoers, trumpets to jazz musicians, and udon to everybody, all on the same street.\n\nThe story starts around 1815, when the founder came to Dotonbori from Imai-cho in Nara. In 1838 his daughter opened a teahouse for the theatre crowds, because this street was lined with theatres. Generations later, the family turned it into a shop selling Western musical instruments, Imai Gakki, which became one of the best known in the country and grew up alongside Dotonbori's jazz scene.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-dotonbori-imai-honten_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-dotonbori-imai-honten_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-dotonbori-imai-honten_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ac889bd9-f59d-50d6-ab67-3e73c449696c",
+          "order": 0,
+          "title": "Dotonbori Imai Honten | 道頓堀 今井 本店",
+          "caption": "On the south side of Dotonbori, outside the calm, low wooden shopfront.",
+          "latitude": 34.6688448,
+          "longitude": 135.5027359,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-dotonbori-imai-honten.mp3",
+          "audioDurationSeconds": 129,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-dotonbori-imai-honten_hero.webp",
+          "transcriptText": "This family has sold tea to theatregoers, trumpets to jazz musicians, and udon to everybody, all on the same street.\n\nDotonbori, the south side of the canal. Look for a calm, low wooden shopfront in the middle of all the noise. Inside, it's quiet, polished and rather old-fashioned, which on this street is the most surprising thing of all.\n\nThe story starts around 1815, when the founder came to Dotonbori from Imai-cho in Nara. In 1838 his daughter opened a teahouse for the theatre crowds, because this street was lined with theatres. Generations later, the family turned it into a shop selling Western musical instruments, Imai Gakki, which became one of the best known in the country and grew up alongside Dotonbori's jazz scene.\n\nThen the war. The air raids burned this district, and when the family came back in 1946 they sold whatever they could: agar jelly, shaved ice, sweet bean soup. And, rather quietly, noodles. Customers loved the noodles. That was that.\n\nOrder the kitsune udon. Kitsune means fox, and the dish is udon topped with a sheet of sweet-simmered fried tofu, which foxes, in Japanese folklore, are supposed to adore. Osaka claims the dish as its own invention. But the reason to come is the broth, the dashi. It was perfected in 1949 by the fifth-generation head and his wife, using kombu seaweed from Hokkaido and dried mackerel and sardine flakes from Kyushu. It's clear, pale and deep.\n\nAnd here's the thing. On a street that reinvents itself every few years, this family has reinvented itself three times without ever leaving. Teahouse, music shop, noodle house. Same street, same name.\n\nWhen you come out, walk along the canal and look for the building called Nakaza Cuidaore. Nakaza was the great theatre that stood there, the one that teahouse was built to serve. Its name survives on the building, even though the stage is long gone."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 129,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6688448,
+      "centroidLongitude": 135.5027359,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "1deb0d1b-23ee-5f19-89d7-69ad3b55bef1",
+      "createdAt": "2026-12-03",
+      "title": "Kushikatsu Daruma Shinsekai Sohonten | 串かつだるま 新世界総本店",
+      "shortDescription": "There's one rule here, and it's been the rule for longer than anyone can remember. You only dip once.",
+      "longDescription": "There's one rule here, and it's been the rule for longer than anyone can remember. You only dip once.\n\nIt opened in 1929, on land that had been an amusement park called Luna Park, and back then it wasn't called Daruma at all. The founder, Yoshie Hyakuno, called it Takohishi and sold beef and potato on skewers, fried in batter, for one sen apiece. That's a hundredth of a yen. Food for workers, cheap and fast.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kushikatsu-daruma-shinsekai_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kushikatsu-daruma-shinsekai_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kushikatsu-daruma-shinsekai_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "3a927a9c-29f5-5bb9-b6d9-60836d314106",
+          "order": 0,
+          "title": "Kushikatsu Daruma Shinsekai Sohonten | 串かつだるま 新世界総本店",
+          "caption": "On a Shinsekai side street south of Tsutenkaku, outside the original Daruma counter.",
+          "latitude": 34.6517557,
+          "longitude": 135.5061603,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-kushikatsu-daruma-shinsekai.mp3",
+          "audioDurationSeconds": 111,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kushikatsu-daruma-shinsekai_hero.webp",
+          "transcriptText": "There's one rule here, and it's been the rule for longer than anyone can remember. You only dip once.\n\nYou should be on a side street in Shinsekai, a few minutes south of Tsutenkaku tower, outside the original branch of Daruma. A narrow counter, a hot fryer, steel trays of brown sauce along the bar, and a queue on the pavement most hours of the day.\n\nIt opened in 1929, on land that had been an amusement park called Luna Park, and back then it wasn't called Daruma at all. The founder, Yoshie Hyakuno, called it Takohishi and sold beef and potato on skewers, fried in batter, for one sen apiece. That's a hundredth of a yen. Food for workers, cheap and fast.\n\nAfter the war, her son rebuilt the shop and renamed it. And he added the thing you'll notice in front of you: a bowl of raw cabbage, free.\n\nHere's why the cabbage matters. The sauce trays are shared by everyone at the counter. Dip your skewer once, before you bite, and that's it. Put a bitten skewer back in and you've put it in everybody's sauce. So if you want more sauce, you use a leaf of cabbage as a scoop. The cabbage is the rule's way out. Rather elegant, when you think about it.\n\nThe shop nearly closed in 2001. The third-generation owner had decided to retire, and it was a regular customer, the actor Hidekazu Akai, who begged him not to let it go. The business passed to Katsuya Ueyama, who still runs it, and there are now branches across Osaka and Kyoto.\n\nWhen you've eaten, walk back up to Tsutenkaku and go to the top. Up there you'll find Billiken, a little smiling god of good luck. People rub the soles of his feet for fortune. After a plate of fried skewers, it seems only fair."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 111,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6517557,
+      "centroidLongitude": 135.5061603,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "8781a087-fbf1-57c8-a588-586c394b1313",
+      "createdAt": "2026-12-03",
+      "title": "Kuromon Market | 黒門市場",
+      "shortDescription": "People here call this street Osaka's kitchen. It's been feeding the city for about two hundred years.",
+      "longDescription": "People here call this street Osaka's kitchen. It's been feeding the city for about two hundred years.\n\nIt began in the early eighteen hundreds, when fishmongers started trading here, selling catches brought up from Sakai and the Kii coast to the south. The name means the black gate. There was a temple nearby, Enmyoji, and its gate was painted black, so everybody called the market after it.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kuromon-market_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kuromon-market_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "07c0c31e-73f0-50ee-9af4-2d779191b337",
+          "order": 0,
+          "title": "Kuromon Market | 黒門市場",
+          "caption": "In Nipponbashi, at the end of the long covered market arcade.",
+          "latitude": 34.6655011,
+          "longitude": 135.5062417,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-kuromon-market.mp3",
+          "audioDurationSeconds": 109,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kuromon-market_hero.webp",
+          "transcriptText": "People here call this street Osaka's kitchen. It's been feeding the city for about two hundred years.\n\nNipponbashi, at one end of a long covered arcade. Stalls run away from you on both sides: fish on ice, crabs, fruit stacked in pyramids, and people eating standing up. The arcade is about five hundred and eighty metres from end to end.\n\nIt began in the early eighteen hundreds, when fishmongers started trading here, selling catches brought up from Sakai and the Kii coast to the south. The name means the black gate. There was a temple nearby, Enmyoji, and its gate was painted black, so everybody called the market after it.\n\nIn 1902 it became an official market, and ten years later a great fire swept through Namba and took the temple and the black gate with it. The market burned again in the war, and came back again. So there's no gate to look for. Just the name.\n\nToday there are around a hundred and fifty shops. Have a look at the way the old fishmongers and the newer stalls sit side by side. Some still sell mainly to restaurants. Others grill scallops and slice tuna to eat on the spot. Come early in the morning and you'll see the wholesale side of it, the delivery bikes and the chefs with lists.\n\nAnd here's the thing. A market like this is usually a place you visit with a shopping bag and a recipe. This one has become a place you visit with an appetite. Some people mind that. But the deliveries still go out every morning, and the restaurants of Minami still buy their fish here.\n\nFrom the southern end, keep walking south into Nipponbashi's electronics and anime streets, or turn west and you'll reach Doguyasuji in about ten minutes, the street where all those restaurants buy their knives and pans."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 109,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6655011,
+      "centroidLongitude": 135.5062417,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Market",
+        "Food",
+        "Commerce",
+        "History",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "34291b32-bfaa-5890-8871-c54c680cdc95",
+      "createdAt": "2026-12-03",
+      "title": "Bar Nayuta",
+      "shortDescription": "There's no menu. You tell the bartender what you like, and they make you something that didn't exist until a minute ago.",
+      "longDescription": "There's no menu. You tell the bartender what you like, and they make you something that didn't exist until a minute ago.\n\nInside it's dim, wooden and cluttered. Bottles crowd the shelves and spill down onto the floor, and many of them are the bar's own: infusions, bitters and liqueurs made in house. It looks less like a cocktail bar than an alchemist's workshop, which I suspect is deliberate.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-bar-nayuta_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-bar-nayuta_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-bar-nayuta_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-bar-nayuta_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "7e0b75d0-873d-5d87-b382-edcba9007682",
+          "order": 0,
+          "title": "Bar Nayuta",
+          "caption": "Near Triangle Park in Amerikamura, at the foot of the building with the geometric sign.",
+          "latitude": 34.6722612,
+          "longitude": 135.4983833,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-bar-nayuta.mp3",
+          "audioDurationSeconds": 109,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-bar-nayuta_hero.webp",
+          "transcriptText": "There's no menu. You tell the bartender what you like, and they make you something that didn't exist until a minute ago.\n\nNear Triangle Park in Amerikamura, find the foot of an ordinary building of bars and shops. Have a look at the signboards by the door for a small, intricate geometric symbol. That's your sign. The bar is on the fifth floor, and you go in through a door low enough to make most people duck.\n\nInside it's dim, wooden and cluttered. Bottles crowd the shelves and spill down onto the floor, and many of them are the bar's own: infusions, bitters and liqueurs made in house. It looks less like a cocktail bar than an alchemist's workshop, which I suspect is deliberate.\n\nThe name is worth a moment. Nayuta is an old Buddhist word for an unimaginably large number, used in the traditional Japanese counting system for a figure with sixty or more noughts after it. A fair description of the possible drinks.\n\nIt opens at five in the evening and stays open until three in the morning, every day. In 2025 it was one of two Osaka bars on the extended list of Asia's 50 Best Bars.\n\nWhat's worth noticing is how Osaka does this differently from Tokyo or Kyoto. In those cities, the great bars tend to be hushed, formal and precise. Here, the same skill comes with a bit of mischief: the low door, the hidden sign, the bottles on the floor. It's serious about the drink and not at all serious about itself.\n\nWhen you come back down, Triangle Park is where Amerikamura gathers at night, young people sitting on the steps with cans and skateboards. Walk east from it and you'll reach Shinsaibashi-suji, the long covered shopping street, in about five minutes."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 109,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6722612,
+      "centroidLongitude": 135.4983833,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "After Dark",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "b3aac749-f783-51e2-8e70-6639fc61dc73",
+      "createdAt": "2026-12-03",
+      "title": "Kitahama Retro | 北浜レトロ",
+      "shortDescription": "Tea and scones, in a red-brick building put up for stockbrokers in the last year of the Meiji era. It shouldn't work. It does.",
+      "longDescription": "Tea and scones, in a red-brick building put up for stockbrokers in the last year of the Meiji era. It shouldn't work. It does.\n\nIt was built in 1912 for a club of people in the share trade. Kitahama was Osaka's financial district, and still is: the stock exchange is just round the corner. The style borrows from Britain, from the Glasgow school, with that mixture of sturdy brick and slightly whimsical detail.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kitahama-retro_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kitahama-retro_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kitahama-retro_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kitahama-retro_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "578cadf4-26c6-5970-aeb9-d3afdd19f2a7",
+          "order": 0,
+          "title": "Kitahama Retro | 北浜レトロ",
+          "caption": "In Kitahama by the Tosabori River, outside the tiny red-brick building.",
+          "latitude": 34.6918692,
+          "longitude": 135.5074505,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-kitahama-retro.mp3",
+          "audioDurationSeconds": 111,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-kitahama-retro_hero.webp",
+          "transcriptText": "Tea and scones, in a red-brick building put up for stockbrokers in the last year of the Meiji era. It shouldn't work. It does.\n\nIn front of you, on a street in Kitahama by the Tosabori River, is a tiny two-storey building of red brick, squeezed between much bigger neighbours. The windows and door are framed in cut granite, and through the glass you'll see cakes on a counter and a narrow stair going up.\n\nIt was built in 1912 for a club of people in the share trade. Kitahama was Osaka's financial district, and still is: the stock exchange is just round the corner. The style borrows from Britain, from the Glasgow school, with that mixture of sturdy brick and slightly whimsical detail.\n\nAfter the war it became the head office of a building-materials company, and then it sat empty, as old buildings in this district so often did. In 1997 it reopened as a British tearoom, and it was registered as a cultural property soon after.\n\nGo in if there's room, and climb to the first floor. It's small, and from the window you look out across the river towards Nakanoshima island. The afternoon tea comes on a tiered stand. The scones are the point.\n\nHere's what I find rather lovely. Osaka could have kept this building as a museum of itself, a plaque on a locked door. Instead somebody put a kettle on. A building that's used is a building that's looked after, and the queue outside does more for it than any plaque would.\n\nBefore you go, walk a few minutes west to the Osaka Exchange building and look for the statue of Godai Tomoatsu out front, the man who helped found the exchange. Then cross Naniwabashi bridge to Nakanoshima, where the red-brick Central Public Hall is waiting."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 111,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6918692,
+      "centroidLongitude": 135.5074505,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Notable Building",
+        "Food",
+        "History",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c3f8f827-472c-57d8-94cf-256278169aad",
+      "createdAt": "2026-12-03",
+      "title": "LiLo Coffee Roasters",
+      "shortDescription": "This coffee shop started life as a hairdresser's coffee bar. The hairdresser just wanted a better house blend.",
+      "longDescription": "This coffee shop started life as a hairdresser's coffee bar. The hairdresser just wanted a better house blend.\n\nIt opened on the eighth of August 2014. The owner, Hotta, ran the beauty salon upstairs and served coffee to his clients. He wanted to roast his own, so he took over the ground floor below. The head roaster, Nakamura, started on a one-kilo roaster. These days it's an eight-kilo machine, roasting several hundred kilos a month.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-lilo-coffee-roasters_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-lilo-coffee-roasters_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-lilo-coffee-roasters_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-lilo-coffee-roasters_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "28e421f0-f306-5836-9f29-d735bcad6a5e",
+          "order": 0,
+          "title": "LiLo Coffee Roasters",
+          "caption": "On a back street in Nishi-Shinsaibashi, outside the small shopfront of the roastery.",
+          "latitude": 34.6742752,
+          "longitude": 135.4980014,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-lilo-coffee-roasters.mp3",
+          "audioDurationSeconds": 103,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-lilo-coffee-roasters_hero.webp",
+          "transcriptText": "This coffee shop started life as a hairdresser's coffee bar. The hairdresser just wanted a better house blend.\n\nA back street in Nishi-Shinsaibashi, the Amerikamura side of Midosuji, outside a small shopfront on the ground floor of a narrow building. Look in and you'll see a counter, baristas working very close to the customers, and bean containers stacked almost to the ceiling.\n\nIt opened on the eighth of August 2014. The owner, Hotta, ran the beauty salon upstairs and served coffee to his clients. He wanted to roast his own, so he took over the ground floor below. The head roaster, Nakamura, started on a one-kilo roaster. These days it's an eight-kilo machine, roasting several hundred kilos a month.\n\nHave a look at the cards on the counter. Each bean has its own illustrated card with its origin, how it tastes and what to brew it with. Ask, and the barista on shift will point you to their favourite of the day and two or three others to suit your taste. Then you choose the method: paper filter, metal filter, French press or cold brew. There are usually about twenty beans on offer.\n\nAnd here's the bit worth knowing. Most specialty coffee chases a clean cup, polite and balanced. Nakamura goes the other way. He's looking for a strong first impression, a bean with character, something that surprises you on the first sip, even if it's not quite so tidy.\n\nFrom here, Triangle Park is about two minutes' walk, the centre of Amerikamura, and if you like this, the shop has a little sister elsewhere in the city, LiLo Coffee Kissa, done up as an old-fashioned Japanese coffee house. Or cross Midosuji for Shinsaibashi-suji and the old Daimaru department store."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 103,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6742752,
+      "centroidLongitude": 135.4980014,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "05bd7325-10f0-5801-88ed-fb97480eac37",
+      "createdAt": "2026-12-03",
+      "title": "Shin-Umeda Shokudogai | 新梅田食堂街",
+      "shortDescription": "Overhead, every couple of minutes, a train. Underneath, about a hundred tiny bars and restaurants, and the smell of grilling.",
+      "longDescription": "Overhead, every couple of minutes, a train. Underneath, about a hundred tiny bars and restaurants, and the smell of grilling.\n\nIt opened in 1950, and the reason is rather touching. It was set up as a relief scheme for people retired from the national railway, a way of giving them a livelihood after the war, in the space under the tracks. Eighteen shops opened that first year. Now there are about a hundred.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-shin-umeda-shokudogai_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-shin-umeda-shokudogai_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f92a48b2-a269-56f1-8801-36f7f0380043",
+          "order": 0,
+          "title": "Shin-Umeda Shokudogai | 新梅田食堂街",
+          "caption": "Under the railway viaduct between JR Osaka and Hankyu Umeda, at the alley entrance.",
+          "latitude": 34.7037473,
+          "longitude": 135.4980707,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-shin-umeda-shokudogai.mp3",
+          "audioDurationSeconds": 109,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-shin-umeda-shokudogai_hero.webp",
+          "transcriptText": "Overhead, every couple of minutes, a train. Underneath, about a hundred tiny bars and restaurants, and the smell of grilling.\n\nYou should be under the railway viaduct between JR Osaka station and Hankyu Umeda, at the entrance to a warren of narrow passages. Look in: low ceilings, steamed windows, signboards one after another, and people drinking highballs standing at counters barely wider than a shelf.\n\nIt opened in 1950, and the reason is rather touching. It was set up as a relief scheme for people retired from the national railway, a way of giving them a livelihood after the war, in the space under the tracks. Eighteen shops opened that first year. Now there are about a hundred.\n\nThe name means the new Umeda food road. Some say it was called a road because the passages are so narrow, lined with so many places to eat, that they're less a building than a street. Have a look at the size of the shops as you walk in. Many of them seat eight or ten at most. The kitchens are about the size of a cupboard.\n\nWhat's worth knowing, standing here, is that this is the real public space of Umeda. The department stores and the glass towers all round you are new, polished and rebuilt every few years. This has barely changed, because it can't. It's wedged between railway arches. Office workers come here at six, a salaryman next to a student next to a pensioner, and for an hour or so they're all just people at a counter.\n\nMost shops take cash, and many of them are standing only. If you'd rather walk than drink, head east under the tracks and keep going for about ten minutes. You'll reach Nakazakicho, a neighbourhood of old wooden row houses that came through the war, now full of tiny cafés."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 109,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.7037473,
+      "centroidLongitude": 135.4980707,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Market",
+        "Food",
+        "History",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "d2d50fac-892f-5034-ae38-c8b3efcb2d14",
+      "createdAt": "2026-12-03",
+      "title": "TRUCK",
+      "shortDescription": "They only sell their furniture in one place, and this is it. If you want a sofa from TRUCK, you come to a quiet residential street in Asahi ward.",
+      "longDescription": "They only sell their furniture in one place, and this is it. If you want a sofa from TRUCK, you come to a quiet residential street in Asahi ward.\n\nTRUCK is two people. Tokuhiko Kise grew up in Osaka, learned furniture making in Nagano and went independent at twenty-three. Hiromi Karatsu studied textile design at the Osaka University of Arts and became an illustrator. In 1996 they bought an old building in Tamatsukuri and turned it into a shop, a workshop and their home, all in one. TRUCK opened in January 1997.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-truck_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-truck_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-truck_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f58d745c-a3c3-55ba-a4a7-00aaf2c1c535",
+          "order": 0,
+          "title": "TRUCK",
+          "caption": "On a quiet street in Asahi ward, by the low brick workshop and shop among the trees.",
+          "latitude": 34.7177859,
+          "longitude": 135.5628878,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-truck.mp3",
+          "audioDurationSeconds": 122,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-truck_hero.webp",
+          "transcriptText": "They only sell their furniture in one place, and this is it. If you want a sofa from TRUCK, you come to a quiet residential street in Asahi ward.\n\nAhead of you, a low group of brick buildings among trees, with a workshop, a shop and, right by it, a café. There's no shopping street here, no neon. Just a furniture maker's yard, built from scratch.\n\nTRUCK is two people. Tokuhiko Kise grew up in Osaka, learned furniture making in Nagano and went independent at twenty-three. Hiromi Karatsu studied textile design at the Osaka University of Arts and became an illustrator. In 1996 they bought an old building in Tamatsukuri and turned it into a shop, a workshop and their home, all in one. TRUCK opened in January 1997.\n\nIn 2009 they moved everything here, to a site they built over about two and a half years, from buying the land to planting the trees and laying the brick walls. Shop, workshop and home came along. So did the leather studio, which turns the offcuts from TRUCK sofas into small hand-stitched things.\n\nHave a look at the wood if you go in. American white oak and Japanese oak, chosen for their knots, cracks and rough grain rather than despite them. Every piece is made by hand in the workshop on site, and they build and live with prototypes for a long time before they sell anything.\n\nThe interesting bit is this. They say they make furniture they want for themselves, regardless of trends, to be used for a lifetime. Don't worry about scratches, they say, use it with love. That's a philosophy that sits very badly with modern retail. It's exactly why people make the journey out here.\n\nCheck the days before you come: it's closed on Tuesdays and Wednesdays. And stop at Bird, the café TRUCK opened when it moved here. You'll be eating at TRUCK tables on TRUCK chairs, which is the best showroom there is."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 122,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.7177859,
+      "centroidLongitude": 135.5628878,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Venue",
+        "Commerce",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "e74f5c28-a8da-5af5-9b54-bc9480dbed3f",
+      "createdAt": "2026-12-03",
+      "title": "graf studio",
+      "shortDescription": "Six friends started this in 1993: a designer, a product designer, a carpenter, a furniture maker, an artist and a chef. That last one is the…",
+      "longDescription": "Six friends started this in 1993: a designer, a product designer, a carpenter, a furniture maker, an artist and a chef. That last one is the clue.\n\nThe group first called itself decorative mode number three, and from 1998 it became graf. The founder and leader is the designer Shigeki Hattori. They've been based here on Nakanoshima since the early two thousands, and today they design spaces, products and graphics, make and sell furniture, and run food and music events. The ground floor has graf shop and graf kitchen. The first floor, which they call graf porch, holds exhibitions.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-graf-studio_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-graf-studio_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-graf-studio_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-graf-studio_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "596680a1-ba4d-55c3-a416-3ccf899791e2",
+          "order": 0,
+          "title": "graf studio",
+          "caption": "On western Nakanoshima, outside the plain building with big ground-floor windows.",
+          "latitude": 34.6906351,
+          "longitude": 135.4914171,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-graf-studio.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-graf-studio_hero.webp",
+          "transcriptText": "Six friends started this in 1993: a designer, a product designer, a carpenter, a furniture maker, an artist and a chef. That last one is the clue.\n\nYou should be on the western end of Nakanoshima, the long island between the rivers, outside a plain building with big windows on the ground floor. Through them, a shop of furniture and household things, and a kitchen. Upstairs, a gallery space.\n\nThe group first called itself decorative mode number three, and from 1998 it became graf. The founder and leader is the designer Shigeki Hattori. They've been based here on Nakanoshima since the early two thousands, and today they design spaces, products and graphics, make and sell furniture, and run food and music events. The ground floor has graf shop and graf kitchen. The first floor, which they call graf porch, holds exhibitions.\n\nHave a look round the shop if it's open. Much of the furniture is their own, plain, solid and made to be lived with. The everyday objects sit beside it as if in somebody's house, which is the idea.\n\nHere's what makes graf rather unusual. Most design studios keep the chef out of the room. graf put one in among the founders. Food isn't a sideline here, it's part of the design. A table isn't finished until somebody's eaten at it.\n\nAnd they chose this end of the island before either of the big art museums arrived. Now those museums are its neighbours, and the area has become one of the most interesting corners of the city.\n\nThose neighbours are worth the next half hour. The black box of the Nakanoshima Museum of Art is a couple of minutes away, and beside it, the National Museum of Art, which has put almost all of itself underground."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6906351,
+      "centroidLongitude": 135.4914171,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Venue",
+        "Art",
+        "Commerce",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "f11161d9-43da-53c9-893c-084131a311c3",
+      "createdAt": "2026-12-03",
+      "title": "Sennichimae Doguyasuji | 千日前道具屋筋商店街",
+      "shortDescription": "Every plastic sushi in every restaurant window in Osaka came from somewhere. A good many of them came from here.",
+      "longDescription": "Every plastic sushi in every restaurant window in Osaka came from somewhere. A good many of them came from here.\n\nIt's a professional street. These are the shops where chefs and restaurant owners come to equip a kitchen, and the name says it: dogu means tools. The tools for running a restaurant.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sennichimae-doguyasuji_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sennichimae-doguyasuji_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sennichimae-doguyasuji_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "65947129-6690-5a74-8207-7ff076c72fbb",
+          "order": 0,
+          "title": "Sennichimae Doguyasuji | 千日前道具屋筋商店街",
+          "caption": "Under the arcade of Doguyasuji, the kitchenware street south of Namba's theatres.",
+          "latitude": 34.6642082,
+          "longitude": 135.503517,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-sennichimae-doguyasuji.mp3",
+          "audioDurationSeconds": 110,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sennichimae-doguyasuji_hero.webp",
+          "transcriptText": "Every plastic sushi in every restaurant window in Osaka came from somewhere. A good many of them came from here.\n\nYou should be under the arcade on Doguyasuji, a covered street about a hundred and fifty metres long, a short walk south of Namba's theatres. On both sides, shops crammed to the ceiling: knives, pots, piles of bowls, paper lanterns, shop curtains, signboards and plastic food so convincing it's faintly alarming.\n\nIt's a professional street. These are the shops where chefs and restaurant owners come to equip a kitchen, and the name says it: dogu means tools. The tools for running a restaurant.\n\nIt started in 1882, as a pilgrims' road. People walked from the temples here at Sennichimae down to Shitennoji and to Imamiya Ebisu shrine, and second-hand dealers and sellers of household goods set up along the way to catch them. In the Taisho era, the early twentieth century, the shops turned into wholesalers and specialists. The arcade went up in 1970.\n\nHave a look at the knife shops first. Osaka is the home of Sakai knives, from the city just to the south, and a good shop here will sharpen and engrave what you buy. Then find a food-sample shop. The plastic food on sale is the same as you see in restaurant windows.\n\nWhat's worth knowing is that this is the backstage of Osaka's eating. Dotonbori is the stage, the lights and the queues. This is where the props are made, and the trays and the lanterns and the curtains with the shop's name dyed in. Walk through it and you understand how a city of tiny restaurants equips itself.\n\nThere are around fifty shops, and every October the street holds a festival with bargain stalls. If you've bought a knife, celebrate it with a meal: Kuromon Market is about ten minutes' walk east."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 110,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6642082,
+      "centroidLongitude": 135.503517,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Market",
+        "Commerce",
+        "Food",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a5e2f5ee-8303-5341-849f-77b1a939f855",
+      "createdAt": "2026-12-03",
+      "title": "Daimaru Shinsaibashi | 大丸心斎橋店",
+      "shortDescription": "The front of this department store is nearly a hundred years old. Everything behind it is new. That's either a triumph or a compromise…",
+      "longDescription": "The front of this department store is nearly a hundred years old. Everything behind it is new. That's either a triumph or a compromise, depending on who you ask.\n\nIt was designed by the office of William Merrell Vories, an American who came to Japan to teach English and stayed to build schools, churches and houses. The store went up in four stages, from 1922 to 1933, and was famous for its Art Deco interiors, its lift halls and its stairs. During the war, much of the metal was taken away, and parts of the stair railings were replaced in wood.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-daimaru-shinsaibashi_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-daimaru-shinsaibashi_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-daimaru-shinsaibashi_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-daimaru-shinsaibashi_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-daimaru-shinsaibashi_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "4fd054bf-0b08-5f82-87f9-6c5d0faf6222",
+          "order": 0,
+          "title": "Daimaru Shinsaibashi | 大丸心斎橋店",
+          "caption": "On the Midosuji pavement, looking up at the ornate old front of the store.",
+          "latitude": 34.6734612,
+          "longitude": 135.5009184,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-daimaru-shinsaibashi.mp3",
+          "audioDurationSeconds": 118,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-daimaru-shinsaibashi_hero.webp",
+          "transcriptText": "The front of this department store is nearly a hundred years old. Everything behind it is new. That's either a triumph or a compromise, depending on who you ask.\n\nStand on the Midosuji side, on the pavement of the big boulevard, and look up at the old building. Stone and brick, a rich, ornamented facade, carved details rising to the roofline. It's one of the most elaborate fronts on the whole of Midosuji.\n\nIt was designed by the office of William Merrell Vories, an American who came to Japan to teach English and stayed to build schools, churches and houses. The store went up in four stages, from 1922 to 1933, and was famous for its Art Deco interiors, its lift halls and its stairs. During the war, much of the metal was taken away, and parts of the stair railings were replaced in wood.\n\nWhen Daimaru rebuilt the store, it kept this Midosuji front in place, structure and all, rather than taking it down and rebuilding it. Behind it is a modern store, which reopened in September 2019, and wherever possible the old decorative materials were reused inside.\n\nHave a look for the animals as you walk round. The decoration is full of creatures drawn from Aesop's fables.\n\nKeeping a facade and replacing the building behind it is a common compromise, and architects argue about it endlessly. Some people in Osaka objected that much of Vories' interior was lost. Others point out that the street kept its finest front, and that a working department store is what keeps a building alive. I'd say go inside, look carefully at what was saved, and decide for yourself.\n\nThen walk round to the entrance on the other side, on the Shinsaibashi-suji shopping street. Above it is a peacock in relief, spreading its tail. It's the best single piece of the old building, and most people walk under it without looking up."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 118,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6734612,
+      "centroidLongitude": 135.5009184,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Commerce",
+        "Art Deco",
+        "Designed by a Master",
+        "William Merrell Vories"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4867af95-66cc-5136-b0df-60c2238def9c",
+      "createdAt": "2026-12-03",
+      "title": "Nakanoshima Children's Book Forest | こども本の森 中之島",
+      "shortDescription": "Tadao Ando designed this library for children, and then he gave it to the city. He paid for the building himself.",
+      "longDescription": "Tadao Ando designed this library for children, and then he gave it to the city. He paid for the building himself.\n\nStart with the apple. Ando designed it himself, and it stands for youth: the idea that you should stay a bit green, a bit unripe, all your life. It's a cheerful thing to find outside a building by an architect best known for grey concrete and silence.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-childrens-book-forest_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-childrens-book-forest_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-childrens-book-forest_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-childrens-book-forest_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-childrens-book-forest_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "1060ee0d-f108-5517-b353-dc676398887c",
+          "order": 0,
+          "title": "Nakanoshima Children's Book Forest | こども本の森 中之島",
+          "caption": "At the eastern tip of Nakanoshima, by the big green apple outside the library.",
+          "latitude": 34.6932489,
+          "longitude": 135.5063722,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-nakanoshima-childrens-book-forest.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-childrens-book-forest_hero.webp",
+          "transcriptText": "Tadao Ando designed this library for children, and then he gave it to the city. He paid for the building himself.\n\nThe eastern tip of Nakanoshima island, in the park by the river. In front of you is a long, low building of bare concrete and glass, curved gently along its length. In front of it, on the paving, sits a very large green apple.\n\nStart with the apple. Ando designed it himself, and it stands for youth: the idea that you should stay a bit green, a bit unripe, all your life. It's a cheerful thing to find outside a building by an architect best known for grey concrete and silence.\n\nThe library opened in July 2020. It was meant to open that March, and the pandemic held it back. Inside, the walls of all three floors are bookshelves, floor to ceiling, round a tall open atrium, with about twenty thousand books. You can sit and read anywhere: on the stairs, in nooks, on the steps of the atrium. Look up from the top of the stairs and you'll see light falling down through the whole height of the building.\n\nWhat I love is the contrast. Most of Ando's famous buildings are about restraint: a slot of light, a blank wall, a pool of still water. This one is full to bursting, with colourful spines and children. It's the same architect, the same concrete. But here he's let other people fill the space. It's a rather generous building, in more ways than one.\n\nEntry is free, but numbers are limited. You can book a timed slot online, or try your luck at the door. Afterwards, the Museum of Oriental Ceramics is right next door, and a few minutes west along the island you'll reach the red-brick Central Public Hall."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6932489,
+      "centroidLongitude": 135.5063722,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Library",
+        "Literature",
+        "Architecture",
+        "Contemporary",
+        "Designed by a Master",
+        "Tadao Ando",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "e9f229c4-282a-5f30-a935-8cd727fcf82e",
+      "createdAt": "2026-12-03",
+      "title": "Nakanoshima Museum of Art, Osaka | 大阪中之島美術館",
+      "shortDescription": "Osaka first decided to build a museum of modern art in 1983. This is it. It took nearly forty years.",
+      "longDescription": "Osaka first decided to build a museum of modern art in 1983. This is it. It took nearly forty years.\n\nThe idea goes back to August 1983, when a modern art museum was named as one of the projects for the city's hundredth anniversary. Then came committees, a preparation office, years of deliberation over where to put it, a decision in 2013 to build here, and a design competition in 2017. Building work began in February 2019, and it finally opened in 2022.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-museum-of-art_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-museum-of-art_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-museum-of-art_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-museum-of-art_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-museum-of-art_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-museum-of-art_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a24c911a-f76b-56b0-baa3-cec4ea48b05f",
+          "order": 0,
+          "title": "Nakanoshima Museum of Art, Osaka | 大阪中之島美術館",
+          "caption": "On western Nakanoshima, in front of the great black box of the museum.",
+          "latitude": 34.6926137,
+          "longitude": 135.4913602,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-nakanoshima-museum-of-art.mp3",
+          "audioDurationSeconds": 118,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakanoshima-museum-of-art_hero.webp",
+          "transcriptText": "Osaka first decided to build a museum of modern art in 1983. This is it. It took nearly forty years.\n\nIn front of you is a great black box on the western end of Nakanoshima, between the rivers. Hardly any windows. Just a dark, almost sealed volume sitting on the ground. Ask anyone in Osaka for directions and they'll call it the one with the black outside.\n\nThe idea goes back to August 1983, when a modern art museum was named as one of the projects for the city's hundredth anniversary. Then came committees, a preparation office, years of deliberation over where to put it, a decision in 2013 to build here, and a design competition in 2017. Building work began in February 2019, and it finally opened in 2022.\n\nThe competition was won by the architect Katsuhiko Endo, and his whole idea is inside. He calls it the passage, like the covered arcades of old Paris. A tall atrium runs right through the middle of the building, from the first floor to the fifth, with soft light falling from above, and it's open to anyone, ticket or not. Endo described it as a museum like a city, where all sorts of people and activities cross.\n\nHave a look at the furniture in the passage if you go in. The chairs, benches and sofas are by the designer Taiji Fujimori, in Hokkaido oak.\n\nWhat's worth noticing is the contrast. Outside, the building is closed and mysterious. Inside, it's as public as a station concourse. The black box doesn't keep people out. It makes them curious enough to come in.\n\nWalk through the passage even if you're not seeing an exhibition. Then go next door. The National Museum of Art is almost entirely underground, and from up here, all you can see of it is a strange sculpture of steel."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 118,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6926137,
+      "centroidLongitude": 135.4913602,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Museum",
+        "Art",
+        "Architecture",
+        "Contemporary",
+        "Designed by a Master",
+        "Katsuhiko Endo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "f3865027-e5b2-5c88-98d5-f823b07eeddf",
+      "createdAt": "2026-12-03",
+      "title": "The National Museum of Art, Osaka | 国立国際美術館",
+      "shortDescription": "Almost the whole of this museum is underground. What you see in front of you is little more than the door.",
+      "longDescription": "Almost the whole of this museum is underground. What you see in front of you is little more than the door.\n\nThe architect was Cesar Pelli, the Argentine-born designer of skyscrapers all over the world, and here he did the opposite of a skyscraper. The steel above ground is meant to suggest bamboo, and the growth and vitality of contemporary art. Everything else, the galleries, the shop, the restaurant, goes down three floors.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-national-museum-of-art-osaka_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-national-museum-of-art-osaka_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-national-museum-of-art-osaka_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "b5061eb7-75c8-5a81-9aa3-455ac5294688",
+          "order": 0,
+          "title": "The National Museum of Art, Osaka | 国立国際美術館",
+          "caption": "On western Nakanoshima, by the tangle of steel tubes over the glass entrance.",
+          "latitude": 34.6919318,
+          "longitude": 135.4920055,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-national-museum-of-art-osaka.mp3",
+          "audioDurationSeconds": 117,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-national-museum-of-art-osaka_hero.webp",
+          "transcriptText": "Almost the whole of this museum is underground. What you see in front of you is little more than the door.\n\nAt the western end of Nakanoshima, look for a strange, tangled sculpture of curving steel tubes, sweeping up from a glass entrance. There's no gallery building to see, no wall, no roof. That's because the building is below your feet.\n\nThe architect was Cesar Pelli, the Argentine-born designer of skyscrapers all over the world, and here he did the opposite of a skyscraper. The steel above ground is meant to suggest bamboo, and the growth and vitality of contemporary art. Everything else, the galleries, the shop, the restaurant, goes down three floors.\n\nThe museum itself is older than this building. It opened in 1977 in the old art pavilion from Expo '70, out in the Expo park in Suita. That building was getting old, so in 2004 it moved here.\n\nGo down and have a look. The entrance leads to an atrium that reaches all the way to the third basement, and daylight comes down into it. On the first basement level are three works that live here permanently: a big ceramic mural by Joan Miró called Innocent Laughter, from 1969, a sculpture by Alexander Calder called London, and a painting by Jiro Takamatsu called Shadow. In the galleries, the floors are end-grain Douglas fir, which softens the sound of footsteps.\n\nOn an island where every building wants to be seen, the national museum hid. It gave the open ground back to the city, and kept only the sculpture to tell you it's there. It's an odd idea for a museum, to be invisible, and I think it's rather a good one.\n\nWhen you come back up, look east. The black box of the Nakanoshima Museum of Art is just beside you, and close by it, graf studio, a design shop and kitchen run by an Osaka collective."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 117,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6919318,
+      "centroidLongitude": 135.4920055,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Museum",
+        "Art",
+        "Architecture",
+        "Contemporary",
+        "Designed by a Master",
+        "César Pelli"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "40a7bb83-ef60-500e-8300-a9ec546778f6",
+      "createdAt": "2026-12-03",
+      "title": "Osaka City Central Public Hall | 大阪市中央公会堂",
+      "shortDescription": "A stockbroker paid for this building. He didn't live to see it open.",
+      "longDescription": "A stockbroker paid for this building. He didn't live to see it open.\n\nThe man behind it was Einosuke Iwamoto, a stockbroker from the share-trading streets of Kitahama, just across the river. He gave a million yen of his own money for a public hall for the people of Osaka, a vast sum at the time. There was a design competition, won by a young architect, Shinichiro Okada, and his design was carried forward by Kingo Tatsuno and Yasushi Kataoka. Building began in 1913.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-city-central-public-hall_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-city-central-public-hall_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "6c56d96e-757d-5cc7-a2ce-a588c219018e",
+          "order": 0,
+          "title": "Osaka City Central Public Hall | 大阪市中央公会堂",
+          "caption": "On Nakanoshima, facing the great arch of the red-brick hall.",
+          "latitude": 34.6937161,
+          "longitude": 135.5039338,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-osaka-city-central-public-hall.mp3",
+          "audioDurationSeconds": 120,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-city-central-public-hall_hero.webp",
+          "transcriptText": "A stockbroker paid for this building. He didn't live to see it open.\n\nThe building in front of you, on Nakanoshima between the rivers, is a red-brick hall with bands of pale stone, big arched windows and a bronze dome. Look at the great arch in the middle of the front: it's the thing everyone photographs.\n\nThe man behind it was Einosuke Iwamoto, a stockbroker from the share-trading streets of Kitahama, just across the river. He gave a million yen of his own money for a public hall for the people of Osaka, a vast sum at the time. There was a design competition, won by a young architect, Shinichiro Okada, and his design was carried forward by Kingo Tatsuno and Yasushi Kataoka. Building began in 1913.\n\nIwamoto died in 1916, two years before it was finished. The hall opened in 1918.\n\nHave a look along the roofline for two figures. They're Minerva, goddess of wisdom, and Mercury, god of merchants. For a building given by a stockbroker, in a city of traders, that's rather a fitting pair.\n\nInside, it's been used for operas, concerts and lectures since the beginning, and it still is. The great hall seats over eleven hundred people. Between 1999 and 2002 the building was restored, strengthened against earthquakes and made accessible, and in December 2002 it was made a national Important Cultural Property.\n\nOsaka has always been a city built by its merchants rather than by its rulers. Tokyo had the government; Osaka had the money, and the people who made it built the bridges, the schools and this hall. It's a monument to a man, but it's also a monument to that idea.\n\nEntry to the building is free, and if you book a guided tour you'll be taken into the Special Room, which is otherwise closed to the public. Then walk west along the island to the domed library next door, and on to the museums at the far end."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 120,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6937161,
+      "centroidLongitude": 135.5039338,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Civic",
+        "Architecture",
+        "History",
+        "Neoclassical",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Shinichiro Okada",
+        "Kingo Tatsuno",
+        "Yasushi Kataoka"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "aab95e48-c2bc-54e2-b736-5183282ef05b",
+      "createdAt": "2026-12-03",
+      "title": "VS.",
+      "shortDescription": "For most of a century, the land around you was a railway freight yard. Now it's a park, and under part of it there's a space fifteen metres high.",
+      "longDescription": "For most of a century, the land around you was a railway freight yard. Now it's a park, and under part of it there's a space fifteen metres high.\n\nThe design was supervised by Tadao Ando, Osaka's most famous architect, and carried out by Nikken Sekkei, one of the country's biggest design firms. Most of it is underground. The largest room has a fifteen-metre ceiling, enormous for a gallery, and there's a wide underground hall for music and events.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-vs-umekita_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-vs-umekita_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-vs-umekita_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-vs-umekita_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "4719a97b-33ca-5352-b6e9-e694f2a645f1",
+          "order": 0,
+          "title": "VS.",
+          "caption": "In Umekita Park, Grand Green Osaka, by the low pavilion of VS.",
+          "latitude": 34.7053168,
+          "longitude": 135.4934582,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-vs-umekita.mp3",
+          "audioDurationSeconds": 116,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-vs-umekita_hero.webp",
+          "transcriptText": "For most of a century, the land around you was a railway freight yard. Now it's a park, and under part of it there's a space fifteen metres high.\n\nUmekita Park, in the new Grand Green Osaka, a few minutes' walk north-west of Osaka Station. Look for a low pavilion in the park. That's VS., an art and event space that opened in September 2024.\n\nThe design was supervised by Tadao Ando, Osaka's most famous architect, and carried out by Nikken Sekkei, one of the country's biggest design firms. Most of it is underground. The largest room has a fifteen-metre ceiling, enormous for a gallery, and there's a wide underground hall for music and events.\n\nIt opened with an installation by Daito Manabe, the Japanese artist who works with light, sound and data. In 2025 it held an exhibition on Ando himself, called Youth, which included a full-size version of his Church on the Water from Hokkaido, built inside the hall.\n\nNow, have a look at the park around you. The rest of it was designed by Nikken Sekkei and Mitsubishi Jisho Sekkei, with Ando's office supervising, and the great thin roof elsewhere in the park is by SANAA, the Tokyo partnership of Kazuyo Sejima and Ryue Nishizawa. It's still growing. The park is due to be finished in 2027, with a new wood planted on what was the freight yard.\n\nThe interesting bit is this. It was the last big plot of open land beside the busiest station in western Japan. Almost any city would have filled it with towers. There are towers, but the middle of it was given to grass, and the gallery was put underneath, so the park stays a park.\n\nCheck what's on before you go in: it has no permanent collection, and it can change from week to week. Then walk the length of the park and look for that SANAA roof, so thin it barely seems to be there."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 116,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.7053168,
+      "centroidLongitude": 135.4934582,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Venue",
+        "Art",
+        "Architecture",
+        "Contemporary",
+        "Designed by a Master",
+        "Tadao Ando",
+        "Nikken Sekkei"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "b11fa8fa-12ef-5a9d-9d94-c20ccf150a1c",
+      "createdAt": "2026-12-03",
+      "title": "Sumiyoshi Taisha | 住吉大社",
+      "shortDescription": "This shrine is the head of some two thousand three hundred Sumiyoshi shrines across Japan. And its buildings show you what Japanese architecture…",
+      "longDescription": "This shrine is the head of some two thousand three hundred Sumiyoshi shrines across Japan. And its buildings show you what Japanese architecture looked like before Buddhism arrived.\n\nCross over and walk ahead to the main halls. There are four of them, and all four are National Treasures. The first three stand in a straight line, one behind the other, and the fourth sits beside the third. The gods of the first three are gods of the sea, which is why sailors, fishermen and merchants have come here for centuries. The fourth is for the Empress Jingu.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sumiyoshi-taisha_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sumiyoshi-taisha_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sumiyoshi-taisha_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sumiyoshi-taisha_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sumiyoshi-taisha_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sumiyoshi-taisha_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "bdf2a403-d7ee-5d6e-9085-d787adaf9518",
+          "order": 0,
+          "title": "Sumiyoshi Taisha | 住吉大社",
+          "caption": "At the foot of the Sorihashi, the steep red bridge over the shrine pond.",
+          "latitude": 34.6126064,
+          "longitude": 135.4937719,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-sumiyoshi-taisha.mp3",
+          "audioDurationSeconds": 120,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-sumiyoshi-taisha_hero.webp",
+          "transcriptText": "This shrine is the head of some two thousand three hundred Sumiyoshi shrines across Japan. And its buildings show you what Japanese architecture looked like before Buddhism arrived.\n\nYou should be at the foot of the Sorihashi, the bright red bridge that arches so steeply over the pond that it's nearly a half circle. It's the symbol of the shrine. Crossing it is part of the visit, and it's steeper than it looks.\n\nCross over and walk ahead to the main halls. There are four of them, and all four are National Treasures. The first three stand in a straight line, one behind the other, and the fourth sits beside the third. The gods of the first three are gods of the sea, which is why sailors, fishermen and merchants have come here for centuries. The fourth is for the Empress Jingu.\n\nHave a look at the halls themselves. Vermilion posts, white walls, and a plain, straight roof with no curve at all. Compare it with the swooping roofs of the temples elsewhere in the city. The entrance is in the gable end, at the front, and inside are two rooms, one behind the other. This style is called Sumiyoshi-zukuri, and it's one of the oldest kinds of shrine in Japan, from before Buddhist temple architecture came over from the mainland.\n\nThe halls you see were built in 1810. For centuries before that, they were taken down and rebuilt every twenty years, the way the shrine at Ise still is. Here the custom faded away in the civil wars of the sixteenth century, and was finally given up in the early eighteen hundreds.\n\nThe buildings are only two hundred years old, but the design is far older, kept alive by being copied, carefully, over and over again. In Japan, very often, it's the form that's ancient, not the wood.\n\nBefore you leave, find the great camphor tree in the grounds. It's over a thousand years old. And when you go, catch the little Hankai tram from the stop by the gate. It's Osaka's last surviving streetcar line, and it rattles north towards Tennoji."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 120,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6126064,
+      "centroidLongitude": 135.4937719,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "History",
+        "Architecture",
+        "Iconic Landmark",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "9d4d0768-09f9-5723-beef-5c1eca613916",
+      "createdAt": "2026-12-03",
+      "title": "Creative Center Osaka | クリエイティブセンター大阪",
+      "shortDescription": "Ships were built here. Now it's where Osaka's artists come to make things too big for anywhere else.",
+      "longDescription": "Ships were built here. Now it's where Osaka's artists come to make things too big for anywhere else.\n\nThis was the Osaka works of Namura Shipbuilding. When the company moved its shipbuilding elsewhere, the site went quiet, and so did the neighbourhood around it. The land belongs to Chishima Tochi, a local land company, and in 2004 it began turning the empty works and the empty houses round it into places for art and culture, starting with a suggestion from a theatre producer. Creative Center Osaka opened in October 2005, and in 2007 the government listed the shipyard as heritage of Japan's industrial modernisation.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-creative-center-osaka_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-creative-center-osaka_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-creative-center-osaka_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-creative-center-osaka_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "4bba4a2e-c678-501b-aa9a-a4deb5fd7e5f",
+          "order": 0,
+          "title": "Creative Center Osaka | クリエイティブセンター大阪",
+          "caption": "In Kitakagaya, outside the sheds of the old Namura shipyard by the Kizu River.",
+          "latitude": 34.6257157,
+          "longitude": 135.4739995,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-creative-center-osaka.mp3",
+          "audioDurationSeconds": 114,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-creative-center-osaka_hero.webp",
+          "transcriptText": "Ships were built here. Now it's where Osaka's artists come to make things too big for anywhere else.\n\nYou should be outside the old Namura shipyard in Kitakagaya, at the mouth of the Kizu River, looking at a long run of industrial buildings: sheds, a four-storey office block and open ground running down to the water.\n\nThis was the Osaka works of Namura Shipbuilding. When the company moved its shipbuilding elsewhere, the site went quiet, and so did the neighbourhood around it. The land belongs to Chishima Tochi, a local land company, and in 2004 it began turning the empty works and the empty houses round it into places for art and culture, starting with a suggestion from a theatre producer. Creative Center Osaka opened in October 2005, and in 2007 the government listed the shipyard as heritage of Japan's industrial modernisation.\n\nHave a look at that office block. It's the shipyard's old general office, and its top two floors were the drafting rooms, where the ships were drawn. Now they're spaces for performances and exhibitions, along with a room painted completely black, called the Black Chamber.\n\nOne thing to know before you try the gate: this is private land, and it isn't open to wander in. It opens for events, and once a month there's a short guided tour.\n\nAnd here's what's interesting. Most cities tidy their old industry away, or turn it into flats. Here a landowner decided to keep the rust and the scale, and to fill the old houses round it with artists' studios. It's a slow sort of regeneration, and twenty years on, it's still going.\n\nSo walk the streets round about. Kitakagaya is full of large murals on the sides of houses and factories, and you'll find more of them almost every year. Start from the station and wander towards the river."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 114,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6257157,
+      "centroidLongitude": 135.4739995,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Waterfront",
+        "Art",
+        "Maritime",
+        "Engineering",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "8292e057-36ba-59c5-8c25-3763c0f038b4",
+      "createdAt": "2026-12-03",
+      "title": "Umeda Sky Building | 梅田スカイビル",
+      "shortDescription": "Look up at the top. That bridge of steel joining the two towers was built on the ground, and then lifted into the sky.",
+      "longDescription": "Look up at the top. That bridge of steel joining the two towers was built on the ground, and then lifted into the sky.\n\nThe architect was Hiroshi Hara, the same man who designed Kyoto Station a few years later. The project began in 1988 as something much bigger, called the City of Air, with four towers linked high above the ground. Then Japan's bubble economy burst. Two towers were built, and the building opened in March 1993.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-umeda-sky-building_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-umeda-sky-building_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-umeda-sky-building_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-umeda-sky-building_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-umeda-sky-building_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "89d52c60-342a-5584-99af-989406814dfd",
+          "order": 0,
+          "title": "Umeda Sky Building | 梅田スカイビル",
+          "caption": "At the foot of the twin towers, looking up at the ring that joins them.",
+          "latitude": 34.70549,
+          "longitude": 135.489642,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-umeda-sky-building.mp3",
+          "audioDurationSeconds": 113,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-umeda-sky-building_hero.webp",
+          "transcriptText": "Look up at the top. That bridge of steel joining the two towers was built on the ground, and then lifted into the sky.\n\nStand at the foot of the building, a little north-west of Osaka Station, and tip your head back. Forty floors each, about a hundred and seventy metres high, joined at the top by a huge ring of a structure, with a hole through the middle of it. Between the towers, look for glass tubes crossing the gap: those are escalators.\n\nThe architect was Hiroshi Hara, the same man who designed Kyoto Station a few years later. The project began in 1988 as something much bigger, called the City of Air, with four towers linked high above the ground. Then Japan's bubble economy burst. Two towers were built, and the building opened in March 1993.\n\nHere's the clever part. Rather than build that ring at the top a hundred and seventy metres up, they built it on the ground, between the towers, and then lifted it up with hydraulic jacks. The glass escalators went up the same way. It was reportedly the first time anyone had done it.\n\nUp top is the Floating Garden Observatory, with an open-air deck on the roof and the whole of Osaka laid out round you. And down in the basement, a street called Takimi Koji, built to look like the city in the early Showa era, all old shopfronts and lanterns.\n\nMost skyscrapers are about being tall. This one is about the space between, the gap, and the hole through the top. Hara wanted a floating city, and the bit everyone remembers is the bit that seems to float.\n\nIf you go up, take the glass escalator across the void. It's not for the faint-hearted. And before you leave, go down to Takimi Koji for a bowl of something hot in a street that pretends it's eighty years ago."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 113,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.70549,
+      "centroidLongitude": 135.489642,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Tower",
+        "Architecture",
+        "Engineering",
+        "Viewpoint",
+        "Contemporary",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Hiroshi Hara"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "69346a74-48cd-5109-a058-fa1cb3be99d9",
+      "createdAt": "2026-12-03",
+      "title": "Tower of the Sun | 太陽の塔",
+      "shortDescription": "In 1970, this figure burst up through the roof of the World's Fair. The roof has gone. The figure is still here.",
+      "longDescription": "In 1970, this figure burst up through the roof of the World's Fair. The roof has gone. The figure is still here.\n\nThis is Taro Okamoto's Tower of the Sun. It was the centrepiece of the Theme Pavilion at Expo '70, the first world's fair held in Asia. Around it was the Big Roof, designed by Kenzo Tange: two hundred and ninety-two metres long, a hundred and eight wide, about forty metres up. Okamoto's tower went straight through the middle of it.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tower-of-the-sun_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tower-of-the-sun_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tower-of-the-sun_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tower-of-the-sun_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2bc29f71-69a6-5d9d-9f07-116f676f3a80",
+          "order": 0,
+          "title": "Tower of the Sun | 太陽の塔",
+          "caption": "In the Expo '70 Commemorative Park, facing the tower's golden face.",
+          "latitude": 34.809699,
+          "longitude": 135.5324038,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-tower-of-the-sun.mp3",
+          "audioDurationSeconds": 124,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tower-of-the-sun_hero.webp",
+          "transcriptText": "In 1970, this figure burst up through the roof of the World's Fair. The roof has gone. The figure is still here.\n\nThe Expo '70 Commemorative Park, in Suita, north of the city. In front of you stands a tower about seventy metres tall, white and red, with arms stretched out to either side. At the very top, a golden face. On its belly, another face.\n\nThis is Taro Okamoto's Tower of the Sun. It was the centrepiece of the Theme Pavilion at Expo '70, the first world's fair held in Asia. Around it was the Big Roof, designed by Kenzo Tange: two hundred and ninety-two metres long, a hundred and eight wide, about forty metres up. Okamoto's tower went straight through the middle of it.\n\nCount the faces. The golden mask at the top is the future. The face on the front is the present. And if you walk round the back, there's a third, the black sun, which is the past. There was a fourth, the Sun of the Underground, three metres high and eleven metres long, shown in the underground exhibition beneath. After the Expo it was taken away, and to this day nobody knows where it is.\n\nInside the tower is the Tree of Life, about forty-one metres tall, climbing through its body and carrying two hundred and ninety-two models of living things, from single cells up to human beings. Okamoto called it the tower's bloodstream. For nearly fifty years the inside was closed to the public. It's open again now.\n\nWhat's worth knowing is that Tange's roof was meant to be the architecture, and Okamoto's tower was meant to be the art inside it. Most of the roof was taken down within a decade. The art outlived the architecture, which almost never happens.\n\nBook ahead to see inside, as visits are by reservation. And while you're in the park, walk on to the National Museum of Ethnology, a building by Kisho Kurokawa, which grew out of the objects that were gathered from around the world for the Expo."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 124,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.809699,
+      "centroidLongitude": 135.5324038,
+      "city": "Suita",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Monument",
+        "Art",
+        "Public Art",
+        "History",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2c4605a5-a113-5d80-8a93-edb2e58c82e6",
+      "createdAt": "2026-12-03",
+      "title": "Maishima Incineration Plant | 舞洲工場",
+      "shortDescription": "This is where Osaka burns its rubbish. It looks like a fairytale castle.",
+      "longDescription": "This is where Osaka burns its rubbish. It looks like a fairytale castle.\n\nIt was designed by Friedensreich Hundertwasser, the Viennese artist who hated straight lines. He believed there were no straight lines in nature, and none of identical things, so he tried to make buildings the same way. Look at the windows: no two quite alike. And look at the walls: the red and yellow stripes are meant to suggest the flames burning inside.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-maishima-incineration-plant_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-maishima-incineration-plant_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "fc07a5eb-0dd2-5461-a10f-82e64f0da738",
+          "order": 0,
+          "title": "Maishima Incineration Plant | 舞洲工場",
+          "caption": "On Maishima island, facing the red-and-yellow plant with its golden domes.",
+          "latitude": 34.6657861,
+          "longitude": 135.4066244,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-maishima-incineration-plant.mp3",
+          "audioDurationSeconds": 109,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-maishima-incineration-plant_hero.webp",
+          "transcriptText": "This is where Osaka burns its rubbish. It looks like a fairytale castle.\n\nOut here on Maishima, an island in the bay at the western edge of the city, you're looking at a building striped in red and yellow, with golden onion domes, a chimney topped by a glittering ball, windows of every shape and trees growing out of the roof.\n\nIt was designed by Friedensreich Hundertwasser, the Viennese artist who hated straight lines. He believed there were no straight lines in nature, and none of identical things, so he tried to make buildings the same way. Look at the windows: no two quite alike. And look at the walls: the red and yellow stripes are meant to suggest the flames burning inside.\n\nAnd they really are burning inside. This is a working plant that incinerates the city's waste and crushes bulky rubbish, and it reuses the steam from the burning to make energy. The trees on the roof and the grounds are part of the design too: they're planted with fruit trees and a pond for birds and insects, and the long-term plan is for the area round it to become a forest.\n\nWhat's worth thinking about, standing here, is why. Waste plants are usually the buildings a city hides, behind fences on the outskirts. Osaka put this one in plain sight and asked an artist to dress it up. You could call that a gimmick. Or you could say that if a city has to burn its rubbish, it might as well make you look, and think about how much of it there is.\n\nYou can go inside. Tours are free, Monday to Saturday, at ten, one and three, and last about an hour and a half, but you must book ahead. Otherwise, walk the green paths that loop round the plant. They're open to anyone, and from the far side you get the whole crazy skyline at once."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 109,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6657861,
+      "centroidLongitude": 135.4066244,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Engineering",
+        "Designed by a Master",
+        "Friedensreich Hundertwasser"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4480dd14-ecc3-5abc-ac85-a69d44e07a34",
+      "createdAt": "2026-12-03",
+      "title": "Osaka Gas Building | ガスビル",
+      "shortDescription": "This was the first office building on Midosuji. When it went up in 1933, the great boulevard was still being built, and it set the tone for the…",
+      "longDescription": "This was the first office building on Midosuji. When it went up in 1933, the great boulevard was still being built, and it set the tone for the whole street.\n\nThe architect was Takeo Yasui. It was built for the gas company, as its headquarters and as a place to show off the modern gas-powered life it was selling. That's why it looks the way it does: clean, horizontal and streamlined, the future in the nineteen thirties.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-gas-building_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-gas-building_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-gas-building_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-gas-building_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-gas-building_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "4dcc3ecc-dca2-5093-8d30-ef32557e2ee7",
+          "order": 0,
+          "title": "Osaka Gas Building | ガスビル",
+          "caption": "On the Midosuji pavement, across the junction from the cream-tiled Gas Building.",
+          "latitude": 34.6880894,
+          "longitude": 135.5002316,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-osaka-gas-building.mp3",
+          "audioDurationSeconds": 114,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-osaka-gas-building_hero.webp",
+          "transcriptText": "This was the first office building on Midosuji. When it went up in 1933, the great boulevard was still being built, and it set the tone for the whole street.\n\nFind a spot on the pavement of Midosuji, the wide tree-lined avenue, across the junction from the Gas Building. The bottom two floors are dark stone, almost black. Above them, everything is pale cream tile, with long horizontal bands of windows wrapping round the corner.\n\nThe architect was Takeo Yasui. It was built for the gas company, as its headquarters and as a place to show off the modern gas-powered life it was selling. That's why it looks the way it does: clean, horizontal and streamlined, the future in the nineteen thirties.\n\nNow look to the north. In 1966 the building was extended in that direction by Shoichi Sano, from Yasui's own architecture practice, and he matched the old part so carefully that most people walking past have no idea there's a thirty-year gap between the two halves. Both are now registered cultural properties.\n\nThe building has long had a restaurant upstairs, the Gas Building Shokudo, with its period dining room restored.\n\nA good building on a big avenue doesn't shout. It holds the corner, keeps to the line of the street and gets the details right. Midosuji was laid out to be Osaka's grand boulevard, and its buildings were long kept to a uniform height. This one showed the others how to behave.\n\nOne thing to know: Osaka Gas has plans to renew the building over the coming years, keeping the old facades and most of the floor space, with a new tower going up next door. So take a good look while it's still exactly as it was. Then walk east along Hiranomachi for five minutes to find the Ikoma Building, another nineteen thirties survivor, with a clock tower and stone eagles."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 114,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6880894,
+      "centroidLongitude": 135.5002316,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Modernist",
+        "Designed by a Master",
+        "Takeo Yasui"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "91af0770-ea07-527f-bab4-c7bb3bd1462a",
+      "createdAt": "2026-12-03",
+      "title": "Ikoma Building | 生駒ビルヂング",
+      "shortDescription": "A watchmaker built this, so of course it has a clock. Look closely, though. The clock has no numbers.",
+      "longDescription": "A watchmaker built this, so of course it has a clock. Look closely, though. The clock has no numbers.\n\nIt was finished in 1930 as the headquarters of the Ikoma watch company, which had been selling clocks and watches in Osaka since 1870. It was designed by the office of So Hyozo, one of the grand old men of Osaka architecture, and it's Art Deco, the style of the jazz age, all geometry and gleam.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-ikoma-building_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-ikoma-building_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-ikoma-building_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "56376271-dd9a-5c24-82fb-8791de2cadde",
+          "order": 0,
+          "title": "Ikoma Building | 生駒ビルヂング",
+          "caption": "On the corner of Sakaisuji and Hiranomachi, below the brick clock tower.",
+          "latitude": 34.687697,
+          "longitude": 135.5063109,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-ikoma-building.mp3",
+          "audioDurationSeconds": 109,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-ikoma-building_hero.webp",
+          "transcriptText": "A watchmaker built this, so of course it has a clock. Look closely, though. The clock has no numbers.\n\nLook up. On the corner of Sakaisuji and Hiranomachi, in Senba, the old merchant district, stands a narrow building of dark brick, with a clock tower on top and a rounded bay window running down the front.\n\nIt was finished in 1930 as the headquarters of the Ikoma watch company, which had been selling clocks and watches in Osaka since 1870. It was designed by the office of So Hyozo, one of the grand old men of Osaka architecture, and it's Art Deco, the style of the jazz age, all geometry and gleam.\n\nHave a look at the details. The clock face on the tower is plain, with no numbers at all. Down the front, the bay window and the round windows are said to be modelled on a clock's pendulum. And at the windows, look for the stone eagles, perched and peering down at the street.\n\nInside, which you can see from the ground floor, there's an Italian marble staircase winding up beside an old hand-operated lift. During the war almost every metal fitting in the building was taken away and melted down. One thing survived: the company bell. It's in the lobby.\n\nSenba was once lined with buildings like this, merchant houses and company offices with a bit of swagger. Most were bombed or pulled down. This one is still here and still in use, with a café on the ground floor. It's a little reminder of how handsome the business district was.\n\nFrom here, walk north up Sakaisuji for five minutes to Kitahama, the old stock-trading district, and Kitahama Retro, a tiny red-brick tearoom by the river. Or head west to Midosuji and the Gas Building, built three years after this."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 109,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.687697,
+      "centroidLongitude": 135.5063109,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Art Deco",
+        "Designed by a Master",
+        "Hyōzō Sō"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "27ab454c-2038-5d9e-a2bf-df701fcecba0",
+      "createdAt": "2026-12-03",
+      "title": "Namba Parks | なんばパークス",
+      "shortDescription": "The plan was a plain concrete passage between two blocks of shops. The architect proposed a canyon instead.",
+      "longDescription": "The plan was a plain concrete passage between two blocks of shops. The architect proposed a canyon instead.\n\nThis was the site of Osaka Stadium, a baseball ground, which closed in the late nineteen nineties. The developer, Nankai Railway, brought in the Jerde Partnership from Los Angeles, the firm of Jon Jerde, who made his name designing shopping places that feel like towns.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-parks_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-parks_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-parks_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-parks_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c2c5b207-3ac4-553b-9424-45bb86edc821",
+          "order": 0,
+          "title": "Namba Parks | なんばパークス",
+          "caption": "On the lower walkway of Namba Parks, looking along the curving stone canyon.",
+          "latitude": 34.6617671,
+          "longitude": 135.5019885,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-namba-parks.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-parks_hero.webp",
+          "transcriptText": "The plan was a plain concrete passage between two blocks of shops. The architect proposed a canyon instead.\n\nFind the lower walkway of Namba Parks, just south of Nankai Namba station, and look along a curving ravine of a street. The walls on either side are banded in coloured stone, like layers of rock, and they lean and curve as they rise. Overhead, glass bridges cross from side to side.\n\nThis was the site of Osaka Stadium, a baseball ground, which closed in the late nineteen nineties. The developer, Nankai Railway, brought in the Jerde Partnership from Los Angeles, the firm of Jon Jerde, who made his name designing shopping places that feel like towns.\n\nThe canyon is the first idea. The second is on top. Look up: the roof of the whole building steps up and up like a hillside, eight levels of gardens, with trees, rocks, lawns, streams, waterfalls and terraces, all the way up to the ninth floor. It's open to anyone, and on a summer's day, when the pavements of Namba bake, it's far cooler up there.\n\nJerde's office described it as bringing nature into urban density, and they say people use the park as their own back garden in the city. It drew twenty-one million visitors in its first year.\n\nWhat's worth knowing is that this is a shopping centre, and nobody pretends otherwise. But it's a shopping centre that gave the city a hill. In a district with very few parks, that's no small thing.\n\nTake the stairs and ramps up through the gardens, rather than the lifts, and go all the way to the top. Up there you can look back across Namba. And if you're heading on, Doguyasuji, the street of kitchen shops, is a few minutes' walk north-east."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6617671,
+      "centroidLongitude": 135.5019885,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Park",
+        "Architecture",
+        "Commerce",
+        "Green Escape",
+        "Contemporary",
+        "Designed by a Master",
+        "Jon Jerde",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "b0167336-b862-52d8-af38-45eab1374785",
+      "createdAt": "2026-12-03",
+      "title": "Nakazakicho | 中崎町",
+      "shortDescription": "Ten minutes from the skyscrapers of Umeda, and the city suddenly shrinks to the width of a bicycle.",
+      "longDescription": "Ten minutes from the skyscrapers of Umeda, and the city suddenly shrinks to the width of a bicycle.\n\nThese houses are nagaya, terraced row houses, built for working families in the early part of the last century. Some are more than a hundred years old. The reason they're still here is simple. In 1945, the air raids burned most of Osaka's old neighbourhoods. The bombs largely missed this one.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakazakicho_hero.webp",
+      "additionalImageURLs": [],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a4647a14-62d0-52cb-93ec-26cc02ad6799",
+          "order": 0,
+          "title": "Nakazakicho | 中崎町",
+          "caption": "On Miyakojima-dori by Nakazakicho station, at the edge of the old nagaya lanes.",
+          "latitude": 34.707243,
+          "longitude": 135.505605,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-nakazakicho.mp3",
+          "audioDurationSeconds": 116,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-nakazakicho_hero.webp",
+          "transcriptText": "Ten minutes from the skyscrapers of Umeda, and the city suddenly shrinks to the width of a bicycle.\n\nCome up from Nakazakicho station onto Miyakojima-dori, with the towers of Umeda behind you to the west. Walk into the side streets to the south and north of the main road, and you'll find narrow alleys, potted plants on doorsteps, and rows of low wooden houses with tiled roofs.\n\nThese houses are nagaya, terraced row houses, built for working families in the early part of the last century. Some are more than a hundred years old. The reason they're still here is simple. In 1945, the air raids burned most of Osaka's old neighbourhoods. The bombs largely missed this one.\n\nSo for decades it was just a quiet backstreet district of old houses next to the city centre. Then, from around 2002, people began turning them into cafés. Now the alleys are full of tiny places: cafés, vintage clothes, handmade jewellery, little galleries and shops selling one sort of thing, often in rooms where a family once lived.\n\nHave a look at the houses as you go. The wooden lattices on the windows, the narrow frontages, the little shrines tucked into corners. And notice how much of the neighbourhood is still simply lived in. Washing hangs out, bicycles lean on walls, and an old couple may well be sitting outside. Be quiet, and don't photograph people's homes.\n\nAnd here's the thing. Osaka has spent a hundred years rebuilding itself, and most of it is new. Nakazakicho is what the whole city used to feel like, kept by accident. It's rather precious for that.\n\nGet lost on purpose, there's no right route. And when you're done, keep walking east for about ten minutes and you'll hit Tenjinbashisuji, one of the longest shopping streets in Japan, covered all the way, running north and south for well over two kilometres."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 116,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.707243,
+      "centroidLongitude": 135.505605,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "District",
+        "History",
+        "War",
+        "Hidden Gem",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "ddd9f22c-8022-5530-beea-66c5987eaa40",
+      "createdAt": "2026-12-03",
+      "title": "Hozenji Yokocho | 法善寺横丁",
+      "shortDescription": "Splash a little water on the statue. Everyone does, which is why you can barely see his face any more.",
+      "longDescription": "Splash a little water on the statue. Everyone does, which is why you can barely see his face any more.\n\nThis is the Mizukake Fudo, the water-splashing Fudo. People come to pray, scoop up a ladle of water and throw it over him. They've done it for so long, and so often, that he's grown a coat of thick moss, and his features have all but disappeared. In 1945 the air raids burned the temple's main hall to the ground. The statue survived.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hozenji-yokocho_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hozenji-yokocho_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hozenji-yokocho_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "56ac9adc-7c8a-5c56-b92a-b80b0699c6bf",
+          "order": 0,
+          "title": "Hozenji Yokocho | 法善寺横丁",
+          "caption": "In the stone lane south of Dotonbori, by the moss-covered statue of Fudo.",
+          "latitude": 34.668282,
+          "longitude": 135.5026104,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-hozenji-yokocho.mp3",
+          "audioDurationSeconds": 113,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-hozenji-yokocho_hero.webp",
+          "transcriptText": "Splash a little water on the statue. Everyone does, which is why you can barely see his face any more.\n\nA narrow stone-paved lane just south of Dotonbori, a couple of minutes from the neon. At its heart is a small temple yard, and in it a stone statue of the god Fudo, completely covered in green moss, with a basin of water and ladles in front.\n\nThis is the Mizukake Fudo, the water-splashing Fudo. People come to pray, scoop up a ladle of water and throw it over him. They've done it for so long, and so often, that he's grown a coat of thick moss, and his features have all but disappeared. In 1945 the air raids burned the temple's main hall to the ground. The statue survived.\n\nNow look along the lanes. There are two of them, stone-paved, about eighty metres long and about three metres wide. Since the Meiji era people have been coming to the temple, and the food stalls that served them grew into this alley of small restaurants and bars.\n\nHave a look at the signboards at the ends. The one at the west entrance was written by the comic actor Kanbi Fujiyama. The one at the east is by the storyteller Katsura Harudanji the third. Both are names Osaka loves.\n\nIn 2002 and again in 2003, fires tore through the lane. Under the building rules, a lane this narrow can't normally be rebuilt as it was. Tens of thousands of people signed in support, and it came back the same narrow width. That's the whole point of the place. Make it wider and you'd lose it.\n\nCome back after dark, especially if it's been raining. The lanterns come on, the stones shine, and it's as atmospheric as anywhere in the city. Then step back out to Dotonbori and its lights. The contrast is half the pleasure."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 113,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.668282,
+      "centroidLongitude": 135.5026104,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "History",
+        "After Dark",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "72537a52-4d97-5908-9cfb-4a9477260363",
+      "createdAt": "2026-12-03",
+      "title": "Tsutenkaku | 通天閣",
+      "shortDescription": "This is the second Tsutenkaku. The first was half Eiffel Tower, half Arc de Triomphe, and it was melted down for the war.",
+      "longDescription": "This is the second Tsutenkaku. The first was half Eiffel Tower, half Arc de Triomphe, and it was melted down for the war.\n\nShinsekai means the new world. It was laid out in 1912 with the north half modelled on Paris and the south half on Coney Island in New York. The first Tsutenkaku went up the same year, sixty-four metres tall: the top borrowed from the Eiffel Tower, the base from the Arc de Triomphe, and a cable car ran from it to Luna Park, the amusement park next door. In 1943 a fire badly damaged it, and instead of repairing it, the steel was taken away for the war effort.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tsutenkaku_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tsutenkaku_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tsutenkaku_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a508a243-1b45-58e3-8ac3-e05f019651e5",
+          "order": 0,
+          "title": "Tsutenkaku | 通天閣",
+          "caption": "In Shinsekai, on the street just north of the tower.",
+          "latitude": 34.652711,
+          "longitude": 135.5062843,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-tsutenkaku.mp3",
+          "audioDurationSeconds": 119,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-tsutenkaku_hero.webp",
+          "transcriptText": "This is the second Tsutenkaku. The first was half Eiffel Tower, half Arc de Triomphe, and it was melted down for the war.\n\nShinsekai, the street just north of the tower. In front of you, Tsutenkaku itself, eight-sided and steel, and on its side a big sign with the name of an electronics company. Round you, a whole district of fried-food restaurants, giant shop signs and neon.\n\nShinsekai means the new world. It was laid out in 1912 with the north half modelled on Paris and the south half on Coney Island in New York. The first Tsutenkaku went up the same year, sixty-four metres tall: the top borrowed from the Eiffel Tower, the base from the Arc de Triomphe, and a cable car ran from it to Luna Park, the amusement park next door. In 1943 a fire badly damaged it, and instead of repairing it, the steel was taken away for the war effort.\n\nAfter the war, local people campaigned to have it back. They formed a company, Tachu Naito designed a new tower, and it opened in 1956. Seventy years old this year. It stands a hundred and eight metres high, with the main observation deck at ninety-one.\n\nHave a look at the sign. Hitachi has sponsored it since 1957. And look at the lights at the very top: they change colour to give tomorrow's weather forecast.\n\nVery few cities rebuild a tower because the people asked. Tsutenkaku isn't the tallest building in Osaka, not by a long way. But it's the one that belongs to the neighbourhood, and it was put back up by the neighbourhood.\n\nIf you go up, find Billiken on the observation deck, a smiling little god of good luck. The original statue vanished after Luna Park closed, and a copy was made from an old photograph in 1979. Rub the soles of his feet. It's what everybody does, and they've rubbed them rather shiny."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 119,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.652711,
+      "centroidLongitude": 135.5062843,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "history",
+      "tags": [
+        "Tower",
+        "History",
+        "Viewpoint",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Tachū Naitō"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "83cf87a8-1af8-5f5a-9796-d920b8dda678",
+      "createdAt": "2026-12-03",
+      "title": "Chikatsu Asuka Museum | 大阪府立近つ飛鳥博物館",
+      "shortDescription": "Tadao Ando built this museum as a staircase. The building is the hillside, and you can climb all over it.",
+      "longDescription": "Tadao Ando built this museum as a staircase. The building is the hillside, and you can climb all over it.\n\nThe museum opened in 1994. Ando built it into the slope of the land, and set out its roof as one enormous, broad stair. It can work as an open-air theatre, and from the top you look out over the plum and cherry trees of the park.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-chikatsu-asuka-museum_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-chikatsu-asuka-museum_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-chikatsu-asuka-museum_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-chikatsu-asuka-museum_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-chikatsu-asuka-museum_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "844ce50c-cb6a-543f-b164-b7dc072c5759",
+          "order": 0,
+          "title": "Chikatsu Asuka Museum | 大阪府立近つ飛鳥博物館",
+          "caption": "In the Fudoki no Oka burial-mound park, at the foot of the museum's great stair roof.",
+          "latitude": 34.5035225,
+          "longitude": 135.6433197,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-chikatsu-asuka-museum.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-chikatsu-asuka-museum_hero.webp",
+          "transcriptText": "Tadao Ando built this museum as a staircase. The building is the hillside, and you can climb all over it.\n\nThis is the Chikatsu Asuka Fudoki no Oka, a park of ancient burial mounds in the hills south-east of Osaka, about an hour from the city. In front of you, a great flight of wide concrete steps, climbing up and away from you. That's the roof of the museum.\n\nThe museum opened in 1994. Ando built it into the slope of the land, and set out its roof as one enormous, broad stair. It can work as an open-air theatre, and from the top you look out over the plum and cherry trees of the park.\n\nThe stair is the clue to what the museum is about. This part of Osaka is thick with kofun, the ancient keyhole-shaped and round burial mounds of the early Japanese rulers, and in this area alone there are more than two hundred, along with the tombs of four emperors. The park around you protects a cluster of them from the sixth century. So Ando made a building that is itself a mound, a piece of raised ground with something precious inside.\n\nInside, it's dark and quiet, and it tells the story of that age of mounds, when the first Japanese state was taking shape around here.\n\nAnd here's the thing. Most museums ask you to look at the past. This one asks you to stand on it. You climb the building the way people once climbed the burial mounds around it, and from the top, the landscape suddenly makes sense.\n\nBefore you leave, walk the paths through the park to the old tombs themselves. Some have their stone burial chambers exposed, and you can peer inside. And if you've come in late winter, you're just in time for the plum blossom."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.5035225,
+      "centroidLongitude": 135.6433197,
+      "city": "Kanan",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Museum",
+        "History",
+        "Architecture",
+        "Contemporary",
+        "Designed by a Master",
+        "Tadao Ando"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5c712560-8cf7-59f3-8d42-36afc9421aa6",
+      "createdAt": "2026-12-03",
+      "title": "Namba Yasaka Shrine | 難波八阪神社",
+      "shortDescription": "Most shrines guard their gods behind a quiet wooden hall. This one put its god inside a lion's head twelve metres tall, with its mouth wide open.",
+      "longDescription": "Most shrines guard their gods behind a quiet wooden hall. This one put its god inside a lion's head twelve metres tall, with its mouth wide open.\n\nThe lion is called the Shishiden, the lion hall. It's about twelve metres high, eleven wide and ten deep, and it was finished in May 1974. It's also a shrine in its own right, holding the fierce, rough spirit of the god Susanoo, and its mouth doubles as a stage, where lion dances and performances take place at festival time.",
+      "makerId": "acccc87a-bf7d-585d-b183-750cce1730b9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-yasaka-shrine_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-yasaka-shrine_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-yasaka-shrine_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-yasaka-shrine_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-yasaka-shrine_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "62739271-5d12-5a68-abe3-278ce3a3726d",
+          "order": 0,
+          "title": "Namba Yasaka Shrine | 難波八阪神社",
+          "caption": "Just inside the torii gate, facing the giant lion's head.",
+          "latitude": 34.6617489,
+          "longitude": 135.4966824,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/osa-namba-yasaka-shrine.mp3",
+          "audioDurationSeconds": 147,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/osa-namba-yasaka-shrine_hero.webp",
+          "transcriptText": "Most shrines guard their gods behind a quiet wooden hall. This one put its god inside a lion's head twelve metres tall, with its mouth wide open.\n\nCome in through the torii gate from the street, and you'll see it at once. In front of you, a giant lion's face, brightly painted, with bulging eyes, heavy brows and a gaping mouth big enough to hold a stage. Which is exactly what's inside it.\n\nThe lion is called the Shishiden, the lion hall. It's about twelve metres high, eleven wide and ten deep, and it was finished in May 1974. It's also a shrine in its own right, holding the fierce, rough spirit of the god Susanoo, and its mouth doubles as a stage, where lion dances and performances take place at festival time.\n\nHere's why it's a lion. This part of Osaka was once the village of Namba, and lion dances to drive away evil were a long tradition here. So when the shrine came to rebuild, it took the lion as its symbol. The idea is that the great mouth swallows evil spirits and draws in victory, which is why students before exams and shopkeepers hoping for good trade come here to pray. At New Year and during the summer festival, the eyes light up.\n\nNobody knows when the shrine was founded. Tradition says a plague swept through this area in the days of the Emperor Nintoku, a god appeared, and the people began to worship him here. Then, in March 1945, the first great air raid on Osaka burned it to the ground. The main hall you see now was finished in 1974, at the same time as the lion.\n\nAnd that, if you ask me, is the interesting bit. The shrine could have rebuilt exactly what it had lost. Instead it set out to make something that would astonish the people of Osaka. A lion with a stage in its mouth, in a backstreet behind Namba, at a shrine whose own records go back to the eleventh century. That's Osaka all over: very old, and not in the least bit solemn about it.\n\nBefore you go, look round the grounds for the smaller shrines, including a little Inari shrine for business and harvests. And if you're in Osaka in January, come back on the third Sunday, for the tug of war. The rope is twisted into a serpent with eight heads and eight tails, the monster Susanoo slew in the old myth, and everyone takes hold of it."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 147,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.6617489,
+      "centroidLongitude": 135.4966824,
+      "city": "Osaka",
+      "country": "Japan",
+      "relatedTourIds": [],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "Iconic Landmark",
+        "Free to Visit"
       ],
       "priceUSD": 0
     }
