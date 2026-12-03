@@ -424,3 +424,4 @@ Full text for every one of them is in
 - [HANDOFF-261203-osaka.md](HANDOFF-261203-osaka.md) — **Osaka batch:** Atlas Studio OSA (85th studio) launches with 35 singles; 11 new architect tags; one place question (Tower of the Sun) for Edward.
 - [HANDOFF-261130-pin-batch.md](HANDOFF-261130-pin-batch.md) — **36-pin triage batch** from 23 Instagram creators (10 new); 12 place questions + 1 held post for Edward.
 - [HANDOFF-261203-pin-batch.md](HANDOFF-261203-pin-batch.md) — **11-pin triage batch** from 10 creators (3 new); 3 place questions for Edward.
+- [HANDOFF-261203-pin-batch-2.md](HANDOFF-261203-pin-batch-2.md) — **37-pin triage batch** (34 @scalienn architecture, 2 @innainlux, 1 @blessedarch); 9 new architect tags; 20 place questions + 2 pins held for map pins.

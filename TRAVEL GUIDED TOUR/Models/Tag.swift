@@ -259,6 +259,7 @@ enum Tag {
             "Emilio Stramucci", "Domenico Fontana",
             "Rafael Masó", "Guillem Bofill", "Fuses-Viader", "Martí Sureda", "Bruna Vila",
             "William Merrell Vories", "Togo Murano", "Hiroshi Hara", "Friedensreich Hundertwasser", "Takeo Yasui", "Hyōzō Sō", "Katsuhiko Endo", "Shinichiro Okada", "Tachū Naitō", "Nikken Sekkei", "Kajima Design",
+            "Louis Kahn", "Terunobu Fujimori", "Hiroshi Sugimoto", "Takeshi Hosaka", "Zhu Pei", "Yung Ho Chang", "Vector Architects", "Hugh Stubbins", "John Carl Warnecke",
         ]),
     ]
 
