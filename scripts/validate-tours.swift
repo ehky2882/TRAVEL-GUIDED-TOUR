@@ -435,6 +435,7 @@ let architectTags: Set<String> = [
     "Flavio Scano", "Jacques Couëlle",
     "Emilio Stramucci", "Domenico Fontana",
     "Rafael Masó", "Guillem Bofill", "Fuses-Viader", "Martí Sureda", "Bruna Vila",
+    "Louis Kahn", "Terunobu Fujimori", "Hiroshi Sugimoto", "Takeshi Hosaka", "Zhu Pei", "Yung Ho Chang", "Vector Architects", "Hugh Stubbins", "John Carl Warnecke",
 ]
 let validTags: Set<String> = placeTypeTags
     .union(themeTags).union(styleEraTags)

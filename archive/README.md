@@ -422,3 +422,4 @@ Full text for every one of them is in
 - [HANDOFF-261129-pin-batch.md](HANDOFF-261129-pin-batch.md) — **39-pin triage batch** from 36 creators (23 new), first Saint Lucia content; 14 place questions + 7 held posts for Edward.
 - [HANDOFF-261130-girona.md](HANDOFF-261130-girona.md) — **Girona batch:** Atlas Studio GRO (84th studio) launches with 34 singles; 5 new architect tags (Masó, Guillem Bofill, Fuses-Viader, Sureda, Bruna Vila); no place questions.
 - [HANDOFF-261130-pin-batch.md](HANDOFF-261130-pin-batch.md) — **36-pin triage batch** from 23 Instagram creators (10 new); 12 place questions + 1 held post for Edward.
+- [HANDOFF-261203-pin-batch.md](HANDOFF-261203-pin-batch.md) — **37-pin triage batch** (34 @scalienn architecture, 2 @innainlux, 1 @blessedarch); 9 new architect tags; 20 place questions + 2 pins held for map pins.
