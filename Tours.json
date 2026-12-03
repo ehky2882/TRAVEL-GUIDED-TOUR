@@ -9209,6 +9209,36 @@
       "avatarEmoji": "📷",
       "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
       "websiteURL": "https://www.instagram.com/philosophicallyinaccurate/"
+    },
+    {
+      "id": "AAAC30CB-E3ED-5B48-A542-FF2F45615421",
+      "displayName": "Instagram @wyrdstory",
+      "platform": "instagram",
+      "handle": "wyrdstory",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/wyrdstory/"
+    },
+    {
+      "id": "CB178176-7665-50AF-A283-2E6E8F86A30D",
+      "displayName": "Instagram @__offcuts__",
+      "platform": "instagram",
+      "handle": "__offcuts__",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/__offcuts__/"
+    },
+    {
+      "id": "4E977403-FE78-5B67-85F6-4F56CFD761E6",
+      "displayName": "Instagram @the.rume",
+      "platform": "instagram",
+      "handle": "the.rume",
+      "avatarURL": null,
+      "avatarEmoji": "📷",
+      "bio": "Instagram creator. These pins link to their posts; Dozent hosts none of this content.",
+      "websiteURL": "https://www.instagram.com/the.rume/"
     }
   ],
   "tours": [
@@ -28035,10 +28065,10 @@
         "a74ae6ca-257b-55b1-94e3-6923988e32e1",
         "D26C8F10-2186-5BA6-9AE1-DD9F4C4B70C9",
         "A8BD5943-D406-5F4E-8EDA-27B24CF33682",
+        "9A57FBFA-3904-5D97-BC2E-90CADDF6282F",
         "0237720a-584d-51f9-a07d-b7e145691878",
         "2046A8BD-9915-54C7-89AA-D2A53C883E00",
-        "A8B58E21-ECDC-5BC6-99CB-E5BC3E88EB0F",
-        "cff82c20-1041-4ec9-bdf3-7f530b0d1df2"
+        "A8B58E21-ECDC-5BC6-99CB-E5BC3E88EB0F"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -35565,10 +35595,10 @@
         "3535426b-5531-514f-924b-eb72e9a1c3e5",
         "25b59ce2-cbcf-5975-8ef4-fb65a16b4f0c",
         "acf1d709-1b60-5069-8e5d-bc001e1587fd",
+        "854BC58A-499C-5345-9DC6-1D8B65113AFB",
         "34C7F2FA-77CF-5280-BC69-DF231D6E2BF4",
         "b51f52e9-7304-5d50-9a6f-27fb70f6013d",
-        "E2F53E35-7208-5DF4-A94B-FE19A91C827D",
-        "8DBE5099-D3E9-5AB0-B361-78580B68530D"
+        "E2F53E35-7208-5DF4-A94B-FE19A91C827D"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -165102,14 +165132,14 @@
       "city": "Venice",
       "country": "Italy",
       "relatedTourIds": [
+        "C9BBD0F9-49E4-58CF-AACB-F98B36213228",
         "a42a5c17-b713-5676-b5b4-1bc602ff4611",
         "f569cf47-9621-5c66-8895-71e7ea22e83a",
         "e947bf9e-d324-5d18-afa7-f0f43ea024bc",
         "27eea851-bb35-5012-8076-f825aaf991cf",
         "7a73f6e6-37fd-5932-a7c4-051d09e15ede",
         "8d6a5371-7c18-56fd-a252-3b3dbf303947",
-        "fa7f3ef0-8b58-58be-b074-934bc0a36a9e",
-        "b0337534-4c7a-5e58-abf0-5328796a3fc8"
+        "fa7f3ef0-8b58-58be-b074-934bc0a36a9e"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -165171,7 +165201,7 @@
         "f8e6f7f5-daec-5b38-99fe-3fb0a4a42062",
         "6e5c2141-335e-567c-a538-9ce1e63c4bd1",
         "97e21598-dca4-5afb-b2f5-fff146cb3d2f",
-        "9a5cfe9e-1e4e-5134-a1ab-97ce5d98dbe0"
+        "C9BBD0F9-49E4-58CF-AACB-F98B36213228"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -165225,13 +165255,13 @@
       "country": "Italy",
       "relatedTourIds": [
         "5a47f190-128d-59e0-a8bb-b52b80bbcdd4",
+        "C9BBD0F9-49E4-58CF-AACB-F98B36213228",
         "b4942d20-3146-5770-863f-82227a82bbe6",
         "8a7957fb-3194-5427-8c9b-6a2eb40cb4bf",
         "8d6a5371-7c18-56fd-a252-3b3dbf303947",
         "97e21598-dca4-5afb-b2f5-fff146cb3d2f",
         "a42a5c17-b713-5676-b5b4-1bc602ff4611",
-        "fa7f3ef0-8b58-58be-b074-934bc0a36a9e",
-        "6e5c2141-335e-567c-a538-9ce1e63c4bd1"
+        "fa7f3ef0-8b58-58be-b074-934bc0a36a9e"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -165345,11 +165375,11 @@
         "f8e6f7f5-daec-5b38-99fe-3fb0a4a42062",
         "b4942d20-3146-5770-863f-82227a82bbe6",
         "fa7f3ef0-8b58-58be-b074-934bc0a36a9e",
+        "C9BBD0F9-49E4-58CF-AACB-F98B36213228",
         "a42a5c17-b713-5676-b5b4-1bc602ff4611",
         "4c1f9a2b-87ca-5bf8-98cb-f3bd9836361a",
         "27eea851-bb35-5012-8076-f825aaf991cf",
-        "8a7957fb-3194-5427-8c9b-6a2eb40cb4bf",
-        "97e21598-dca4-5afb-b2f5-fff146cb3d2f"
+        "8a7957fb-3194-5427-8c9b-6a2eb40cb4bf"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -165457,13 +165487,13 @@
       "country": "Italy",
       "relatedTourIds": [
         "9a5cfe9e-1e4e-5134-a1ab-97ce5d98dbe0",
+        "C9BBD0F9-49E4-58CF-AACB-F98B36213228",
         "f8e6f7f5-daec-5b38-99fe-3fb0a4a42062",
         "8a7957fb-3194-5427-8c9b-6a2eb40cb4bf",
         "a42a5c17-b713-5676-b5b4-1bc602ff4611",
         "b4942d20-3146-5770-863f-82227a82bbe6",
         "5a47f190-128d-59e0-a8bb-b52b80bbcdd4",
-        "b4f8f166-0863-56f0-bff8-44dda0b708a5",
-        "b0337534-4c7a-5e58-abf0-5328796a3fc8"
+        "b4f8f166-0863-56f0-bff8-44dda0b708a5"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -166577,7 +166607,7 @@
         "97e21598-dca4-5afb-b2f5-fff146cb3d2f",
         "27eea851-bb35-5012-8076-f825aaf991cf",
         "7a73f6e6-37fd-5932-a7c4-051d09e15ede",
-        "5a47f190-128d-59e0-a8bb-b52b80bbcdd4"
+        "C9BBD0F9-49E4-58CF-AACB-F98B36213228"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -167056,9 +167086,9 @@
         "5a47f190-128d-59e0-a8bb-b52b80bbcdd4",
         "f8e6f7f5-daec-5b38-99fe-3fb0a4a42062",
         "97e21598-dca4-5afb-b2f5-fff146cb3d2f",
+        "C9BBD0F9-49E4-58CF-AACB-F98B36213228",
         "37f20d89-88ab-523e-a780-59653982d91b",
-        "6a0e6f0e-54fd-5140-8ebb-44b5c4d60512",
-        "8a7957fb-3194-5427-8c9b-6a2eb40cb4bf"
+        "6a0e6f0e-54fd-5140-8ebb-44b5c4d60512"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -184175,6 +184205,7 @@
       "city": "Vatican City",
       "country": "Vatican City",
       "relatedTourIds": [
+        "56187D9D-655F-5ED3-A2F6-99F6B81FFB87",
         "D5B3F406-FB01-56E1-AE02-6F22DAF756E1"
       ],
       "primaryCategory": "sacredSites",
@@ -195271,9 +195302,9 @@
         "9F09BDB3-A55F-517E-A6C3-DE5B3E90BDCE",
         "75D43585-573A-591F-A3BD-B8C1317BC04A",
         "7F811B66-87F2-5D49-BBCF-1F7CDC5DEE09",
+        "9A57FBFA-3904-5D97-BC2E-90CADDF6282F",
         "B2A617C7-0C30-5669-A6F6-68A6FEA1F66B",
-        "CBC57616-48B2-516D-A88E-990D358AAC8F",
-        "F222A22E-5428-58B3-B6F5-A91D5FD3EB88"
+        "CBC57616-48B2-516D-A88E-990D358AAC8F"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -195549,9 +195580,9 @@
         "CF8CEBE1-37B9-56A0-B234-2CA273FCC54F",
         "DFA2826D-4DDB-5182-BE74-B25403D25286",
         "E4527844-D413-5318-A922-2C0975CC5C93",
+        "9A57FBFA-3904-5D97-BC2E-90CADDF6282F",
         "75D43585-573A-591F-A3BD-B8C1317BC04A",
-        "B52D549B-A6A0-5081-BD62-723F020D8ED7",
-        "A8ED3B51-B046-52C8-AF31-15AF7301BD0D"
+        "B52D549B-A6A0-5081-BD62-723F020D8ED7"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -195886,8 +195917,8 @@
         "91DDC184-A7B2-522A-BF50-F5EADF74A4B3",
         "B09550D0-F5A0-5D86-9D53-630344672923",
         "C0C881B8-CD40-53E8-8F2D-C9CB7C262480",
-        "2046A8BD-9915-54C7-89AA-D2A53C883E00",
-        "E4527844-D413-5318-A922-2C0975CC5C93"
+        "9A57FBFA-3904-5D97-BC2E-90CADDF6282F",
+        "2046A8BD-9915-54C7-89AA-D2A53C883E00"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -198166,7 +198197,8 @@
       "relatedTourIds": [
         "0DDB900E-36DD-5C72-8484-FAC4675570EA",
         "99B77670-2E72-5193-8EE7-1F26E2D3408C",
-        "8C948D53-E336-5AD5-8D57-35223CF3E6DA"
+        "8C948D53-E336-5AD5-8D57-35223CF3E6DA",
+        "56187D9D-655F-5ED3-A2F6-99F6B81FFB87"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -234434,9 +234466,9 @@
         "E4527844-D413-5318-A922-2C0975CC5C93",
         "2046A8BD-9915-54C7-89AA-D2A53C883E00",
         "C0C881B8-CD40-53E8-8F2D-C9CB7C262480",
+        "9A57FBFA-3904-5D97-BC2E-90CADDF6282F",
         "F56D91DC-FBC5-5F76-8D42-3E7A5521351C",
-        "B09550D0-F5A0-5D86-9D53-630344672923",
-        "2A8B3CA5-3203-5DDB-BF2C-13FC58075CCF"
+        "B09550D0-F5A0-5D86-9D53-630344672923"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -235334,7 +235366,8 @@
       "city": "Ghent",
       "country": "Belgium",
       "relatedTourIds": [
-        "F3096AFE-1BA6-5198-86CA-D089A8646296"
+        "F3096AFE-1BA6-5198-86CA-D089A8646296",
+        "62013420-E374-5FD1-AEBD-FDB6D10A0E03"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -254375,8 +254408,8 @@
         "a42a5c17-b713-5676-b5b4-1bc602ff4611",
         "C8683190-CCF6-5E5A-AE2E-0E672D93D4A6",
         "f8e6f7f5-daec-5b38-99fe-3fb0a4a42062",
-        "b4942d20-3146-5770-863f-82227a82bbe6",
-        "bf566d16-1a1b-5efa-8928-828ad46c9f5a"
+        "C9BBD0F9-49E4-58CF-AACB-F98B36213228",
+        "b4942d20-3146-5770-863f-82227a82bbe6"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -304658,10 +304691,10 @@
         "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED",
         "540F1884-2069-5F7C-AE17-2A47D2970BD3",
         "47D6BE4A-0E3B-5472-BFC2-D4583994AF31",
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A",
         "6CB6EE7D-4D91-5153-B22B-FA7511C30CDE",
-        "9386C08F-FCCB-561D-8054-61BB658CA69C",
-        "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08"
+        "9386C08F-FCCB-561D-8054-61BB658CA69C"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -308003,10 +308036,10 @@
         "404749A2-C5F1-505E-9305-10A9E07E0642",
         "926F7B70-4A38-5CCB-810B-0F368C70BE1E",
         "DC1A8FF9-868F-58C5-B2FB-1B7544DF6F73",
+        "39AE3884-B23F-504A-B037-7A48ABB8ACAE",
         "C8333E05-A5E0-5C56-AB37-9CB5299E8057",
         "6D37E1F5-0083-5F5C-9364-EE17AC1C5CCB",
-        "88303108-7CBE-5F31-B1A4-555A857DA5EE",
-        "a9e4d343-8115-57ff-a68b-e5fa3cbda6f9"
+        "88303108-7CBE-5F31-B1A4-555A857DA5EE"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -309555,7 +309588,7 @@
         "f6522bbd-ca9b-5fba-9596-ef255c2ce6b0",
         "04413D73-0775-5D97-8946-7FAE009DC00B",
         "404749A2-C5F1-505E-9305-10A9E07E0642",
-        "35372ae3-7c41-5daf-9be4-b7f51fa04562"
+        "39AE3884-B23F-504A-B037-7A48ABB8ACAE"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -310557,12 +310590,12 @@
       "relatedTourIds": [
         "04413D73-0775-5D97-8946-7FAE009DC00B",
         "404749A2-C5F1-505E-9305-10A9E07E0642",
+        "39AE3884-B23F-504A-B037-7A48ABB8ACAE",
         "DC1A8FF9-868F-58C5-B2FB-1B7544DF6F73",
         "C8333E05-A5E0-5C56-AB37-9CB5299E8057",
         "678E9EB5-7B0E-5527-A3FA-E6ED3E4E6095",
         "88303108-7CBE-5F31-B1A4-555A857DA5EE",
-        "6D37E1F5-0083-5F5C-9364-EE17AC1C5CCB",
-        "f6522bbd-ca9b-5fba-9596-ef255c2ce6b0"
+        "6D37E1F5-0083-5F5C-9364-EE17AC1C5CCB"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -310987,12 +311020,12 @@
       "relatedTourIds": [
         "04413D73-0775-5D97-8946-7FAE009DC00B",
         "926F7B70-4A38-5CCB-810B-0F368C70BE1E",
+        "39AE3884-B23F-504A-B037-7A48ABB8ACAE",
         "678E9EB5-7B0E-5527-A3FA-E6ED3E4E6095",
         "DC1A8FF9-868F-58C5-B2FB-1B7544DF6F73",
         "C8333E05-A5E0-5C56-AB37-9CB5299E8057",
         "35372ae3-7c41-5daf-9be4-b7f51fa04562",
-        "88303108-7CBE-5F31-B1A4-555A857DA5EE",
-        "6D37E1F5-0083-5F5C-9364-EE17AC1C5CCB"
+        "88303108-7CBE-5F31-B1A4-555A857DA5EE"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -311252,6 +311285,7 @@
         "DC1A8FF9-868F-58C5-B2FB-1B7544DF6F73",
         "88303108-7CBE-5F31-B1A4-555A857DA5EE",
         "8037F083-7212-5EE8-A21F-E9EE8AC1BCF5",
+        "39AE3884-B23F-504A-B037-7A48ABB8ACAE",
         "C8333E05-A5E0-5C56-AB37-9CB5299E8057"
       ],
       "primaryCategory": "architecture",
@@ -311976,7 +312010,7 @@
         "3CD61831-C4FB-5821-B59B-54783CC605DD",
         "540F1884-2069-5F7C-AE17-2A47D2970BD3",
         "03C7EBB9-1C45-5F0F-AACD-ADA83016445A",
-        "97708375-EBDC-5771-BF32-0583BE6D2960"
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -312083,8 +312117,8 @@
         "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A",
         "DE9CF736-C03D-5B67-9403-0D7F255C12BD",
         "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
-        "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
-        "3CD61831-C4FB-5821-B59B-54783CC605DD"
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
+        "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -312182,12 +312216,12 @@
       "relatedTourIds": [
         "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
         "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "AED402F2-901A-560D-B52E-1EB7CEE7963C",
         "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
         "FFAB71AF-00DC-5AD3-B400-ED1B1867CCB3",
         "F0BD78FA-5BEE-5E6E-8764-8651B4E11435",
-        "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A",
-        "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED"
+        "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -312294,8 +312328,8 @@
         "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED",
         "E072CB68-BB8B-5C5E-B852-AC270011BEE9",
         "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
-        "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
-        "540F1884-2069-5F7C-AE17-2A47D2970BD3"
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
+        "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -312455,9 +312489,9 @@
         "E072CB68-BB8B-5C5E-B852-AC270011BEE9",
         "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
         "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A",
-        "9386C08F-FCCB-561D-8054-61BB658CA69C",
-        "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91"
+        "9386C08F-FCCB-561D-8054-61BB658CA69C"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -312996,8 +313030,8 @@
         "D2B4FD02-1787-5702-A037-760888088C1F",
         "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
         "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
-        "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED",
-        "E072CB68-BB8B-5C5E-B852-AC270011BEE9"
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
+        "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -313449,11 +313483,11 @@
         "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
         "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED",
         "E072CB68-BB8B-5C5E-B852-AC270011BEE9",
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
         "AED402F2-901A-560D-B52E-1EB7CEE7963C",
         "0BE05D85-2AD2-55FF-B5BA-4F1B9A5CAD28",
-        "4A123D99-DEEC-5CF4-9BAE-06E7F218C49C",
-        "8B2D99AD-BF9E-58B3-A0B9-A7493AD673A2"
+        "4A123D99-DEEC-5CF4-9BAE-06E7F218C49C"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -313500,14 +313534,14 @@
       "city": "Taipei",
       "country": "Taiwan",
       "relatedTourIds": [
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
         "97708375-EBDC-5771-BF32-0583BE6D2960",
         "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
         "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
         "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A",
         "AB2EFA25-867B-59EF-B624-9EF7D0E9F015",
-        "682CC3DE-0E3F-57A9-82C6-09D77DDEA61A",
-        "47D6BE4A-0E3B-5472-BFC2-D4583994AF31"
+        "682CC3DE-0E3F-57A9-82C6-09D77DDEA61A"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -313663,13 +313697,13 @@
       "country": "Taiwan",
       "relatedTourIds": [
         "F8C20260-5176-5532-8E47-E8B219C53D80",
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
         "3CD61831-C4FB-5821-B59B-54783CC605DD",
         "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
         "540F1884-2069-5F7C-AE17-2A47D2970BD3",
         "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
-        "0FB50DA8-303B-5526-9B48-52EF03AB2FEF",
-        "EFBE619A-9915-5A71-BDE8-474A9FC41A00"
+        "0FB50DA8-303B-5526-9B48-52EF03AB2FEF"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -313776,8 +313810,8 @@
         "8B2D99AD-BF9E-58B3-A0B9-A7493AD673A2",
         "03C7EBB9-1C45-5F0F-AACD-ADA83016445A",
         "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
-        "AB2EFA25-867B-59EF-B624-9EF7D0E9F015",
-        "3CD61831-C4FB-5821-B59B-54783CC605DD"
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
+        "AB2EFA25-867B-59EF-B624-9EF7D0E9F015"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -313830,8 +313864,8 @@
         "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED",
         "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A",
         "AED402F2-901A-560D-B52E-1EB7CEE7963C",
-        "4A123D99-DEEC-5CF4-9BAE-06E7F218C49C",
-        "FFAB71AF-00DC-5AD3-B400-ED1B1867CCB3"
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
+        "4A123D99-DEEC-5CF4-9BAE-06E7F218C49C"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -313934,12 +313968,12 @@
       "relatedTourIds": [
         "AB2EFA25-867B-59EF-B624-9EF7D0E9F015",
         "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED",
         "F0BD78FA-5BEE-5E6E-8764-8651B4E11435",
         "FFAB71AF-00DC-5AD3-B400-ED1B1867CCB3",
         "540F1884-2069-5F7C-AE17-2A47D2970BD3",
-        "682CC3DE-0E3F-57A9-82C6-09D77DDEA61A",
-        "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91"
+        "682CC3DE-0E3F-57A9-82C6-09D77DDEA61A"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -314046,8 +314080,8 @@
         "FFAB71AF-00DC-5AD3-B400-ED1B1867CCB3",
         "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED",
         "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
-        "0BE05D85-2AD2-55FF-B5BA-4F1B9A5CAD28",
-        "03C7EBB9-1C45-5F0F-AACD-ADA83016445A"
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
+        "0BE05D85-2AD2-55FF-B5BA-4F1B9A5CAD28"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -314538,11 +314572,11 @@
         "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
         "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
         "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "E072CB68-BB8B-5C5E-B852-AC270011BEE9",
         "AED402F2-901A-560D-B52E-1EB7CEE7963C",
         "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A",
-        "8B2D99AD-BF9E-58B3-A0B9-A7493AD673A2",
-        "64027A52-09AF-5332-9F76-B09AF90F2C8D"
+        "8B2D99AD-BF9E-58B3-A0B9-A7493AD673A2"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -316471,8 +316505,8 @@
         "04413D73-0775-5D97-8946-7FAE009DC00B",
         "f4ce5978-958d-572f-8280-f4b06e9266b1",
         "62ce120d-8f20-514c-b657-fcf679eab005",
-        "d45f87a0-f5ae-5b56-9521-ab36ac1ebe57",
-        "efb1cd84-1608-5b75-b8b3-0550a40ddca4"
+        "39AE3884-B23F-504A-B037-7A48ABB8ACAE",
+        "d45f87a0-f5ae-5b56-9521-ab36ac1ebe57"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -323570,12 +323604,12 @@
       "relatedTourIds": [
         "2AAEFBE6-C682-5C6D-9473-2AA5447C4A06",
         "04413D73-0775-5D97-8946-7FAE009DC00B",
+        "39AE3884-B23F-504A-B037-7A48ABB8ACAE",
         "926F7B70-4A38-5CCB-810B-0F368C70BE1E",
         "C8333E05-A5E0-5C56-AB37-9CB5299E8057",
         "b344b334-4402-55c1-808a-a192e52effc7",
         "404749A2-C5F1-505E-9305-10A9E07E0642",
-        "efb1cd84-1608-5b75-b8b3-0550a40ddca4",
-        "678E9EB5-7B0E-5527-A3FA-E6ED3E4E6095"
+        "efb1cd84-1608-5b75-b8b3-0550a40ddca4"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -338491,6 +338525,7 @@
       "country": "Taiwan",
       "relatedTourIds": [
         "7DF38272-DD15-5570-A60C-D2C96BC3DD3D",
+        "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
         "01B9B3AC-28A3-53C9-B46D-698C3F167E68",
         "AED402F2-901A-560D-B52E-1EB7CEE7963C"
       ],
@@ -393927,14 +393962,14 @@
       "city": "Hong Kong",
       "country": "Hong Kong",
       "relatedTourIds": [
+        "9A57FBFA-3904-5D97-BC2E-90CADDF6282F",
         "CBD47DD7-FB61-5573-ACF6-0B50285B05EA",
         "CC02631C-2F23-5C18-BF3F-4738A5CA8C59",
         "A29432D1-5978-5FBE-A067-708EA7B76EA4",
         "7F811B66-87F2-5D49-BBCF-1F7CDC5DEE09",
         "44bee7a9-b1b0-4134-b7e4-fd3fcabcebb6",
         "CF8CEBE1-37B9-56A0-B234-2CA273FCC54F",
-        "da6ea66e-06d3-5fba-926f-4c66bd22ae83",
-        "94d76582-c137-52c7-8992-afdde8c00806"
+        "da6ea66e-06d3-5fba-926f-4c66bd22ae83"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -393982,13 +394017,13 @@
       "country": "Hong Kong",
       "relatedTourIds": [
         "a74ae6ca-257b-55b1-94e3-6923988e32e1",
+        "9A57FBFA-3904-5D97-BC2E-90CADDF6282F",
         "A29432D1-5978-5FBE-A067-708EA7B76EA4",
         "6D5D2DCF-4224-57E2-907D-4C94371F124A",
         "B09550D0-F5A0-5D86-9D53-630344672923",
         "2046A8BD-9915-54C7-89AA-D2A53C883E00",
         "D6FD92CD-C121-58EE-A4B6-6B77A24A0588",
-        "85c45729-4f5e-5e08-b57f-eedc8e2ebe72",
-        "1ADE5046-7D6A-5D9D-BEA5-13687FDD4278"
+        "85c45729-4f5e-5e08-b57f-eedc8e2ebe72"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -443565,12 +443600,12 @@
       "relatedTourIds": [
         "F67B46D2-DD17-5FD0-BA59-F0143A0BD682",
         "4BC27710-1D95-56ED-A2F1-92F10C6DD1E1",
+        "A4AFE16E-C8AF-559F-BBB7-E3EE07EFA5E3",
         "5784A22E-7B69-5CA9-ABCA-E5AEB2F8AF7F",
         "CE8D05FA-7B8B-5AD1-BC8F-BB39847F584F",
         "4EBD63F9-5F28-5B0B-A6A2-B82B23042C41",
         "E8B5B5A2-3972-576D-9848-9EFBD5DC3742",
-        "92900A1E-5F05-5894-9042-44FFEF9F64CB",
-        "A3B59914-35AC-5EF7-A431-D762A5A86247"
+        "92900A1E-5F05-5894-9042-44FFEF9F64CB"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -446791,6 +446826,7 @@
       "city": "Ghent",
       "country": "Belgium",
       "relatedTourIds": [
+        "62013420-E374-5FD1-AEBD-FDB6D10A0E03",
         "45B437FA-5D5B-5909-B0C5-227BECA0F6F2"
       ],
       "primaryCategory": "visualArt",
@@ -447273,6 +447309,7 @@
       "city": "Vatican City",
       "country": "Vatican City",
       "relatedTourIds": [
+        "56187D9D-655F-5ED3-A2F6-99F6B81FFB87",
         "4CC5146E-1426-5229-A175-A2BBB86BECC9"
       ],
       "primaryCategory": "visualArt",
@@ -447800,6 +447837,7 @@
       "city": "Vatican City",
       "country": "Vatican City",
       "relatedTourIds": [
+        "56187D9D-655F-5ED3-A2F6-99F6B81FFB87",
         "AB78F26F-A64F-590F-B89C-ECE5DCCB4CA7"
       ],
       "primaryCategory": "visualArt",
@@ -447860,6 +447898,588 @@
         "Museum",
         "Crime",
         "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "56187D9D-655F-5ED3-A2F6-99F6B81FFB87",
+      "createdAt": "2026-12-03",
+      "title": "The Last Judgment, Sistine Chapel",
+      "shortDescription": "A post by @wyrdstory on Instagram.",
+      "longDescription": "A Vatican official called this painting obscene. Michelangelo painted him into hell — with donkey ears. He complained to the Pope. The Pope said: I have no power in hell. 🤍 If somebody in your family ever answered an insult with their work instead of their mouth — this painting is for them. Comment PREVIEW to see someone you love painted like this — free. The Last Judgment, Michelangelo, 1536–1541, the altar wall of the Sistine Chapel, Vatican City. Christ in the middle, arm raised, the moment before the verdict; his mother beside him, turning away, because she can no longer plead. Peter holding out his keys. Below him Bartholomew, skinned alive, a knife in one hand and his own skin in the other — and the face on that skin is not the saint's. Most scholars say it is Michelangelo's own, first spotted in 1925. In 1534 Pope Clement VII ordered the wall and died; Paul III made him finish it — five years on a scaffold. Before it was done the Pope came to look with his master of ceremonies, Biagio da Cesena, who said it belonged in a bathhouse, not a chapel. Michelangelo painted him in at once: bottom right corner, Minos, judge of the damned, donkey ears, a snake wound around him. Biagio ran to the Pope; the Pope, the story goes, said his power did not reach into hell. The portrait stayed. The year Michelangelo died the Church ordered the nudes covered and Daniele da Volterra painted the loincloths and Catherine's green dress — Rome called him the breeches-maker. The restorers of the 1990s scrubbed off four centuries of candle smoke, took some breeches off and left the oldest. He put his enemy in hell and himself in a dead man's skin. Nearly five hundred years of popes — not one has painted either out. Someone's birthday coming up? See them painted into a masterpiece — free portraits. Details in description, first comment and bio. Follow — you may not see this page again. We do a new painting every day. 🤍 Music: \"Clair de Lune\" (Debussy; Mike Block, Meta Sound Collection) #michelangelo #lastjudgment #sistinechapel #vatican #arthistory #artexplained #renaissance #fresco #painting #rome",
+      "makerId": "AAAC30CB-E3ED-5B48-A542-FF2F45615421",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/last-judgment-sistine-chapel-wyrdstory_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DehxS1IDdJx/",
+      "sourceAuthor": "@wyrdstory",
+      "stops": [
+        {
+          "id": "0063FF52-6A19-55B6-871C-5202BFEFF932",
+          "order": 0,
+          "title": "The Last Judgment, Sistine Chapel",
+          "caption": "A Vatican official called this painting obscene. Michelangelo painted him into hell — with donkey ears. He complained to the Pope. The Pope said: I have no power in hell. 🤍 If somebody in your family ever answered an insult with their work instead of their mouth — this painting is for them. Comment PREVIEW to see someone you love painted like this — free. The Last Judgment, Michelangelo, 1536–1541, the altar wall of the Sistine Chapel, Vatican City. Christ in the middle, arm raised, the moment before the verdict; his mother beside him, turning away, because she can no longer plead. Peter holding out his keys. Below him Bartholomew, skinned alive, a knife in one hand and his own skin in the other — and the face on that skin is not the saint's. Most scholars say it is Michelangelo's own, first spotted in 1925. In 1534 Pope Clement VII ordered the wall and died; Paul III made him finish it — five years on a scaffold. Before it was done the Pope came to look with his master of ceremonies, Biagio da Cesena, who said it belonged in a bathhouse, not a chapel. Michelangelo painted him in at once: bottom right corner, Minos, judge of the damned, donkey ears, a snake wound around him. Biagio ran to the Pope; the Pope, the story goes, said his power did not reach into hell. The portrait stayed. The year Michelangelo died the Church ordered the nudes covered and Daniele da Volterra painted the loincloths and Catherine's green dress — Rome called him the breeches-maker. The restorers of the 1990s scrubbed off four centuries of candle smoke, took some breeches off and left the oldest. He put his enemy in hell and himself in a dead man's skin. Nearly five hundred years of popes — not one has painted either out. Someone's birthday coming up? See them painted into a masterpiece — free portraits. Details in description, first comment and bio. Follow — you may not see this page again. We do a new painting every day. 🤍 Music: \"Clair de Lune\" (Debussy; Mike Block, Meta Sound Collection) #michelangelo #lastjudgment #sistinechapel #vatican #arthistory #artexplained #renaissance #fresco #painting #rome",
+          "latitude": 41.90293,
+          "longitude": 12.4544,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/last-judgment-sistine-chapel-wyrdstory_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 41.90293,
+      "centroidLongitude": 12.4544,
+      "city": "Vatican City",
+      "country": "Vatican City",
+      "relatedTourIds": [
+        "4CC5146E-1426-5229-A175-A2BBB86BECC9",
+        "AB78F26F-A64F-590F-B89C-ECE5DCCB4CA7",
+        "8C948D53-E336-5AD5-8D57-35223CF3E6DA",
+        "D5B3F406-FB01-56E1-AE02-6F22DAF756E1"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Religious Building",
+        "Faith",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Michelangelo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "62013420-E374-5FD1-AEBD-FDB6D10A0E03",
+      "createdAt": "2026-12-03",
+      "title": "The Ghent Altarpiece, St Bavo's Cathedral",
+      "shortDescription": "A post by @wyrdstory on Instagram.",
+      "longDescription": "Hitler stole this painting. Napoleon stole it first. It is the most stolen painting in the world — and a piece of it has been missing since 1934. 🤍 If somebody in your family kept the faith through a war — or kept looking for something everyone else gave up on — this painting is for them. Comment PREVIEW to see someone you love painted like this — free. The Ghent Altarpiece, Hubert and Jan van Eyck, 1432, Saint Bavo's Cathedral, Ghent. The Lamb of God on an altar, bleeding into a chalice and not flinching; above it the dove of the Holy Spirit with light falling on everyone; below it the Fountain of Life running toward you; and everyone has come — prophets and patriarchs on the left, the apostles and the clergy in red on the right, the martyrs and the holy virgins with their palms behind, and on the horizon the Holy City, drawn from real towers. Guinness World Records lists it as the most stolen painting: 13 crimes, 7 thefts. The French army carried it to Paris in 1794; the wings were sold off to Berlin and the Treaty of Versailles ordered Germany to give them back. In April 1934 a thief took the bottom-left panel, the Just Judges, and demanded a million Belgian francs; Belgium would not pay; the chief suspect died that November saying \"I alone know where the Mystic Lamb is\" — and it has never been found. A copy hangs in its place. In 1942 Hitler had it seized and hidden in a Bavarian castle, then in an Austrian salt mine; in the last days of the war eight 500-kilo bombs were brought into the mine to blow it up, the miners carried them out at night, and in May 1945 the Monuments Men walked in. And in 2019, under centuries of overpaint, restorers found the Lamb's original face: eyes that look straight at you. Someone's birthday coming up? See them painted into a masterpiece — free portraits. Details in description, first comment and bio. Follow — you may not see this page again. We do a new painting every day. 🤍 Music: \"Jupiter Hymn (from The Planets by Holst)\" (Mike Block, Meta Sound Collection) #vaneyck #ghentaltarpiece #mysticlamb #arthistory #artexplained #painting #ghent #monumentsmen #ww2history #lambofgod",
+      "makerId": "AAAC30CB-E3ED-5B48-A542-FF2F45615421",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/ghent-altarpiece-wyrdstory_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DekWSDzjzv3/",
+      "sourceAuthor": "@wyrdstory",
+      "stops": [
+        {
+          "id": "84E3DED0-24FA-5462-8CD9-DCACB83A751C",
+          "order": 0,
+          "title": "The Ghent Altarpiece, St Bavo's Cathedral",
+          "caption": "Hitler stole this painting. Napoleon stole it first. It is the most stolen painting in the world — and a piece of it has been missing since 1934. 🤍 If somebody in your family kept the faith through a war — or kept looking for something everyone else gave up on — this painting is for them. Comment PREVIEW to see someone you love painted like this — free. The Ghent Altarpiece, Hubert and Jan van Eyck, 1432, Saint Bavo's Cathedral, Ghent. The Lamb of God on an altar, bleeding into a chalice and not flinching; above it the dove of the Holy Spirit with light falling on everyone; below it the Fountain of Life running toward you; and everyone has come — prophets and patriarchs on the left, the apostles and the clergy in red on the right, the martyrs and the holy virgins with their palms behind, and on the horizon the Holy City, drawn from real towers. Guinness World Records lists it as the most stolen painting: 13 crimes, 7 thefts. The French army carried it to Paris in 1794; the wings were sold off to Berlin and the Treaty of Versailles ordered Germany to give them back. In April 1934 a thief took the bottom-left panel, the Just Judges, and demanded a million Belgian francs; Belgium would not pay; the chief suspect died that November saying \"I alone know where the Mystic Lamb is\" — and it has never been found. A copy hangs in its place. In 1942 Hitler had it seized and hidden in a Bavarian castle, then in an Austrian salt mine; in the last days of the war eight 500-kilo bombs were brought into the mine to blow it up, the miners carried them out at night, and in May 1945 the Monuments Men walked in. And in 2019, under centuries of overpaint, restorers found the Lamb's original face: eyes that look straight at you. Someone's birthday coming up? See them painted into a masterpiece — free portraits. Details in description, first comment and bio. Follow — you may not see this page again. We do a new painting every day. 🤍 Music: \"Jupiter Hymn (from The Planets by Holst)\" (Mike Block, Meta Sound Collection) #vaneyck #ghentaltarpiece #mysticlamb #arthistory #artexplained #painting #ghent #monumentsmen #ww2history #lambofgod",
+          "latitude": 51.052979,
+          "longitude": 3.727161,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/ghent-altarpiece-wyrdstory_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 51.052979,
+      "centroidLongitude": 3.727161,
+      "city": "Ghent",
+      "country": "Belgium",
+      "relatedTourIds": [
+        "F3096AFE-1BA6-5198-86CA-D089A8646296",
+        "45B437FA-5D5B-5909-B0C5-227BECA0F6F2"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Art",
+        "Religious Building",
+        "Gothic",
+        "Crime",
+        "War"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "68C1BEF3-493D-548E-BD23-17B319DAF4C6",
+      "createdAt": "2026-12-03",
+      "title": "Restaurant A",
+      "shortDescription": "A post by @nom_life on Instagram.",
+      "longDescription": "The most single most creative dinner we’ve had— at 2 Michelin Star at @restaurant.a_taipei lead by Chef @alainh001 — even with 15 courses we didn’t know what to expect at any point~ Can’t wait to see what Chef Huang cooks up next time. 🫶🏼 Our first Michelin ☆ meal in Taiwan too!! 📍: @restaurant.a_taipei 106, Taiwan, Taipei City, Da’an District, Zhongxiao E Rd 282號四樓新光三越Diamond Towers 二館4樓 #taipei #taiwan #michelinstar",
+      "makerId": "CD88C51E-DA9E-5566-AB16-EB5EF3D4D35C",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/restaurant-a-nomlife_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgWgEKVsEQD/",
+      "sourceAuthor": "@nom_life",
+      "stops": [
+        {
+          "id": "BC3FE311-C292-594F-BFA0-69BB3757DE35",
+          "order": 0,
+          "title": "Restaurant A",
+          "caption": "The most single most creative dinner we’ve had— at 2 Michelin Star at @restaurant.a_taipei lead by Chef @alainh001 — even with 15 courses we didn’t know what to expect at any point~ Can’t wait to see what Chef Huang cooks up next time. 🫶🏼 Our first Michelin ☆ meal in Taiwan too!! 📍: @restaurant.a_taipei 106, Taiwan, Taipei City, Da’an District, Zhongxiao E Rd 282號四樓新光三越Diamond Towers 二館4樓 #taipei #taiwan #michelinstar",
+          "latitude": 25.04138,
+          "longitude": 121.54209,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/restaurant-a-nomlife_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 25.04138,
+      "centroidLongitude": 121.54209,
+      "city": "Taipei",
+      "country": "Taiwan",
+      "relatedTourIds": [
+        "A3774A02-6097-556F-B57A-9F47DF8F1B7A",
+        "A19ED734-A8F3-5B66-9D02-FBFE4F28DF08",
+        "F8C20260-5176-5532-8E47-E8B219C53D80",
+        "88B6FE57-B29F-5FB0-AAFA-75BAF58851ED",
+        "3EB975D3-8AB9-5013-AE6D-59AAAEEAFD91",
+        "682CC3DE-0E3F-57A9-82C6-09D77DDEA61A",
+        "84CAFF4D-7E8C-5188-B0E2-66B8C41B1D9A",
+        "E072CB68-BB8B-5C5E-B852-AC270011BEE9"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Food",
+        "Venue",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2496BA54-D889-5DA3-9D89-E02AF5EE157B",
+      "createdAt": "2026-12-03",
+      "title": "Punta Pite",
+      "shortDescription": "A post by @__offcuts__ on Instagram.",
+      "longDescription": "Punta Pite is a coastal path by landscape architect Teresa Moller, made with granite found on site. Its precision comes from how little it adds to the headland. #PuntaPite #TeresaMoller #LandscapeArchitecture #CoastalDesign",
+      "makerId": "CB178176-7665-50AF-A283-2E6E8F86A30D",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/punta-pite-offcuts_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgRiLRGyPjQ/",
+      "sourceAuthor": "@__offcuts__",
+      "stops": [
+        {
+          "id": "5C5752FF-CCAC-57D2-ACD2-23E40AB52DA6",
+          "order": 0,
+          "title": "Punta Pite",
+          "caption": "Punta Pite is a coastal path by landscape architect Teresa Moller, made with granite found on site. Its precision comes from how little it adds to the headland. #PuntaPite #TeresaMoller #LandscapeArchitecture #CoastalDesign",
+          "latitude": -32.49974,
+          "longitude": -71.46469,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/punta-pite-offcuts_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": -32.49974,
+      "centroidLongitude": -71.46469,
+      "city": "Zapallar",
+      "country": "Chile",
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Green Escape",
+        "Waterfront",
+        "Viewpoint",
+        "Designed by a Master"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2CEAF1B6-A7E0-54A2-9592-1B76F8FAA979",
+      "createdAt": "2026-12-03",
+      "title": "Atomic Bomb Dome",
+      "shortDescription": "A post by @urbanistariel on Instagram.",
+      "longDescription": "This building sat 160 meters from the Hiroshima blast and never came down. Ground zero wasn’t even the Peace Park. It was a working clinic on a side street, and the hall beside it, now the Atomic Bomb Dome, was nearly torn down, until a 15-year-old survivor’s diary saved it.",
+      "makerId": "E3E0B6F1-6AF4-59BB-A843-53914EB840F9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/atomic-bomb-dome-urbanistariel_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgWIt3qTpwP/",
+      "sourceAuthor": "@urbanistariel",
+      "stops": [
+        {
+          "id": "3B7DCCEB-D074-57E1-9204-AA3B6CCE4AD7",
+          "order": 0,
+          "title": "Atomic Bomb Dome",
+          "caption": "This building sat 160 meters from the Hiroshima blast and never came down. Ground zero wasn’t even the Peace Park. It was a working clinic on a side street, and the hall beside it, now the Atomic Bomb Dome, was nearly torn down, until a 15-year-old survivor’s diary saved it.",
+          "latitude": 34.39547,
+          "longitude": 132.45352,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/atomic-bomb-dome-urbanistariel_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.39547,
+      "centroidLongitude": 132.45352,
+      "city": "Hiroshima",
+      "country": "Japan",
+      "primaryCategory": "history",
+      "tags": [
+        "Monument",
+        "Remembrance",
+        "War",
+        "Iconic Landmark",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "39AE3884-B23F-504A-B037-7A48ABB8ACAE",
+      "createdAt": "2026-12-03",
+      "title": "Pulso Hotel",
+      "shortDescription": "A post by @ninosbuildings on TikTok.",
+      "longDescription": "Would you want to stay here? #architecture #design #brasil #hotel",
+      "makerId": "0E8FEED6-889E-5193-9B3C-EDE5DE55C56C",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/pulso-hotel-ninosbuildings_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.tiktok.com/@ninosbuildings/video/7714015762578558222",
+      "sourceAuthor": "@ninosbuildings",
+      "stops": [
+        {
+          "id": "96743DC2-821E-5260-9590-554CEF120625",
+          "order": 0,
+          "title": "Pulso Hotel",
+          "caption": "Would you want to stay here? #architecture #design #brasil #hotel",
+          "latitude": -23.56927,
+          "longitude": -46.69028,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/pulso-hotel-ninosbuildings_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": -23.56927,
+      "centroidLongitude": -46.69028,
+      "city": "São Paulo",
+      "country": "Brazil",
+      "relatedTourIds": [
+        "926F7B70-4A38-5CCB-810B-0F368C70BE1E",
+        "DC1A8FF9-868F-58C5-B2FB-1B7544DF6F73",
+        "404749A2-C5F1-505E-9305-10A9E07E0642",
+        "04413D73-0775-5D97-8946-7FAE009DC00B",
+        "C8333E05-A5E0-5C56-AB37-9CB5299E8057",
+        "2AAEFBE6-C682-5C6D-9473-2AA5447C4A06",
+        "678E9EB5-7B0E-5527-A3FA-E6ED3E4E6095",
+        "88303108-7CBE-5F31-B1A4-555A857DA5EE"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Venue",
+        "Contemporary",
+        "Green Escape"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "90A8A7BD-3157-5D4B-87CE-BE66E4901278",
+      "createdAt": "2026-12-03",
+      "title": "McDonald's Coolsingel",
+      "shortDescription": "A post by @garyhe on Instagram.",
+      "longDescription": "It’s cool. It’s singel. It’s a McDonald’s!",
+      "makerId": "64ECC0B3-7ABD-546E-A0C6-89D10DD99DE2",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/mcdonalds-coolsingel-garyhe_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgV2LCOvUx2/",
+      "sourceAuthor": "@garyhe",
+      "stops": [
+        {
+          "id": "072428C2-6D1C-54BA-AD4D-3C934B26AA9D",
+          "order": 0,
+          "title": "McDonald's Coolsingel",
+          "caption": "It’s cool. It’s singel. It’s a McDonald’s!",
+          "latitude": 51.92161,
+          "longitude": 4.47971,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/mcdonalds-coolsingel-garyhe_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 51.92161,
+      "centroidLongitude": 4.47971,
+      "city": "Rotterdam",
+      "country": "Netherlands",
+      "relatedTourIds": [
+        "DCDD71E1-293B-53E9-8048-4110B33272F4",
+        "CFE6A911-141D-5403-A8CB-42D3B4B9DE17",
+        "6BCA3704-C604-5639-A323-F4EBEFF1D76C",
+        "bcd23ad7-07d0-5b7b-8836-e2b7638ce8fd"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Food",
+        "Notable Building",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "C9BBD0F9-49E4-58CF-AACB-F98B36213228",
+      "createdAt": "2026-12-03",
+      "title": "Hotel Danieli",
+      "shortDescription": "A post by @the.rume on Instagram.",
+      "longDescription": "You still arrive at the Danieli the way guests have for two centuries, by water, with the Doge’s Palace a few doors along and the whole lagoon opening in front of you. Venice has no shortage of old buildings, so age alone is not what makes this one worth the journey. What sets it apart is that arriving here has barely changed since 1822, when Giuseppe Dal Niel rented one floor of Palazzo Dandolo and gave the hotel his own nickname. Every owner since has kept the same habit of receiving guests off the water and leading them straight to the atrium staircase. This summer the hotel reopened as Danieli, Venezia, A Four Seasons Hotel, with interiors by Pierre-Yves Rochon across Palazzo Dandolo and Casa Nuova. The staircase has been cleaned and repaired rather than rebuilt, and the gilded ceiling above it repainted in gold and a blue borrowed from the water outside. The rooms run from richly layered Venetian suites, one with an 18th-century fresco overhead, to lighter spaces in celadon, terracotta and powder pink. Terrazza Danieli, the rooftop restaurant, has lost its dark finishes and gained mirrors that pull the view of San Giorgio Maggiore into the room. There are 120 rooms and suites for now, rising to 168 when the third palazzo reopens next year. What the restoration could not change is the part that matters most. From the balcony you still look straight across the lagoon to San Giorgio Maggiore, and below you the Riva degli Schiavoni is as busy as it has been for centuries, with the hotel in the front row of it all. Four Seasons has brought the kind of service that makes a city as awkward as Venice feel manageable, which counts for a lot when your luggage travels by boat. The spa and the third palazzo are still being finished, so this is a hotel seen mid-chapter. Even so, it has kept the one thing a new hotel in Venice can never buy: its position, and the 200 years of arrivals that come with it. #HotelDanieli #FourSeasonsVenice #VeniceHotels",
+      "makerId": "4E977403-FE78-5B67-85F6-4F56CFD761E6",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/hotel-danieli-therume_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgST_2fOtW3/",
+      "sourceAuthor": "@the.rume",
+      "stops": [
+        {
+          "id": "D1118AA7-8E29-5651-A871-88C6416FC35B",
+          "order": 0,
+          "title": "Hotel Danieli",
+          "caption": "You still arrive at the Danieli the way guests have for two centuries, by water, with the Doge’s Palace a few doors along and the whole lagoon opening in front of you. Venice has no shortage of old buildings, so age alone is not what makes this one worth the journey. What sets it apart is that arriving here has barely changed since 1822, when Giuseppe Dal Niel rented one floor of Palazzo Dandolo and gave the hotel his own nickname. Every owner since has kept the same habit of receiving guests off the water and leading them straight to the atrium staircase. This summer the hotel reopened as Danieli, Venezia, A Four Seasons Hotel, with interiors by Pierre-Yves Rochon across Palazzo Dandolo and Casa Nuova. The staircase has been cleaned and repaired rather than rebuilt, and the gilded ceiling above it repainted in gold and a blue borrowed from the water outside. The rooms run from richly layered Venetian suites, one with an 18th-century fresco overhead, to lighter spaces in celadon, terracotta and powder pink. Terrazza Danieli, the rooftop restaurant, has lost its dark finishes and gained mirrors that pull the view of San Giorgio Maggiore into the room. There are 120 rooms and suites for now, rising to 168 when the third palazzo reopens next year. What the restoration could not change is the part that matters most. From the balcony you still look straight across the lagoon to San Giorgio Maggiore, and below you the Riva degli Schiavoni is as busy as it has been for centuries, with the hotel in the front row of it all. Four Seasons has brought the kind of service that makes a city as awkward as Venice feel manageable, which counts for a lot when your luggage travels by boat. The spa and the third palazzo are still being finished, so this is a hotel seen mid-chapter. Even so, it has kept the one thing a new hotel in Venice can never buy: its position, and the 200 years of arrivals that come with it. #HotelDanieli #FourSeasonsVenice #VeniceHotels",
+          "latitude": 45.4339,
+          "longitude": 12.34206,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/hotel-danieli-therume_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 45.4339,
+      "centroidLongitude": 12.34206,
+      "city": "Venice",
+      "country": "Italy",
+      "relatedTourIds": [
+        "f8e6f7f5-daec-5b38-99fe-3fb0a4a42062",
+        "5a47f190-128d-59e0-a8bb-b52b80bbcdd4",
+        "37f20d89-88ab-523e-a780-59653982d91b",
+        "a42a5c17-b713-5676-b5b4-1bc602ff4611",
+        "b4942d20-3146-5770-863f-82227a82bbe6",
+        "8a7957fb-3194-5427-8c9b-6a2eb40cb4bf",
+        "4b5d7fc1-be7f-5783-8c7b-408bdad18fc0",
+        "e947bf9e-d324-5d18-afa7-f0f43ea024bc"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Venue",
+        "History",
+        "Waterfront"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "A4AFE16E-C8AF-559F-BBB7-E3EE07EFA5E3",
+      "createdAt": "2026-12-03",
+      "title": "McDonald's Belém",
+      "shortDescription": "A post by @garyhe on Instagram.",
+      "longDescription": "Lisbon’s Pink @mcdonalds",
+      "makerId": "64ECC0B3-7ABD-546E-A0C6-89D10DD99DE2",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/mcdonalds-belem-garyhe_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgYtY0UtPu-/",
+      "sourceAuthor": "@garyhe",
+      "stops": [
+        {
+          "id": "14617E12-D59A-58C0-A87A-DFF15B531192",
+          "order": 0,
+          "title": "McDonald's Belém",
+          "caption": "Lisbon’s Pink @mcdonalds",
+          "latitude": 38.69716,
+          "longitude": -9.20324,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/mcdonalds-belem-garyhe_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 38.69716,
+      "centroidLongitude": -9.20324,
+      "city": "Lisbon",
+      "country": "Portugal",
+      "relatedTourIds": [
+        "E8B5B5A2-3972-576D-9848-9EFBD5DC3742",
+        "F67B46D2-DD17-5FD0-BA59-F0143A0BD682",
+        "CE8D05FA-7B8B-5AD1-BC8F-BB39847F584F",
+        "E1129A4E-7A7D-5B66-A074-B28938CF1B73",
+        "EBC4B750-A1D8-5A77-83AE-D695305607BD",
+        "0D27D67A-1D0D-5669-951E-46029B279041",
+        "F89EC46A-B4EA-538D-B548-B1BEFF7C8618",
+        "095EE7C6-CDDD-54E7-AE71-56F0823F5ECD"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "854BC58A-499C-5345-9DC6-1D8B65113AFB",
+      "createdAt": "2026-12-03",
+      "title": "Shinjuku Golden Gai",
+      "shortDescription": "A post by @urbanistariel on Instagram.",
+      "longDescription": "More than 250 bars on half a soccer field, and New York can’t build one. Tokyo’s Golden Gai, in Shinjuku, packs hundreds of tiny owner-run bars onto a lot the size of a vacant Williamsburg parcel. The real difference is who gets to build small. Which empty New York lot should get its own Golden Gai? The bar I went to was @barplasticmodel which was really fun!",
+      "makerId": "E3E0B6F1-6AF4-59BB-A843-53914EB840F9",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/shinjuku-golden-gai-urbanistariel_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgbNXitzIKu/",
+      "sourceAuthor": "@urbanistariel",
+      "stops": [
+        {
+          "id": "FA657397-F6B7-5C48-A1AA-2C2EF6DBCA14",
+          "order": 0,
+          "title": "Shinjuku Golden Gai",
+          "caption": "More than 250 bars on half a soccer field, and New York can’t build one. Tokyo’s Golden Gai, in Shinjuku, packs hundreds of tiny owner-run bars onto a lot the size of a vacant Williamsburg parcel. The real difference is who gets to build small. Which empty New York lot should get its own Golden Gai? The bar I went to was @barplasticmodel which was really fun!",
+          "latitude": 35.69399,
+          "longitude": 139.7047,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/shinjuku-golden-gai-urbanistariel_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 35.69399,
+      "centroidLongitude": 139.7047,
+      "city": "Tokyo",
+      "country": "Japan",
+      "relatedTourIds": [
+        "01f17c51-12e2-57d7-b0ff-386d17e295c2",
+        "8DBE5099-D3E9-5AB0-B361-78580B68530D",
+        "01b9b8d8-7e73-576d-b9e4-04bc358d7d68",
+        "A652CF15-C28F-5DEB-812B-439B5AA0C3C8",
+        "E2F53E35-7208-5DF4-A94B-FE19A91C827D",
+        "8f1bae74-890d-5910-95f2-f26a5fc908d4",
+        "90F7C175-A454-51E4-BCA6-0C291D2D4E63",
+        "DE77E4FB-E343-5544-A763-0BC24E27D914"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "District",
+        "Food",
+        "After Dark",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "9A57FBFA-3904-5D97-BC2E-90CADDF6282F",
+      "createdAt": "2026-12-03",
+      "title": "Wan Chai Golden Dragon | 蟠龍匯瑞",
+      "shortDescription": "A post by @breatheart_hk on Instagram.",
+      "longDescription": "香港經歷許多風雨，每次災難都帶來了悲痛，而香港人不僅會在危難中守望相助，更懂得將傷痛轉化為社會成長的力量。",
+      "makerId": "AE63515A-ED3C-5C30-A9C8-BC42D60AA667",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/wan-chai-golden-dragon-breathearthk_hero.webp",
+      "additionalImageURLs": null,
+      "videoURLs": null,
+      "videoRole": null,
+      "kind": "link",
+      "sourceURL": "https://www.instagram.com/reel/DgXTipCp3zx/",
+      "sourceAuthor": "@breatheart_hk",
+      "stops": [
+        {
+          "id": "E51E33BA-200D-545E-B66B-7B7D503AA015",
+          "order": 0,
+          "title": "Wan Chai Golden Dragon | 蟠龍匯瑞",
+          "caption": "香港經歷許多風雨，每次災難都帶來了悲痛，而香港人不僅會在危難中守望相助，更懂得將傷痛轉化為社會成長的力量。",
+          "latitude": 22.27629,
+          "longitude": 114.18048,
+          "audioURL": "",
+          "audioDurationSeconds": 0,
+          "triggerMode": "manual",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/wan-chai-golden-dragon-breathearthk_hero.webp",
+          "transcriptText": null
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 0,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 22.27629,
+      "centroidLongitude": 114.18048,
+      "city": "Hong Kong",
+      "country": "Hong Kong",
+      "relatedTourIds": [
+        "75D43585-573A-591F-A3BD-B8C1317BC04A",
+        "CC02631C-2F23-5C18-BF3F-4738A5CA8C59",
+        "1ADE5046-7D6A-5D9D-BEA5-13687FDD4278",
+        "A8BD5943-D406-5F4E-8EDA-27B24CF33682",
+        "91DDC184-A7B2-522A-BF50-F5EADF74A4B3",
+        "A29432D1-5978-5FBE-A067-708EA7B76EA4",
+        "7F811B66-87F2-5D49-BBCF-1F7CDC5DEE09",
+        "2046A8BD-9915-54C7-89AA-D2A53C883E00"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Public Art",
+        "Monument",
+        "Remembrance",
+        "Free to Visit"
       ],
       "priceUSD": 0
     }
