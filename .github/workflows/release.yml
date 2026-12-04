@@ -24,6 +24,10 @@ on:
         description: "Type RELEASE (in capitals) to confirm you want to submit to Apple"
         required: true
         type: string
+      build:
+        description: "Build number already on TestFlight to submit (e.g. 193). Leave empty only to rebuild here."
+        required: false
+        type: string
 
 concurrency:
   group: release
@@ -83,6 +87,7 @@ jobs:
       - name: Build and submit for review
         env:
           BUILD_NUMBER: ${{ github.run_number }}
+          SUBMIT_BUILD: ${{ github.event.inputs.build }}
         run: bundle exec fastlane release
 
       - name: What happens next
