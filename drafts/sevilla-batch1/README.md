@@ -117,3 +117,11 @@ container's shared egress. Wikimedia also enforces its robot policy: use a User-
 `Tool/1.0 (https://contact-url) library/version`, because the older `AtlasCatalog/1.0 (...)` string is refused outright.
 The only file that came through, the Alameda columns, is an engraving (Gate A: rejected). Retry from a different network or
 another day, or ask Edward for his own photos of the Salvador and Villapanés.
+
+## Images for tours 38–45 (picker published 2026-12-04, waiting for picks)
+Picker: https://claude.ai/artifact/YKsEkT8BaqJ77Q3RKcobMq. 62 photos for 6 tours; candidates are in `image-candidates-38-45.json`.
+~740 candidates, all reviewed by eye → 67 shortlisted → two separate Gemini calls each → 62 passed. Rejected: two
+cathedral interiors (38), the Archivo exterior (39, dominated by the cathedral), a San Telmo portal detail (41) and one
+Santa Justa platform (44, failed Gate A).
+**No usable photo found:** 43 Santa María la Blanca (the only candidate was the Toledo synagogue of the same name) and
+45 Reales Atarazanas (no stock photo shows the naves). 39 Archivo has a single interior shot. Owner photos needed.

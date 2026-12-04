@@ -1,0 +1,726 @@
+[
+ {
+  "num": "38",
+  "slug": "catedral-de-sevilla",
+  "title": "Seville Cathedral and the Giralda",
+  "imgs": [
+   {
+    "code": "38-1",
+    "f": "img/38-1.jpg",
+    "w": 5094,
+    "h": 3396,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Henrique Ferreira",
+    "src_page": "https://unsplash.com/photos/seville-cathedral-and-giralda-in-seville-62QRdDoe44M",
+    "cand": 0
+   },
+   {
+    "code": "38-2",
+    "f": "img/38-2.jpg",
+    "w": 3836,
+    "h": 5755,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Mitchell Orr",
+    "src_page": "https://unsplash.com/photos/brown-concrete-building-with-orange-and-green-fruits-under-blue-sky-during-daytime-l18cvV6FuFg",
+    "cand": 1
+   },
+   {
+    "code": "38-3",
+    "f": "img/38-3.jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Mark de Jong",
+    "src_page": "https://unsplash.com/photos/a-tall-clock-tower-towering-over-a-city-street-ix8nCJflKhk",
+    "cand": 4
+   },
+   {
+    "code": "38-4",
+    "f": "img/38-4.jpg",
+    "w": 3989,
+    "h": 3024,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Born & Bred Creative",
+    "src_page": "https://unsplash.com/photos/brown-concrete-building-under-blue-sky-during-daytime-ByB1XzkxzJo",
+    "cand": 7
+   },
+   {
+    "code": "38-5",
+    "f": "img/38-5.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Ahmer Kalam",
+    "src_page": "https://unsplash.com/photos/building-interior-1vwW3oatPe0",
+    "cand": 8
+   },
+   {
+    "code": "38-6",
+    "f": "img/38-6.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Santiago Lacarta",
+    "src_page": "https://unsplash.com/photos/concrete-tower-during-day-sm-u0yXfRG0",
+    "cand": 9
+   },
+   {
+    "code": "38-7",
+    "f": "img/38-7.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Freysteinn G. Jonsson",
+    "src_page": "https://unsplash.com/photos/a-view-of-a-city-from-the-top-of-a-building-vsuIVkMW_eI",
+    "cand": 12
+   },
+   {
+    "code": "38-8",
+    "f": "img/38-8.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Lothar Boris Piltz",
+    "src_page": "https://unsplash.com/photos/a-view-of-a-cathedral-through-a-gate-m23LvYwRD9E",
+    "cand": 15
+   },
+   {
+    "code": "38-9",
+    "f": "img/38-9.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Jo Round",
+    "src_page": "https://unsplash.com/photos/brown-concrete-building-with-green-window-LPWjOxMBRSo",
+    "cand": 22
+   },
+   {
+    "code": "38-10",
+    "f": "img/38-10.jpg",
+    "w": 3889,
+    "h": 5835,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Meina Yin",
+    "src_page": "https://unsplash.com/photos/a-tall-tower-with-a-clock-on-the-top-of-it-SStog5HP0Vc",
+    "cand": 31
+   },
+   {
+    "code": "38-11",
+    "f": "img/38-11.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Stefany Sá",
+    "src_page": "https://unsplash.com/photos/a-statue-of-three-people-in-front-of-a-clock-0_gG457_5-8",
+    "cand": 33
+   },
+   {
+    "code": "38-12",
+    "f": "img/38-12.jpg",
+    "w": 5895,
+    "h": 3930,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Tom Podmore",
+    "src_page": "https://unsplash.com/photos/white-and-brown-concrete-building-during-night-time-2cEdlKdGEq4",
+    "cand": 40
+   },
+   {
+    "code": "38-13",
+    "f": "img/38-13.jpg",
+    "w": 3705,
+    "h": 2723,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Ana Rubio",
+    "src_page": "https://www.pexels.com/photo/giralda-tower-in-seville-spain-under-blue-sky-34900836/",
+    "cand": 57
+   },
+   {
+    "code": "38-14",
+    "f": "img/38-14.jpg",
+    "w": 2675,
+    "h": 4025,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "chang",
+    "src_page": "https://www.pexels.com/photo/stunning-gothic-architecture-of-seville-cathedral-ceiling-34615935/",
+    "cand": 58
+   },
+   {
+    "code": "38-15",
+    "f": "img/38-15.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Emilio Sánchez  Hernández",
+    "src_page": "https://www.pexels.com/photo/brown-concrete-building-under-the-blue-sky-13350724/",
+    "cand": 69
+   },
+   {
+    "code": "38-16",
+    "f": "img/38-16.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Marian Florinel Condruz",
+    "src_page": "https://www.pexels.com/photo/the-giralda-tower-under-clear-blue-sky-30643229/",
+    "cand": 96
+   }
+  ]
+ },
+ {
+  "num": "39",
+  "slug": "archivo-general-de-indias",
+  "title": "Archivo General de Indias",
+  "imgs": [
+   {
+    "code": "39-1",
+    "f": "img/39-1.jpg",
+    "w": 4672,
+    "h": 7008,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Joan Costa",
+    "src_page": "https://www.pexels.com/photo/general-archive-of-the-indies-in-seville-20877162/",
+    "cand": 0
+   }
+  ]
+ },
+ {
+  "num": "40",
+  "slug": "real-maestranza",
+  "title": "Plaza de Toros de la Real Maestranza",
+  "imgs": [
+   {
+    "code": "40-1",
+    "f": "img/40-1.jpg",
+    "w": 3000,
+    "h": 2250,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Camilo Rueda López",
+    "src_page": "https://unsplash.com/photos/a-red-door-is-in-front-of-a-white-building-AhHKmicVkZs",
+    "cand": 0
+   },
+   {
+    "code": "40-2",
+    "f": "img/40-2.jpg",
+    "w": 4640,
+    "h": 6960,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://unsplash.com/photos/motorcycle-passing-plaza-de-toros-seville-xKSSnKByKA4",
+    "cand": 1
+   },
+   {
+    "code": "40-3",
+    "f": "img/40-3.jpg",
+    "w": 5634,
+    "h": 3757,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Davide Scutellaro",
+    "src_page": "https://unsplash.com/photos/a-large-arena-with-people-in-it-5Xk_2nLGKKs",
+    "cand": 5
+   },
+   {
+    "code": "40-4",
+    "f": "img/40-4.jpg",
+    "w": 3992,
+    "h": 2992,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Shai Pal",
+    "src_page": "https://unsplash.com/photos/birds-eye-view-photography-of-stadium-Nwkgx82XNlI",
+    "cand": 6
+   },
+   {
+    "code": "40-5",
+    "f": "img/40-5.jpg",
+    "w": 5903,
+    "h": 3935,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Fabian Navarro",
+    "src_page": "https://unsplash.com/photos/a-statue-in-front-of-a-building-eheb61LOkYw",
+    "cand": 8
+   },
+   {
+    "code": "40-6",
+    "f": "img/40-6.jpg",
+    "w": 4726,
+    "h": 3130,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Hub JACQU",
+    "src_page": "https://www.pexels.com/photo/plaza-de-toros-seville-s-historic-bullring-28988416/",
+    "cand": 13
+   },
+   {
+    "code": "40-7",
+    "f": "img/40-7.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Javier Balseiro",
+    "src_page": "https://www.pexels.com/photo/historic-plaza-de-toros-in-seville-spain-40107949/",
+    "cand": 15
+   },
+   {
+    "code": "40-8",
+    "f": "img/40-8.jpg",
+    "w": 3992,
+    "h": 2246,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Hub JACQU",
+    "src_page": "https://www.pexels.com/photo/seville-s-historic-bullring-in-andalusian-sun-28976840/",
+    "cand": 16
+   },
+   {
+    "code": "40-9",
+    "f": "img/40-9.jpg",
+    "w": 3033,
+    "h": 4579,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Hub JACQU",
+    "src_page": "https://www.pexels.com/photo/historic-bullring-architecture-in-seville-spain-28988415/",
+    "cand": 17
+   },
+   {
+    "code": "40-10",
+    "f": "img/40-10.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Javier Balseiro",
+    "src_page": "https://www.pexels.com/photo/majestic-bullring-arena-in-seville-spain-40085738/",
+    "cand": 19
+   },
+   {
+    "code": "40-11",
+    "f": "img/40-11.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "AXP Photography",
+    "src_page": "https://www.pexels.com/photo/plaza-de-toros-in-seville-16549989/",
+    "cand": 20
+   },
+   {
+    "code": "40-12",
+    "f": "img/40-12.jpg",
+    "w": 8064,
+    "h": 6048,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "FlyWithHM | HM 📸",
+    "src_page": "https://www.pexels.com/photo/aerial-view-of-plaza-de-toros-in-seville-spain-30646662/",
+    "cand": 23
+   },
+   {
+    "code": "40-13",
+    "f": "img/40-13.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Elena Selaru",
+    "src_page": "https://www.pexels.com/photo/plaza-de-toros-in-seville-spain-architecture-35401689/",
+    "cand": 26
+   },
+   {
+    "code": "40-14",
+    "f": "img/40-14.jpg",
+    "w": 4865,
+    "h": 3222,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Hub JACQU",
+    "src_page": "https://www.pexels.com/photo/plaza-de-toros-entrance-in-seville-spain-28988417/",
+    "cand": 29
+   },
+   {
+    "code": "40-15",
+    "f": "img/40-15.jpg",
+    "w": 5780,
+    "h": 3853,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "AXP Photography",
+    "src_page": "https://www.pexels.com/photo/building-at-plaza-de-toros-in-seville-16681081/",
+    "cand": 34
+   }
+  ]
+ },
+ {
+  "num": "41",
+  "slug": "palacio-de-san-telmo",
+  "title": "Palacio de San Telmo",
+  "imgs": [
+   {
+    "code": "41-1",
+    "f": "img/41-1.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Recep Tayyip Çelik",
+    "src_page": "https://www.pexels.com/photo/the-palacio-de-san-telmo-7881834/",
+    "cand": 0
+   },
+   {
+    "code": "41-2",
+    "f": "img/41-2.jpg",
+    "w": 5421,
+    "h": 3050,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Emilio Sánchez  Hernández",
+    "src_page": "https://www.pexels.com/photo/palacio-de-san-telmo-under-white-sky-13364021/",
+    "cand": 1
+   },
+   {
+    "code": "41-3",
+    "f": "img/41-3.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Unknown authorUnknown author",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Architecture-town-building-palace-city-cityscape-338083.jpg",
+    "cand": 10
+   },
+   {
+    "code": "41-4",
+    "f": "img/41-4.jpg",
+    "w": 3038,
+    "h": 2294,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Jebulon",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Palacio_San_Telmo_facade_Seville_Spain.jpg",
+    "cand": 11
+   },
+   {
+    "code": "41-5",
+    "f": "img/41-5.jpg",
+    "w": 3013,
+    "h": 2198,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Jebulon",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Palacio_san_Telmo_profile_Seville_Spain.jpg",
+    "cand": 12
+   },
+   {
+    "code": "41-6",
+    "f": "img/41-6.jpg",
+    "w": 2069,
+    "h": 3539,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Jebulon",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Portal_palacio_san_Telmo_Seville_Spain.jpg",
+    "cand": 13
+   }
+  ]
+ },
+ {
+  "num": "42",
+  "slug": "torre-del-oro",
+  "title": "Torre del Oro",
+  "imgs": [
+   {
+    "code": "42-1",
+    "f": "img/42-1.jpg",
+    "w": 5965,
+    "h": 3977,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Chris Boland",
+    "src_page": "https://unsplash.com/photos/a-tall-tower-with-a-clock-on-the-top-of-it-mzSOYPbFMCY",
+    "cand": 1
+   },
+   {
+    "code": "42-2",
+    "f": "img/42-2.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Larry Ebbs",
+    "src_page": "https://unsplash.com/photos/a-tall-stone-tower-with-a-clock-with-torre-del-oro-in-the-background-c5CGreOayfA",
+    "cand": 2
+   },
+   {
+    "code": "42-3",
+    "f": "img/42-3.jpg",
+    "w": 12000,
+    "h": 8000,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Freysteinn G. Jonsson",
+    "src_page": "https://unsplash.com/photos/two-boats-are-docked-in-front-of-a-tower-XG9WnP10qQc",
+    "cand": 4
+   },
+   {
+    "code": "42-4",
+    "f": "img/42-4.jpg",
+    "w": 6960,
+    "h": 4640,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://unsplash.com/photos/torre-del-oro-in-seville-gFpmAq0JiKQ",
+    "cand": 9
+   },
+   {
+    "code": "42-5",
+    "f": "img/42-5.jpg",
+    "w": 6960,
+    "h": 4640,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://unsplash.com/photos/torre-del-oro-in-seville-WulxqmZnAFA",
+    "cand": 11
+   },
+   {
+    "code": "42-6",
+    "f": "img/42-6.jpg",
+    "w": 6960,
+    "h": 4640,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Ludovic Delot",
+    "src_page": "https://unsplash.com/photos/torre-del-oro-in-seville-UkiRqsd02XU",
+    "cand": 12
+   },
+   {
+    "code": "42-7",
+    "f": "img/42-7.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "Unsplash",
+    "credit": false,
+    "by": "Andrea Huls Pareja",
+    "src_page": "https://unsplash.com/photos/river-and-historic-tower-with-trees-and-buildings-fiHBzZKbReA",
+    "cand": 13
+   },
+   {
+    "code": "42-8",
+    "f": "img/42-8.jpg",
+    "w": 3607,
+    "h": 5411,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Emilio Sánchez  Hernández",
+    "src_page": "https://www.pexels.com/photo/the-torre-del-oro-in-spain-13378554/",
+    "cand": 21
+   },
+   {
+    "code": "42-9",
+    "f": "img/42-9.jpg",
+    "w": 2336,
+    "h": 3504,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Krzysztof Pikiel",
+    "src_page": "https://www.pexels.com/photo/historic-torre-del-oro-in-seville-spain-35751773/",
+    "cand": 23
+   },
+   {
+    "code": "42-10",
+    "f": "img/42-10.jpg",
+    "w": 4543,
+    "h": 6057,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Altamart",
+    "src_page": "https://www.pexels.com/photo/torre-del-oro-in-seville-at-sunset-39397690/",
+    "cand": 26
+   },
+   {
+    "code": "42-11",
+    "f": "img/42-11.jpg",
+    "w": 2056,
+    "h": 2742,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Toni.063371 -  Antonio Sáez",
+    "src_page": "https://www.pexels.com/photo/naval-museum-torre-del-oro-under-blue-sky-5810820/",
+    "cand": 29
+   },
+   {
+    "code": "42-12",
+    "f": "img/42-12.jpg",
+    "w": 3788,
+    "h": 5682,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Alex Quezada",
+    "src_page": "https://www.pexels.com/photo/brown-concrete-building-near-green-trees-13987013/",
+    "cand": 30
+   },
+   {
+    "code": "42-13",
+    "f": "img/42-13.jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "David Henry",
+    "src_page": "https://www.pexels.com/photo/a-boat-is-docked-in-front-of-a-tower-27197975/",
+    "cand": 32
+   },
+   {
+    "code": "42-14",
+    "f": "img/42-14.jpg",
+    "w": 3408,
+    "h": 5112,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Emilio Sánchez  Hernández",
+    "src_page": "https://www.pexels.com/photo/beige-building-under-blue-sky-13378551/",
+    "cand": 36
+   },
+   {
+    "code": "42-15",
+    "f": "img/42-15.jpg",
+    "w": 6192,
+    "h": 4128,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Jose Luis  Vanasco",
+    "src_page": "https://www.pexels.com/photo/torre-del-oro-in-sevilla-against-blue-sky-37437575/",
+    "cand": 52
+   },
+   {
+    "code": "42-16",
+    "f": "img/42-16.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Javier Balseiro",
+    "src_page": "https://www.pexels.com/photo/tower-of-gold-in-seville-at-sunset-40085741/",
+    "cand": 58
+   },
+   {
+    "code": "42-17",
+    "f": "img/42-17.jpg",
+    "w": 2617,
+    "h": 3926,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Vsatinet",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Torre_del_Oro,_2018.jpg",
+    "cand": 61
+   },
+   {
+    "code": "42-18",
+    "f": "img/42-18.jpg",
+    "w": 2059,
+    "h": 3094,
+    "lic": "Public domain",
+    "credit": false,
+    "by": "Jebulon",
+    "src_page": "https://commons.wikimedia.org/wiki/File:Torre_del_Oro_flag_Seville_Spain.jpg",
+    "cand": 62
+   }
+  ]
+ },
+ {
+  "num": "44",
+  "slug": "estacion-santa-justa",
+  "title": "Estación de Santa Justa",
+  "imgs": [
+   {
+    "code": "44-1",
+    "f": "img/44-1.jpg",
+    "w": 3904,
+    "h": 5856,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Alex Quezada",
+    "src_page": "https://www.pexels.com/photo/train-station-in-seville-15101090/",
+    "cand": 0
+   },
+   {
+    "code": "44-2",
+    "f": "img/44-2.jpg",
+    "w": 8160,
+    "h": 6120,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Explora Andalucia",
+    "src_page": "https://www.pexels.com/photo/modern-train-at-sevilla-santa-justa-station-spain-38978618/",
+    "cand": 1
+   },
+   {
+    "code": "44-3",
+    "f": "img/44-3.jpg",
+    "w": 12032,
+    "h": 9024,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Explora Andalucia",
+    "src_page": "https://www.pexels.com/photo/high-speed-train-at-seville-santa-justa-station-38978623/",
+    "cand": 2
+   },
+   {
+    "code": "44-4",
+    "f": "img/44-4.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Vidit Goel",
+    "src_page": "https://www.pexels.com/photo/railway-station-in-sevilla-spain-18349796/",
+    "cand": 6
+   },
+   {
+    "code": "44-5",
+    "f": "img/44-5.jpg",
+    "w": 16320,
+    "h": 12240,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Explora Andalucia",
+    "src_page": "https://www.pexels.com/photo/modern-train-station-in-seville-spain-38978619/",
+    "cand": 7
+   },
+   {
+    "code": "44-6",
+    "f": "img/44-6.jpg",
+    "w": 16320,
+    "h": 12240,
+    "lic": "Pexels",
+    "credit": false,
+    "by": "Explora Andalucia",
+    "src_page": "https://www.pexels.com/photo/modern-train-station-in-sevilla-spain-38978616/",
+    "cand": 54
+   }
+  ]
+ }
+]
