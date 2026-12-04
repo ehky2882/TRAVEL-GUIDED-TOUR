@@ -1,7 +1,7 @@
 # Anthony Bourdain: Parts Unknown — places by city
 
-252 places · 129 cities · 37 countries. WGS-84 coordinates. Every place has a checked coordinate and was confirmed open in Dec 2026.
-Removed places and why: `bourdain-parts-unknown-removed.csv` (445 rows).
+253 places · 129 cities · 37 countries. WGS-84 coordinates. Every place has a checked coordinate and was confirmed open in Dec 2026.
+Removed places and why: `bourdain-parts-unknown-removed.csv` (444 rows).
 
 ## Argentina
 
@@ -837,11 +837,12 @@ Removed places and why: `bourdain-parts-unknown-removed.csv` (445 rows).
 
 | Place | Lat, Lng | Episode | Status |
 |---|---|---|---|
-| Emilio's Ballato | 40.724553, -73.994504 | S4E3 The Bronx or S9E5 Queens (check) | Open: Michelin still lists it at 55 E Houston St, and it is ranked by OAD through 2025; no |
-| John's of 12th Street | 40.730718, -73.985479 | S4E3 The Bronx or S9E5 Queens (check) | Open: Reported operating in January 2026 when its building was put up for sale; no closure |
-| Masa | 40.768530, -73.983046 | S4E3 The Bronx or S9E5 Queens (check) | Open: Michelin still lists it at 10 Columbus Circle; only its Tribeca raw bar closed (2020 |
-| Ray's Candy Store | 40.726249, -73.983575 | S4E3 The Bronx or S9E5 Queens (check) | Open: A December 2025 ABC7 piece has the owner still working at 113 Avenue A; no 2026 clos |
-| Veselka | 40.729016, -73.987114 | S4E3 The Bronx or S9E5 Queens (check) | Open: Operating at 144 2nd Ave; brought back weekend 24-hour service in April 2026. |
+| El Castillo de Jagua | 40.719825, -73.987834 | Lower East Side (series finale, 2018) | Open: the restaurant's own site lists current hours and menu (re-checked Dec 2026, on your |
+| Emilio's Ballato | 40.724553, -73.994504 | Lower East Side (series finale, 2018) | Open: Michelin still lists it at 55 E Houston St, and it is ranked by OAD through 2025; no |
+| John's of 12th Street | 40.730718, -73.985479 | Lower East Side (series finale, 2018) | Open: Reported operating in January 2026 when its building was put up for sale; no closure |
+| Masa | 40.768530, -73.983046 | Japan with Masa (2016); filmed in Japan, not at this restaurant | Open: Michelin still lists it at 10 Columbus Circle; only its Tribeca raw bar closed (2020 |
+| Ray's Candy Store | 40.726249, -73.983575 | Lower East Side (series finale, 2018) | Open: A December 2025 ABC7 piece has the owner still working at 113 Avenue A; no 2026 clos |
+| Veselka | 40.729016, -73.987114 | Lower East Side (series finale, 2018) | Open: Operating at 144 2nd Ave; brought back weekend 24-hour service in April 2026. |
 
 ### Oxford
 
