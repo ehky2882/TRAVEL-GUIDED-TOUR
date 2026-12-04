@@ -100,7 +100,7 @@ for prefix, slug, stem, title, cap, tags in TOURS:
 
 maker = dict(id=MAKER_ID, displayName='The Unfiltered Route', platform='dozent', handle='theunfilteredroute',
              avatarURL=None, avatarEmoji='🧭',
-             bio='Original audio guides to the places Anthony Bourdain ate, drank, walked and talked his way through, '
+             bio='An independent tribute to the places Anthony Bourdain ate, drank, walked and talked his way through, '
                  'and the stories behind them.',
              websiteURL=None)
 at = next(i for i, m in enumerate(d['makers']) if m['id'] == GE_ID)
