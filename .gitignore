@@ -53,3 +53,11 @@ node_modules/
 # value is inherited SILENTLY: you build the other clone and believe you
 # tested your change. No defaults fails loudly instead, which is what we want.
 .xcodebuildmcp/
+
+# Bundler output that CI's ruby/setup-ruby (bundler-cache) writes into the
+# checkout. Untracked files here made the `release` lane's
+# ensure_git_status_clean refuse to run (release run 2, 2026-12-04), so the
+# App Store submission could never start from CI.
+/.bundle/
+/vendor/
+/Gemfile.lock
