@@ -1,8 +1,8 @@
 # Handoff 2026-12-04: The Unfiltered Route, 6 New York tours
 
-**What shipped:** a new original-audio creator, **The Unfiltered Route** 🍜 (`platform: dozent`, handle
+**What shipped:** a new original-audio creator, **The Unfiltered Route** 🧭 (`platform: dozent`, handle
 `theunfilteredroute`, maker id `3828547b-6366-5090-bd7c-7f7c86d3c31d`), with six single-stop New York tours at
-places Anthony Bourdain visited: Veselka | Веселка, Ray's Candy Store, John's of 12th Street, Emilio's Ballato,
+places Anthony Bourdain visited: Veselka, Ray's Candy Store, John's of 12th Street, Emilio's Ballato,
 Masa, El Castillo de Jagua. Food & Drink, 50 m geofence, coordinates from the contributor's folder names
 (13–26 m from the OSM / fan-map points).
 
@@ -16,5 +16,5 @@ Masa, El Castillo de Jagua. Food & Drink, 50 m geofence, coordinates from the co
 **Open / for the contributor or Edward**
 - Photo rights: the photos look like the restaurants' own or press shots; the contributor said go. The app has no credit field.
 - Masa was not filmed in New York (the episode was shot in Japan); the script says so and makes no such claim.
-- Voice: El Castillo's file name says ElevenLabs "Curtis – Podcast"; house style is a British narrator. Contributor said go.
+- Voice: deliberately not the house British narrator — chosen by the contributor to echo Bourdain's own accent.
 - Jim Power ("Mosaic Man") appears in the finale but is in neither fan dataset; offered as a possible seventh tour, not done.

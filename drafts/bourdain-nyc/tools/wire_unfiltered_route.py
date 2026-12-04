@@ -23,7 +23,7 @@ SRC, OUT = sys.argv[1], sys.argv[2]
 
 # folder prefix -> (slug, script stem, title, caption, tags)
 TOURS = [
- ("Veselka", "unfiltered-route-veselka", "bourdain_nyc_01_veselka", "Veselka | Веселка",
+ ("Veselka", "unfiltered-route-veselka", "bourdain_nyc_01_veselka", "Veselka",
   "The corner of Second Avenue and East Ninth Street; the best view is from the opposite pavement.",
   ["Venue", "Food", "Immigration", "History", "After Dark"]),
  ("Ray's Candy Store", "unfiltered-route-rays-candy-store", "bourdain_nyc_02_rays_candy_store", "Ray's Candy Store",
@@ -99,8 +99,8 @@ for prefix, slug, stem, title, cap, tags in TOURS:
                     tags=tags, priceUSD=0))
 
 maker = dict(id=MAKER_ID, displayName='The Unfiltered Route', platform='dozent', handle='theunfilteredroute',
-             avatarURL=None, avatarEmoji='🍜',
-             bio='Original audio guides to the counters, diners and dining rooms Anthony Bourdain made famous, '
+             avatarURL=None, avatarEmoji='🧭',
+             bio='Original audio guides to the places Anthony Bourdain ate, drank, walked and talked his way through, '
                  'and the stories behind them.',
              websiteURL=None)
 at = next(i for i, m in enumerate(d['makers']) if m['id'] == GE_ID)
