@@ -30,6 +30,7 @@ PHRASES = {
     "Muhammad the Fifth": "Moo hah mad the Fifth",
     "Cruz y Ortiz": "Kroos ee Or tees",
     "AF6": "ay eff six",
+    "AVE": "ah veh",
 }
 WORDS = {
     # common nouns used in place names
@@ -67,7 +68,7 @@ WORDS = {
     "Campana": "Kahm pah nah", "España": "Ess pahn yah", "América": "Ah meh ree kah", "Pilatos": "Pee lah tohs",
     "Bartolomé": "Bar toh loh meh", "Tarifa": "Tah ree fah", "Cruzcampo": "Kroos kahm poh",
     "Lebrija": "Leh bree hah", "Cuna": "Koo nah", "Temprado": "Tem prah doh", "Cuevas": "Kweh vahs",
-    "Atarazanas": "Ah tah rah sah nahs", "Betis": "Beh tees", "Baetis": "Bye tis", "Cuba": "Koo bah",
+    "Atarazanas": "Ah tah rah sah nahs", "Estación": "Ess tah see on", "Betis": "Beh tees", "Baetis": "Bye tis", "Cuba": "Koo bah",
     "Telmo": "Tel moh", "Montpensier": "Mon pon see ay", "Hércules": "Air koo less", "Alameda": "Ah lah meh dah",
     "alameda": "ah lah meh dah", "álamos": "ah lah mohs", "Barajas": "Bah rah hahs", "Mármoles": "Mar moh less",
     "Franceses": "Frahn seh sess", "Macarena": "Mah kah reh nah", "Salvador": "Sahl vah dor",
@@ -79,6 +80,14 @@ WORDS = {
     "Aragón": "Ah rah gon", "Toledo": "Toh leh doh", "Granada": "Grah nah dah", "Almohads": "Al moh hads",
     "Nasrid": "Nass rid", "Alhambra": "Al ahm brah", "Dorne": "Dorn", "Schindler": "Shindler",
     "CaixaForum": "Kai shah Forum", "Pellí": "Pelli", "Seine": "Sen", "Louvre": "Loov rah",
+    "Virgen": "Veer hen", "Koutoubia": "Koo too bee ah", "Hernán": "Air nahn", "Ruiz": "Roo ees", "Giraldillo": "Hee rahl dee yo",
+    "giralda": "hee rahl dah", "Avenida": "Ah veh nee dah", "Constitución": "Kon stee too see on", "gradas": "grah dahs",
+    "Lonja": "Lon hah", "Herrera": "Eh reh rah", "Escorial": "Ess koh ree ahl", "Triunfo": "Tree oon foh",
+    "Maestranza": "Mah ess trahn sah", "Caballería": "Kah bah yeh ree ah", "Palco": "Pahl koh", "Príncipe": "Preen see peh",
+    "Roma": "Roh mah", "Telmo": "Tel moh", "Universidad": "Oo nee vair see dahd", "Mareantes": "Mah reh ahn tess",
+    "Palos": "Pah lohs", "Frontera": "Fron teh rah", "Susillo": "Soo see yo", "Santander": "San tan dair",
+    "Plata": "Plah tah", "Borja": "Bor hah", "Prado": "Prah doh", "Bernardo": "Bair nar doh", "Armas": "Ar mahs",
+    "Blanca": "Blahn kah", "Hermenegild": "Air meh neh gild", "Mañara": "Mahn yah rah",
     # people
     "José": "Hoh seh", "Espiau": "Ess pee ow", "Muñoz": "Moon yos", "Juan": "Hwan", "Jesús": "Heh soos",
     "Jorge": "Hor heh", "María": "Mah ree ah", "Miguel": "Mee gell", "Pedro": "Peh droh", "Julio": "Hoo lee oh",

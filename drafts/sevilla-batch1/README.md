@@ -1,4 +1,4 @@
-# Sevilla batch 1: 37 single-stop scripts, drafted 2026-11-11
+# Sevilla batch 1: 45 single-stop scripts, drafted 2026-11-11 (38–45 added 2026-12-04)
 
 A Sevilla city guide in the Architecture Hunter format (Stay · Dine · Drink · Shop · Visit · Observe), turned
 into one Atlas audio script per venue. Written to `anthropic-skills:atlas-audio-tour`: British conversational
@@ -37,7 +37,7 @@ hand-edit a TTS file.
 | 13 | Drink | Bar Garlochí | Garlochí | 37.390488, -5.989532 | 300 |
 | 14 | Drink | Bar Alfalfa | Bar Alfalfa | 37.389982, -5.990161 | 303 |
 | 15 | Drink | Mercado de Feria | Mercado de Feria | 37.399474, -5.991191 | 310 |
-| 16 | Visit | Centro Cerámica Triana | Centro Cerámica Triana | 37.385547, -6.004646 | 369 |
+| 16 | Visit | Centro Cerámica Triana | Centro Cerámica Triana | 37.385547, -6.004646 | 367 |
 | 17 | Shop | Populart | Populart | 37.385919, -5.990579 | 290 |
 | 18 | Shop | Mercado de Triana | Mercado de Triana | 37.385749, -6.00355 | 346 |
 | 19 | Shop | Calle Sierpes | Calle Sierpes | 37.391094, -5.994567 | 333 |
@@ -59,6 +59,14 @@ hand-edit a TTS file.
 | 35 | Observe | Iglesia de San Luis de los Franceses | Iglesia de San Luis de los Franceses | 37.39836, -5.988269 | 351 |
 | 36 | Observe | Plaza del Salvador | Plaza del Salvador | 37.390021, -5.993103 | 385 |
 | 37 | Observe | Puente del Alamillo | Puente del Alamillo | 37.413359, -5.990634 | 328 |
+| 38 | Visit | Seville Cathedral and the Giralda | Catedral de Sevilla | 37.385915, -5.99314 | 427 |
+| 39 | Visit | Archivo General de Indias | Archivo General de Indias | 37.384712, -5.993042 | 369 |
+| 40 | Visit | Plaza de Toros de la Real Maestranza | Plaza de toros de la Real Maestranza de Caballería de Sevilla | 37.385958, -5.998422 | 348 |
+| 41 | Visit | Palacio de San Telmo | Palacio de San Telmo | 37.380182, -5.993405 | 366 |
+| 42 | Observe | Torre del Oro | Torre del Oro | 37.382402, -5.996315 | 362 |
+| 43 | Visit | Iglesia de Santa María la Blanca | Iglesia de Santa María la Blanca | 37.38654, -5.987296 | 348 |
+| 44 | Visit | Estación de Santa Justa | Estación de Sevilla-Santa Justa | 37.392952, -5.974137 | 343 |
+| 45 | Visit | Reales Atarazanas | Reales Atarazanas | 37.384705, -5.995454 | 374 |
 
 Coordinates were checked against OpenStreetMap (Nominatim). Pins that are approximate (16 was changed on 2026-12-04 from the Cerámica Santa Ana shop to the Centro Cerámica Triana museum, at the owner's request, and is now an exact OSM museum node):
 - **02 Corral del Rey:** pinned to the building at Calle Corral del Rey 10–12. The hotel itself isn't on OSM.
@@ -68,6 +76,8 @@ Coordinates were checked against OpenStreetMap (Nominatim). Pins that are approx
 hotel is at Calle Castelar 26, now pinned at 37.387564, -5.997425.
 
 ## Things to check before recording
+- **45 Reales Atarazanas:** restoration is still under way. In Nov–Dec 2026 the building opened only partly, for free guided visits on Saturdays, with full opening expected around 2027. The script says to check first. Re-read its status paragraph before recording.
+- **38–45 were added on the owner's request (2026-12-04).** Stops 14, 17 and 29 were kept. Populart is confirmed still trading.
 - **27 Hospital de la Santa Caridad:** the church and hospital have been under restoration, with works
   announced in 2025 to last about two years. The script works from the street and says so. Confirm access
   before recording.
