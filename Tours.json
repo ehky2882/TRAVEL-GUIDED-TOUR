@@ -6801,6 +6801,16 @@
       "websiteURL": null
     },
     {
+      "id": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "displayName": "The Unfiltered Route",
+      "platform": "dozent",
+      "handle": "theunfilteredroute",
+      "avatarURL": null,
+      "avatarEmoji": "🧭",
+      "bio": "An independent tribute to the places Anthony Bourdain ate, drank, walked and talked his way through, and the stories behind them.",
+      "websiteURL": null
+    },
+    {
       "id": "EA46126F-D68E-5C07-A7AF-914BC4082543",
       "displayName": "Instagram @sanfranciscoguide",
       "platform": "instagram",
@@ -15090,8 +15100,8 @@
         "5E6047F6-12BD-4BFB-A2F1-D74622EFAB62",
         "bd4d95e6-403e-4b9b-a894-efbc205668a5",
         "83090c8c-ab5d-4311-a881-519b1e36183e",
-        "30254375-b208-4a41-a3c8-28aa9d0bb4d8",
-        "b8b71d88-7dfc-4ff9-af2f-1fc195c6f175"
+        "df67260f-3d9d-5c47-b726-aceacfd26db7",
+        "30254375-b208-4a41-a3c8-28aa9d0bb4d8"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -115237,11 +115247,11 @@
         "8370dd65-ee92-595a-95e6-5e4be37422c6",
         "76127777-fee0-53a2-809c-d00386c0f2fe",
         "e2a1f1b9-2d1a-51bc-b042-17a88ae7c8f2",
+        "5cfa0dbd-2ee6-5f28-a7c5-a96aae279cbd",
         "03c0f1c1-0a74-521c-88b3-87927f33f954",
         "e3f6f384-4168-5656-a35b-1546b03fe0f0",
         "dfc9b668-4c26-5ee9-b2f9-ad21b41def65",
-        "1cf50ba8-aa01-5dc1-af81-d9b5d8cc1c84",
-        "7962f959-d64f-59aa-91ae-18598b8ace9f"
+        "1cf50ba8-aa01-5dc1-af81-d9b5d8cc1c84"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -175742,6 +175752,341 @@
         "Faith",
         "Iconic Landmark",
         "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5cfa0dbd-2ee6-5f28-a7c5-a96aae279cbd",
+      "createdAt": "2026-12-04",
+      "title": "Veselka",
+      "shortDescription": "The name over the door means rainbow. In Ukrainian. Which tells you most of what you need to know about who built this place, and why.  Find the…",
+      "longDescription": "The name over the door means rainbow. In Ukrainian. Which tells you most of what you need to know about who built this place, and why.\n\nIn 1954 a couple called Volodymyr and Olha Darmochwal bought a little sweet shop and newsstand on this corner. They had come to New York as refugees after the Second World War, and they settled here because this stretch of the East Village was, at the time, Little Ukraine. The shop was partly a way of helping Plast, the Ukrainian scouting movement, raise the money for a headquarters building. In 1960 they knocked through into the luncheonette next door, and that is more or less the room you're looking at.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-veselka_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-veselka_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-veselka_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ddc71330-9b3e-5f0f-a3eb-29a00182182a",
+          "order": 0,
+          "title": "Veselka",
+          "caption": "The corner of Second Avenue and East Ninth Street; the best view is from the opposite pavement.",
+          "latitude": 40.72916181761603,
+          "longitude": -73.98710317423807,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-veselka.mp3",
+          "audioDurationSeconds": 135,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-veselka_hero.webp",
+          "transcriptText": "The name over the door means rainbow. In Ukrainian. Which tells you most of what you need to know about who built this place, and why.\n\nFind the corner of Second Avenue and East Ninth Street and stand back far enough to take in the whole frontage: the name in big letters, the windows running round the corner, and through them a room that is very rarely empty. The opposite pavement gives you the best view.\n\nIn 1954 a couple called Volodymyr and Olha Darmochwal bought a little sweet shop and newsstand on this corner. They had come to New York as refugees after the Second World War, and they settled here because this stretch of the East Village was, at the time, Little Ukraine. The shop was partly a way of helping Plast, the Ukrainian scouting movement, raise the money for a headquarters building. In 1960 they knocked through into the luncheonette next door, and that is more or less the room you're looking at.\n\nHave a look at what people are eating. Pierogi, mostly. Little filled dumplings, still made by hand, and in their thousands every single day. Borscht by the bucket. Veselka has been open round the clock for long stretches of its life, starting in 1990, and it is now back to serving through the night at weekends.\n\nIn 2018 Anthony Bourdain sat in here for the last episode of his show, with Danny Fields, the music man who managed the Ramones. They talked about the old neighbourhood. Bourdain had the pierogi. He summed up the whole episode in three short sentences: \"This is a show about a very special place. A very special time. And some very special people.\"\n\nAnd here's the thing. This corner has done the same job twice. In the fifties it gave a refugee family a foothold in a strange city. Then, in 2022, when Russia invaded Ukraine, the queues here went round the block, and the restaurant raised hundreds of thousands of dollars for Ukraine. A sweet shop bought to fund a scout hall turned out to be an embassy.\n\nIf you've a few minutes, walk two blocks south to East Seventh Street, where the dome of St George's Ukrainian Catholic Church sits above the street. That's the other half of Little Ukraine. Then come back here, hungry."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 135,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.72916181761603,
+      "centroidLongitude": -73.98710317423807,
+      "city": "New York",
+      "country": "United States",
+      "relatedTourIds": [
+        "f6d55fb2-ec78-5daa-abec-8893b4906a0f",
+        "df67260f-3d9d-5c47-b726-aceacfd26db7",
+        "B56CF802-89CB-5829-889E-7E83D0E528F7",
+        "08B7B509-FC93-58CB-AE8E-34302CBE5752",
+        "b8b71d88-7dfc-4ff9-af2f-1fc195c6f175",
+        "458e1353-8113-5658-a7ca-2ccdb537066f",
+        "388f2294-3b9c-54a0-a4d6-70cf4c8c6322",
+        "c307eabb-fb36-57ce-8be7-c30d5093b561"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Immigration",
+        "History",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "372b9d52-9f11-547b-87b9-dfd17803bcaa",
+      "createdAt": "2026-12-04",
+      "title": "Ray's Candy Store",
+      "shortDescription": "No egg. No cream. That's the first thing to know about an egg cream, and Ray's has been making them on this spot since 1974.  Stand with…",
+      "longDescription": "No egg. No cream. That's the first thing to know about an egg cream, and Ray's has been making them on this spot since 1974.\n\nRay himself was born Asghar Ghahraman, in Tabriz, in Iran, in 1933. He served in the Iranian navy, and in 1963, with his ship off the coast of Virginia, he jumped. He went to Miami first, then New York, and somewhere along the way he became Ray Alvarez, because a Puerto Rican name drew fewer questions. In 1974 he put his savings, about thirty thousand dollars, into this shop. He only became an American citizen in 2011.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-rays-candy-store_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-rays-candy-store_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-rays-candy-store_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "532b70d8-9ed0-5b2a-810f-3679ea8a2489",
+          "order": 0,
+          "title": "Ray's Candy Store",
+          "caption": "Avenue A between Seventh Street and St Marks Place, with Tompkins Square Park behind you.",
+          "latitude": 40.726358764262116,
+          "longitude": -73.98360718650676,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-rays-candy-store.mp3",
+          "audioDurationSeconds": 130,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-rays-candy-store_hero.webp",
+          "transcriptText": "No egg. No cream. That's the first thing to know about an egg cream, and Ray's has been making them on this spot since 1974.\n\nStand with Tompkins Square Park behind you, looking across Avenue A, between Seventh Street and St Marks Place. The narrow little shopfront is Ray's. It is the kind of place you could walk past a hundred times. Please don't.\n\nRay himself was born Asghar Ghahraman, in Tabriz, in Iran, in 1933. He served in the Iranian navy, and in 1963, with his ship off the coast of Virginia, he jumped. He went to Miami first, then New York, and somewhere along the way he became Ray Alvarez, because a Puerto Rican name drew fewer questions. In 1974 he put his savings, about thirty thousand dollars, into this shop. He only became an American citizen in 2011.\n\nNow the drink. A good squirt of chocolate syrup, a splash of milk, then a long pour of soda water, stirred until it froths. It's the New York trick of making something that tastes like a treat out of almost nothing. Ray once told an interviewer he used to sell maybe five hundred a day.\n\nIn April 2018 Anthony Bourdain came here with Harley Flanagan, of the hardcore band the Cro-Mags, who grew up in this neighbourhood. They drank chocolate egg creams. Bourdain's own caption for the photograph was short: \"Egg creams with NY Hard Core pioneer.\" In the episode's narration, he described the neighbourhood they had both known: \"But it was dangerous. If you lived down here, you had to be tough and talented — and often very quick.\"\n\nWhat's worth knowing, standing here, is that Ray's has lasted by simply not closing. When the park behind you erupted into a riot in the summer of 1988, Ray kept the lights on. His reasoning was that everyone fighting was a customer.\n\nBefore you go, cross into the park and look for the Temperance Fountain, a little canopy on columns put up in the 1880s to persuade people to drink water rather than beer. It's a fine place to finish your egg cream."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 130,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.726358764262116,
+      "centroidLongitude": -73.98360718650676,
+      "city": "New York",
+      "country": "United States",
+      "relatedTourIds": [
+        "DCDFEA23-23F1-5488-8B7F-5DBCC2CE65A6",
+        "70220636-CAC8-5F47-9786-33DE636637C1",
+        "6E9A627F-657C-5BA8-BAAB-6B7DC755B085",
+        "B51F2B4B-83EA-594E-A644-78C08B70A39A",
+        "AA9E76BD-0C20-534D-BBC0-5B4F914962CD",
+        "EE3C74A0-286B-578B-9722-D00A39064FB4"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Immigration",
+        "History",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "f6d55fb2-ec78-5daa-abec-8893b4906a0f",
+      "createdAt": "2026-12-04",
+      "title": "John's of 12th Street",
+      "shortDescription": "At the back of this restaurant there is a candle that was first lit on the fifth of December 1933, the day Prohibition ended. It has been…",
+      "longDescription": "At the back of this restaurant there is a candle that was first lit on the fifth of December 1933, the day Prohibition ended. It has been dripping ever since, and the wax has grown into something closer to a small hill than a candle.\n\nJohn's has been here since 1908. It was opened by John Pucciatti, who came from Bevagna, a small hill town in Umbria, and his family ran it until the early 1970s. During Prohibition, so the story goes, the floor upstairs was a speakeasy. Downstairs, it was and is a red-sauce kitchen. The menu still talks about gravy, the Italian-American word for tomato sauce, and still means it.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-johns-of-12th-street_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-johns-of-12th-street_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-johns-of-12th-street_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-johns-of-12th-street_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "6aa1fd5f-0fb0-5f38-b80c-4b50733d254d",
+          "order": 0,
+          "title": "John's of 12th Street",
+          "caption": "The south side of East 12th Street, a few doors in from Second Avenue, under the red neon sign.",
+          "latitude": 40.73095334523663,
+          "longitude": -73.98551149002142,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-johns-of-12th-street.mp3",
+          "audioDurationSeconds": 127,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-johns-of-12th-street_hero.webp",
+          "transcriptText": "At the back of this restaurant there is a candle that was first lit on the fifth of December 1933, the day Prohibition ended. It has been dripping ever since, and the wax has grown into something closer to a small hill than a candle.\n\nYou'll find the place on the south side of East Twelfth Street, a few doors in from Second Avenue. Look for the red neon sign with the name in it.\n\nJohn's has been here since 1908. It was opened by John Pucciatti, who came from Bevagna, a small hill town in Umbria, and his family ran it until the early 1970s. During Prohibition, so the story goes, the floor upstairs was a speakeasy. Downstairs, it was and is a red-sauce kitchen. The menu still talks about gravy, the Italian-American word for tomato sauce, and still means it.\n\nThere's a small surprise on the menu, too. For more than fifteen years John's has offered a full vegan menu alongside the meatballs. A hundred-and-something-year-old Italian restaurant quietly keeping up with the neighbourhood is very East Village.\n\nIn 2018 Anthony Bourdain sat down in here with the artist Joe Coleman, for the final episode of his show. They ordered the old-fashioned things: spaghetti and meatballs, and sausage parmigiana. Coleman talked about the city's extremes, \"Wall Street tycoons fighting for huge amounts of wealth,\" as he put it, \"and bums fighting over pennies.\" And Bourdain, narrating the episode, made the case for this whole part of town: \"The Lower East Side was in many ways the cradle of New York.\"\n\nAnd here's the thing about that candle. Every city keeps its history somewhere. Most of it goes into museums and plaques. John's keeps it in wax: one evening's dinner on top of another, for more than ninety years, in a room that has politely declined to change.\n\nIf you go in, ask to see the candle; it's at the back, and people do. Then walk three blocks south and west to the corner of Second Avenue and Ninth Street, where Veselka, another stop on the same episode, is very likely still open."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 127,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.73095334523663,
+      "centroidLongitude": -73.98551149002142,
+      "city": "New York",
+      "country": "United States",
+      "relatedTourIds": [
+        "df67260f-3d9d-5c47-b726-aceacfd26db7",
+        "b8b71d88-7dfc-4ff9-af2f-1fc195c6f175",
+        "F1D10EA6-DD51-5A68-B670-A5805A04A107",
+        "5cfa0dbd-2ee6-5f28-a7c5-a96aae279cbd",
+        "031089F2-1BFA-55CF-8323-B13B22ADAEC3",
+        "C45ADD33-FA2D-5582-A175-DD3A725F7FE5",
+        "458e1353-8113-5658-a7ca-2ccdb537066f",
+        "EDC57EB5-1867-5D9F-A1E5-83EC0D2BD684"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Immigration"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "df67260f-3d9d-5c47-b726-aceacfd26db7",
+      "createdAt": "2026-12-04",
+      "title": "Emilio's Ballato",
+      "shortDescription": "There are no bookings at Emilio's Ballato, bar a back room for family and old friends. Everyone else waits, rock stars included, and the queue…",
+      "longDescription": "There are no bookings at Emilio's Ballato, bar a back room for family and old friends. Everyone else waits, rock stars included, and the queue on Houston Street can run to a couple of hours.\n\nThe restaurant began as Ballato's, opened in 1956, by most accounts, by a John Ballato, and it's said to have fed Andy Warhol and John Lennon in its day. Around the turn of the nineties it was taken over by Emilio Vitolo, who put his own first name on the door and has run it ever since, these days with his sons, one of them in the kitchen. Emilio sums up the business model in four words: \"I am the restaurant.\" He means it. He's usually there.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-emilios-ballato_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-emilios-ballato_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-emilios-ballato_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-emilios-ballato_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "51d535b4-eb90-5366-acae-fdde73ab003f",
+          "order": 0,
+          "title": "Emilio's Ballato",
+          "caption": "East Houston Street, between Mott Street and Mulberry Street.",
+          "latitude": 40.72478856707986,
+          "longitude": -73.99453599002135,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-emilios-ballato.mp3",
+          "audioDurationSeconds": 125,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-emilios-ballato_hero.webp",
+          "transcriptText": "There are no bookings at Emilio's Ballato, bar a back room for family and old friends. Everyone else waits, rock stars included, and the queue on Houston Street can run to a couple of hours.\n\nYou're on the north edge of Nolita, on East Houston Street, between Mott Street and Mulberry Street. Look for a modest shopfront with the name above it, and quite possibly that queue outside. Nothing about the frontage tries very hard. That's deliberate.\n\nThe restaurant began as Ballato's, opened in 1956, by most accounts, by a John Ballato, and it's said to have fed Andy Warhol and John Lennon in its day. Around the turn of the nineties it was taken over by Emilio Vitolo, who put his own first name on the door and has run it ever since, these days with his sons, one of them in the kitchen. Emilio sums up the business model in four words: \"I am the restaurant.\" He means it. He's usually there.\n\nHave a look, if you go in, at what's on the tables. The famous one is the veal Antonio, a breaded veal cutlet roughly the size of the plate, and there's mozzarella in carrozza, cheese fried in bread, the way it's done round Naples.\n\nIn 2018 Anthony Bourdain had lunch here with Debbie Harry and Chris Stein of Blondie, for the last episode of his show. The talk was about New York in the seventies, when Blondie were just starting out down here. Bourdain put it plainly in his narration: \"It seemed, at the time, everybody was a star. And for a while at least it was a golden time.\"\n\nThe interesting bit is this. Emilio's is one of the oldest kinds of restaurant there is: one man, standing in his own dining room, deciding who sits where. No app, no reservation line. On a street that has changed completely around it, that's the thing that hasn't.\n\nFrom here, walk one block south down Mulberry Street to the corner of Prince Street, and you'll find the brick walls of Old St Patrick's Cathedral, New York's first Catholic cathedral, which was here long before any of the restaurants."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 125,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.72478856707986,
+      "centroidLongitude": -73.99453599002135,
+      "city": "New York",
+      "country": "United States",
+      "relatedTourIds": [
+        "f6d55fb2-ec78-5daa-abec-8893b4906a0f",
+        "63637f65-a356-5877-8afb-1d8677b5c364",
+        "C45ADD33-FA2D-5582-A175-DD3A725F7FE5",
+        "031089F2-1BFA-55CF-8323-B13B22ADAEC3",
+        "466C7A8F-9107-56AC-822B-9934F46954C6",
+        "866EE87D-8E08-514D-B67F-5B9268257DF0",
+        "26144511-5987-5259-AA11-3762F106408B",
+        "14B166DF-FE67-5D16-AD76-4724ECBF28E5"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Performance",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "458e1353-8113-5658-a7ca-2ccdb537066f",
+      "createdAt": "2026-12-04",
+      "title": "Masa",
+      "shortDescription": "Somewhere above you, on the fourth floor of a shopping centre, is one of the most expensive meals in America, served at a single counter of pale…",
+      "longDescription": "Somewhere above you, on the fourth floor of a shopping centre, is one of the most expensive meals in America, served at a single counter of pale Japanese cypress.\n\nThe room opened in 2004. It has about twenty-six seats and no windows, and it is quiet in a way very little in Midtown is. The sushi bar is a single piece of hinoki, a Japanese cypress, which is reported to have cost about a quarter of a million dollars. Diners sit along it and the chef decides what they eat. In 2009 the Michelin guide gave it three stars, its highest rating.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-masa_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-masa_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-masa_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-masa_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-masa_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "6ffc5a6a-00ad-52f6-9b45-21c26201234b",
+          "order": 0,
+          "title": "Masa",
+          "caption": "Columbus Circle, facing the twin glass towers on its west side; the restaurant is on the fourth floor.",
+          "latitude": 40.768601351327376,
+          "longitude": -73.98317050700643,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-masa.mp3",
+          "audioDurationSeconds": 137,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-masa_hero.webp",
+          "transcriptText": "Somewhere above you, on the fourth floor of a shopping centre, is one of the most expensive meals in America, served at a single counter of pale Japanese cypress.\n\nStand on Columbus Circle with the statue of Columbus on its column in the middle, and look west, at the two glass towers that fill that side of the circle. That's the Deutsche Bank Center, which most New Yorkers still call the Time Warner Center. Masa is inside, four floors up. There's no grand entrance from the street. You have to go in, past the shops, and up.\n\nThe room opened in 2004. It has about twenty-six seats and no windows, and it is quiet in a way very little in Midtown is. The sushi bar is a single piece of hinoki, a Japanese cypress, which is reported to have cost about a quarter of a million dollars. Diners sit along it and the chef decides what they eat. In 2009 the Michelin guide gave it three stars, its highest rating.\n\nThe chef is Masa Takayama. He grew up in Kuroiso, a small town north of Tokyo that's now part of Nasushiobara, in a family that sold fish. He spent eight years as an apprentice at Ginza Sushiko in Tokyo, then went to Los Angeles, and came here.\n\nAnthony Bourdain counted him as a friend. In 2016 they went to Japan together for an episode of his show: to Masa's home town, his family, and the places that made him as a cook. Bourdain called that hour \"a portrait of an artist and his journey,\" and of the man himself he wrote: \"He is — and always was — different.\" He was honest about the food, too. Once you've eaten here, he said, \"it kind of ruins you for life… even just the rice alone. You can't go back anymore.\"\n\nWhat's worth knowing, standing here, is that the most serious meal in the city sits in a building full of shops, with no sign out front. Masa never needed the street to find him.\n\nBefore you go, cross to the park corner of the circle, where a tall monument with a gilded figure on top marks the edge of Central Park. That's the Maine Monument. Walk in past it, and in about two minutes the noise you've just been standing in will be gone."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 137,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.768601351327376,
+      "centroidLongitude": -73.98317050700643,
+      "city": "New York",
+      "country": "United States",
+      "relatedTourIds": [
+        "51B592D6-66C4-5DD3-B362-FADCD4F32D92",
+        "6FAA314E-D6BF-5247-B77F-B22CE7C8D9FD",
+        "63637f65-a356-5877-8afb-1d8677b5c364",
+        "8A02259E-3632-570E-BCB3-69AF19EAFED1",
+        "01DDF36A-F835-5475-AF84-7908E12E9680",
+        "F3579E9F-B19D-554F-B337-827DF1FF1588",
+        "df67260f-3d9d-5c47-b726-aceacfd26db7",
+        "14B166DF-FE67-5D16-AD76-4724ECBF28E5"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "63637f65-a356-5877-8afb-1d8677b5c364",
+      "createdAt": "2026-12-04",
+      "title": "El Castillo de Jagua",
+      "shortDescription": "In 1981 Debbie Harry sang a line on a Blondie record that went to the top of the American charts: \"Fab 5 Freddy told me everybody's fly.\" Nearly…",
+      "longDescription": "In 1981 Debbie Harry sang a line on a Blondie record that went to the top of the American charts: \"Fab 5 Freddy told me everybody's fly.\" Nearly forty years later, the man in that line sat down for lunch in here.\n\nIt's a Dominican kitchen, open from eight in the morning, serving breakfast, lunch and dinner to the neighbourhood. If you're here early, have a look for mangú on the menu: green plantains boiled and mashed, served with fried cheese, salami and eggs. Dominicans call that plate los tres golpes, the three hits, and it's built to see you through to supper. Later in the day it's pernil, slow-roasted pork, rice with pigeon peas, and a glass of morir soñando, orange juice shaken with milk. The name means to die dreaming. There's a second El Castillo on Grand Street, too, and when it was briefly shut over back taxes in 2023, it was open again the very next morning: \"We are ready to serve our community.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-el-castillo-de-jagua_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-el-castillo-de-jagua_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-el-castillo-de-jagua_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-el-castillo-de-jagua_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "94bf0874-a00b-51ef-b4f3-91c9774cc2df",
+          "order": 0,
+          "title": "El Castillo de Jagua",
+          "caption": "The corner where Rivington Street meets Ludlow Street, on the Lower East Side.",
+          "latitude": 40.71995220857803,
+          "longitude": -73.98791038708951,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-el-castillo-de-jagua.mp3",
+          "audioDurationSeconds": 139,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-el-castillo-de-jagua_hero.webp",
+          "transcriptText": "In 1981 Debbie Harry sang a line on a Blondie record that went to the top of the American charts: \"Fab 5 Freddy told me everybody's fly.\" Nearly forty years later, the man in that line sat down for lunch in here.\n\nFind the corner where Rivington Street meets Ludlow Street, on the Lower East Side, and look for the name El Castillo de Jagua across the front of a small corner restaurant. It isn't trying to be anything other than what it is.\n\nIt's a Dominican kitchen, open from eight in the morning, serving breakfast, lunch and dinner to the neighbourhood. If you're here early, have a look for mangú on the menu: green plantains boiled and mashed, served with fried cheese, salami and eggs. Dominicans call that plate los tres golpes, the three hits, and it's built to see you through to supper. Later in the day it's pernil, slow-roasted pork, rice with pigeon peas, and a glass of morir soñando, orange juice shaken with milk. The name means to die dreaming. There's a second El Castillo on Grand Street, too, and when it was briefly shut over back taxes in 2023, it was open again the very next morning: \"We are ready to serve our community.\"\n\nFab 5 Freddy, born Fred Brathwaite, painted whole subway trains in the seventies, starred in the hip hop film Wild Style, and in 1988 became the first hip hop presenter on MTV. In 2018 he came here with Anthony Bourdain for the last episode of Bourdain's show. The caption on their photograph says it all: \"dirty rice and beans and a chat about the early days of hip-hop and street art in New York.\"\n\nBourdain's narration explained why that crowd ended up down here at all: \"Rents were cheap, and the neighborhood started to attract a newer, highly energized and creative group of people who wanted to make things.\"\n\nAnd here's the thing. A hip hop pioneer and a television chef known all over the world could have had lunch anywhere. They chose a neighbourhood counter where a side of rice still costs a couple of dollars. The rents aren't cheap any more. The rice, more or less, is.\n\nFrom here, walk two blocks north up Ludlow Street to Houston Street, and on the corner you'll find Katz's Delicatessen, which has been slicing pastrami on the Lower East Side since 1888. Same neighbourhood, a different wave of arrivals, and another queue worth joining."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 139,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.71995220857803,
+      "centroidLongitude": -73.98791038708951,
+      "city": "New York",
+      "country": "United States",
+      "relatedTourIds": [
+        "df67260f-3d9d-5c47-b726-aceacfd26db7",
+        "21586B61-6113-5CF6-96D2-465E1F8BE07E",
+        "458e1353-8113-5658-a7ca-2ccdb537066f",
+        "314F76BB-AC22-5A19-8322-742434761B86",
+        "F138F30D-C2FC-56B7-AED3-F4847ECC769F",
+        "4735A7C7-26CF-5192-904C-A5AA31F52915",
+        "4608B278-89AB-5D9C-90E1-1A71C79F416C",
+        "A0BB99C9-B680-530B-85F1-B26D6A1296EA"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Immigration",
+        "Performance",
+        "Art"
       ],
       "priceUSD": 0
     }
@@ -264575,8 +264920,8 @@
         "866EE87D-8E08-514D-B67F-5B9268257DF0",
         "553EBE9B-7750-55A1-AB37-5AF764F9F577",
         "831C19CB-0697-5B83-A9DE-DBA167ED90DC",
-        "644FE3D5-B93C-5209-8411-83C682BD33CF",
-        "466C7A8F-9107-56AC-822B-9934F46954C6"
+        "df67260f-3d9d-5c47-b726-aceacfd26db7",
+        "644FE3D5-B93C-5209-8411-83C682BD33CF"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -268810,12 +269155,12 @@
       "relatedTourIds": [
         "1E10FD21-41CB-570D-8C9A-BE21470729ED",
         "3F15336B-0196-5B94-9102-BCDAED099F8C",
+        "df67260f-3d9d-5c47-b726-aceacfd26db7",
         "BF3985C3-F0FA-5F1A-BEBA-44C418667C5B",
         "A9ECA2B2-2EA8-516C-83C0-67FA2273FB09",
         "08B7B509-FC93-58CB-AE8E-34302CBE5752",
         "B770AAD8-99EA-58B9-9D8E-1EE4D5251850",
-        "EDE509C5-A02C-5829-961C-DFDB3B82D145",
-        "4B4E881E-7E0A-5F92-8E2D-D1255C864F09"
+        "EDE509C5-A02C-5829-961C-DFDB3B82D145"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -269340,7 +269685,7 @@
         "4608B278-89AB-5D9C-90E1-1A71C79F416C",
         "7C702C1A-D85B-5786-8A40-BB385D06C21A",
         "53D11AC0-59F0-531C-8B5F-71461A5AA4D4",
-        "7D0903BD-5B20-5AA5-8A4D-E1EEBDB85B20"
+        "372b9d52-9f11-547b-87b9-dfd17803bcaa"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -317012,6 +317357,7 @@
       "country": "United States",
       "relatedTourIds": [
         "6E9A627F-657C-5BA8-BAAB-6B7DC755B085",
+        "372b9d52-9f11-547b-87b9-dfd17803bcaa",
         "AA9E76BD-0C20-534D-BBC0-5B4F914962CD"
       ],
       "primaryCategory": "foodAndDrink",
@@ -325784,10 +326130,10 @@
         "5F8B2762-1CA1-57B1-83CE-99F963F6241F",
         "831C19CB-0697-5B83-A9DE-DBA167ED90DC",
         "6FAA314E-D6BF-5247-B77F-B22CE7C8D9FD",
+        "458e1353-8113-5658-a7ca-2ccdb537066f",
         "8A02259E-3632-570E-BCB3-69AF19EAFED1",
         "4608B278-89AB-5D9C-90E1-1A71C79F416C",
-        "F3579E9F-B19D-554F-B337-827DF1FF1588",
-        "FB2E598B-3244-5B6C-84DA-E97F4E444088"
+        "F3579E9F-B19D-554F-B337-827DF1FF1588"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
