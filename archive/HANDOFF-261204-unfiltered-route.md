@@ -16,5 +16,5 @@ Masa, El Castillo de Jagua. Food & Drink, 50 m geofence, coordinates from the co
 **Open / for the contributor or Edward**
 - Photo rights: the photos look like the restaurants' own or press shots; the contributor said go. The app has no credit field.
 - Masa was not filmed in New York (the episode was shot in Japan); the script says so and makes no such claim.
-- Voice: deliberately not the house British narrator — chosen by the contributor to echo Bourdain's own accent.
+- Voice: deliberately not the house British narrator — a generic New York accent, chosen by the contributor. They confirmed it is not close to Bourdain's own distinct voice or tone, so the merge did not wait for Edward's legal look.
 - Jim Power ("Mosaic Man") appears in the finale but is in neither fan dataset; offered as a possible seventh tour, not done.
