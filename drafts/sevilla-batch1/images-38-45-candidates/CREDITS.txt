@@ -1,0 +1,65 @@
+Sevilla tours 38-45: all 62 image-picker candidates, uncropped (~1600 px JPEG), named by picker code.
+Sources: Unsplash and Pexels (free licences, no credit required) and public-domain Wikimedia Commons.
+
+38-1_catedral-de-sevilla.jpg	Unsplash	Henrique Ferreira	https://unsplash.com/photos/seville-cathedral-and-giralda-in-seville-62QRdDoe44M	5094x3396
+38-2_catedral-de-sevilla.jpg	Unsplash	Mitchell Orr	https://unsplash.com/photos/brown-concrete-building-with-orange-and-green-fruits-under-blue-sky-during-daytime-l18cvV6FuFg	3836x5755
+38-3_catedral-de-sevilla.jpg	Unsplash	Mark de Jong	https://unsplash.com/photos/a-tall-clock-tower-towering-over-a-city-street-ix8nCJflKhk	3648x5472
+38-4_catedral-de-sevilla.jpg	Unsplash	Born & Bred Creative	https://unsplash.com/photos/brown-concrete-building-under-blue-sky-during-daytime-ByB1XzkxzJo	3989x3024
+38-5_catedral-de-sevilla.jpg	Unsplash	Ahmer Kalam	https://unsplash.com/photos/building-interior-1vwW3oatPe0	5760x3840
+38-6_catedral-de-sevilla.jpg	Unsplash	Santiago Lacarta	https://unsplash.com/photos/concrete-tower-during-day-sm-u0yXfRG0	4000x6000
+38-7_catedral-de-sevilla.jpg	Unsplash	Freysteinn G. Jonsson	https://unsplash.com/photos/a-view-of-a-city-from-the-top-of-a-building-vsuIVkMW_eI	5472x3648
+38-8_catedral-de-sevilla.jpg	Unsplash	Lothar Boris Piltz	https://unsplash.com/photos/a-view-of-a-cathedral-through-a-gate-m23LvYwRD9E	4928x3264
+38-9_catedral-de-sevilla.jpg	Unsplash	Jo Round	https://unsplash.com/photos/brown-concrete-building-with-green-window-LPWjOxMBRSo	3872x2592
+38-10_catedral-de-sevilla.jpg	Unsplash	Meina Yin	https://unsplash.com/photos/a-tall-tower-with-a-clock-on-the-top-of-it-SStog5HP0Vc	3889x5835
+38-11_catedral-de-sevilla.jpg	Unsplash	Stefany Sá	https://unsplash.com/photos/a-statue-of-three-people-in-front-of-a-clock-0_gG457_5-8	2268x4032
+38-12_catedral-de-sevilla.jpg	Unsplash	Tom Podmore	https://unsplash.com/photos/white-and-brown-concrete-building-during-night-time-2cEdlKdGEq4	5895x3930
+38-13_catedral-de-sevilla.jpg	Pexels	Ana Rubio	https://www.pexels.com/photo/giralda-tower-in-seville-spain-under-blue-sky-34900836/	3705x2723
+38-14_catedral-de-sevilla.jpg	Pexels	chang	https://www.pexels.com/photo/stunning-gothic-architecture-of-seville-cathedral-ceiling-34615935/	2675x4025
+38-15_catedral-de-sevilla.jpg	Pexels	Emilio Sánchez  Hernández	https://www.pexels.com/photo/brown-concrete-building-under-the-blue-sky-13350724/	6000x4000
+38-16_catedral-de-sevilla.jpg	Pexels	Marian Florinel Condruz	https://www.pexels.com/photo/the-giralda-tower-under-clear-blue-sky-30643229/	6000x4000
+39-1_archivo-general-de-indias.jpg	Pexels	Joan Costa	https://www.pexels.com/photo/general-archive-of-the-indies-in-seville-20877162/	4672x7008
+40-1_real-maestranza.jpg	Unsplash	Camilo Rueda López	https://unsplash.com/photos/a-red-door-is-in-front-of-a-white-building-AhHKmicVkZs	3000x2250
+40-2_real-maestranza.jpg	Unsplash	Ludovic Delot	https://unsplash.com/photos/motorcycle-passing-plaza-de-toros-seville-xKSSnKByKA4	4640x6960
+40-3_real-maestranza.jpg	Unsplash	Davide Scutellaro	https://unsplash.com/photos/a-large-arena-with-people-in-it-5Xk_2nLGKKs	5634x3757
+40-4_real-maestranza.jpg	Unsplash	Shai Pal	https://unsplash.com/photos/birds-eye-view-photography-of-stadium-Nwkgx82XNlI	3992x2992
+40-5_real-maestranza.jpg	Unsplash	Fabian Navarro	https://unsplash.com/photos/a-statue-in-front-of-a-building-eheb61LOkYw	5903x3935
+40-6_real-maestranza.jpg	Pexels	Hub JACQU	https://www.pexels.com/photo/plaza-de-toros-seville-s-historic-bullring-28988416/	4726x3130
+40-7_real-maestranza.jpg	Pexels	Javier Balseiro	https://www.pexels.com/photo/historic-plaza-de-toros-in-seville-spain-40107949/	5472x3648
+40-8_real-maestranza.jpg	Pexels	Hub JACQU	https://www.pexels.com/photo/seville-s-historic-bullring-in-andalusian-sun-28976840/	3992x2246
+40-9_real-maestranza.jpg	Pexels	Hub JACQU	https://www.pexels.com/photo/historic-bullring-architecture-in-seville-spain-28988415/	3033x4579
+40-10_real-maestranza.jpg	Pexels	Javier Balseiro	https://www.pexels.com/photo/majestic-bullring-arena-in-seville-spain-40085738/	5472x3648
+40-11_real-maestranza.jpg	Pexels	AXP Photography	https://www.pexels.com/photo/plaza-de-toros-in-seville-16549989/	6000x4000
+40-12_real-maestranza.jpg	Pexels	FlyWithHM | HM 📸	https://www.pexels.com/photo/aerial-view-of-plaza-de-toros-in-seville-spain-30646662/	8064x6048
+40-13_real-maestranza.jpg	Pexels	Elena Selaru	https://www.pexels.com/photo/plaza-de-toros-in-seville-spain-architecture-35401689/	3024x4032
+40-14_real-maestranza.jpg	Pexels	Hub JACQU	https://www.pexels.com/photo/plaza-de-toros-entrance-in-seville-spain-28988417/	4865x3222
+40-15_real-maestranza.jpg	Pexels	AXP Photography	https://www.pexels.com/photo/building-at-plaza-de-toros-in-seville-16681081/	5780x3853
+41-1_palacio-de-san-telmo.jpg	Pexels	Recep Tayyip Çelik	https://www.pexels.com/photo/the-palacio-de-san-telmo-7881834/	3024x4032
+41-2_palacio-de-san-telmo.jpg	Pexels	Emilio Sánchez  Hernández	https://www.pexels.com/photo/palacio-de-san-telmo-under-white-sky-13364021/	5421x3050
+41-3_palacio-de-san-telmo.jpg	Public domain	Unknown authorUnknown author	https://commons.wikimedia.org/wiki/File:Architecture-town-building-palace-city-cityscape-338083.jpg	3456x5184
+41-4_palacio-de-san-telmo.jpg	Public domain	Jebulon	https://commons.wikimedia.org/wiki/File:Palacio_San_Telmo_facade_Seville_Spain.jpg	3038x2294
+41-5_palacio-de-san-telmo.jpg	Public domain	Jebulon	https://commons.wikimedia.org/wiki/File:Palacio_san_Telmo_profile_Seville_Spain.jpg	3013x2198
+41-6_palacio-de-san-telmo.jpg	Public domain	Jebulon	https://commons.wikimedia.org/wiki/File:Portal_palacio_san_Telmo_Seville_Spain.jpg	2069x3539
+42-1_torre-del-oro.jpg	Unsplash	Chris Boland	https://unsplash.com/photos/a-tall-tower-with-a-clock-on-the-top-of-it-mzSOYPbFMCY	5965x3977
+42-2_torre-del-oro.jpg	Unsplash	Larry Ebbs	https://unsplash.com/photos/a-tall-stone-tower-with-a-clock-with-torre-del-oro-in-the-background-c5CGreOayfA	4032x3024
+42-3_torre-del-oro.jpg	Unsplash	Freysteinn G. Jonsson	https://unsplash.com/photos/two-boats-are-docked-in-front-of-a-tower-XG9WnP10qQc	12000x8000
+42-4_torre-del-oro.jpg	Unsplash	Ludovic Delot	https://unsplash.com/photos/torre-del-oro-in-seville-gFpmAq0JiKQ	6960x4640
+42-5_torre-del-oro.jpg	Unsplash	Ludovic Delot	https://unsplash.com/photos/torre-del-oro-in-seville-WulxqmZnAFA	6960x4640
+42-6_torre-del-oro.jpg	Unsplash	Ludovic Delot	https://unsplash.com/photos/torre-del-oro-in-seville-UkiRqsd02XU	6960x4640
+42-7_torre-del-oro.jpg	Unsplash	Andrea Huls Pareja	https://unsplash.com/photos/river-and-historic-tower-with-trees-and-buildings-fiHBzZKbReA	5184x3456
+42-8_torre-del-oro.jpg	Pexels	Emilio Sánchez  Hernández	https://www.pexels.com/photo/the-torre-del-oro-in-spain-13378554/	3607x5411
+42-9_torre-del-oro.jpg	Pexels	Krzysztof Pikiel	https://www.pexels.com/photo/historic-torre-del-oro-in-seville-spain-35751773/	2336x3504
+42-10_torre-del-oro.jpg	Pexels	Altamart	https://www.pexels.com/photo/torre-del-oro-in-seville-at-sunset-39397690/	4543x6057
+42-11_torre-del-oro.jpg	Pexels	Toni.063371 -  Antonio Sáez	https://www.pexels.com/photo/naval-museum-torre-del-oro-under-blue-sky-5810820/	2056x2742
+42-12_torre-del-oro.jpg	Pexels	Alex Quezada	https://www.pexels.com/photo/brown-concrete-building-near-green-trees-13987013/	3788x5682
+42-13_torre-del-oro.jpg	Pexels	David Henry	https://www.pexels.com/photo/a-boat-is-docked-in-front-of-a-tower-27197975/	7360x4912
+42-14_torre-del-oro.jpg	Pexels	Emilio Sánchez  Hernández	https://www.pexels.com/photo/beige-building-under-blue-sky-13378551/	3408x5112
+42-15_torre-del-oro.jpg	Pexels	Jose Luis  Vanasco	https://www.pexels.com/photo/torre-del-oro-in-sevilla-against-blue-sky-37437575/	6192x4128
+42-16_torre-del-oro.jpg	Pexels	Javier Balseiro	https://www.pexels.com/photo/tower-of-gold-in-seville-at-sunset-40085741/	5472x3648
+42-17_torre-del-oro.jpg	Public domain	Vsatinet	https://commons.wikimedia.org/wiki/File:Torre_del_Oro,_2018.jpg	2617x3926
+42-18_torre-del-oro.jpg	Public domain	Jebulon	https://commons.wikimedia.org/wiki/File:Torre_del_Oro_flag_Seville_Spain.jpg	2059x3094
+44-1_estacion-santa-justa.jpg	Pexels	Alex Quezada	https://www.pexels.com/photo/train-station-in-seville-15101090/	3904x5856
+44-2_estacion-santa-justa.jpg	Pexels	Explora Andalucia	https://www.pexels.com/photo/modern-train-at-sevilla-santa-justa-station-spain-38978618/	8160x6120
+44-3_estacion-santa-justa.jpg	Pexels	Explora Andalucia	https://www.pexels.com/photo/high-speed-train-at-seville-santa-justa-station-38978623/	12032x9024
+44-4_estacion-santa-justa.jpg	Pexels	Vidit Goel	https://www.pexels.com/photo/railway-station-in-sevilla-spain-18349796/	3024x4032
+44-5_estacion-santa-justa.jpg	Pexels	Explora Andalucia	https://www.pexels.com/photo/modern-train-station-in-seville-spain-38978619/	16320x12240
+44-6_estacion-santa-justa.jpg	Pexels	Explora Andalucia	https://www.pexels.com/photo/modern-train-station-in-sevilla-spain-38978616/	16320x12240
