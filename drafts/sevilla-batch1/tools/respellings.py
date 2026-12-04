@@ -29,6 +29,7 @@ PHRASES = {
     "Cristo del Amor": "Krees toh del Ah mor",
     "Muhammad the Fifth": "Moo hah mad the Fifth",
     "Cruz y Ortiz": "Kroos ee Or tees",
+    "AF6": "ay eff six",
 }
 WORDS = {
     # common nouns used in place names

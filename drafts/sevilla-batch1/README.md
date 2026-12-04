@@ -37,7 +37,7 @@ hand-edit a TTS file.
 | 13 | Drink | Bar Garlochí | Garlochí | 37.390488, -5.989532 | 300 |
 | 14 | Drink | Bar Alfalfa | Bar Alfalfa | 37.389982, -5.990161 | 303 |
 | 15 | Drink | Mercado de Feria | Mercado de Feria | 37.399474, -5.991191 | 310 |
-| 16 | Shop | Cerámica Santa Ana | Cerámica Santa Ana | 37.385356, -6.00393 | 319 |
+| 16 | Visit | Centro Cerámica Triana | Centro Cerámica Triana | 37.385547, -6.004646 | 369 |
 | 17 | Shop | Populart | Populart | 37.385919, -5.990579 | 290 |
 | 18 | Shop | Mercado de Triana | Mercado de Triana | 37.385749, -6.00355 | 346 |
 | 19 | Shop | Calle Sierpes | Calle Sierpes | 37.391094, -5.994567 | 333 |
@@ -60,9 +60,8 @@ hand-edit a TTS file.
 | 36 | Observe | Plaza del Salvador | Plaza del Salvador | 37.390021, -5.993103 | 385 |
 | 37 | Observe | Puente del Alamillo | Puente del Alamillo | 37.413359, -5.990634 | 328 |
 
-Coordinates were checked against OpenStreetMap (Nominatim). Pins that are approximate:
+Coordinates were checked against OpenStreetMap (Nominatim). Pins that are approximate (16 was changed on 2026-12-04 from the Cerámica Santa Ana shop to the Centro Cerámica Triana museum, at the owner's request, and is now an exact OSM museum node):
 - **02 Corral del Rey:** pinned to the building at Calle Corral del Rey 10–12. The hotel itself isn't on OSM.
-- **16 Cerámica Santa Ana:** pinned to Calle San Jorge, near the corner with the Plaza del Altozano.
 - **36 Plaza del Salvador:** the centre of the square.
 
 ⚠️ **03 Mercer corrected:** Nominatim's "Mercer Hotel" node sits on Calle Hernando Colón, which is wrong. The
@@ -98,7 +97,7 @@ Scripts are in `tools/images/`. Keys come from the environment and are never sto
 minute**, so look through the candidates by eye first and gate only the shortlist.
 
 **No usable photo found (23 tours):** every bar, restaurant and shop except El Rinconcillo and Bar Alfalfa, plus Corral del
-Rey, Mercer, Casa 1800, Mercado de Feria, Cerámica Santa Ana, Populart, Mercado de Triana, Calle Sierpes, Dueñas, Lebrija,
+Rey, Mercer, Casa 1800, Mercado de Feria, Centro Cerámica Triana (formerly the Cerámica Santa Ana stop), Populart, Mercado de Triana, Calle Sierpes, Dueñas, Lebrija,
 Venerables, Caridad, CAAC, Navegación, CaixaForum and the Alameda. Stock libraries rarely name these venues, and
 look-alike pictures were refused rather than guessed. Wikimedia Commons rate-limited the session (429), so about 12
 public-domain photos (Salvador church interior, more Villapanés) were never checked. They are worth a retry.
