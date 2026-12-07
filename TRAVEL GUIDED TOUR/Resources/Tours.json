@@ -22425,14 +22425,14 @@
       "city": "London",
       "country": "United Kingdom",
       "relatedTourIds": [
+        "7AC1FFAF-7938-56AC-960D-D181DA34DBE5",
         "944b321c-dc24-4531-bbe0-6db9d22228ea",
         "ed4ab3f3-8fc3-4446-a90e-a02ee599b20f",
         "cd87391c-47c0-4b6c-a341-a9f334ab84a2",
         "9265f932-1e88-4077-b7a2-c8ec783a85cc",
         "539b9351-317e-423f-a073-c5b3d79b51bd",
         "aac3cee7-3ce2-4f28-a78b-2b1db53bf8da",
-        "5dd28215-3196-4de5-9b84-05554fb665a7",
-        "cb909279-90b3-42c1-9077-77e7d4842241"
+        "5dd28215-3196-4de5-9b84-05554fb665a7"
       ],
       "walkingDistanceMeters": null
     },
@@ -27006,9 +27006,9 @@
         "06D3F0D5-6E54-56E3-B459-9811EB24F976",
         "92D0B9EC-C4BC-524D-AB03-35946BBD906A",
         "593dbf55-abd1-58ab-92ec-9ab66ad349a3",
+        "08E4612C-708C-5967-AC38-A89A9A7D6FF6",
         "9F09BDB3-A55F-517E-A6C3-DE5B3E90BDCE",
-        "8d5bbdc0-d68d-5a8c-87b8-42d7a766ce89",
-        "04A01BE1-4A2F-56F6-916E-4A4CCFEE9922"
+        "8d5bbdc0-d68d-5a8c-87b8-42d7a766ce89"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -27895,8 +27895,8 @@
         "378a9e79-341b-43b7-a275-1294dfc1add1",
         "7F06C803-A575-57C5-A215-327D75EB8B5D",
         "B7D2D83F-71BE-54AF-873B-13A4B96A2ED3",
-        "665BA56C-ECD5-5BB6-ACEA-74449D31813F",
-        "633DA4F8-2341-5B2A-8934-7328CDB91435"
+        "08E4612C-708C-5967-AC38-A89A9A7D6FF6",
+        "665BA56C-ECD5-5BB6-ACEA-74449D31813F"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -32368,9 +32368,9 @@
         "18b57f84-8423-41b9-87bf-d2ca14cd3921",
         "87e27455-674a-4ec6-bad5-3fa2b790b38d",
         "1989eb1b-8d1a-43ca-b565-fbabd373c5fc",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
         "E51A1042-8712-5D39-BC7D-1C1C25C60549",
-        "c9f8b792-fbe8-56a3-b06d-0340c582993b",
-        "315B4A60-556D-5EDF-9664-D6B1DD29C41D"
+        "c9f8b792-fbe8-56a3-b06d-0340c582993b"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -117459,7 +117459,7 @@
         "4105a64a-6820-572f-8728-ed2d40816367",
         "5e8698d6-cae7-5264-ad40-31fdbbaceb3b",
         "58911C0B-7619-50F2-BD4D-7201A2D3622E",
-        "1cf50ba8-aa01-5dc1-af81-d9b5d8cc1c84"
+        "7BB4A6A3-C0C6-57C2-9CBD-28B48C59EA91"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -136147,14 +136147,14 @@
       "city": "Helsinki",
       "country": "Finland",
       "relatedTourIds": [
+        "BC7027C5-A2DA-5F70-ADD3-8D4708BBEE49",
         "ff88b056-799b-5e5c-a7f8-f6f88d9d241e",
         "52b44eda-7497-5352-9b22-cca790e4eb8c",
         "f003ae50-d95c-5a0c-ac99-5630d6a95746",
         "30f50cde-a5ff-5039-bc8f-14228cc051fc",
         "1FA9126D-B34D-563A-AB87-C572D21227A9",
         "a4f793aa-8d15-5870-8aa8-9af1d4d867d3",
-        "3e3b1108-e77e-5af5-afdc-9d0e3a60e4fa",
-        "2146dc8e-512d-59e5-a0f6-d0f22f5f0bdc"
+        "3e3b1108-e77e-5af5-afdc-9d0e3a60e4fa"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -136208,13 +136208,13 @@
       "country": "Finland",
       "relatedTourIds": [
         "1FA9126D-B34D-563A-AB87-C572D21227A9",
+        "BC7027C5-A2DA-5F70-ADD3-8D4708BBEE49",
         "f003ae50-d95c-5a0c-ac99-5630d6a95746",
         "3e3b1108-e77e-5af5-afdc-9d0e3a60e4fa",
         "902d265e-753c-5d9a-bd63-a3e2c9ade741",
         "52b44eda-7497-5352-9b22-cca790e4eb8c",
         "e699c7d4-f383-5431-b712-5c3721bcf901",
-        "99a4b0da-c137-5bb2-bb89-bd8c9975d2bd",
-        "56f6a171-18c5-58b7-bffa-19cbc37ba977"
+        "99a4b0da-c137-5bb2-bb89-bd8c9975d2bd"
       ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
@@ -136268,12 +136268,12 @@
       "relatedTourIds": [
         "e699c7d4-f383-5431-b712-5c3721bcf901",
         "ff88b056-799b-5e5c-a7f8-f6f88d9d241e",
+        "BC7027C5-A2DA-5F70-ADD3-8D4708BBEE49",
         "1FA9126D-B34D-563A-AB87-C572D21227A9",
         "f003ae50-d95c-5a0c-ac99-5630d6a95746",
         "abfba41f-5a76-5e21-af32-53d5462109c9",
         "a4f793aa-8d15-5870-8aa8-9af1d4d867d3",
-        "30f50cde-a5ff-5039-bc8f-14228cc051fc",
-        "902d265e-753c-5d9a-bd63-a3e2c9ade741"
+        "30f50cde-a5ff-5039-bc8f-14228cc051fc"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -136614,12 +136614,12 @@
       "relatedTourIds": [
         "e699c7d4-f383-5431-b712-5c3721bcf901",
         "902d265e-753c-5d9a-bd63-a3e2c9ade741",
+        "BC7027C5-A2DA-5F70-ADD3-8D4708BBEE49",
         "1FA9126D-B34D-563A-AB87-C572D21227A9",
         "a4f793aa-8d15-5870-8aa8-9af1d4d867d3",
         "52b44eda-7497-5352-9b22-cca790e4eb8c",
         "0632d3c5-719f-5d65-bbcd-a5e559258e2f",
-        "99a4b0da-c137-5bb2-bb89-bd8c9975d2bd",
-        "5003d24f-c7ba-5fe4-93c8-e74c9614e699"
+        "99a4b0da-c137-5bb2-bb89-bd8c9975d2bd"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -136957,11 +136957,11 @@
         "e699c7d4-f383-5431-b712-5c3721bcf901",
         "52b44eda-7497-5352-9b22-cca790e4eb8c",
         "30f50cde-a5ff-5039-bc8f-14228cc051fc",
+        "BC7027C5-A2DA-5F70-ADD3-8D4708BBEE49",
         "1FA9126D-B34D-563A-AB87-C572D21227A9",
         "902d265e-753c-5d9a-bd63-a3e2c9ade741",
         "2146dc8e-512d-59e5-a0f6-d0f22f5f0bdc",
-        "a4f793aa-8d15-5870-8aa8-9af1d4d867d3",
-        "5003d24f-c7ba-5fe4-93c8-e74c9614e699"
+        "a4f793aa-8d15-5870-8aa8-9af1d4d867d3"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -192299,6 +192299,9 @@
       "centroidLongitude": -0.1459278,
       "city": "London",
       "country": "United Kingdom",
+      "relatedTourIds": [
+        "7AC1FFAF-7938-56AC-960D-D181DA34DBE5"
+      ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
         "Museum",
@@ -200802,7 +200805,7 @@
         "05222115-7F54-5AFE-921F-4B0B920DA6BA",
         "7368f7d7-389e-5dc2-b683-828dacf35e12",
         "DE15E1FF-D8EA-5FEF-9062-8884F53E033B",
-        "37CEB721-C4BA-5EA0-BFB2-1C724336F701"
+        "A60D8915-276D-5B02-8473-4E29D1FDD6F4"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -285201,11 +285204,11 @@
         "86CEDCD4-89BA-5A68-B023-06F40CA52B54",
         "DFB8C3C8-DC8C-5678-A0A0-1DD1CBC176CF",
         "0E70629E-58F8-556A-91C9-489307480FCD",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
         "65A7FC7A-3A69-57E3-B368-3D4597DD1CD5",
         "20939D5A-83E7-5365-99BB-FE1334E02E5D",
-        "82374C09-578C-5D35-9244-76E7741D8FD2",
-        "CDA99C5D-2398-55FB-A8D9-A8307741592E",
-        "6C4E500A-0C27-54F9-8DF8-05A54C2946EF"
+        "82374C09-578C-5D35-9244-76E7741D8FD2"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -288308,7 +288311,7 @@
         "37CEB721-C4BA-5EA0-BFB2-1C724336F701",
         "7368f7d7-389e-5dc2-b683-828dacf35e12",
         "d266002e-5084-59c7-ad42-66dfdbabeae4",
-        "398425bf-adad-567f-b0cc-2b68980da1a3"
+        "A60D8915-276D-5B02-8473-4E29D1FDD6F4"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -288507,11 +288510,11 @@
         "05222115-7F54-5AFE-921F-4B0B920DA6BA",
         "6E198A5E-5762-5399-A8CF-11DDA63CE526",
         "DE15E1FF-D8EA-5FEF-9062-8884F53E033B",
+        "A60D8915-276D-5B02-8473-4E29D1FDD6F4",
         "68E4C588-A3A3-5993-9E1F-709399828E69",
         "7368f7d7-389e-5dc2-b683-828dacf35e12",
         "F95346EB-63A0-5C2E-91CE-E4B5BF810A6C",
-        "37CEB721-C4BA-5EA0-BFB2-1C724336F701",
-        "d266002e-5084-59c7-ad42-66dfdbabeae4"
+        "37CEB721-C4BA-5EA0-BFB2-1C724336F701"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -288801,11 +288804,11 @@
         "5F1FBE72-0EE7-5250-84D2-8873C2B69C87",
         "6E198A5E-5762-5399-A8CF-11DDA63CE526",
         "DE15E1FF-D8EA-5FEF-9062-8884F53E033B",
+        "A60D8915-276D-5B02-8473-4E29D1FDD6F4",
         "37CEB721-C4BA-5EA0-BFB2-1C724336F701",
         "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3",
         "F95346EB-63A0-5C2E-91CE-E4B5BF810A6C",
-        "68E4C588-A3A3-5993-9E1F-709399828E69",
-        "BB77667E-DF93-572E-83C8-FB24A2E70D17"
+        "68E4C588-A3A3-5993-9E1F-709399828E69"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -303911,9 +303914,9 @@
         "FF4839FB-7A76-53CF-83BD-F72CC9539B61",
         "DFB8C3C8-DC8C-5678-A0A0-1DD1CBC176CF",
         "20939D5A-83E7-5365-99BB-FE1334E02E5D",
+        "A86B3AB7-E326-5B36-ACE1-28FA22D66EBD",
         "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
-        "6C4E500A-0C27-54F9-8DF8-05A54C2946EF",
-        "CA537FBC-33F8-5BE6-AAC7-E6E95AA5C9D2"
+        "9FCAF543-2495-5959-9570-9DA323E33C3F"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -303961,14 +303964,14 @@
       "city": "Shanghai",
       "country": "China",
       "relatedTourIds": [
+        "A86B3AB7-E326-5B36-ACE1-28FA22D66EBD",
         "0E70629E-58F8-556A-91C9-489307480FCD",
         "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
         "E51A1042-8712-5D39-BC7D-1C1C25C60549",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
         "65A7FC7A-3A69-57E3-B368-3D4597DD1CD5",
-        "CDA99C5D-2398-55FB-A8D9-A8307741592E",
-        "CBF47EEA-7405-5351-8DE2-AE0F5FD7A667",
-        "CA537FBC-33F8-5BE6-AAC7-E6E95AA5C9D2"
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
+        "CDA99C5D-2398-55FB-A8D9-A8307741592E"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -304019,11 +304022,11 @@
         "CDA99C5D-2398-55FB-A8D9-A8307741592E",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
         "E51A1042-8712-5D39-BC7D-1C1C25C60549",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
         "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
         "6C4E500A-0C27-54F9-8DF8-05A54C2946EF",
         "0E70629E-58F8-556A-91C9-489307480FCD",
-        "1CEFCC4E-532C-5D00-A01D-588E3D01A646",
-        "65A7FC7A-3A69-57E3-B368-3D4597DD1CD5"
+        "1CEFCC4E-532C-5D00-A01D-588E3D01A646"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -304128,11 +304131,11 @@
         "1CEFCC4E-532C-5D00-A01D-588E3D01A646",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
         "E51A1042-8712-5D39-BC7D-1C1C25C60549",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
         "CDA99C5D-2398-55FB-A8D9-A8307741592E",
         "0E70629E-58F8-556A-91C9-489307480FCD",
-        "6C4E500A-0C27-54F9-8DF8-05A54C2946EF",
-        "DD83C253-4646-54D0-B964-A9C71E7FFFE5",
-        "65A7FC7A-3A69-57E3-B368-3D4597DD1CD5"
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -304183,6 +304186,7 @@
         "512DEF11-8B53-5517-B2E5-82A5AF97F58B",
         "315B4A60-556D-5EDF-9664-D6B1DD29C41D",
         "27386D9A-B8EA-5BCF-9C5C-0B5D88F2F07F",
+        "3EC17B9E-4923-5B7A-AB69-9E6ACF78C966",
         "D05FB477-5F4D-5E44-9C8C-BA499856E298"
       ],
       "primaryCategory": "architecture",
@@ -304231,6 +304235,7 @@
       "city": "Chongqing",
       "country": "China",
       "relatedTourIds": [
+        "3EC17B9E-4923-5B7A-AB69-9E6ACF78C966",
         "512DEF11-8B53-5517-B2E5-82A5AF97F58B",
         "7CE5AA85-FD6C-519C-8EE2-876D3C89356D"
       ],
@@ -304279,6 +304284,7 @@
       "city": "Chongqing",
       "country": "China",
       "relatedTourIds": [
+        "3EC17B9E-4923-5B7A-AB69-9E6ACF78C966",
         "315B4A60-556D-5EDF-9664-D6B1DD29C41D",
         "7CE5AA85-FD6C-519C-8EE2-876D3C89356D"
       ],
@@ -304385,11 +304391,11 @@
         "1C01E5F9-6C52-5C02-9C47-3FB00A19099D",
         "2E93D9A8-CAC8-5C05-93E9-5BB9A82E489D",
         "CF92D098-19A5-5B0D-9898-7F199B5CB0A0",
+        "08E4612C-708C-5967-AC38-A89A9A7D6FF6",
         "4AEF0B2C-5125-546B-A192-BDE6FD69F2EF",
         "F6A795FF-C58E-5BAF-B3FF-F5BA8074F7E7",
         "350EBFA8-C58B-5A1E-A5F3-66C88BA50953",
-        "4d27233e-07fe-457e-b187-d69fa1dd59b0",
-        "fa3063f8-a8c4-454c-83bf-7cfb73f0d8a8"
+        "4d27233e-07fe-457e-b187-d69fa1dd59b0"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -315831,7 +315837,8 @@
       "relatedTourIds": [
         "ED3F481B-CDB2-5673-B41F-A8CCDEDD1BD5",
         "CE18A31D-6000-584D-BF6E-4BC178A4D2FA",
-        "536911AD-0C02-565A-9C13-295A41C7B487"
+        "536911AD-0C02-565A-9C13-295A41C7B487",
+        "309B2713-F055-500D-A6A2-50622CD5FCD6"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -315924,7 +315931,8 @@
       "relatedTourIds": [
         "19C26A5F-1470-5D7F-9F10-CAF5C926A077",
         "536911AD-0C02-565A-9C13-295A41C7B487",
-        "CE18A31D-6000-584D-BF6E-4BC178A4D2FA"
+        "CE18A31D-6000-584D-BF6E-4BC178A4D2FA",
+        "309B2713-F055-500D-A6A2-50622CD5FCD6"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -315973,7 +315981,8 @@
       "relatedTourIds": [
         "19C26A5F-1470-5D7F-9F10-CAF5C926A077",
         "ED3F481B-CDB2-5673-B41F-A8CCDEDD1BD5",
-        "536911AD-0C02-565A-9C13-295A41C7B487"
+        "536911AD-0C02-565A-9C13-295A41C7B487",
+        "309B2713-F055-500D-A6A2-50622CD5FCD6"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -324614,11 +324623,11 @@
         "5C0815ED-3403-576A-A010-911147D2B888",
         "5398A277-7B0E-5B48-8C00-859C184D9066",
         "DDC05B2A-EF6E-52F2-B0A0-CE2E6495F8EA",
+        "7AC1FFAF-7938-56AC-960D-D181DA34DBE5",
         "33D7BDD1-88CD-5252-A435-D1DBB96AC93E",
         "216DDB19-ACE6-57F4-8734-3CE2F6793719",
         "67BC46EA-9BA3-5DCE-B64B-93D5EF03E070",
-        "0975AD41-D74D-5002-9065-9BCC1CC8DF69",
-        "4504C57C-22F3-5903-AFE7-8645E10F5283"
+        "0975AD41-D74D-5002-9065-9BCC1CC8DF69"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -325352,10 +325361,10 @@
         "60A203C5-1369-5E72-9B93-F2AD1373E92C",
         "87ACD00F-4FD4-5B40-AFA7-67EB5F5665D7",
         "BC7A28E3-5DEE-5D1A-A88A-F5C4CEFE5CFD",
+        "40B21D8F-9B9C-5175-9903-5F502940E203",
         "CE6EE4D1-2E39-5FC4-B081-B89E10C7FEAD",
         "37CEB721-C4BA-5EA0-BFB2-1C724336F701",
-        "1c43d008-386e-5413-b3de-cbda28a52381",
-        "FF7DDD8C-A2D6-524C-910E-B3B1B5789AED"
+        "1c43d008-386e-5413-b3de-cbda28a52381"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [],
@@ -325403,10 +325412,10 @@
         "87ACD00F-4FD4-5B40-AFA7-67EB5F5665D7",
         "BC7A28E3-5DEE-5D1A-A88A-F5C4CEFE5CFD",
         "4951D35E-A747-5C60-9B7D-65A1A4E2F396",
+        "40B21D8F-9B9C-5175-9903-5F502940E203",
         "37CEB721-C4BA-5EA0-BFB2-1C724336F701",
         "2b792f2c-e508-545b-ae53-8cc6521258c5",
-        "CE6EE4D1-2E39-5FC4-B081-B89E10C7FEAD",
-        "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3"
+        "CE6EE4D1-2E39-5FC4-B081-B89E10C7FEAD"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -334490,6 +334499,7 @@
         "20939D5A-83E7-5365-99BB-FE1334E02E5D",
         "0E70629E-58F8-556A-91C9-489307480FCD",
         "FF4839FB-7A76-53CF-83BD-F72CC9539B61",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
         "CA537FBC-33F8-5BE6-AAC7-E6E95AA5C9D2"
       ],
       "primaryCategory": "architecture",
@@ -335759,7 +335769,7 @@
         "398425bf-adad-567f-b0cc-2b68980da1a3",
         "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3",
         "7368f7d7-389e-5dc2-b683-828dacf35e12",
-        "37CEB721-C4BA-5EA0-BFB2-1C724336F701"
+        "A60D8915-276D-5B02-8473-4E29D1FDD6F4"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -340710,6 +340720,7 @@
         "DFB8C3C8-DC8C-5678-A0A0-1DD1CBC176CF",
         "65A7FC7A-3A69-57E3-B368-3D4597DD1CD5",
         "82374C09-578C-5D35-9244-76E7741D8FD2",
+        "A86B3AB7-E326-5B36-ACE1-28FA22D66EBD",
         "0E70629E-58F8-556A-91C9-489307480FCD",
         "86CEDCD4-89BA-5A68-B023-06F40CA52B54",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E"
@@ -341022,6 +341033,7 @@
       "country": "China",
       "relatedTourIds": [
         "710881F1-3C60-59E4-A1D1-9E60C262025F",
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
         "196828DD-9E6A-58FB-B6B5-4928EA0673B7",
         "958B75E2-29D4-5632-966C-B55000126CD2",
         "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB"
@@ -353906,11 +353918,11 @@
         "783129EA-C200-54B7-891C-1A7108E9DAAF",
         "BC7A28E3-5DEE-5D1A-A88A-F5C4CEFE5CFD",
         "60A203C5-1369-5E72-9B93-F2AD1373E92C",
+        "40B21D8F-9B9C-5175-9903-5F502940E203",
         "87ACD00F-4FD4-5B40-AFA7-67EB5F5665D7",
         "CE6EE4D1-2E39-5FC4-B081-B89E10C7FEAD",
         "1c43d008-386e-5413-b3de-cbda28a52381",
-        "FF7DDD8C-A2D6-524C-910E-B3B1B5789AED",
-        "37CEB721-C4BA-5EA0-BFB2-1C724336F701"
+        "FF7DDD8C-A2D6-524C-910E-B3B1B5789AED"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -359073,8 +359085,8 @@
         "422ef78c-4407-5609-aeca-6e885ae727b7",
         "E95999B8-5D05-5C64-AA7F-581CED3E84A4",
         "1f0bf5a5-e56d-5648-8b34-be4bc9cd10da",
-        "c9611436-6e6a-526c-ad3d-e34b9bfe6117",
-        "69d08739-f300-56b7-8c41-67f1e08b745b"
+        "7005E5DB-F6F6-52FE-9549-3BEC0ACF4423",
+        "c9611436-6e6a-526c-ad3d-e34b9bfe6117"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -359125,10 +359137,10 @@
         "216DDB19-ACE6-57F4-8734-3CE2F6793719",
         "310354FF-7003-5860-A474-04CB260FE88D",
         "5C29BC3A-8223-5FBD-A39D-A2D2DF2C0A09",
+        "E311F65D-7FB4-55C6-AD35-BCFFC229A609",
         "9B7CFC7C-D5A4-53EB-9804-D8A0A3BD65EE",
         "C16559E7-91EB-5DA1-86AC-20AD054D8DA3",
-        "440C093E-0A90-5432-922D-21F6AC980634",
-        "75154AFB-F856-5C10-85D8-B4637DEEC400"
+        "440C093E-0A90-5432-922D-21F6AC980634"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -359913,7 +359925,7 @@
         "8f10f199-73f0-5be8-8ebf-273c662c5f23",
         "59c9eb6b-ddd3-5811-a779-ec4884fd90ba",
         "75c41631-dbdb-5d83-a7cf-9250edc4ed30",
-        "783129EA-C200-54B7-891C-1A7108E9DAAF"
+        "40B21D8F-9B9C-5175-9903-5F502940E203"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -363494,6 +363506,7 @@
         "216DDB19-ACE6-57F4-8734-3CE2F6793719",
         "005CD324-5421-5E9C-BCF0-894CA4A2A173",
         "0F1804F2-42BE-5B31-82A8-F93906619240",
+        "E311F65D-7FB4-55C6-AD35-BCFFC229A609",
         "5C29BC3A-8223-5FBD-A39D-A2D2DF2C0A09",
         "75154AFB-F856-5C10-85D8-B4637DEEC400",
         "81E0521F-31EA-51C2-AE11-8079FB442EF0"
@@ -376070,7 +376083,7 @@
         "10F709FD-0DB1-5F08-83FE-1E93ECC5DE8D",
         "958B75E2-29D4-5632-966C-B55000126CD2",
         "196828DD-9E6A-58FB-B6B5-4928EA0673B7",
-        "01214C15-FA16-5B11-A9EB-22EF54369767"
+        "79FA5792-2FA5-54CB-83AB-9104450E014A"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -376372,14 +376385,14 @@
       "city": "Shenzhen",
       "country": "China",
       "relatedTourIds": [
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
         "924EA04F-1E91-53B6-9F2D-C0AE681FC551",
         "626D4C3A-AC94-5FBC-A836-52D8F2B9EAE7",
         "710881F1-3C60-59E4-A1D1-9E60C262025F",
         "196828DD-9E6A-58FB-B6B5-4928EA0673B7",
+        "5806876B-FE9F-5B66-A08E-189336717E32",
         "01214C15-FA16-5B11-A9EB-22EF54369767",
-        "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA",
-        "B50B150F-DBA4-5F8E-97A6-8C33DF225A18",
-        "717005FC-26D1-5CD1-8155-AFB8C07B2DB2"
+        "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -376624,7 +376637,9 @@
       "country": "China",
       "relatedTourIds": [
         "01214C15-FA16-5B11-A9EB-22EF54369767",
-        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB"
+        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB",
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
+        "5806876B-FE9F-5B66-A08E-189336717E32"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -376731,10 +376746,10 @@
         "01214C15-FA16-5B11-A9EB-22EF54369767",
         "10F709FD-0DB1-5F08-83FE-1E93ECC5DE8D",
         "B50B150F-DBA4-5F8E-97A6-8C33DF225A18",
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
         "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA",
         "05B90F4D-4772-5569-8B51-B99EC3456754",
-        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB",
-        "924EA04F-1E91-53B6-9F2D-C0AE681FC551"
+        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -376891,13 +376906,13 @@
       "country": "China",
       "relatedTourIds": [
         "10F709FD-0DB1-5F08-83FE-1E93ECC5DE8D",
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
         "710881F1-3C60-59E4-A1D1-9E60C262025F",
         "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB",
         "B50B150F-DBA4-5F8E-97A6-8C33DF225A18",
         "626D4C3A-AC94-5FBC-A836-52D8F2B9EAE7",
         "B9D02004-5029-5AF9-AB2F-65263D4494CE",
-        "05B90F4D-4772-5569-8B51-B99EC3456754",
-        "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA"
+        "05B90F4D-4772-5569-8B51-B99EC3456754"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -376947,12 +376962,12 @@
       "relatedTourIds": [
         "B50B150F-DBA4-5F8E-97A6-8C33DF225A18",
         "710881F1-3C60-59E4-A1D1-9E60C262025F",
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
         "196828DD-9E6A-58FB-B6B5-4928EA0673B7",
         "924EA04F-1E91-53B6-9F2D-C0AE681FC551",
+        "5806876B-FE9F-5B66-A08E-189336717E32",
         "B9D02004-5029-5AF9-AB2F-65263D4494CE",
-        "01214C15-FA16-5B11-A9EB-22EF54369767",
-        "958B75E2-29D4-5632-966C-B55000126CD2",
-        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB"
+        "01214C15-FA16-5B11-A9EB-22EF54369767"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -377001,12 +377016,12 @@
       "relatedTourIds": [
         "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA",
         "710881F1-3C60-59E4-A1D1-9E60C262025F",
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
         "196828DD-9E6A-58FB-B6B5-4928EA0673B7",
         "924EA04F-1E91-53B6-9F2D-C0AE681FC551",
         "01214C15-FA16-5B11-A9EB-22EF54369767",
         "B9D02004-5029-5AF9-AB2F-65263D4494CE",
-        "958B75E2-29D4-5632-966C-B55000126CD2",
-        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB"
+        "958B75E2-29D4-5632-966C-B55000126CD2"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -397438,11 +397453,11 @@
         "CDA99C5D-2398-55FB-A8D9-A8307741592E",
         "65A7FC7A-3A69-57E3-B368-3D4597DD1CD5",
         "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
         "82374C09-578C-5D35-9244-76E7741D8FD2",
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
         "6C4E500A-0C27-54F9-8DF8-05A54C2946EF",
-        "E51A1042-8712-5D39-BC7D-1C1C25C60549",
-        "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
-        "1CEFCC4E-532C-5D00-A01D-588E3D01A646"
+        "9FCAF543-2495-5959-9570-9DA323E33C3F"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -403384,11 +403399,11 @@
         "CDA99C5D-2398-55FB-A8D9-A8307741592E",
         "1CEFCC4E-532C-5D00-A01D-588E3D01A646",
         "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
-        "0E70629E-58F8-556A-91C9-489307480FCD",
-        "CBF47EEA-7405-5351-8DE2-AE0F5FD7A667",
-        "6C4E500A-0C27-54F9-8DF8-05A54C2946EF",
-        "DD83C253-4646-54D0-B964-A9C71E7FFFE5"
+        "0E70629E-58F8-556A-91C9-489307480FCD"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -403688,11 +403703,11 @@
         "E51A1042-8712-5D39-BC7D-1C1C25C60549",
         "1CEFCC4E-532C-5D00-A01D-588E3D01A646",
         "0E70629E-58F8-556A-91C9-489307480FCD",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
         "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
-        "CBF47EEA-7405-5351-8DE2-AE0F5FD7A667",
-        "6C4E500A-0C27-54F9-8DF8-05A54C2946EF",
-        "65A7FC7A-3A69-57E3-B368-3D4597DD1CD5"
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -408005,12 +408020,12 @@
       "relatedTourIds": [
         "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
         "1CEFCC4E-532C-5D00-A01D-588E3D01A646",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
         "CDA99C5D-2398-55FB-A8D9-A8307741592E",
         "E51A1042-8712-5D39-BC7D-1C1C25C60549",
         "CBF47EEA-7405-5351-8DE2-AE0F5FD7A667",
-        "0E70629E-58F8-556A-91C9-489307480FCD",
-        "6C4E500A-0C27-54F9-8DF8-05A54C2946EF",
-        "DD83C253-4646-54D0-B964-A9C71E7FFFE5"
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
+        "0E70629E-58F8-556A-91C9-489307480FCD"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -411828,14 +411843,14 @@
       "city": "London",
       "country": "United Kingdom",
       "relatedTourIds": [
+        "7AC1FFAF-7938-56AC-960D-D181DA34DBE5",
         "ed4ab3f3-8fc3-4446-a90e-a02ee599b20f",
         "35E52BD4-8137-55DA-B188-FAFBD98C699A",
         "D5CA2D2C-1C38-5620-B01D-C655A03F3C73",
         "5398A277-7B0E-5B48-8C00-859C184D9066",
         "D7A027D1-B53A-5999-8600-1502545E94ED",
         "2D2F4D34-7AD6-5C60-AAEC-5C57F3D56D32",
-        "04B97DE4-5B93-5A7D-BC72-040165B8A046",
-        "2B58395C-F644-514E-A841-D047C5F0C8B3"
+        "04B97DE4-5B93-5A7D-BC72-040165B8A046"
       ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
@@ -422928,6 +422943,7 @@
       "relatedTourIds": [
         "0D0AC3B5-4F89-551E-8B93-9461E3A62990",
         "a00108c0-4f6a-5b55-a692-026b0ee96ccd",
+        "7BB4A6A3-C0C6-57C2-9CBD-28B48C59EA91",
         "5e8698d6-cae7-5264-ad40-31fdbbaceb3b",
         "6e4bd7ab-1f41-56b6-9b90-6db600c31de8",
         "58911C0B-7619-50F2-BD4D-7201A2D3622E",
@@ -423030,6 +423046,7 @@
       "relatedTourIds": [
         "2512CDFF-FA89-59F5-8C9B-E7DA0D332251",
         "58911C0B-7619-50F2-BD4D-7201A2D3622E",
+        "7BB4A6A3-C0C6-57C2-9CBD-28B48C59EA91",
         "5e8698d6-cae7-5264-ad40-31fdbbaceb3b",
         "a00108c0-4f6a-5b55-a692-026b0ee96ccd",
         "6e4bd7ab-1f41-56b6-9b90-6db600c31de8",
@@ -435289,14 +435306,14 @@
       "city": "Helsinki",
       "country": "Finland",
       "relatedTourIds": [
+        "BC7027C5-A2DA-5F70-ADD3-8D4708BBEE49",
         "902d265e-753c-5d9a-bd63-a3e2c9ade741",
         "a4f793aa-8d15-5870-8aa8-9af1d4d867d3",
         "f003ae50-d95c-5a0c-ac99-5630d6a95746",
         "5003d24f-c7ba-5fe4-93c8-e74c9614e699",
         "e699c7d4-f383-5431-b712-5c3721bcf901",
         "52b44eda-7497-5352-9b22-cca790e4eb8c",
-        "A62ABF8E-2B6A-5BFA-B0AD-02BF46783207",
-        "C6AF71DC-B237-5249-BE07-EA129FB2C034"
+        "A62ABF8E-2B6A-5BFA-B0AD-02BF46783207"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -436623,12 +436640,13 @@
       "country": "China",
       "relatedTourIds": [
         "710881F1-3C60-59E4-A1D1-9E60C262025F",
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
         "B50B150F-DBA4-5F8E-97A6-8C33DF225A18",
         "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA",
+        "5806876B-FE9F-5B66-A08E-189336717E32",
         "ABD1A32A-6695-5D6D-874B-61EEDCE683A1",
         "626D4C3A-AC94-5FBC-A836-52D8F2B9EAE7",
-        "924EA04F-1E91-53B6-9F2D-C0AE681FC551",
-        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB"
+        "924EA04F-1E91-53B6-9F2D-C0AE681FC551"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -437206,8 +437224,10 @@
         "CDA99C5D-2398-55FB-A8D9-A8307741592E",
         "E51A1042-8712-5D39-BC7D-1C1C25C60549",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
         "0E70629E-58F8-556A-91C9-489307480FCD",
-        "CBF47EEA-7405-5351-8DE2-AE0F5FD7A667"
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -444779,6 +444799,8 @@
       "city": "Shanghai",
       "country": "China",
       "relatedTourIds": [
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
         "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
         "E51A1042-8712-5D39-BC7D-1C1C25C60549"
@@ -445369,12 +445391,12 @@
       "relatedTourIds": [
         "958B75E2-29D4-5632-966C-B55000126CD2",
         "626D4C3A-AC94-5FBC-A836-52D8F2B9EAE7",
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
         "B50B150F-DBA4-5F8E-97A6-8C33DF225A18",
         "924EA04F-1E91-53B6-9F2D-C0AE681FC551",
         "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA",
         "B9D02004-5029-5AF9-AB2F-65263D4494CE",
-        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB",
-        "ABD1A32A-6695-5D6D-874B-61EEDCE683A1"
+        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -453075,6 +453097,16 @@
       "centroidLongitude": -3.6748397,
       "city": "Madrid",
       "country": "Spain",
+      "relatedTourIds": [
+        "5F1FBE72-0EE7-5250-84D2-8873C2B69C87",
+        "05222115-7F54-5AFE-921F-4B0B920DA6BA",
+        "7368f7d7-389e-5dc2-b683-828dacf35e12",
+        "37CEB721-C4BA-5EA0-BFB2-1C724336F701",
+        "63b7938f-7011-53b8-9dae-47d17a36910b",
+        "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3",
+        "68E4C588-A3A3-5993-9E1F-709399828E69",
+        "6E198A5E-5762-5399-A8CF-11DDA63CE526"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Religious Building",
@@ -453121,6 +453153,15 @@
       "centroidLongitude": 24.8764061,
       "city": "Helsinki",
       "country": "Finland",
+      "relatedTourIds": [
+        "1FA9126D-B34D-563A-AB87-C572D21227A9",
+        "e699c7d4-f383-5431-b712-5c3721bcf901",
+        "a4f793aa-8d15-5870-8aa8-9af1d4d867d3",
+        "52b44eda-7497-5352-9b22-cca790e4eb8c",
+        "f003ae50-d95c-5a0c-ac99-5630d6a95746",
+        "ff88b056-799b-5e5c-a7f8-f6f88d9d241e",
+        "902d265e-753c-5d9a-bd63-a3e2c9ade741"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Designed by a Master",
@@ -453168,6 +453209,11 @@
       "centroidLongitude": 12.4771569,
       "city": "Rome",
       "country": "Italy",
+      "relatedTourIds": [
+        "FE533FD9-349E-59ED-8D3F-3B79E406C7E8",
+        "2A7C8EAA-6CF9-50DE-8FEC-D8E61B418F0F",
+        "c7d6db46-7c8a-59a3-92af-7f3429d719df"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Commerce",
@@ -453259,6 +453305,16 @@
       "centroidLongitude": 121.4349127,
       "city": "Shanghai",
       "country": "China",
+      "relatedTourIds": [
+        "E51A1042-8712-5D39-BC7D-1C1C25C60549",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
+        "CDA99C5D-2398-55FB-A8D9-A8307741592E",
+        "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
+        "0E70629E-58F8-556A-91C9-489307480FCD",
+        "1CEFCC4E-532C-5D00-A01D-588E3D01A646",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
+        "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Food",
@@ -453349,6 +453405,16 @@
       "centroidLongitude": -0.1292,
       "city": "London",
       "country": "United Kingdom",
+      "relatedTourIds": [
+        "be422529-4b8f-47f2-be8a-723bb4a354f5",
+        "31622691-CCC7-57D6-809D-7755DEF89B75",
+        "5398A277-7B0E-5B48-8C00-859C184D9066",
+        "884EC5E3-73C3-5765-8866-6759DE527AC1",
+        "1F699A2E-E536-5513-A78B-5B3BF5D22DBA",
+        "D7A027D1-B53A-5999-8600-1502545E94ED",
+        "4504C57C-22F3-5903-AFE7-8645E10F5283",
+        "04B97DE4-5B93-5A7D-BC72-040165B8A046"
+      ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
         "District",
@@ -453394,6 +453460,16 @@
       "centroidLongitude": 113.9886215,
       "city": "Shenzhen",
       "country": "China",
+      "relatedTourIds": [
+        "5806876B-FE9F-5B66-A08E-189336717E32",
+        "710881F1-3C60-59E4-A1D1-9E60C262025F",
+        "958B75E2-29D4-5632-966C-B55000126CD2",
+        "924EA04F-1E91-53B6-9F2D-C0AE681FC551",
+        "B50B150F-DBA4-5F8E-97A6-8C33DF225A18",
+        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB",
+        "196828DD-9E6A-58FB-B6B5-4928EA0673B7",
+        "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "District",
@@ -453439,6 +453515,16 @@
       "centroidLongitude": 113.912876,
       "city": "Shenzhen",
       "country": "China",
+      "relatedTourIds": [
+        "79FA5792-2FA5-54CB-83AB-9104450E014A",
+        "D20B5A79-C5E0-51B3-AAA0-6C4FE638FCBB",
+        "80778BC5-EE3D-52DA-A16D-F4C2E326E9BA",
+        "710881F1-3C60-59E4-A1D1-9E60C262025F",
+        "958B75E2-29D4-5632-966C-B55000126CD2",
+        "B50B150F-DBA4-5F8E-97A6-8C33DF225A18",
+        "196828DD-9E6A-58FB-B6B5-4928EA0673B7",
+        "924EA04F-1E91-53B6-9F2D-C0AE681FC551"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "District",
@@ -453484,6 +453570,16 @@
       "centroidLongitude": -0.1017352,
       "city": "London",
       "country": "United Kingdom",
+      "relatedTourIds": [
+        "216DDB19-ACE6-57F4-8734-3CE2F6793719",
+        "5BC6E3E8-D332-550F-B118-E4611C96B447",
+        "3B7BA671-8AA2-516D-BB9C-D746F183A4A8",
+        "df1b9acf-5fb5-4ef0-b186-be992e69fb8f",
+        "BC6BC2ED-B4E6-5689-AE1D-5B9BB3FBD6CE",
+        "5398A277-7B0E-5B48-8C00-859C184D9066",
+        "0F1804F2-42BE-5B31-82A8-F93906619240",
+        "310354FF-7003-5860-A474-04CB260FE88D"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Food",
@@ -453529,6 +453625,16 @@
       "centroidLongitude": 121.4671723,
       "city": "Shanghai",
       "country": "China",
+      "relatedTourIds": [
+        "CDA99C5D-2398-55FB-A8D9-A8307741592E",
+        "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
+        "1CEFCC4E-532C-5D00-A01D-588E3D01A646",
+        "E51A1042-8712-5D39-BC7D-1C1C25C60549",
+        "0E70629E-58F8-556A-91C9-489307480FCD",
+        "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
+        "82374C09-578C-5D35-9244-76E7741D8FD2"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Food",
@@ -453619,6 +453725,16 @@
       "centroidLongitude": 121.4519,
       "city": "Shanghai",
       "country": "China",
+      "relatedTourIds": [
+        "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
+        "0E70629E-58F8-556A-91C9-489307480FCD",
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
+        "E51A1042-8712-5D39-BC7D-1C1C25C60549",
+        "CDA99C5D-2398-55FB-A8D9-A8307741592E",
+        "DD83C253-4646-54D0-B964-A9C71E7FFFE5",
+        "01C9B328-1C76-5819-9FB1-E5035DD7A6A7",
+        "CBF47EEA-7405-5351-8DE2-AE0F5FD7A667"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Food",
@@ -453663,6 +453779,16 @@
       "centroidLongitude": 114.2105388,
       "city": "Hong Kong",
       "country": "Hong Kong",
+      "relatedTourIds": [
+        "cff82c20-1041-4ec9-bdf3-7f530b0d1df2",
+        "E442812C-6F95-5EFB-BC1C-A8363CA888FD",
+        "B7D2D83F-71BE-54AF-873B-13A4B96A2ED3",
+        "1C01E5F9-6C52-5C02-9C47-3FB00A19099D",
+        "2E93D9A8-CAC8-5C05-93E9-5BB9A82E489D",
+        "04A01BE1-4A2F-56F6-916E-4A4CCFEE9922",
+        "7c09f2ac-10b4-5506-98ff-6c1d0b910b53",
+        "AF9A7760-D4FE-5B29-845F-941C31B8D4CC"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Commerce",
@@ -453708,6 +453834,11 @@
       "centroidLongitude": 120.1944273,
       "city": "Tainan",
       "country": "Taiwan",
+      "relatedTourIds": [
+        "ED3F481B-CDB2-5673-B41F-A8CCDEDD1BD5",
+        "19C26A5F-1470-5D7F-9F10-CAF5C926A077",
+        "CE18A31D-6000-584D-BF6E-4BC178A4D2FA"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Public Square",
@@ -453753,6 +453884,11 @@
       "centroidLongitude": 106.5329914,
       "city": "Chongqing",
       "country": "China",
+      "relatedTourIds": [
+        "315B4A60-556D-5EDF-9664-D6B1DD29C41D",
+        "512DEF11-8B53-5517-B2E5-82A5AF97F58B",
+        "7CE5AA85-FD6C-519C-8EE2-876D3C89356D"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -453798,6 +453934,11 @@
       "centroidLongitude": 44.7879158,
       "city": "Tbilisi",
       "country": "Georgia",
+      "relatedTourIds": [
+        "2512CDFF-FA89-59F5-8C9B-E7DA0D332251",
+        "0D0AC3B5-4F89-551E-8B93-9461E3A62990",
+        "6e4bd7ab-1f41-56b6-9b90-6db600c31de8"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -453934,6 +454075,13 @@
       "centroidLongitude": 121.4699747,
       "city": "Shanghai",
       "country": "China",
+      "relatedTourIds": [
+        "6C4E500A-0C27-54F9-8DF8-05A54C2946EF",
+        "65A7FC7A-3A69-57E3-B368-3D4597DD1CD5",
+        "FF4839FB-7A76-53CF-83BD-F72CC9539B61",
+        "0E70629E-58F8-556A-91C9-489307480FCD",
+        "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Commerce",
@@ -453978,6 +454126,14 @@
       "centroidLongitude": -3.707981,
       "city": "Madrid",
       "country": "Spain",
+      "relatedTourIds": [
+        "783129EA-C200-54B7-891C-1A7108E9DAAF",
+        "4951D35E-A747-5C60-9B7D-65A1A4E2F396",
+        "60A203C5-1369-5E72-9B93-F2AD1373E92C",
+        "BC7A28E3-5DEE-5D1A-A88A-F5C4CEFE5CFD",
+        "CE6EE4D1-2E39-5FC4-B081-B89E10C7FEAD",
+        "1c43d008-386e-5413-b3de-cbda28a52381"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Food",
