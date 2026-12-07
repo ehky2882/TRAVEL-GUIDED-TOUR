@@ -427,3 +427,4 @@ Full text for every one of them is in
 - [HANDOFF-261203-pin-batch.md](HANDOFF-261203-pin-batch.md) — **11-pin triage batch** from 10 creators (3 new); 3 place questions for Edward.
 - [HANDOFF-261203-pin-batch-2.md](HANDOFF-261203-pin-batch-2.md) — **37-pin triage batch** (34 @scalienn architecture, 2 @innainlux, 1 @blessedarch); 9 new architect tags; 20 place questions + 2 pins held for map pins.
 - [HANDOFF-261204-unfiltered-route.md](HANDOFF-261204-unfiltered-route.md) — **The Unfiltered Route**, a new original-audio creator: 6 New York singles at places Anthony Bourdain visited (Veselka, Ray's, John's of 12th Street, Emilio's Ballato, Masa, El Castillo de Jagua).
+- [HANDOFF-261207-triage-batch.md](HANDOFF-261207-triage-batch.md) — **21-pin triage batch** from 21 Instagram creators (12 new); 2 place questions for Edward (Botín, Denmark Street).
