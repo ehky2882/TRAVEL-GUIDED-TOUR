@@ -14826,13 +14826,13 @@
       "country": "Portugal",
       "relatedTourIds": [
         "24A5FF02-DFF6-437B-9FD8-F3D71B70A627",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
         "7621CC87-818B-44CC-B7B4-FC5F14AB3DA2",
         "f52baac3-7f4d-43c2-b516-4b703451f15a",
         "14e01635-4715-545b-bb64-ddaffda41f82",
         "3b83c694-3a45-53b0-8208-99fe2dcac30e",
         "e947bf9e-d324-5d18-afa7-f0f43ea024bc",
-        "ae287886-2c55-4c3e-b8c2-e2389323aec6",
-        "3b0fd179-acf5-5dae-9891-3150740aae7b"
+        "ae287886-2c55-4c3e-b8c2-e2389323aec6"
       ],
       "walkingDistanceMeters": null
     },
@@ -14887,12 +14887,12 @@
       "relatedTourIds": [
         "AFE37C10-3F2B-4ACF-A781-EBCC3A9A4563",
         "00bc47f9-639f-44d9-9735-65c8ac608144",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
         "9d7c66f0-1c4a-4f00-966c-4f5bb41615de",
         "5a01f367-5ded-54b3-9f65-6587be265184",
         "f5fbccad-9389-501a-96e6-f9a322f7ec6a",
-        "6b30022e-2630-489d-80ea-02e6931b4ae0",
-        "9bd2129e-cbc5-54b1-9e65-46368da17006",
-        "8a734239-474d-56a3-ab5f-16f502d48def"
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "6b30022e-2630-489d-80ea-02e6931b4ae0"
       ],
       "walkingDistanceMeters": null
     },
@@ -32759,10 +32759,10 @@
         "ceeba1e6-3910-4c72-b5ab-8331cbdf04c6",
         "dfca8058-fdfb-5473-b44d-07dac56a3042",
         "3ca30004-75d7-58df-880c-387869a3e321",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
         "9f3aa784-002e-5e43-bad3-c68e2a88b022",
         "8efa1abc-1274-475f-89ee-c506bb72f1ea",
-        "64B79713-9DE4-5F3B-AFED-E44E9D4EEA7E",
-        "c3d1e603-74ee-5865-87dc-1b1a97d26698"
+        "64B79713-9DE4-5F3B-AFED-E44E9D4EEA7E"
       ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
@@ -72384,7 +72384,7 @@
         "DC9AE8A3-B797-4094-A7B3-2E61C4627C5B",
         "C4415E25-892D-4FFA-8B73-BB24676BD0FB",
         "2418E4CC-7611-4FC9-A915-4DC596D5D9C7",
-        "3782481f-4a40-572e-98e1-883409853a4a"
+        "303742e3-efe4-5388-8f5a-a9410ff5abcc"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -72885,12 +72885,12 @@
       "relatedTourIds": [
         "758481c1-1925-5d9a-8377-638c51c74ffb",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
+        "9b35479c-4f58-5f93-8353-66c699df9a4d",
         "70a01d74-8edf-5f78-9d8b-a05850c0299a",
         "a648b9d7-4924-555c-8762-92c0c674ca1f",
         "41ac5e81-ceae-5958-a8c4-4142930ae450",
         "0165232e-3d55-5685-a448-a7bf5afece8f",
-        "E0B1BA3B-6515-5289-874A-3C269C19CD98",
-        "82823681-E708-50EC-8FDD-689371E92A8F"
+        "E0B1BA3B-6515-5289-874A-3C269C19CD98"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -81054,11 +81054,11 @@
         "c36b540e-1801-52f4-9f20-807117f37162",
         "c8d7a230-a72b-59ee-bc64-c2e1ec5463a7",
         "b36072b2-2d64-505c-aa5e-93f8b72c4fa3",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
         "b6723c09-a77e-51ca-8ccd-0065488e1438",
         "9838e17f-1d06-5893-bc37-a6292843e792",
         "ca135f56-0930-502e-8696-a1e5264741ab",
-        "59387ac3-5340-5f61-910c-dcb255898752",
-        "f60b4552-901f-5f54-bf53-05de9929f512"
+        "59387ac3-5340-5f61-910c-dcb255898752"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -81894,14 +81894,14 @@
       "city": "La Plata",
       "country": "Argentina",
       "relatedTourIds": [
+        "303742e3-efe4-5388-8f5a-a9410ff5abcc",
         "12cb1aa6-51d0-5867-9956-9f52dfc8b68f",
         "437230c6-4c99-5789-aa7b-8473f369f195",
         "7098bf1f-89cd-550a-90ee-6f1a7839a53d",
         "a63e587d-64d7-58cf-9c86-d14c14e183dc",
         "6dd34b79-17f1-5b88-be50-d26628f4e5cd",
         "4bd57de1-6494-5b3d-af3a-808ee518c111",
-        "0b630034-6ee5-4940-a70a-0aec90884dd5",
-        "398425bf-adad-567f-b0cc-2b68980da1a3"
+        "0b630034-6ee5-4940-a70a-0aec90884dd5"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -82238,8 +82238,8 @@
         "dbe47843-3004-5e33-b09b-2ca8c522a3c8",
         "3619ca6e-f14c-50a3-a659-14ac5216160d",
         "80b3a6ed-988c-5b95-bbb0-ee2c35f82ea5",
-        "44bb3a6d-09d3-5763-8e20-4c129fc5e27c",
-        "b4f87483-ebae-567e-896f-b7b4042ca34a"
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "44bb3a6d-09d3-5763-8e20-4c129fc5e27c"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -92386,8 +92386,8 @@
         "79A79A2C-DC49-4C42-8FD0-4C2B0ADF54E5",
         "7621CC87-818B-44CC-B7B4-FC5F14AB3DA2",
         "1d6d5a22-19bf-45d3-87bb-ae0e7d5f1496",
-        "3ca244af-c9ae-41a6-b2d7-b00b248b6cd9",
-        "1fc56f3c-0d32-5a0c-8ebe-a52844d28cf2"
+        "42029a5e-8d98-563f-85c1-f309a61acbd8",
+        "3ca244af-c9ae-41a6-b2d7-b00b248b6cd9"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -92559,10 +92559,10 @@
         "3bddbb7a-6858-5dd5-be20-61894d32427c",
         "e98bc0b4-2984-51a7-8bf9-d247d1d1d4f2",
         "64d99140-a75c-5332-8f2c-171b8f344c4e",
+        "42029a5e-8d98-563f-85c1-f309a61acbd8",
         "1fc56f3c-0d32-5a0c-8ebe-a52844d28cf2",
         "92f37b11-9516-53ee-8255-1303c088a097",
-        "45fc4e96-4d9c-5a6a-9d8f-aae30897aaff",
-        "fd836835-98e7-5174-b87c-5d4b63fa08e9"
+        "45fc4e96-4d9c-5a6a-9d8f-aae30897aaff"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -92712,12 +92712,12 @@
       "relatedTourIds": [
         "1fc56f3c-0d32-5a0c-8ebe-a52844d28cf2",
         "3A61D9A3-8787-4AD2-B754-F33B3FFB03EB",
+        "9b35479c-4f58-5f93-8353-66c699df9a4d",
         "00b0f205-5245-58a1-82a3-6b47cc7261d9",
         "36cda7d9-25ce-5f6d-845f-e27803e6d5ea",
         "b5013294-7605-5684-ab58-a59178b1ed62",
         "ceeaa14a-0104-5e9e-88aa-3817f1e00610",
-        "5434ac09-2321-598b-b456-b978df942a58",
-        "8598c57b-9c52-5814-a7a2-52c781573a00"
+        "5434ac09-2321-598b-b456-b978df942a58"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -93840,10 +93840,10 @@
         "ab09a95e-e50a-52fa-b42b-9800bffe8d09",
         "89f876ec-c28d-5a1f-9603-31c4706bdf65",
         "c9f3078e-7d07-5530-aef1-e4cf255b9e09",
+        "991e1e6b-900c-556f-b381-c3d677bf4ca0",
         "b4a638a4-81fd-4876-90f5-60949a742c5f",
         "9f048578-4538-5dec-ab87-406d4eed58c7",
-        "e205b670-1574-5402-9f44-6bb2122d91e7",
-        "675cff67-7f73-543a-8339-61b55d4a8ec8"
+        "e205b670-1574-5402-9f44-6bb2122d91e7"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -124861,12 +124861,12 @@
       "relatedTourIds": [
         "4d68feeb-102a-5760-9f01-c60cd6252c2a",
         "cac8a507-df6a-5147-a570-797873817916",
+        "303742e3-efe4-5388-8f5a-a9410ff5abcc",
         "44292424-c854-510d-a6b9-aa9649e2c5f1",
         "08FA5214-28A6-4678-9AD9-6B9F1E13F9CF",
         "BCB89D70-6E55-456F-87BA-42AACE25096E",
         "d9f854ca-a514-5502-9c77-6e5eba89f548",
-        "872b4591-c599-5182-ba13-f08a36163a72",
-        "76ec69a3-a12e-512e-b110-202ecf1691f6"
+        "872b4591-c599-5182-ba13-f08a36163a72"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -145687,14 +145687,14 @@
       "city": "Benimantell",
       "country": "Spain",
       "relatedTourIds": [
+        "27763d00-d994-5d2c-8626-38032c382ce9",
         "13f598f3-b6e5-5653-9481-daab905ff60d",
         "9db246ee-f617-5efa-ae09-988b9b448806",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
         "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
         "f67f6de1-e449-5b31-bb9c-8be2905e7b9a",
         "FAEC55D1-8D65-5063-9A28-E46C0187E274",
-        "f0ff8c57-b498-53d5-9738-58f3f4904243",
-        "37f20d89-88ab-523e-a780-59653982d91b",
-        "7efd2038-8b5d-5652-ac25-e5b644b83371"
+        "f0ff8c57-b498-53d5-9738-58f3f4904243"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -167438,8 +167438,8 @@
         "7b4f5f61-16c2-5c61-aa3d-527c4fc99d5e",
         "0c87b47e-8ebb-5b41-a177-cc620c3ef6c4",
         "8a734239-474d-56a3-ab5f-16f502d48def",
-        "e0566808-f11e-53bb-9beb-0f853d45f3be",
-        "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27"
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "e0566808-f11e-53bb-9beb-0f853d45f3be"
       ],
       "primaryCategory": "literature",
       "tags": [
@@ -168675,12 +168675,12 @@
       "relatedTourIds": [
         "2c6b943b-b454-553e-b220-969a3336a690",
         "d96f4611-cbf7-56c4-9e9b-2f1c5cbb0900",
+        "bf6f647a-f7cb-52e3-a15f-9c6dcf2fbaa5",
         "37f20d89-88ab-523e-a780-59653982d91b",
         "23e1fa18-458f-5870-bc8e-b1aa790ed978",
         "f2327db9-9976-5ae5-97a6-8ddea6d7aa78",
         "7efd2038-8b5d-5652-ac25-e5b644b83371",
-        "3b83c694-3a45-53b0-8208-99fe2dcac30e",
-        "78ffb49e-151a-5bb2-8e10-4bd2f05c8413"
+        "3b83c694-3a45-53b0-8208-99fe2dcac30e"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -168792,9 +168792,9 @@
         "7b4f5f61-16c2-5c61-aa3d-527c4fc99d5e",
         "7efd2038-8b5d-5652-ac25-e5b644b83371",
         "e0566808-f11e-53bb-9beb-0f853d45f3be",
+        "bf6f647a-f7cb-52e3-a15f-9c6dcf2fbaa5",
         "1722c5fd-6939-5782-925a-5a19386a69ab",
-        "422ef78c-4407-5609-aeca-6e885ae727b7",
-        "4c1f9a2b-87ca-5bf8-98cb-f3bd9836361a"
+        "fc96fada-bfcb-5f3e-a8eb-fdd507ecb23d"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -169867,9 +169867,9 @@
         "3b2c3297-4f4f-5816-ac0c-f592faaca829",
         "cef5564d-feba-501f-9f8c-2da0a1786b58",
         "c101c01c-1c40-5ecb-85d1-1b291635b6e1",
+        "72664425-bbd6-5c1e-a187-f16ba80d2c8e",
         "24d7a8cc-63bf-5e6e-9252-a7375a53b854",
-        "0af5ad78-98ec-5e5f-b2a5-70867bd69a3c",
-        "FF1CD921-3EA7-458C-99D9-0411BC932FA7"
+        "0af5ad78-98ec-5e5f-b2a5-70867bd69a3c"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -171030,11 +171030,11 @@
         "70a01d74-8edf-5f78-9d8b-a05850c0299a",
         "26D1FB2C-0AEB-5EED-BEC3-667BE0B128AD",
         "e9740319-7b4f-5e89-ac29-7471dd0f3881",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
         "1ff51015-6af1-544e-91f5-bbd975bbfa28",
         "62cca756-02e7-5848-ace4-502800c37005",
         "f96346b3-d5be-5ba4-8fa2-5bd3b0c11af2",
-        "34b8104f-318d-5276-bf7d-04e933deebe9",
-        "a945386e-27f0-5994-9deb-7a8f878a395b"
+        "34b8104f-318d-5276-bf7d-04e933deebe9"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -173361,11 +173361,11 @@
         "874e16c4-808b-5e01-be6e-42116f232112",
         "89a46a3a-4e06-48c8-a27b-c1da6d376bf2",
         "f764d704-7116-5198-a01a-540a97860d81",
+        "72664425-bbd6-5c1e-a187-f16ba80d2c8e",
         "f7e9e489-f276-4681-9efa-b8064340d18b",
         "ea203c0e-217d-5345-baad-e161b2cc2f66",
         "c101c01c-1c40-5ecb-85d1-1b291635b6e1",
-        "24d7a8cc-63bf-5e6e-9252-a7375a53b854",
-        "3b2c3297-4f4f-5816-ac0c-f592faaca829"
+        "24d7a8cc-63bf-5e6e-9252-a7375a53b854"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -176258,7 +176258,16 @@
       "centroidLongitude": -5.9925546,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "68384e85-9352-562e-8e58-79305e7f4f3c",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6",
+        "b55defea-148f-5c7c-98b0-51e978e3b801"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -176308,7 +176317,16 @@
       "centroidLongitude": -5.9905058,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "bf6f647a-f7cb-52e3-a15f-9c6dcf2fbaa5",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Notable Building",
@@ -176355,7 +176373,16 @@
       "centroidLongitude": -5.9975026,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e",
+        "b55defea-148f-5c7c-98b0-51e978e3b801"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -176405,7 +176432,16 @@
       "centroidLongitude": -5.9862904,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -176453,7 +176489,16 @@
       "centroidLongitude": -5.9909369,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "cf2bd0db-f869-5c12-be60-7702f387d878"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Notable Building",
@@ -176500,7 +176545,16 @@
       "centroidLongitude": -5.9969275,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6f2457db-b4be-5672-9f11-69c7a32c9a9e",
+        "f8b9542f-e6de-5e78-8978-412369e73d70",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "8B195924-7F89-5094-9DD3-F9BF30BE09A0",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "991e1e6b-900c-556f-b381-c3d677bf4ca0"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176546,7 +176600,16 @@
       "centroidLongitude": -5.9994393,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176590,7 +176653,16 @@
       "centroidLongitude": -5.9940752,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "f814fe48-a5d7-5b4a-b72a-96fa576be73e",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "6f2457db-b4be-5672-9f11-69c7a32c9a9e",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "d5c7888e-25db-505b-9128-a04cb7ede388"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176635,7 +176707,16 @@
       "centroidLongitude": -6.0055695,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "6cbe0b2a-3ba9-5426-b450-b56cfc8eaa9e",
+        "f8b9542f-e6de-5e78-8978-412369e73d70",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "cf2bd0db-f869-5c12-be60-7702f387d878"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176682,7 +176763,16 @@
       "centroidLongitude": -5.983692,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "f814fe48-a5d7-5b4a-b72a-96fa576be73e",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "6f2457db-b4be-5672-9f11-69c7a32c9a9e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176729,7 +176819,16 @@
       "centroidLongitude": -5.9882782,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "9b35479c-4f58-5f93-8353-66c699df9a4d",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176777,7 +176876,16 @@
       "centroidLongitude": -5.9946397,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "f8b9542f-e6de-5e78-8978-412369e73d70",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "751b97db-8787-5c81-9dfc-5222ec587e88",
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "6f2457db-b4be-5672-9f11-69c7a32c9a9e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176824,7 +176932,16 @@
       "centroidLongitude": -5.9894716,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "da531a40-a568-58c0-9058-1e00b850068d",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "f8b9542f-e6de-5e78-8978-412369e73d70",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176871,7 +176988,16 @@
       "centroidLongitude": -5.9901397,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "f5775f09-6d41-5d92-8f17-ad16821888ea",
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e",
+        "6f2457db-b4be-5672-9f11-69c7a32c9a9e",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "991e1e6b-900c-556f-b381-c3d677bf4ca0",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176917,7 +177043,16 @@
       "centroidLongitude": -5.9915741,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "751b97db-8787-5c81-9dfc-5222ec587e88",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e",
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Market",
@@ -176965,7 +177100,16 @@
       "centroidLongitude": -6.0046563,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2429ddd5-1987-51fd-8934-a2c79178840f",
+        "9b35479c-4f58-5f93-8353-66c699df9a4d",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "6f2457db-b4be-5672-9f11-69c7a32c9a9e",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Museum",
@@ -177012,7 +177156,16 @@
       "centroidLongitude": -5.990564,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "6cbe0b2a-3ba9-5426-b450-b56cfc8eaa9e",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "bf6f647a-f7cb-52e3-a15f-9c6dcf2fbaa5",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "2429ddd5-1987-51fd-8934-a2c79178840f",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "ee6dd146-4036-51d8-a6c8-942d56700344"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Venue",
@@ -177059,7 +177212,16 @@
       "centroidLongitude": -6.0036645,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "E9337ABF-85AE-5F1A-9BCE-2BE73647285E",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "f814fe48-a5d7-5b4a-b72a-96fa576be73e",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "cbb5a94b-5966-5fb3-9153-8cd3901009d0",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Market",
@@ -177106,7 +177268,16 @@
       "centroidLongitude": -5.9945118,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "f8b9542f-e6de-5e78-8978-412369e73d70"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "District",
@@ -177155,7 +177326,16 @@
       "centroidLongitude": -5.9902364,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "d629799b-2106-5ca4-9923-ccf532fe36b3",
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "68384e85-9352-562e-8e58-79305e7f4f3c",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -177206,7 +177386,16 @@
       "centroidLongitude": -5.9921095,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "42029a5e-8d98-563f-85c1-f309a61acbd8",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "1A97D292-3D0E-522A-B8A6-4996A090C11B",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "d17ee5a8-3bd1-5183-a923-10509e722cf9",
+        "84055312-74c1-5042-8c10-f291ff5b69ee"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Public Square",
@@ -177259,7 +177448,16 @@
       "centroidLongitude": -5.986893,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "1A97D292-3D0E-522A-B8A6-4996A090C11B",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "68384e85-9352-562e-8e58-79305e7f4f3c",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "72664425-bbd6-5c1e-a187-f16ba80d2c8e"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Public Square",
@@ -177311,7 +177509,16 @@
       "centroidLongitude": -5.9871536,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -177359,7 +177566,16 @@
       "centroidLongitude": -5.9893528,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "bf6f647a-f7cb-52e3-a15f-9c6dcf2fbaa5",
+        "6f2457db-b4be-5672-9f11-69c7a32c9a9e",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "cbb5a94b-5966-5fb3-9153-8cd3901009d0"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -177406,7 +177622,16 @@
       "centroidLongitude": -5.9937044,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "9b35479c-4f58-5f93-8353-66c699df9a4d",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "cbb5a94b-5966-5fb3-9153-8cd3901009d0",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Museum",
@@ -177454,7 +177679,16 @@
       "centroidLongitude": -5.9898925,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "da531a40-a568-58c0-9058-1e00b850068d",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "d5c7888e-25db-505b-9128-a04cb7ede388"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Religious Building",
@@ -177502,7 +177736,16 @@
       "centroidLongitude": -5.9954088,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "991e1e6b-900c-556f-b381-c3d677bf4ca0",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92",
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "cbb5a94b-5966-5fb3-9153-8cd3901009d0",
+        "d629799b-2106-5ca4-9923-ccf532fe36b3"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Religious Building",
@@ -177551,7 +177794,16 @@
       "centroidLongitude": -6.0079148,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6cbe0b2a-3ba9-5426-b450-b56cfc8eaa9e",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "9b35479c-4f58-5f93-8353-66c699df9a4d",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "bf6f647a-f7cb-52e3-a15f-9c6dcf2fbaa5",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "f5775f09-6d41-5d92-8f17-ad16821888ea"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Museum",
@@ -177598,7 +177850,16 @@
       "centroidLongitude": -6.0092925,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "8a1cc3c5-64e7-5f1f-9230-17856c14c152",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Museum",
@@ -177645,7 +177906,16 @@
       "centroidLongitude": -6.0022332,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "bd425c6c-6ba8-5ece-8da1-0af31d14f419",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "fa0a5d14-4711-5ff5-9871-9abf6faf7014",
+        "d17ee5a8-3bd1-5183-a923-10509e722cf9",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "751b97db-8787-5c81-9dfc-5222ec587e88"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Bridge",
@@ -177694,7 +177964,16 @@
       "centroidLongitude": -5.9996367,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "72664425-bbd6-5c1e-a187-f16ba80d2c8e",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "fa0a5d14-4711-5ff5-9871-9abf6faf7014",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "751b97db-8787-5c81-9dfc-5222ec587e88",
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e",
+        "d17ee5a8-3bd1-5183-a923-10509e722cf9"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Waterfront",
@@ -177743,7 +178022,16 @@
       "centroidLongitude": -5.98717,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "bf6f647a-f7cb-52e3-a15f-9c6dcf2fbaa5",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6",
+        "b55defea-148f-5c7c-98b0-51e978e3b801"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Park",
@@ -177789,7 +178077,16 @@
       "centroidLongitude": -5.9939335,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "d17ee5a8-3bd1-5183-a923-10509e722cf9",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "72664425-bbd6-5c1e-a187-f16ba80d2c8e"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Public Square",
@@ -177838,7 +178135,16 @@
       "centroidLongitude": -5.9882661,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "cbb5a94b-5966-5fb3-9153-8cd3901009d0",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "da531a40-a568-58c0-9058-1e00b850068d"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -177886,7 +178192,16 @@
       "centroidLongitude": -5.9930623,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "d629799b-2106-5ca4-9923-ccf532fe36b3",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -177934,7 +178249,16 @@
       "centroidLongitude": -5.9904922,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "72664425-bbd6-5c1e-a187-f16ba80d2c8e",
+        "d17ee5a8-3bd1-5183-a923-10509e722cf9",
+        "303742e3-efe4-5388-8f5a-a9410ff5abcc",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "42029a5e-8d98-563f-85c1-f309a61acbd8",
+        "fa0a5d14-4711-5ff5-9871-9abf6faf7014",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Bridge",
@@ -177984,7 +178308,16 @@
       "centroidLongitude": -5.9930853,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6",
+        "d17ee5a8-3bd1-5183-a923-10509e722cf9",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "68384e85-9352-562e-8e58-79305e7f4f3c",
+        "EA32C2B8-5457-505D-9923-C731C3D4A521",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -178034,7 +178367,16 @@
       "centroidLongitude": -5.9932367,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6",
+        "d629799b-2106-5ca4-9923-ccf532fe36b3",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -178082,7 +178424,16 @@
       "centroidLongitude": -5.9988594,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "72664425-bbd6-5c1e-a187-f16ba80d2c8e",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544",
+        "d17ee5a8-3bd1-5183-a923-10509e722cf9",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "d629799b-2106-5ca4-9923-ccf532fe36b3"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Venue",
@@ -178129,7 +178480,16 @@
       "centroidLongitude": -5.9937187,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "bf6f647a-f7cb-52e3-a15f-9c6dcf2fbaa5"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Civic",
@@ -178177,7 +178537,16 @@
       "centroidLongitude": -5.9962913,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "d629799b-2106-5ca4-9923-ccf532fe36b3",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "bd425c6c-6ba8-5ece-8da1-0af31d14f419",
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "68384e85-9352-562e-8e58-79305e7f4f3c",
+        "fa0a5d14-4711-5ff5-9871-9abf6faf7014",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Tower",
@@ -178225,7 +178594,16 @@
       "centroidLongitude": -5.9872963,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "751b97db-8787-5c81-9dfc-5222ec587e88",
+        "9c8e0b10-a6ea-5d2f-8be0-8d3945aaaa19",
+        "0974DF6D-085B-542A-BC90-C724F9C19B92",
+        "991e1e6b-900c-556f-b381-c3d677bf4ca0"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -178273,7 +178651,16 @@
       "centroidLongitude": -5.9749484,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "bd425c6c-6ba8-5ece-8da1-0af31d14f419",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "cbb5a94b-5966-5fb3-9153-8cd3901009d0",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Civic",
@@ -178322,7 +178709,16 @@
       "centroidLongitude": -5.996113,
       "city": "Seville",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "68384e85-9352-562e-8e58-79305e7f4f3c",
+        "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "cbb5a94b-5966-5fb3-9153-8cd3901009d0",
+        "ee6dd146-4036-51d8-a6c8-942d56700344"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -263559,10 +263955,14 @@
       "city": "Seville",
       "country": "Spain",
       "relatedTourIds": [
+        "751b97db-8787-5c81-9dfc-5222ec587e88",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
         "0974DF6D-085B-542A-BC90-C724F9C19B92",
-        "8B195924-7F89-5094-9DD3-F9BF30BE09A0",
-        "EA32C2B8-5457-505D-9923-C731C3D4A521",
-        "1A97D292-3D0E-522A-B8A6-4996A090C11B"
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "a3bfe184-fa72-532a-b665-72c014db1a3e",
+        "a3488d24-eb8d-5647-876b-348b2ecdd544"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -264983,10 +265383,14 @@
       "city": "Seville",
       "country": "Spain",
       "relatedTourIds": [
+        "d629799b-2106-5ca4-9923-ccf532fe36b3",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "68384e85-9352-562e-8e58-79305e7f4f3c",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
         "0974DF6D-085B-542A-BC90-C724F9C19B92",
-        "8B195924-7F89-5094-9DD3-F9BF30BE09A0",
-        "E9337ABF-85AE-5F1A-9BCE-2BE73647285E",
-        "1A97D292-3D0E-522A-B8A6-4996A090C11B"
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "751b97db-8787-5c81-9dfc-5222ec587e88"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -356094,9 +356498,13 @@
       "country": "Spain",
       "relatedTourIds": [
         "1A97D292-3D0E-522A-B8A6-4996A090C11B",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
         "0974DF6D-085B-542A-BC90-C724F9C19B92",
-        "E9337ABF-85AE-5F1A-9BCE-2BE73647285E",
-        "EA32C2B8-5457-505D-9923-C731C3D4A521"
+        "a3488d24-eb8d-5647-876b-348b2ecdd544"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -356824,10 +357232,14 @@
       "city": "Seville",
       "country": "Spain",
       "relatedTourIds": [
-        "1A97D292-3D0E-522A-B8A6-4996A090C11B",
-        "8B195924-7F89-5094-9DD3-F9BF30BE09A0",
-        "EA32C2B8-5457-505D-9923-C731C3D4A521",
-        "E9337ABF-85AE-5F1A-9BCE-2BE73647285E"
+        "d5c7888e-25db-505b-9128-a04cb7ede388",
+        "d629799b-2106-5ca4-9923-ccf532fe36b3",
+        "c3fae887-5571-5a07-b183-8f9f97d89ef2",
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "3bfadd82-6b60-5328-80a3-1b0e05366516",
+        "84055312-74c1-5042-8c10-f291ff5b69ee",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -356973,9 +357385,13 @@
       "country": "Spain",
       "relatedTourIds": [
         "8B195924-7F89-5094-9DD3-F9BF30BE09A0",
-        "0974DF6D-085B-542A-BC90-C724F9C19B92",
-        "EA32C2B8-5457-505D-9923-C731C3D4A521",
-        "E9337ABF-85AE-5F1A-9BCE-2BE73647285E"
+        "2deebaa3-ac58-5039-9176-dcd8b5dbf6a9",
+        "6e7b5aaa-dd9d-53c5-89a6-33719801dadd",
+        "ee6dd146-4036-51d8-a6c8-942d56700344",
+        "0e782e58-d83b-5730-a14c-b12e436eb7da",
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e",
+        "8a1cc3c5-64e7-5f1f-9230-17856c14c152",
+        "27763d00-d994-5d2c-8626-38032c382ce9"
       ],
       "primaryCategory": "architecture",
       "tags": [
