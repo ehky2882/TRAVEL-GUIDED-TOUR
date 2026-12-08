@@ -1,0 +1,152 @@
+RUN check-coordinates.py · rev 02bd1f9f · 2026-12-08T16:03:37Z · args: --drop /tmp/claude-0/s/770398391106/scratchpad/drop/x --city Seville, Spain --out /tmp/claude-0/s/770398391106/scratchpad/out/coords.txt
+auditing 44 coordinate(s) against 'Seville, Spain'  (~1.6 min at Nominatim's rate limit)
+
+  [  1/44] Iglesia de Santa Mar#U00eda la Bla fwd    n/a  at: -
+  [  2/44] Hotel Alfonso XIII                 fwd     58m  at: San Fernando
+  [  3/44] CaixaForum Sevilla                 fwd     20m  at: CaixaForum Sevilla
+  [  4/44] Estaci#U00f3n de Santa Justa       fwd    n/a  at: Sevilla - Santa Justa Vía 7
+  [  5/44] Seville Cathedral and the Giralda  fwd    144m  at: -
+  [  6/44] Bodeguita Casablanca               fwd     34m  at: -
+  [  7/44] Real Alc#U00e1zar de Sevilla       fwd    n/a  at: -
+  [  8/44] Hotel Mercer Sevilla               fwd    344m  at: -
+  [  9/44] La Brunilda                        fwd     24m  at: -
+  [ 10/44] Hospital de los Venerables         fwd     40m  at: -
+  [ 11/44] Archivo General de Indias          fwd     20m  at: -
+  [ 12/44] Palacio de San Telmo               fwd     41m  at: Avenida de Roma
+  [ 13/44] Setas de Sevilla                   fwd     23m  at: Setas de Sevilla
+  [ 14/44] Hospital de la Santa Caridad       fwd     16m  at: Hospital de la Santa Caridad
+  [ 15/44] Palacio de Lebrija                 fwd    282m  at: Ritual Sevilla Apartments
+  [ 16/44] Reales Atarazanas                  fwd     59m  at: Reales Atarazanas
+  [ 17/44] Puente del Alamillo                fwd     24m  at: Puente del Alamillo
+  [ 18/44] Torre del Oro                      fwd     27m  at: Paseo Alcalde Marqués del Cont
+  [ 19/44] Plaza del Salvador                 fwd     23m  at: Plaza del Salvador
+  [ 20/44] Centro Cer#U00e1mica Triana        fwd    n/a  at: Centro Cerámica Triana
+  [ 21/44] Calle Sierpes                      fwd      5m  at: -
+  [ 22/44] Calle Betis                        fwd     21m  at: -
+  [ 23/44] Bar Garloch#U00ed                  fwd    n/a  at: El Garlochi
+  [ 24/44] Centro Andaluz de Arte Contempor#U fwd    n/a  at: Centro Andaluz de Arte Contemp
+  [ 25/44] Puente de Isabel II                fwd     38m  at: Puente de Isabel II
+  [ 26/44] Abantal                            fwd     19m  at: Abantal
+  [ 27/44] Eslava                             fwd     12m  at: Calle Alcoy
+  [ 28/44] Plaza de Espa#U00f1a               fwd    n/a  at: -
+  [ 29/44] Las Golondrinas                    fwd    101m  at: Bar Las Golondrinas
+  [ 30/44] Bar Alfalfa                        fwd     17m  at: La Gitana Loca
+  [ 31/44] Parque de Mar#U00eda Luisa         fwd    n/a  at: Avenida Hernán Cortés
+  [ 32/44] Casa Morales                       fwd     17m  at: Calle Jimios
+  [ 33/44] Mercado de Triana                  fwd     19m  at: Pescadería Carmelita
+  [ 34/44] Plaza de Toros de la Real Maestran fwd    n/a  at: -
+  [ 35/44] El Rinconcillo                     fwd   3211m  at: Plaza de los Terceros
+  [ 36/44] Mercado de Feria                   fwd     18m  at: -
+  [ 37/44] Casa de Pilatos                    fwd     11m  at: Casa de Pilatos
+  [ 38/44] Iglesia de San Luis de los Frances fwd     20m  at: -
+  [ 39/44] Corral del Rey                     fwd     35m  at: -
+  [ 40/44] Palacio de Villapan#U00e9s         fwd    n/a  at: Convento de Santa María de los
+  [ 41/44] Populart                           fwd     17m  at: -
+  [ 42/44] Palacio de las Due#U00f1as         fwd    n/a  at: -
+  [ 43/44] Casa 1800                          fwd    n/a  at: -
+  [ 44/44] Alameda de H#U00e9rcules           fwd    n/a  at: Al Aljibe
+
+========================================================================
+GROSS - 3 coordinate(s) may not be at their venue
+Check each by hand. Reverse-geocoding the SUPPLIED point is what
+settles it: a motorway or an unrelated office means it is wrong;
+a neighbour on the right street means it is fine.
+
+  Hotel Mercer Sevilla
+    supplied      37.3877118, -5.9975026
+    sits on       (unnamed)  [place]
+    venue geocode 344 m away - Mercer Hotel, 11-12, Calle Hernando Colón, Santa Cruz, Casco
+
+  Palacio de Lebrija
+    supplied      37.3924685, -5.9937044
+    sits on       Ritual Sevilla Apartments  [tourism]
+    venue geocode 282 m away - Palacio de Lebrija, 8, Calle Cuna, Alfalfa, Casco Antiguo, S
+
+  El Rinconcillo
+    supplied      37.3936089, -5.9882782
+    sits on       Plaza de los Terceros  [place]
+    venue geocode 3211 m away - El Rinconcillo, Calle Pasajes, San Jerónimo, Distrito Norte,
+
+UNVERIFIABLE - 13: no automatic verdict, and that is
+not the same as a pass. A towpath, a square and a long street have no
+single point to measure against; read the script and judge by hand.
+    Iglesia de Santa Mar#U00eda la Blanca    venue could not be geocoded
+    Estaci#U00f3n de Santa Justa             venue could not be geocoded
+    Real Alc#U00e1zar de Sevilla             venue could not be geocoded
+    Centro Cer#U00e1mica Triana              venue could not be geocoded
+    Bar Garloch#U00ed                        venue could not be geocoded
+    Centro Andaluz de Arte Contempor#U00e1ne venue could not be geocoded
+    Plaza de Espa#U00f1a                     venue could not be geocoded
+    Parque de Mar#U00eda Luisa               venue could not be geocoded
+    Plaza de Toros de la Real Maestranza     venue could not be geocoded
+    Palacio de Villapan#U00e9s               venue could not be geocoded
+    Palacio de las Due#U00f1as               venue could not be geocoded
+    Casa 1800                                venue could not be geocoded
+    Alameda de H#U00e9rcules                 venue could not be geocoded
+  (a GROSS verdict needs the geocoder to have found the venue itself;
+   where it did not, the distance is reported and not acted on)
+
+========================================================================
+BIAS - 20/29 north of true position, median +6.6 m, p = 0.061
+  reference, measured 2026-08-22:
+    old-sourced cities (NYC, London)   24/51   -0.9 m   p = 1.0
+    drop-pipeline cities (BCN, MIL)    41/50  +10.3 m   p = 5.6e-06
+
+  >> No significant directional bias. Consistent with upstream fixed.
+
+
+# second run, accented names decoded (hit the Nominatim rate limit partway; read with the first)
+
+RUN check-coordinates.py · rev 02bd1f9f · 2026-12-08T16:06:44Z · args: --drop /tmp/claude-0/s/770398391106/scratchpad/drop/y --city Seville, Spain --out /tmp/claude-0/s/770398391106/scratchpad/out/coords2.txt
+auditing 44 coordinate(s) against 'Seville, Spain'  (~1.6 min at Nominatim's rate limit)
+
+  [  1/44] Populart                           fwd     17m  at: -
+  [  2/44] Abantal                            fwd     19m  at: Abantal
+  [  3/44] Casa de Pilatos                    fwd     11m  at: -
+  [  4/44] Bar Garlochí                       fwd     25m  at: El Garlochi
+  [  5/44] Reales Atarazanas                  fwd     59m  at: Reales Atarazanas
+  [  6/44] Plaza del Salvador                 fwd    n/a  at: -
+  [  7/44] Alameda de Hércules                fwd     20m  at: Al Aljibe
+  [  8/44] Calle Sierpes                      fwd      5m  at: -
+  [  9/44] Calle Betis                        fwd    n/a  at: -
+  [ 10/44] Bar Alfalfa                        fwd    n/a  at: La Gitana Loca
+  [ 11/44] Casa Morales                       fwd    n/a  at: Calle Jimios
+  [ 12/44] Casa 1800                          fwd     26m  at: -
+  [ 13/44] Corral del Rey                     fwd     35m  at: -
+  [ 14/44] El Rinconcillo                     fwd   3211m  at: Plaza de los Terceros
+  [ 15/44] Iglesia de San Luis de los Frances fwd     20m  at: Centro Andaluz de Teatro
+  [ 16/44] Parque de María Luisa              fwd    148m  at: Avenida Hernán Cortés
+  [ 17/44] Estación de Santa Justa            fwd   2149m  at: Sevilla - Santa Justa Vía 7
+  [ 18/44] Las Golondrinas                    fwd    101m  at: Bar Las Golondrinas
+  [ 19/44] Palacio de San Telmo               fwd     41m  at: Avenida de Roma
+  [ 20/44] Puente de Isabel II                fwd     38m  at: -
+  [ 21/44] Mercado de Triana                  fwd     19m  at: Pescadería Carmelita
+  [ 22/44] Seville Cathedral and the Giralda  fwd    n/a  at: -
+  [ 23/44] CaixaForum Sevilla                 fwd    n/a  at: -
+  [ 24/44] Real Alcázar de Sevilla            fwd      5m  at: -
+  [ 25/44] Hotel Mercer Sevilla               fwd    n/a  at: -
+  [ 26/44] La Brunilda                        fwd     24m  at: -
+  [ 27/44] Iglesia de Santa María la Blanca   fwd  53542m  at: -
+  [ 28/44] Plaza de Toros de la Real Maestran fwd    n/a  at: -
+  [ 29/44] Hospital de los Venerables         fwd     40m  at: -
+  [ 30/44] Centro Andaluz de Arte Contemporán fwd     89m  at: Centro Andaluz de Arte Contemp
+  [ 31/44] Palacio de las Dueñas              fwd     41m  at: -
+  [ 32/44] Hospital de la Santa Caridad       fwd     16m  at: Hospital de la Santa Caridad
+  [ 33/44] Centro Cerámica Triana             fwd      7m  at: Centro Cerámica Triana
+  [ 34/44] Palacio de Lebrija                 fwd    n/a  at: Ritual Sevilla Apartments
+  [ 35/44] Archivo General de Indias          fwd    n/a  at: -
+  [ 36/44] Palacio de Villapanés              fwd     20m  at: Convento de Santa María de los
+  [ 37/44] Torre del Oro                      fwd     27m  at: Paseo Alcalde Marqués del Cont
+  [ 38/44] Setas de Sevilla                   fwd     23m  at: Setas de Sevilla
+  [ 39/44] Hotel Alfonso XIII                 fwd    n/a  at: San Fernando
+  [ 40/44] Puente del Alamillo                fwd     24m  at: Puente del Alamillo
+  [ 41/44] Mercado de Feria                   fwd     18m  at: -
+  [ 42/44] Bodeguita Casablanca               fwd     34m  at: -
+  [ 43/44] Eslava                             fwd    n/a  at: Calle Alcoy
+  [ 44/44] Plaza de España                    fwd     39m  at: -
+
+========================================================================
+COULD NOT VERIFY - 39/105 network calls failed.
+This is NOT a pass. Nothing below has been checked. Fix the network
+or the rate limit and re-run.
+========================================================================
