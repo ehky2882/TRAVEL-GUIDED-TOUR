@@ -3,7 +3,7 @@ Clean text is authored here; `python3 build.py tours_budapest` writes the .md / 
 drafts/bourdain-budapest/ and derives the TTS-safe versions.
 
 Only the Budapest stops are written. The episode's two Szeged stops (Öreg Korössy Halászcsárda, and the
-cinema now named for Vilmos Zsigmond) are 170 km away, and the two dinners were in private homes.
+cinema now named for Vilmos Zsigmond) are 170 km away, written in tours_szeged.py; the two dinners were in private homes.
 See drafts/bourdain-budapest/README.md."""
 import os
 

@@ -19,7 +19,8 @@ fact-check notes and pronunciation table) and `<slug>_TTS.md`.
 ## Left out, and why
 
 - **Öreg Korössy Halászcsárda** (fish soup on the Tisza) and **the cinema now named for Zsigmond**:
-  both are in Szeged, about 170 km south, not Budapest. Either could be written as a Szeged tour.
+  both are in Szeged, about 170 km south, not Budapest. They are written as Szeged tours in
+  `drafts/bourdain-szeged/`.
 - **The former secret police / party headquarters** where Zsigmond filmed in 1956: the episode never
   names the building, and no source read here identifies it. Not guessed.
 - **The Budapest Bár dinner** (Margit Bangó's cooking) and **the dinner with Richie Ram Walter**:
