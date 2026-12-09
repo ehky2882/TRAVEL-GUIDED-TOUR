@@ -16,7 +16,7 @@ def two(n):
     return TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
 
 def year(y):
-    if 2000 <= y <= 2009: return "two thousand" + ("" if y == 2000 else " " + ONES[y - 2000])
+    if 2000 <= y <= 2009: return "two thousand" + ("" if y == 2000 else " and " + ONES[y - 2000])
     hi, lo = divmod(y, 100)
     if lo == 0: return two(hi) + " hundred"
     return two(hi) + " " + ("oh " + ONES[lo] if lo < 10 else two(lo))
@@ -37,6 +37,8 @@ def tts(text, respell):
     t = re.sub(r"(^|[.!?]\s+|\n)([a-z])", lambda m: m.group(1) + m.group(2).upper(), t)
     t = re.sub(r"\n{3,}", "\n\n", t).strip() + "\n"
     assert not re.search(r"[\[\]<>*#_0-9]", t), re.findall(r".{20}[\[\]<>*#_0-9].{5}", t)
+    caps = re.findall(r"\b[A-ZÀ-Ỹ]{2,}\b", t)
+    assert not caps, caps
     return t
 
 for tr in TOURS:
