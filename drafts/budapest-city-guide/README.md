@@ -1,4 +1,4 @@
-# Budapest city guide — 31 single-stop scripts
+# Budapest city guide — 32 single-stop scripts
 
 A local's guide to Budapest in the Architecture Hunter mould: Stay, Dine, Drink, Shop, Visit, Observe.
 Places Bourdain visited in Budapest are excluded: Belvárosi Disznótoros, Gellért Thermal Bath, New York Café,
@@ -45,6 +45,7 @@ venue in OpenStreetMap.
 | 29 | Gül Baba türbéje | Observe | 310 |
 | 30 | Cipők a Duna-parton | Observe | 293 |
 | 31 | Kopaszi-gát | Observe | 302 |
+| 32 | Törley Pezsgőpincészet Látogatóközpont | Visit | 381 |
 
 ## Read before recording
 
