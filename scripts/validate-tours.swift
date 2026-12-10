@@ -438,6 +438,7 @@ let architectTags: Set<String> = [
     "William Merrell Vories", "Togo Murano", "Hiroshi Hara", "Friedensreich Hundertwasser", "Takeo Yasui", "Hyōzō Sō", "Katsuhiko Endo", "Shinichiro Okada", "Tachū Naitō", "Nikken Sekkei", "Kajima Design",
     "José Espiau y Muñoz", "Cruz y Ortiz", "Jürgen Mayer H.", "Aníbal González", "Leonardo de Figueroa", "Guillermo Vázquez Consuegra", "Juan de Herrera",
     "Louis Kahn", "Terunobu Fujimori", "Hiroshi Sugimoto", "Takeshi Hosaka", "Zhu Pei", "Yung Ho Chang", "Vector Architects", "Hugh Stubbins", "John Carl Warnecke",
+    "Bolles+Wilson", "Valentiny hvp", "Tatiana Fabeck", "Christian Bauer & Associés", "Pierre & Paul Funck", "Paul Séjourné", "Albert Rodange", "Georges Reuter", "Ronan & Erwan Bouroullec", "Hubert Laloir",
 ]
 let validTags: Set<String> = placeTypeTags
     .union(themeTags).union(styleEraTags)
