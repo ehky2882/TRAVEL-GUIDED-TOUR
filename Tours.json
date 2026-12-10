@@ -5981,6 +5981,16 @@
       "websiteURL": null
     },
     {
+      "id": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "displayName": "Atlas Studio LUX",
+      "platform": "dozent",
+      "handle": "atlas.lux",
+      "avatarURL": null,
+      "avatarEmoji": "🇱🇺",
+      "bio": "Atlas Studio's Luxembourg bureau: a city that began on one rock and then tunnelled inside it; I. M. Pei's museum laid along the walls of an old fort; a free glass lift down a cliff; the golden towers of Europe's highest court; and the tables, from the country's first Japanese restaurant to a piano bar that has been playing since 1972.",
+      "websiteURL": null
+    },
+    {
       "id": "AC52DD77-1381-5650-8B5F-62BC5EF4D2B3",
       "displayName": "TikTok @agathusstudios",
       "platform": "tiktok",
@@ -86771,11 +86781,11 @@
         "1acbaeeb-ba40-5c80-88a2-a7e51c060d10",
         "4e64ff24-e07b-5ebd-aedf-d562499e0899",
         "6428989c-e2b1-5c2b-8b4e-f7e017918af6",
+        "0d98330d-a5e8-54f2-b53f-a3a94d8bb0cb",
         "fee8d132-bc35-5fc1-9f43-3d09244ddd88",
         "92db00f1-f1d4-4067-ab7c-5ecc519bf949",
         "70a6cf56-ba03-4be2-b569-dda7b08ef7a4",
-        "4f107980-4256-546b-9b85-07a73fa3cc7b",
-        "82a16b73-b30c-5ced-ae23-6314b5349b40"
+        "4f107980-4256-546b-9b85-07a73fa3cc7b"
       ],
       "primaryCategory": "literature",
       "tags": [
@@ -97929,10 +97939,10 @@
         "3e650907-05eb-591d-872b-5535dbee29ee",
         "836b17d2-f688-593d-beee-fe3b12e2ae42",
         "0d1fde5b-178e-5409-a303-c9843fa36164",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
         "b97319cb-e1cf-5d09-b58d-df94d19a8713",
         "f65d8e70-63a9-5410-9fce-9f7e38737c9a",
-        "538cad52-e2bd-5792-9427-992df3b72046",
-        "af027d67-cf8c-5667-a977-2b6a3554227d"
+        "538cad52-e2bd-5792-9427-992df3b72046"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -122189,7 +122199,7 @@
         "8292e057-36ba-59c5-8c25-3763c0f038b4",
         "8AFA74B6-BBE8-58D0-ACF0-779A682D7086",
         "C32485C1-1A3A-51C3-8955-7E23D2F682B5",
-        "d1997162-06ab-52b7-b7b3-b2e1de3a7bf8"
+        "2960494e-6715-5905-ad89-35c509562492"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -137315,11 +137325,11 @@
         "4feadb69-9ce2-566a-92f1-4cc76882304a",
         "A957C31E-38FE-564B-8F0D-C11F7EA24456",
         "87197947-f2f1-5565-aad8-7575508ea9df",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
         "db3f55c5-f986-5451-98a9-77d5f97e36f8",
         "C37E821E-F28A-560E-B1F5-DC02771E47E9",
-        "3cf9e48e-a4cd-52d1-99eb-7b225af5c54c",
-        "51ee454f-b3dc-56e7-add8-4b8cdbc055c9",
-        "db750aed-fe1f-55cf-9977-aa3295785672"
+        "3cf9e48e-a4cd-52d1-99eb-7b225af5c54c"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -162235,7 +162245,7 @@
         "bc6ad19d-3355-5a1b-9fb5-f2317d266d7e",
         "5E8454BF-D088-5A05-8621-9BA2CFB1C78E",
         "e1c6669c-67b2-5c1c-ac8a-76db540d86bd",
-        "38075a37-7fc9-5e8f-bb3f-76129ced4044"
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -169868,8 +169878,8 @@
         "cef5564d-feba-501f-9f8c-2da0a1786b58",
         "c101c01c-1c40-5ecb-85d1-1b291635b6e1",
         "72664425-bbd6-5c1e-a187-f16ba80d2c8e",
-        "24d7a8cc-63bf-5e6e-9252-a7375a53b854",
-        "0af5ad78-98ec-5e5f-b2a5-70867bd69a3c"
+        "a9cb436e-396f-5a96-99be-f9a99f80b806",
+        "24d7a8cc-63bf-5e6e-9252-a7375a53b854"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -170042,9 +170052,9 @@
         "a04f5bb2-d1cc-5876-accc-de2501105507",
         "33abafb1-404b-5078-abbb-fbd97132fbba",
         "1722c5fd-6939-5782-925a-5a19386a69ab",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
         "ee4e3363-0e29-55df-a5f5-de531a6d6cae",
-        "7efd2038-8b5d-5652-ac25-e5b644b83371",
-        "d9c541b5-73ef-59a8-9c88-e66f6a62b854"
+        "7efd2038-8b5d-5652-ac25-e5b644b83371"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -173364,8 +173374,8 @@
         "72664425-bbd6-5c1e-a187-f16ba80d2c8e",
         "f7e9e489-f276-4681-9efa-b8064340d18b",
         "ea203c0e-217d-5345-baad-e161b2cc2f66",
-        "c101c01c-1c40-5ecb-85d1-1b291635b6e1",
-        "24d7a8cc-63bf-5e6e-9252-a7375a53b854"
+        "a9cb436e-396f-5a96-99be-f9a99f80b806",
+        "c101c01c-1c40-5ecb-85d1-1b291635b6e1"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -178953,6 +178963,1896 @@
         "Gothic",
         "Designed by a Master",
         "Guillermo Vázquez Consuegra"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+      "createdAt": "2026-12-10",
+      "title": "Hotel Le Place d'Armes",
+      "shortDescription": "Seven houses, one front door.",
+      "longDescription": "Seven houses, one front door.\n\nIt isn't. The hotel describes itself as an ensemble of seven houses, restored together, on the site of an old printworks. The listed core dates from the eighteenth century. Inside, the joins between the houses have been kept rather than hidden. The hotel says it reveals itself little by little, through its staircases and curving corridors, and the houses are stitched together with hanging terraces and verandas. There are thirty rooms and suites, and since twenty twelve it has belonged to Relais and Châteaux.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-le-place-darmes_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-le-place-darmes_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-le-place-darmes_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-le-place-darmes_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c4941d65-1613-50f5-8568-8e486ef4d8ed",
+          "order": 0,
+          "title": "Hotel Le Place d'Armes",
+          "caption": "On the Place d'Armes, outside number eighteen, the hotel with its own terrace on the square.",
+          "latitude": 49.611687,
+          "longitude": 6.1288404,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-le-place-darmes.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-le-place-darmes_hero.webp",
+          "transcriptText": "Seven houses, one front door.\n\nPlace d'Armes is the big open square in the upper town, the one with the café tables under the trees. Find number eighteen, the building with its own terrace spilling out onto the square. That is Le Place d'Armes, and from where you are standing it looks like a single, rather grand building.\n\nIt isn't. The hotel describes itself as an ensemble of seven houses, restored together, on the site of an old printworks. The listed core dates from the eighteenth century. Inside, the joins between the houses have been kept rather than hidden. The hotel says it reveals itself little by little, through its staircases and curving corridors, and the houses are stitched together with hanging terraces and verandas. There are thirty rooms and suites, and since twenty twelve it has belonged to Relais and Châteaux.\n\nHave a look at the ground floor. The Café de Paris has been a meeting place on this square for decades. Further in is Le Plëss, a rotisserie where the kitchen and the spit are open to the dining room, so you can watch dinner turning while you wait for it.\n\nAnd here's the thing. A modern hotel would knock seven houses into one and make the corridors run straight. Here the corridors bend because the houses do. Every short flight of steps between one floor level and the next is a little record of where one eighteenth-century neighbour ended and the next began. You are not staying in a hotel built inside the old town. You are staying in the old town, one house at a time.\n\nBefore you move on, walk to the eastern end of the square. The pale, ornate building with the balcony is the Cercle Cité, and a Luxembourg prince once gave a speech from that balcony that people here still remember. It has its own tour, and it's barely a minute away."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.611687,
+      "centroidLongitude": 6.1288404,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Food"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "18c70d38-226d-57e4-a011-0a06b8d04be1",
+      "createdAt": "2026-12-10",
+      "title": "Hôtel Simoncini",
+      "shortDescription": "Most hotels hang art on the walls. This one was built around a gallery.",
+      "longDescription": "Most hotels hang art on the walls. This one was built around a gallery.\n\nThe Hôtel Simoncini calls itself the only hotel gallery in Luxembourg. When the owners took over the old Hôtel Schintgen on this site and rebuilt it, they set out to put a hotel and their art gallery under one roof, and to tangle the two together on purpose. The works, which the hotel lists as poems, engravings, paintings and sculptures, are spread across all six floors, and there are direct passages between the hotel and the gallery.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-hotel-simoncini_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-hotel-simoncini_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-hotel-simoncini_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c1683592-1aa0-5d6c-b103-03916efa25aa",
+          "order": 0,
+          "title": "Hôtel Simoncini",
+          "caption": "On the Rue Notre-Dame near the cathedral, outside number six, with the hotel's name over the door.",
+          "latitude": 49.6103439,
+          "longitude": 6.1299414,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-hotel-simoncini.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 10,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-hotel-simoncini_hero.webp",
+          "transcriptText": "Most hotels hang art on the walls. This one was built around a gallery.\n\nYou are on the Rue Notre-Dame, a few steps from the cathedral, in the heart of the upper town. Look for number six, with the hotel's name over the door. That's the Hôtel Simoncini, and the name to remember here is not the hotel's but the gallery's.\n\nThe Hôtel Simoncini calls itself the only hotel gallery in Luxembourg. When the owners took over the old Hôtel Schintgen on this site and rebuilt it, they set out to put a hotel and their art gallery under one roof, and to tangle the two together on purpose. The works, which the hotel lists as poems, engravings, paintings and sculptures, are spread across all six floors, and there are direct passages between the hotel and the gallery.\n\nThere are thirty five rooms, and they are kept deliberately plain, which is rather the point. A white room is a good room for looking at pictures. There is no restaurant here. Its sister hotel, about fifty metres away on Place d'Armes, does the cooking.\n\nWhat I like about this idea is how practical it is. Most of us walk round a gallery for an hour and leave. Staying here, you pass the same picture on the stairs every morning and every evening, in different light and in different moods. You get to know a work the way its owner would, rather than the way a visitor does. It's a small city, and this is a very Luxembourg solution: why have two buildings when one will do both jobs?\n\nIf you've a few minutes, walk round the corner to the cathedral of Notre-Dame. Then carry on south to the Place de la Constitution, at the edge of the old town, where the ground drops away into the Pétrusse valley. It's one of the best first views of the city."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6103439,
+      "centroidLongitude": 6.1299414,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "ce6aa9ac-4cea-5f7b-accb-ab560255dd64"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Notable Building",
+        "Art",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3b44de34-1196-5961-b2f6-db32f9146c37",
+      "createdAt": "2026-12-10",
+      "title": "Sofitel Luxembourg Le Grand Ducal",
+      "shortDescription": "The best thing about this hotel is outside the windows.",
+      "longDescription": "The best thing about this hotel is outside the windows.\n\nThe Sofitel Le Grand Ducal is a five-star hotel, and it describes itself as having panoramic views over two valleys, the Alzette and the Pétrusse. That matters more in Luxembourg than in most capitals. The old town is built on a rock, with deep valleys cut around it, and from down here on the plateau you can see the whole shape of the place at once: the walls, the bridges, and the old town sitting up on its cliff.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-sofitel-le-grand-ducal_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-sofitel-le-grand-ducal_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-sofitel-le-grand-ducal_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-sofitel-le-grand-ducal_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "87d61271-3f5e-5496-acae-0c5f6c5dea2b",
+          "order": 0,
+          "title": "Sofitel Luxembourg Le Grand Ducal",
+          "caption": "On the Boulevard d'Avranches, facing the hotel, with the Pétrusse valley beyond it.",
+          "latitude": 49.6053388,
+          "longitude": 6.1374729,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-sofitel-le-grand-ducal.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-sofitel-le-grand-ducal_hero.webp",
+          "transcriptText": "The best thing about this hotel is outside the windows.\n\nYou are on the Boulevard d'Avranches, on the high ground just south of the old town, between the railway station and the deep green trench of the Pétrusse valley. The hotel is the large building in front of you, and the valley drops away on its far side. That's the view the whole place is arranged around.\n\nThe Sofitel Le Grand Ducal is a five-star hotel, and it describes itself as having panoramic views over two valleys, the Alzette and the Pétrusse. That matters more in Luxembourg than in most capitals. The old town is built on a rock, with deep valleys cut around it, and from down here on the plateau you can see the whole shape of the place at once: the walls, the bridges, and the old town sitting up on its cliff.\n\nThe hotel has put its best rooms at the top. On the eighth floor is the restaurant, Mu, which the hotel describes as nomadic cooking, small plates drawing on flavours from around the world, along with beef and chocolate. Next to it is a bar called L'Observatoire, the observatory, which bills itself as the best sunset in town. Given the view, that's a fairly safe boast.\n\nAnd here's the thing. Luxembourg is a city you only really understand from slightly above. On the street it is a maze of tunnels, lifts and stairs. From up here it becomes a map: the plateau, the valley, the rock. If you are staying here, that's the first thing to do before you unpack. Go and look at the city laid out below you.\n\nFrom the hotel, walk west to the Pont Adolphe, the great stone bridge over the Pétrusse. There's a cycle and footpath slung underneath its deck, and walking along it is one of the stranger and nicer ways to cross a valley."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6053388,
+      "centroidLongitude": 6.1374729,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62"
+      ],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Notable Building",
+        "Viewpoint",
+        "Food",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+      "createdAt": "2026-12-10",
+      "title": "Les Jardins d'Anaïs",
+      "shortDescription": "The quietest corner of a quiet city.",
+      "longDescription": "The quietest corner of a quiet city.\n\nFor years this house was best known for its restaurant. That has changed. The house now says it welcomes guests exclusively as a hotel, and the restaurant is closed. So if you've read about dinner here in an older guide, that's the reason the menus have gone.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-les-jardins-danais_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-les-jardins-danais_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-les-jardins-danais_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-les-jardins-danais_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-les-jardins-danais_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "689b4b2c-0716-5f32-b7e2-76cac3904bee",
+          "order": 0,
+          "title": "Les Jardins d'Anaïs",
+          "caption": "In Clausen, on the little Place Sainte-Cunégonde, outside number two.",
+          "latitude": 49.6149273,
+          "longitude": 6.1426931,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-les-jardins-danais.mp3",
+          "audioDurationSeconds": 99,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-les-jardins-danais_hero.webp",
+          "transcriptText": "The quietest corner of a quiet city.\n\nYou are in Clausen, down in the valley below the old town, on the little Place Sainte-Cunégonde. Look for number two. That's Les Jardins d'Anaïs, the gardens of Anaïs. It is easy to walk past, and I suspect that's deliberate.\n\nFor years this house was best known for its restaurant. That has changed. The house now says it welcomes guests exclusively as a hotel, and the restaurant is closed. So if you've read about dinner here in an older guide, that's the reason the menus have gone.\n\nWhat's left is a small hotel that sells itself on calm. Its own description reads, in French, a confidential place, another idea of time. Inside, it talks about noble materials, soft light, the grain of the wood, and an armchair in which to linger. In a city that spends its weekdays running banks and courts, that's a fairly pointed offer.\n\nHere's what I find interesting about Clausen as a place to stay. Up on the rock, the old town is all institutions: the palace, the cathedral, the ministries. Down here in the valley it's breweries, gardens and houses, and the town feels like a village. The cliffs and the fortress walls rise above you on every side, so you see the capital as its neighbours always did, by looking up at it.\n\nFrom here, walk a couple of minutes down to the Rives de Clausen, the old brewery buildings by the river, which are now full of bars and restaurants. Or head uphill to the Montée de Clausen and the Bock, the rock where the city began, with its tunnels cut into the cliff."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 99,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6149273,
+      "centroidLongitude": 6.1426931,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "8d8976f3-f656-59d9-92d1-034b8ccda7a0",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1"
+      ],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Notable Building",
+        "History",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "215c149e-f1d1-5e80-bc74-8f7c7f1e68b1",
+      "createdAt": "2026-12-10",
+      "title": "Aké by Kamakura",
+      "shortDescription": "This small house has been serving Japanese food in Luxembourg longer than anyone else.",
+      "longDescription": "This small house has been serving Japanese food in Luxembourg longer than anyone else.\n\nKamakura opened in nineteen eighty eight, and it is widely described as the first Japanese restaurant in Luxembourg. Its founder, Hajime Miyamae, ran it for decades as a formal Japanese dining room. Then, with his son Taku, he changed it. The restaurant reopened as an izakaya, the kind of relaxed Japanese bar where you order small plates to share and drink something with them.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ake-by-kamakura_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ake-by-kamakura_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ake-by-kamakura_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ake-by-kamakura_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f8e2930c-914b-57a3-bd8d-e76486f5c48e",
+          "order": 0,
+          "title": "Aké by Kamakura",
+          "caption": "On the Rue Münster in the Grund, outside number four, under the old Kamakura sign.",
+          "latitude": 49.6090621,
+          "longitude": 6.1361604,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-ake-by-kamakura.mp3",
+          "audioDurationSeconds": 106,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ake-by-kamakura_hero.webp",
+          "transcriptText": "This small house has been serving Japanese food in Luxembourg longer than anyone else.\n\nYou are on the Rue Münster, in the Grund, the old quarter down by the river. Find number four. The sign over the door may still say Kamakura. Inside, the restaurant now goes by a new name, Aké by Kamakura.\n\nKamakura opened in nineteen eighty eight, and it is widely described as the first Japanese restaurant in Luxembourg. Its founder, Hajime Miyamae, ran it for decades as a formal Japanese dining room. Then, with his son Taku, he changed it. The restaurant reopened as an izakaya, the kind of relaxed Japanese bar where you order small plates to share and drink something with them.\n\nHave a look at the room. The traditional tables have gone, replaced by high tables, because sitting up at the bar is less formal. The menu is small dishes to pass round: yakitori, tempura, sashimi, sukiyaki in a pot. And there's a cocktail list with a sense of humour. My favourite name is the Kamagoni, a negroni made with shiso, the Japanese herb.\n\nTaku Miyamae says the idea is a place where people want to come after work, share a drink and eat a little something before going home. Here's the thing about that. The fine-dining version of Japanese food was what Luxembourg needed in nineteen eighty eight, when almost nobody here had eaten it. The izakaya is what the city wants now, when it has. The restaurant hasn't so much changed its mind as kept up with its customers.\n\nWhen you come out, walk a few steps along the Rue Münster to neimënster, the old abbey on the river. Its courtyard is open, and from inside it you can look straight up at the walls of the Corniche above you."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 106,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6090621,
+      "centroidLongitude": 6.1361604,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "27221b98-3563-52ce-b9fc-5c6873fe26e9",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "2632307b-305c-5c01-91eb-348dc86fc639",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Hidden Gem",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+      "createdAt": "2026-12-10",
+      "title": "Um Plateau",
+      "shortDescription": "Nine hundred years ago, this little plateau was holy ground.",
+      "longDescription": "Nine hundred years ago, this little plateau was holy ground.\n\nStart with the view, because the restaurant certainly does. The terrace looks out across the valley, and it seats about eighty people outside, with around a hundred more indoors. The cooking is French and seasonal. It's the kind of place where you begin with a glass of wine at the bar and then decide whether you are staying for dinner. Most people do.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-um-plateau_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-um-plateau_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-um-plateau_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-um-plateau_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-um-plateau_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-um-plateau_6.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-um-plateau_7.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c20806d8-ed84-569a-9d1e-6c3d4a679ec5",
+          "order": 0,
+          "title": "Um Plateau",
+          "caption": "On the Plateau Altmünster above Clausen, by the terrace of number six.",
+          "latitude": 49.6126806,
+          "longitude": 6.1400636,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-um-plateau.mp3",
+          "audioDurationSeconds": 106,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-um-plateau_hero.webp",
+          "transcriptText": "Nine hundred years ago, this little plateau was holy ground.\n\nYou are on the Plateau Altmünster, the shelf of land above Clausen, just below the old town and east of the Bock. Look for number six, with its terrace looking out over the valley. That's Um Plateau. The name simply means on the plateau, which is a very Luxembourgish way of naming something.\n\nStart with the view, because the restaurant certainly does. The terrace looks out across the valley, and it seats about eighty people outside, with around a hundred more indoors. The cooking is French and seasonal. It's the kind of place where you begin with a glass of wine at the bar and then decide whether you are staying for dinner. Most people do.\n\nNow the name of the street. Altmünster means the old minster, the old abbey. In ten eighty three, Count Conrad, the first man to call himself Count of Luxembourg, founded a monastery here, on the promontory just east of his castle. It stood for centuries. In fifteen forty three, French troops took the city, and the abbey on this plateau was very probably destroyed. The monks moved down into the valley, to the Grund, and their new abbey is the one you can still visit today, called neimënster, which simply means the new minster.\n\nSo the street name is a kind of memorial. Nothing of the old abbey stands here now, but the word old has survived nine centuries, attached to a patch of ground that has gone from monks to a lively bar and back to a terrace for long lunches. I find that rather lovely.\n\nFrom here, look down into the valley, towards the old town, and find the long abbey buildings beside the river. Then take the steps down into the Grund and go and see where the monks ended up."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 106,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6126806,
+      "centroidLongitude": 6.1400636,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "8ade2e48-d120-5d4f-982f-75f03d86b7b7",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+        "8d8976f3-f656-59d9-92d1-034b8ccda7a0",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Faith",
+        "Viewpoint"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+      "createdAt": "2026-12-10",
+      "title": "Mudam Café",
+      "shortDescription": "You can have lunch inside a work of art here, and nobody will mind.",
+      "longDescription": "You can have lunch inside a work of art here, and nobody will mind.\n\nFirst, the building. It's by I. M. Pei, the architect of the glass pyramid at the Louvre, and the people who run the plateau point out that the pointed central glazing here recalls that pyramid. Pei built in pale stone and glass, so wherever you sit in this museum, the daylight is doing a lot of the work.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam-cafe_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam-cafe_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam-cafe_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "3941aa96-deb0-5b2d-949f-911974bb15fc",
+          "order": 0,
+          "title": "Mudam Café",
+          "caption": "Inside Mudam on the Kirchberg plateau, among the café's tables.",
+          "latitude": 49.6172336,
+          "longitude": 6.1403475,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-mudam-cafe.mp3",
+          "audioDurationSeconds": 114,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 10,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam-cafe_hero.webp",
+          "transcriptText": "You can have lunch inside a work of art here, and nobody will mind.\n\nYou are inside Mudam, the museum of modern art on the Kirchberg plateau. The café is inside the museum itself, so if you're standing among its tables, you're in the right place.\n\nFirst, the building. It's by I. M. Pei, the architect of the glass pyramid at the Louvre, and the people who run the plateau point out that the pointed central glazing here recalls that pyramid. Pei built in pale stone and glass, so wherever you sit in this museum, the daylight is doing a lot of the work.\n\nNow look at the furniture and the fittings. The café itself is a piece in the museum's collection. The museum credits it to the French designers Ronan and Erwan Bouroullec, as a work titled Mudam Café, from two thousand five to two thousand six, commissioned for the museum. So the room you are eating in is catalogued in the same way as the art upstairs.\n\nThe kitchen is run by Chiche, a Luxembourg restaurant that began as a temporary place in the Hollerich district and grew to several sites around the country. Its food is described as authentic and homemade, and it's Lebanese. Chiche puts social cohesion at the centre of what it does, alongside the cooking. It's open every day except Monday, during the museum's hours.\n\nAnd here's the thing. A museum café is usually where you go when you've finished looking. Here the looking carries on through lunch. You sit at a designed table, under a designed roof, eating food cooked by a business with a social mission, and all three are, in their own way, the museum's argument about what art is for.\n\nAfter lunch, step out into the Dräi Eechelen park and look back at the building. Right next to the museum you'll see the three round towers of the old Fort Thüngen, the three acorns, and Pei's roof was designed to echo them."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 114,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6172336,
+      "centroidLongitude": 6.1403475,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "65e6ac14-bbf2-599b-a734-8f741d944bff",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "3b44de34-1196-5961-b2f6-db32f9146c37"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Art",
+        "Designed by a Master",
+        "Ronan & Erwan Bouroullec",
+        "I. M. Pei"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "39139ce0-9868-52a6-b8bb-c2a1bc78b6e1",
+      "createdAt": "2026-12-10",
+      "title": "Ma Langue Sourit",
+      "shortDescription": "The name means my tongue smiles, and it is meant literally.",
+      "longDescription": "The name means my tongue smiles, and it is meant literally.\n\nThis is one of the most decorated restaurants in Luxembourg. The Michelin Guide gives it two stars, and lists it under modern cuisine. The chef is Cyril Molard. Michelin describes him as wholehearted and dedicated, and says he wants each diner to enjoy the meal as much as a child devouring an ice cream. In an interview with the guide, he called himself a hard worker rather than a genius, which is the sort of thing a genius tends to say.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ma-langue-sourit_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ma-langue-sourit_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ma-langue-sourit_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ma-langue-sourit_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ma-langue-sourit_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "cd35cac3-e178-5c44-8945-a1479f9c94ff",
+          "order": 0,
+          "title": "Ma Langue Sourit",
+          "caption": "In the village of Moutfort, outside number one, Rue de Remich.",
+          "latitude": 49.5978775,
+          "longitude": 6.249462,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-ma-langue-sourit.mp3",
+          "audioDurationSeconds": 98,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ma-langue-sourit_hero.webp",
+          "transcriptText": "The name means my tongue smiles, and it is meant literally.\n\nYou are in Moutfort, a village a short drive east of the city, at number one, Rue de Remich. It's well worth the trip. And the name, Ma Langue Sourit, gives you a clue to the kind of place it is.\n\nThis is one of the most decorated restaurants in Luxembourg. The Michelin Guide gives it two stars, and lists it under modern cuisine. The chef is Cyril Molard. Michelin describes him as wholehearted and dedicated, and says he wants each diner to enjoy the meal as much as a child devouring an ice cream. In an interview with the guide, he called himself a hard worker rather than a genius, which is the sort of thing a genius tends to say.\n\nThere's a small ritual here worth knowing about. Molard and his team come into the dining room now and then during service. The Michelin Guide tells diners not to forget to stick their tongue out at them, and the team takes it as a compliment. A smiling tongue, in other words. The joke is built into the name.\n\nWhat I like about that is the balance. Two-star dining can be a rather solemn business, all hushed rooms and whispered explanations. This restaurant takes its cooking extremely seriously and takes itself a little less so. That's a difficult trick, and in a country that's often accused of being buttoned up, it's a welcome one.\n\nThe restaurant is open from Tuesday to Saturday, for lunch and dinner, so book ahead. On the way back to the city, the road passes through the farmland and woods east of the capital, and the American Cemetery at Hamm is close to the road back, if you've time to stop."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 98,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.5978775,
+      "centroidLongitude": 6.249462,
+      "city": "Moutfort",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "0a756c98-70cc-5e2a-abb7-64c05a4b93df",
+        "215c149e-f1d1-5e80-bc74-8f7c7f1e68b1",
+        "d4c26f92-4acb-5f77-986a-5aba89793f4e",
+        "9f424c3d-d654-5164-a686-29dc634a47c9",
+        "E1072D25-C000-5F2C-8B17-F9199D7F3975",
+        "4CB58AB0-3B38-5596-B6D5-B5AF618B16DB",
+        "bcd23ad7-07d0-5b7b-8836-e2b7638ce8fd"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+      "createdAt": "2026-12-10",
+      "title": "Café des Artistes",
+      "shortDescription": "Somebody has been playing the piano in this room since nineteen seventy two.",
+      "longDescription": "Somebody has been playing the piano in this room since nineteen seventy two.\n\nThis address has been a café for a long time. A local history of Luxembourg's cafés lists one here in nineteen fifty four, under another name. By nineteen sixty one it was the Café des Artistes. Its landlord in those days also hired out taxis and sold Funck-Bricher beer, which tells you something about how hard you had to work to keep a café going.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cafe-des-artistes_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cafe-des-artistes_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cafe-des-artistes_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f87995dc-a319-54d2-99b0-8b1de5c5f40a",
+          "order": 0,
+          "title": "Café des Artistes",
+          "caption": "Halfway down the steep Montée du Grund, outside the little café at number twenty two.",
+          "latitude": 49.6086731,
+          "longitude": 6.1348083,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-cafe-des-artistes.mp3",
+          "audioDurationSeconds": 103,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cafe-des-artistes_hero.webp",
+          "transcriptText": "Somebody has been playing the piano in this room since nineteen seventy two.\n\nYou are halfway down the Montée du Grund, the steep, winding street that drops from the upper town into the Grund. Look for number twenty two, a small café on the slope. That's the Café des Artistes. If it's evening and the door is open, you may well hear it before you see it.\n\nThis address has been a café for a long time. A local history of Luxembourg's cafés lists one here in nineteen fifty four, under another name. By nineteen sixty one it was the Café des Artistes. Its landlord in those days also hired out taxis and sold Funck-Bricher beer, which tells you something about how hard you had to work to keep a café going.\n\nThe piano came later. In nineteen sixty eight the café passed to the Quintus family, and when it reopened in September nineteen seventy two, a notice announced our friend Dandy at the piano, on Tuesdays, Thursdays and Saturdays. The family kept it for decades. Today it's still a piano bar, with live playing several nights a week, and the regulars join in with the French songs.\n\nHere's what I find rather moving about that. Luxembourg changes fast. Whole districts up on the Kirchberg plateau are newer than most of the people living in them. And yet in this little room on a hill, the same thing has been happening on the same nights of the week for more than fifty years: someone sits down at a piano, and the room starts to sing.\n\nIf you fancy carrying on, keep walking down the Montée du Grund to the bottom, where it meets the river. The bars along the water, and the old abbey of neimënster, are only a few minutes further on."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 103,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6086731,
+      "centroidLongitude": 6.1348083,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "8d8976f3-f656-59d9-92d1-034b8ccda7a0",
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Performance",
+        "After Dark",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "8d8976f3-f656-59d9-92d1-034b8ccda7a0",
+      "createdAt": "2026-12-10",
+      "title": "Scott's",
+      "shortDescription": "This is the pub with the best view in Luxembourg, and it knows it.",
+      "longDescription": "This is the pub with the best view in Luxembourg, and it knows it.\n\nScott's has been here since nineteen eighty five. It calls itself the most famous pub in Luxembourg, which is a bold claim in a country with a great many pubs, but you'll find few Luxembourgers who'd argue with it. It has always been where people from everywhere end up. A city this international needs a pub like that.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-scotts-pub_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-scotts-pub_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-scotts-pub_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-scotts-pub_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-scotts-pub_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-scotts-pub_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "b4f7d5e6-427f-525b-8019-c963099d5238",
+          "order": 0,
+          "title": "Scott's",
+          "caption": "In the Grund, on the Bisserweg by the river, on the pub's terrace at number four.",
+          "latitude": 49.6087357,
+          "longitude": 6.1361484,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-scotts-pub.mp3",
+          "audioDurationSeconds": 100,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-scotts-pub_hero.webp",
+          "transcriptText": "This is the pub with the best view in Luxembourg, and it knows it.\n\nYou are down in the Grund, on the Bisserweg, the lane right along the river Alzette. Look for number four, the pub with the terrace at the water's edge. That's Scott's. Stand on the terrace and look out over the river and the bridge, with the cliffs of the old town rising behind.\n\nScott's has been here since nineteen eighty five. It calls itself the most famous pub in Luxembourg, which is a bold claim in a country with a great many pubs, but you'll find few Luxembourgers who'd argue with it. It has always been where people from everywhere end up. A city this international needs a pub like that.\n\nIt's really two places in one building. Downstairs is the pub itself, with beer, music and pub food. Upstairs is a gastropub called The First Floor, with plates to share, wines, whiskies and cocktails. The kitchen leans on local farms, cooks over charcoal and smokes its own meat. In winter there's a fireplace. In summer, everyone is on the terrace.\n\nAnd here's the thing about this spot. Being right on the river is the whole charm, and it's also the risk. In the summer of twenty twenty one, the Alzette burst its banks, and the Grund flooded. Scott's was hit hard and had to close for repairs before it reopened. So when you sit on this terrace looking at the water, remember that the river is part of the Grund's story, not just its scenery.\n\nFrom here, walk along the river to the abbey of neimënster, only a few minutes away. Its courtyard looks up at the Corniche, the old walkway along the ramparts, and it's a lovely spot as the light goes."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 100,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6087357,
+      "centroidLongitude": 6.1361484,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Waterfront",
+        "Viewpoint",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+      "createdAt": "2026-12-10",
+      "title": "De Gudde Wëllen",
+      "shortDescription": "A narrow street of old houses, and a doorway that leads to one of the city's best nights out.",
+      "longDescription": "A narrow street of old houses, and a doorway that leads to one of the city's best nights out.\n\nIt opened in December twenty fourteen. Since then it has become one of the places music lovers in Luxembourg talk about. The tourist board describes it as a one size fits all venue, which is underselling it: live concerts, stand-up comedy, theatre, film screenings, talks and electronic nights, often in the same week. By day it's a cosy bar. At weekends it's a club spread over two floors.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-de-gudde-wellen_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-de-gudde-wellen_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-de-gudde-wellen_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-de-gudde-wellen_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "016bfbd0-3606-5440-81c5-9b95e19875a1",
+          "order": 0,
+          "title": "De Gudde Wëllen",
+          "caption": "On the Rue du Saint-Esprit in the upper town, outside the discreet doorway of number seventeen.",
+          "latitude": 49.6094263,
+          "longitude": 6.1334882,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-de-gudde-wellen.mp3",
+          "audioDurationSeconds": 102,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-de-gudde-wellen_hero.webp",
+          "transcriptText": "A narrow street of old houses, and a doorway that leads to one of the city's best nights out.\n\nYou are on the Rue du Saint-Esprit, the street of the Holy Spirit, a short, quiet lane in the old upper town. Find number seventeen. It's a fairly discreet doorway on a fairly discreet street. That's De Gudde Wëllen.\n\nIt opened in December twenty fourteen. Since then it has become one of the places music lovers in Luxembourg talk about. The tourist board describes it as a one size fits all venue, which is underselling it: live concerts, stand-up comedy, theatre, film screenings, talks and electronic nights, often in the same week. By day it's a cosy bar. At weekends it's a club spread over two floors.\n\nWhere you are standing is worth a second thought too. The Corniche, the walkway along the old ramparts, runs from the Bock to the foot of the Holy Ghost citadel, one of the great works of the old fortress, and it passes just below this street. So this lane runs through what was once the heart of a military town.\n\nHere's what I like about that. For most of its history, this ridge was built for defence. Nobody came up here for fun. Now one of its narrowest streets holds a venue where Luxembourgish jazz players share a programme with touring indie bands, and where the crowd is as mixed as the city. In twenty twenty four the place marked its tenth birthday with a small festival, which, in a small city, counts as a landmark.\n\nBefore the music starts, walk to the end of the street and out onto the Corniche. In the evening, the lights come on in the Grund below, and it's the best view in the city to have before a gig."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 102,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6094263,
+      "centroidLongitude": 6.1334882,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+        "93fa3b5f-fa90-5f5a-8cbc-1baa949b6002",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "8d8976f3-f656-59d9-92d1-034b8ccda7a0",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d"
+      ],
+      "primaryCategory": "musicAndPerformance",
+      "tags": [
+        "Venue",
+        "Performance",
+        "After Dark",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "27221b98-3563-52ce-b9fc-5c6873fe26e9",
+      "createdAt": "2026-12-10",
+      "title": "Golden Bean",
+      "shortDescription": "Two kilos of coffee, eighteen minutes, done by hand.",
+      "longDescription": "Two kilos of coffee, eighteen minutes, done by hand.\n\nThis was where it began. In twenty thirteen, Felipe Carrillo and his brother Federico, a barista, opened their first café here. Golden Bean has since grown to several branches around the country, but this little room on the Rue Chimay was the first.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-golden-bean_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-golden-bean_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-golden-bean_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-golden-bean_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "0d81b9b3-2518-5d95-903b-1bfeb38fedb6",
+          "order": 0,
+          "title": "Golden Bean",
+          "caption": "On the Rue Chimay, between the cathedral and Place d'Armes, outside the small café at number 23.",
+          "latitude": 49.6103193,
+          "longitude": 6.1297562,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-golden-bean.mp3",
+          "audioDurationSeconds": 102,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 10,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-golden-bean_hero.webp",
+          "transcriptText": "Two kilos of coffee, eighteen minutes, done by hand.\n\nYou are on the Rue Chimay, a short shopping street that runs between the cathedral and Place d'Armes. Look for number twenty three, a small café on the street. That's the Golden Bean. Its founder once described this one as a cosy nook, and that's fair.\n\nThis was where it began. In twenty thirteen, Felipe Carrillo and his brother Federico, a barista, opened their first café here. Golden Bean has since grown to several branches around the country, but this little room on the Rue Chimay was the first.\n\nThe coffee is the point. In an interview with the magazine Delano, Felipe Carrillo explained that they roast the beans themselves, by hand, about two kilos at a time over eighteen minutes. An industrial roaster, he said, does two tonnes in a minute and a half, and you cannot get the same flavours out of that. The beans come from South American growers chosen with care, and one of them is his own mother, who runs a small organic plantation in his home country, Colombia.\n\nAnd here's the thing. Luxembourg is not an easy place to run a small café. The founder said so himself: rents are high and staff are expensive, and the big international chains have arrived. What a place like this has to offer is a story you can trace, from a farm in Colombia to a roaster to the cup in front of you. They say they try to buy coffee so that there's a story behind it. In this case, part of the story is family.\n\nWith your coffee in hand, walk to the end of the street and turn towards the cathedral of Notre-Dame. A few steps beyond it, the ground falls away at the Place de la Constitution, and there's the whole Pétrusse valley."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 102,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6103193,
+      "centroidLongitude": 6.1297562,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "65e6ac14-bbf2-599b-a734-8f741d944bff",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "215c149e-f1d1-5e80-bc74-8f7c7f1e68b1",
+        "2632307b-305c-5c01-91eb-348dc86fc639",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+        "ce6aa9ac-4cea-5f7b-accb-ab560255dd64",
+        "4a45d5eb-0341-562f-a563-a6f72013a726"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "65e6ac14-bbf2-599b-a734-8f741d944bff",
+      "createdAt": "2026-12-10",
+      "title": "Chocolate House",
+      "shortDescription": "The best seat for watching the Grand Duke's front door comes with hot chocolate.",
+      "longDescription": "The best seat for watching the Grand Duke's front door comes with hot chocolate.\n\nIts full name is the Chocolate House of Luxembourg by Nathalie Bonn. The house motto is royal quality, which, given the neighbours, is fair enough. They make their own chocolates in their own workshop, using fine Belgian and French chocolate.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chocolate-house_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chocolate-house_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chocolate-house_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chocolate-house_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f6e4a24f-3d2c-5dbf-926d-c29164512d47",
+          "order": 0,
+          "title": "Chocolate House",
+          "caption": "On the Rue du Marché-aux-Herbes, at number twenty, right opposite the Grand Ducal Palace.",
+          "latitude": 49.6108978,
+          "longitude": 6.1324869,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-chocolate-house.mp3",
+          "audioDurationSeconds": 97,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chocolate-house_hero.webp",
+          "transcriptText": "The best seat for watching the Grand Duke's front door comes with hot chocolate.\n\nYou are on the Rue du Marché-aux-Herbes, the old herb market street, in the middle of the upper town. Turn so the Grand Ducal Palace, with its carved stone front and the sentry at the door, is in front of you. Now turn round. The old house right opposite, at number twenty, is the Chocolate House.\n\nIts full name is the Chocolate House of Luxembourg by Nathalie Bonn. The house motto is royal quality, which, given the neighbours, is fair enough. They make their own chocolates in their own workshop, using fine Belgian and French chocolate.\n\nNow the thing everyone comes for. It's called a hot chocolate spoon. It's a block of solid chocolate set on a wooden stick, and you're given a cup of hot milk to go with it. You stir the spoon into the milk until it melts, and you've made your own hot chocolate. There are a great many flavours to choose from, from plain dark chocolate to the more surprising. Choosing one takes longer than drinking it.\n\nAnd here's the thing about the address. The palace across the street is the Grand Duke's official palace in the city, and it's still a working palace, not a museum. Most countries keep their head of state behind railings and a long drive. Here the front door opens onto an ordinary street, opposite a chocolate shop. That says a good deal about the scale of this country, and I find it rather charming.\n\nIf you can, get a seat with a view of the palace and watch the guard for a while. Then walk a few steps along the street to the Chamber of Deputies, the national parliament, in the building right next door to the palace."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 97,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6108978,
+      "centroidLongitude": 6.1324869,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+        "27221b98-3563-52ce-b9fc-5c6873fe26e9",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2632307b-305c-5c01-91eb-348dc86fc639",
+      "createdAt": "2026-12-10",
+      "title": "Oberweis",
+      "shortDescription": "A family pastry shop that has just turned sixty.",
+      "longDescription": "A family pastry shop that has just turned sixty.\n\nThe story began in nineteen sixty four. Pit Oberweis and his wife, Monique, opened their first shop, not here, but in Limpertsberg, a residential district just to the north. Their sons, Tom and Jeff, now run the business. Jeff Oberweis has described his parents' early years as very artisanal, which is a polite way of saying they made everything by hand.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-oberweis_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-oberweis_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-oberweis_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-oberweis_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "3716b3e8-b89e-5e7f-b7b2-40d3d0ecd63d",
+          "order": 0,
+          "title": "Oberweis",
+          "caption": "On the Grand-Rue, outside number sixteen, with the cakes in the window.",
+          "latitude": 49.612147,
+          "longitude": 6.1312608,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-oberweis.mp3",
+          "audioDurationSeconds": 91,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-oberweis_hero.webp",
+          "transcriptText": "A family pastry shop that has just turned sixty.\n\nYou are on the Grand-Rue, the main shopping street of the upper town. Find number sixteen, with the name Oberweis on the front and the cakes in the window.\n\nThe story began in nineteen sixty four. Pit Oberweis and his wife, Monique, opened their first shop, not here, but in Limpertsberg, a residential district just to the north. Their sons, Tom and Jeff, now run the business. Jeff Oberweis has described his parents' early years as very artisanal, which is a polite way of saying they made everything by hand.\n\nHave a look in the window. There are two things worth knowing about. The first is the Petit O, the house's signature biscuit, a rich shortbread filled with chocolate and Piedmont hazelnut praline. The second is the chocolate itself. Tom Oberweis makes it from the bean, roasting and grinding the cocoa in the house rather than buying in ready-made chocolate, which is rare for a pâtisserie.\n\nWhat's worth knowing, standing here, is how much of Luxembourg's food culture lives in places like this. The country is small, and its great family businesses tend to be bakeries, butchers and chocolatiers rather than restaurants. Oberweis has its own tea room, and for many people here a coffee and a cake at Oberweis is simply what you do on a Saturday in town.\n\nFrom here, it's a short walk south to Place Guillaume II, the big square the locals call the Knuedler, where the market is held on Wednesday and Saturday mornings."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 91,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.612147,
+      "centroidLongitude": 6.1312608,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "3706b570-37f0-5060-b55a-12f28013a6ea",
+        "65e6ac14-bbf2-599b-a734-8f741d944bff",
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "27221b98-3563-52ce-b9fc-5c6873fe26e9",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "215c149e-f1d1-5e80-bc74-8f7c7f1e68b1",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "ce6aa9ac-4cea-5f7b-accb-ab560255dd64",
+      "createdAt": "2026-12-10",
+      "title": "Ernster",
+      "shortDescription": "This bookshop was on this corner before the Pont Adolphe was built.",
+      "longDescription": "This bookshop was on this corner before the Pont Adolphe was built.\n\nIt was founded in eighteen eighty nine by a former teacher named Pierre Ernster. He chose the spot for a very good reason. In those days, the Athénée, the city's leading secondary school, was housed in the old Jesuit college, just round the corner beside the cathedral. So a teacher-turned-bookseller set up shop next to the school, and began by selling school books. That was clever business.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ernster_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ernster_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d0203953-cbbc-5ae9-ab0b-68ecf2c1697e",
+          "order": 0,
+          "title": "Ernster",
+          "caption": "On the Rue du Fossé near the cathedral, outside the bookshop with Ernster over the door.",
+          "latitude": 49.6105801,
+          "longitude": 6.1320637,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-ernster.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-ernster_hero.webp",
+          "transcriptText": "This bookshop was on this corner before the Pont Adolphe was built.\n\nYou are on the Rue du Fossé, a short street in the upper town, close to the cathedral. Find the bookshop at number twenty seven, with the name Ernster over the door. That's the town centre branch of a family bookshop that has been here since the eighteen eighties.\n\nIt was founded in eighteen eighty nine by a former teacher named Pierre Ernster. He chose the spot for a very good reason. In those days, the Athénée, the city's leading secondary school, was housed in the old Jesuit college, just round the corner beside the cathedral. So a teacher-turned-bookseller set up shop next to the school, and began by selling school books. That was clever business.\n\nSince then, four generations of the family have run it, and the fifth is getting ready to take over. The shop has grown into a chain of branches across the country, but it has never moved from this corner. The original building was demolished in nineteen sixty nine and rebuilt on exactly the same spot. When you go in, look for the big central staircase, which the family itself picks out as the heart of the building.\n\nHere's the thing I love about this story. That old Jesuit college round the corner didn't stay a school. From nineteen seventy three until twenty nineteen, it was the home of the National Library of Luxembourg. So for nearly half a century, the country's most important collection of books and its best-known bookshop stood a few steps apart, at the same corner where Pierre Ernster first set out his school books.\n\nWalk round the corner to the cathedral of Notre-Dame. The long building beside it, on the Boulevard Roosevelt, is the old Jesuit college. The library has since moved to a new building on the Kirchberg plateau, which has its own tour and is well worth the tram ride."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6105801,
+      "centroidLongitude": 6.1320637,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "0d98330d-a5e8-54f2-b53f-a3a94d8bb0cb",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d"
+      ],
+      "primaryCategory": "literature",
+      "tags": [
+        "Venue",
+        "Literature",
+        "Commerce",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3706b570-37f0-5060-b55a-12f28013a6ea",
+      "createdAt": "2026-12-10",
+      "title": "Villeroy & Boch Factory Outlet | Villeroy & Boch Magasin d'Usine",
+      "shortDescription": "Some of the most famous china in Europe began life in this valley.",
+      "longDescription": "Some of the most famous china in Europe began life in this valley.\n\nThe story starts in the seventeen sixties. The Boch family, potters from Lorraine, were licensed in seventeen sixty six to build a ceramics works here at Septfontaines, under the Austrian rulers of the day. Production began under the name of Jean-François Boch and Brothers. In seventeen seventy, the works came up with a pattern of little twigs and leaves that is still sold today, under the name Alt Luxemburg, old Luxembourg. The Boch family later joined forces with another ceramics family, the Villeroys, and the name stuck.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-villeroy-boch-outlet_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-villeroy-boch-outlet_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-villeroy-boch-outlet_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "7e604da3-daf8-5dcb-b9c1-56ae86a22d4d",
+          "order": 0,
+          "title": "Villeroy & Boch Factory Outlet | Villeroy & Boch Magasin d'Usine",
+          "caption": "In the Rollingergrund valley, outside the factory shop on the Villeroy & Boch site.",
+          "latitude": 49.6279878,
+          "longitude": 6.1075312,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-villeroy-boch-outlet.mp3",
+          "audioDurationSeconds": 117,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-villeroy-boch-outlet_hero.webp",
+          "transcriptText": "Some of the most famous china in Europe began life in this valley.\n\nYou are in Rollingergrund, in a valley north west of the city centre, at the Villeroy and Boch factory site. Look for the factory outlet, the shop on the site with the company's name on it. The château of Septfontaines, the old family house, is close by.\n\nThe story starts in the seventeen sixties. The Boch family, potters from Lorraine, were licensed in seventeen sixty six to build a ceramics works here at Septfontaines, under the Austrian rulers of the day. Production began under the name of Jean-François Boch and Brothers. In seventeen seventy, the works came up with a pattern of little twigs and leaves that is still sold today, under the name Alt Luxemburg, old Luxembourg. The Boch family later joined forces with another ceramics family, the Villeroys, and the name stuck.\n\nThe company still has its Luxembourg base here, but making china has stopped. Around ninety people still work on the site, mostly in marketing, product design and selling porcelain to hotels around the world. What you can visit is the factory outlet, which began in nineteen seventy four as a small shop of two hundred and seventy square metres and has grown to about seven hundred. There's also a brasserie, called La Barbotine. A barbotine is a thin, liquid clay used by potters, so even lunch has a pottery joke in it.\n\nHere's the thing. Luxembourg tends to be thought of as a country of banks. But for most of its history, it was a country of things: steel in the south, and china here in this valley. This site is one of the few places in the city where you can still feel that, and still take a piece of it home.\n\nBefore you leave, have a look for the Alt Luxemburg pattern on the shelves. Then look out for the château of Septfontaines, the house of the Boch family, which the company still uses today when it welcomes partners and clients."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 117,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6279878,
+      "centroidLongitude": 6.1075312,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "2632307b-305c-5c01-91eb-348dc86fc639",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "65e6ac14-bbf2-599b-a734-8f741d944bff"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Notable Building",
+        "Commerce",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2960494e-6715-5905-ad89-35c509562492",
+      "createdAt": "2026-12-10",
+      "title": "Mudam – Grand Duke Jean Museum of Modern Art | Musée d'Art Moderne Grand-Duc Jean",
+      "shortDescription": "A modern museum, built on top of an old fortress, and designed to look as if it had always been there.",
+      "longDescription": "A modern museum, built on top of an old fortress, and designed to look as if it had always been there.\n\nThe architect was I. M. Pei, the Chinese American who designed the glass pyramid at the Louvre, working with the Luxembourg architect Georges Reuter. The museum opened on the first of July, two thousand six. Its site was fiercely argued over for years, until the decision was made in nineteen ninety seven to build it here, in the park, and tie it to the fort.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d69d343d-ffda-55ad-b064-df7ed1af00b5",
+          "order": 0,
+          "title": "Mudam – Grand Duke Jean Museum of Modern Art | Musée d'Art Moderne Grand-Duc Jean",
+          "caption": "In the Dräi Eechelen park, facing the pale stone museum beside the towers of Fort Thüngen.",
+          "latitude": 49.6172678,
+          "longitude": 6.1403732,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-mudam.mp3",
+          "audioDurationSeconds": 118,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-mudam_hero.webp",
+          "transcriptText": "A modern museum, built on top of an old fortress, and designed to look as if it had always been there.\n\nYou are in the Dräi Eechelen park, on the edge of the Kirchberg plateau. In front of you is a long building in pale honey-coloured stone, with a tall glass roof rising above its centre. That's Mudam, the Musée d'Art Moderne Grand-Duc Jean. Just beside it, you'll see the three round towers of the old Fort Thüngen.\n\nThe architect was I. M. Pei, the Chinese American who designed the glass pyramid at the Louvre, working with the Luxembourg architect Georges Reuter. The museum opened on the first of July, two thousand six. Its site was fiercely argued over for years, until the decision was made in nineteen ninety seven to build it here, in the park, and tie it to the fort.\n\nLook at the shape of the building. It sits on the old spearhead shape of the fortress walls, the arrow-like outline of Fort Thüngen's defences, and it follows them closely. The stone is a pale limestone from Burgundy, chosen to sit comfortably with the old fortress masonry. Then look at the skylights on the roof. Those pointed towers of glass are meant to recall the three round towers of the fort next door, the Dräi Eechelen, the three acorns, and the Spanish-style watchtowers of the old fortress. And the central glazing, as everyone will tell you, is a cousin of the pyramid in Paris.\n\nAnd here's the thing. Most modern museums are built to stand out against the old city. Pei did the opposite. He let the fortress tell him where to put his walls, and he took his roof shapes from its towers. The result is a new building that is clearly modern and yet seems to have grown out of the old ground.\n\nWhen you've finished inside, walk round to the old fort and look back. From there you can see the full outline of the walls that Pei followed. The park itself was laid out by the landscape architect Michel Desvigne, and it won the Luxembourg architecture prize in twenty eleven."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 118,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6172678,
+      "centroidLongitude": 6.1403732,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Museum",
+        "Art",
+        "Architecture",
+        "Contemporary",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "I. M. Pei",
+        "Georges Reuter"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "93fa3b5f-fa90-5f5a-8cbc-1baa949b6002",
+      "createdAt": "2026-12-10",
+      "title": "Philharmonie Luxembourg",
+      "shortDescription": "Eight hundred and twenty three white columns, and you walk through them to get to the music.",
+      "longDescription": "Eight hundred and twenty three white columns, and you walk through them to get to the music.\n\nIt was designed by the French architect Christian de Portzamparc and it opened on the twenty sixth of June, two thousand five. Count the columns if you like, but you'd be here all afternoon. There are eight hundred and twenty three of them. Together they form a transparent wall round the foyer and the main concert hall, so from outside, you see the whole building as if through a fine white curtain.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-philharmonie_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-philharmonie_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-philharmonie_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-philharmonie_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a95e0d71-ee51-527c-b258-7a5bff311e6d",
+          "order": 0,
+          "title": "Philharmonie Luxembourg",
+          "caption": "On the Place de l'Europe, facing the curved building wrapped in slender white columns.",
+          "latitude": 49.6187017,
+          "longitude": 6.1425128,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-philharmonie.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-philharmonie_hero.webp",
+          "transcriptText": "Eight hundred and twenty three white columns, and you walk through them to get to the music.\n\nYou are on the Place de l'Europe, on the Kirchberg plateau. In front of you is a long, curved, white building that looks as if it's been wrapped in a screen of slender white columns. That's the Philharmonie Luxembourg, the national concert hall.\n\nIt was designed by the French architect Christian de Portzamparc and it opened on the twenty sixth of June, two thousand five. Count the columns if you like, but you'd be here all afternoon. There are eight hundred and twenty three of them. Together they form a transparent wall round the foyer and the main concert hall, so from outside, you see the whole building as if through a fine white curtain.\n\nInside, the main hall is the Grand Auditorium. It's what's called a shoebox shape, a long rectangle, the shape of many of the great concert halls of Europe, because it's very good for sound. It seats nearly fifteen hundred people, and the Philharmonie says its acoustics are among the ten best in the world. Its organ has eighty three stops. There's also a smaller hall, for chamber music, with around three hundred seats and a ceiling decorated with the signs of the zodiac.\n\nWhat's worth knowing is why the columns matter. Portzamparc wanted the walk into the building to be a kind of filter, a passage from the noise of the city into the quiet of music. Walking through that forest of white columns is meant to slow you down and change your mood before the first note. I think it works.\n\nThe Philharmonie is being extended, with the work due in twenty twenty seven. In the meantime, walk across the Place de l'Europe to Mudam, the museum by I. M. Pei. It's only a few minutes away, and the two buildings make a fine pair."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6187017,
+      "centroidLongitude": 6.1425128,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "207D677D-C2DA-505A-9BF3-48B676F688FB",
+        "C16669E8-FC9D-5C28-B9D7-C0A1ED0CE98A",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Venue",
+        "Performance",
+        "Architecture",
+        "Contemporary",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Christian de Portzamparc"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "0d98330d-a5e8-54f2-b53f-a3a94d8bb0cb",
+      "createdAt": "2026-12-10",
+      "title": "National Library of Luxembourg | Bibliothèque nationale du Luxembourg",
+      "shortDescription": "A building, its own publication says, that has to be read.",
+      "longDescription": "A building, its own publication says, that has to be read.\n\nThe design is by the German practice Bolles and Wilson, the architects Julia Bolles and Peter Wilson, who won the competition for it in two thousand three. It took a very long time to build. Work began in June twenty fourteen, and the library finally opened to the public on the first of October, twenty nineteen. Moving in took four months, and involved shifting more than forty kilometres of documents.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bibliotheque-nationale_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bibliotheque-nationale_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bibliotheque-nationale_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bibliotheque-nationale_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f74a5166-9a9a-5389-978a-dd6cc85506d0",
+          "order": 0,
+          "title": "National Library of Luxembourg | Bibliothèque nationale du Luxembourg",
+          "caption": "On the Avenue John F. Kennedy, facing the angular library under its great sloping roof.",
+          "latitude": 49.6296447,
+          "longitude": 6.1658354,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-bibliotheque-nationale.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bibliotheque-nationale_hero.webp",
+          "transcriptText": "A building, its own publication says, that has to be read.\n\nYou are on the Avenue John F. Kennedy, the long tram avenue across the Kirchberg plateau, at number thirty seven D. In front of you is a large, angular building with a great sloping roof, and that's the Bibliothèque nationale du Luxembourg, the national library. Visitors are welcome.\n\nThe design is by the German practice Bolles and Wilson, the architects Julia Bolles and Peter Wilson, who won the competition for it in two thousand three. It took a very long time to build. Work began in June twenty fourteen, and the library finally opened to the public on the first of October, twenty nineteen. Moving in took four months, and involved shifting more than forty kilometres of documents.\n\nGo inside and find the main reading hall. The reading area is shaped like an amphitheatre, with tiers of reading spaces stepping up under the huge roof. Around two hundred thousand works are on the shelves for anyone to pick up, and the library holds more than one point eight million documents in all.\n\nAnd here's the thing. For nearly fifty years, the national library was squeezed into an old Jesuit college beside the cathedral, where the reading rooms were cramped and most books were kept out of reach. When this building opened, the library's own publication made a bold comparison: the new library was to books and reading what the Philharmonie is to music. The same publication said the building surprises you at first, and that it asks to be deciphered. A library, in other words, that you read before you read anything in it.\n\nFrom here, take the tram back along the avenue to the Philharmonie stop. On the way you'll pass much of the European quarter, and it's the quickest way to see how much has been built on this plateau in a single lifetime."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6296447,
+      "centroidLongitude": 6.1658354,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "ce6aa9ac-4cea-5f7b-accb-ab560255dd64",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "93fa3b5f-fa90-5f5a-8cbc-1baa949b6002",
+        "207D677D-C2DA-505A-9BF3-48B676F688FB",
+        "C16669E8-FC9D-5C28-B9D7-C0A1ED0CE98A",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Library",
+        "Literature",
+        "Architecture",
+        "Contemporary",
+        "Free to Visit",
+        "Designed by a Master",
+        "Bolles+Wilson"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "8ade2e48-d120-5d4f-982f-75f03d86b7b7",
+      "createdAt": "2026-12-10",
+      "title": "Neumünster Abbey | Abbaye de Neumünster",
+      "shortDescription": "It was an abbey, then a prison, and now it is the friendliest building in the Grund.",
+      "longDescription": "It was an abbey, then a prison, and now it is the friendliest building in the Grund.\n\nThe monks came down here from the plateau above, after their first abbey, founded in ten eighty three, was very probably destroyed in fifteen forty three. A new monastery was begun in this valley in sixteen oh six, then wrecked by bombardment in sixteen eighty four, and rebuilt from sixteen eighty eight, to plans by Hubert Laloir, a military engineer from Liège. That's one reason the buildings are so sober. They were planned by a soldier, and the monks were short of money.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-neimenster_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-neimenster_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-neimenster_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-neimenster_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-neimenster_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-neimenster_6.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-neimenster_7.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "26387e57-a770-5766-9fcb-981e3a9a1bc7",
+          "order": 0,
+          "title": "Neumünster Abbey | Abbaye de Neumünster",
+          "caption": "In the Grund, on the Rue Münster, facing the long stone abbey with its church tower.",
+          "latitude": 49.6102878,
+          "longitude": 6.1361445,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-neimenster.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-neimenster_hero.webp",
+          "transcriptText": "It was an abbey, then a prison, and now it is the friendliest building in the Grund.\n\nYou are in the Grund, by the river Alzette, on the Rue Münster. In front of you is a long, plain stone building with a church tower, set right on the water. That's the Abbaye de Neumünster, known to everyone as neimënster, the new minster. Look up behind it, and you'll see the cliffs and ramparts of the old town rising above you.\n\nThe monks came down here from the plateau above, after their first abbey, founded in ten eighty three, was very probably destroyed in fifteen forty three. A new monastery was begun in this valley in sixteen oh six, then wrecked by bombardment in sixteen eighty four, and rebuilt from sixteen eighty eight, to plans by Hubert Laloir, a military engineer from Liège. That's one reason the buildings are so sober. They were planned by a soldier, and the monks were short of money.\n\nThe abbey's later history is darker. From eighteen sixty nine to nineteen eighty five, this was the men's prison of Luxembourg. During the Second World War, around four thousand men and women passed through it, Luxembourg resistance fighters, Italian anti-fascists and other opponents of the Nazi regime. The abbey's own history records that, for many of them, one last look up at the Corniche was their final contact with relatives watching from above.\n\nStand in the courtyard and look up at the Corniche yourself. It's a long way up, and you can see why families gathered there. Today the abbey is a cultural centre, with concerts and exhibitions, and it's well worth going inside. Look for the Black Virgin in the chapel of Saint John, carved from walnut at the end of the fourteenth century."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6102878,
+      "centroidLongitude": 6.1361445,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "8d8976f3-f656-59d9-92d1-034b8ccda7a0",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "ce6aa9ac-4cea-5f7b-accb-ab560255dd64"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Religious Building",
+        "History",
+        "Faith",
+        "Crime",
+        "War",
+        "Baroque",
+        "Hubert Laloir"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+      "createdAt": "2026-12-10",
+      "title": "National Museum of History and Art | Musée national d'histoire et d'art",
+      "shortDescription": "The oldest square in Luxembourg has a museum dug into the rock beneath it.",
+      "longDescription": "The oldest square in Luxembourg has a museum dug into the rock beneath it.\n\nThe museum's institute was set up in nineteen forty six. Its collections cover the whole of the country's history, from archaeology to fine art, and the museum now fills more than six thousand square metres. Much of that space came with the new building in front of you, designed by the Luxembourg practice Christian Bauer and Associates and opened in two thousand two.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-nationalmusee_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-nationalmusee_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-nationalmusee_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-nationalmusee_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "351ef981-13bf-521b-ad64-5f5cf8c1d41f",
+          "order": 0,
+          "title": "National Museum of History and Art | Musée national d'histoire et d'art",
+          "caption": "On the old Marché-aux-Poissons, facing the plain modern block of pale stone.",
+          "latitude": 49.6117809,
+          "longitude": 6.1338372,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-nationalmusee.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-nationalmusee_hero.webp",
+          "transcriptText": "The oldest square in Luxembourg has a museum dug into the rock beneath it.\n\nYou are on the Marché-aux-Poissons, the old fish market, in the oldest part of the upper town. On one side of the square is a tall, plain modern block of pale stone, standing among the older houses. That's the national museum, known today as the Nationalmusée um Fëschmaart, the national museum at the fish market.\n\nThe museum's institute was set up in nineteen forty six. Its collections cover the whole of the country's history, from archaeology to fine art, and the museum now fills more than six thousand square metres. Much of that space came with the new building in front of you, designed by the Luxembourg practice Christian Bauer and Associates and opened in two thousand two.\n\nLook at how the new building meets the old ones. Bauer didn't knock the old houses down. He kept them and set a plain new block of stone beside them, linked inside by stairs, bridges and lifts. And a great deal of the new museum goes down rather than up. The archaeology galleries are cut into the rock beneath the square, so as you go down, you go back in time, into the stone the city was built on.\n\nHere's the thing about putting a museum here. The fish market is at the heart of the oldest part of the town. Building upwards would have spoiled the scale of the little square. So the architects went into the ground instead, and turned the rock itself into part of the exhibition. It's a very Luxembourg answer to a lack of space: if you can't build out, you dig in.\n\nWhen you come out, walk a few steps east to the edge of the old town, towards the Bock. The tunnels in the rock there were dug for war rather than for art, and they have a tour of their own."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6117809,
+      "centroidLongitude": 6.1338372,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "a9cb436e-396f-5a96-99be-f9a99f80b806",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Museum",
+        "History",
+        "Art",
+        "Contemporary",
+        "Designed by a Master",
+        "Christian Bauer & Associés"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "728d9c4c-5b26-57ce-b922-be249fb96a21",
+      "createdAt": "2026-12-10",
+      "title": "Bock Casemates | Casemates du Bock",
+      "shortDescription": "The city of Luxembourg started on this rock, and then it went inside it.",
+      "longDescription": "The city of Luxembourg started on this rock, and then it went inside it.\n\nThis is where the city began. In about nine sixty three, Count Siegfried acquired this rock and the land around it, and on top of it he built the castle that gave Luxembourg its name. Not much of his castle is left. What survives is what came later, inside.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bock-casemates_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bock-casemates_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bock-casemates_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bock-casemates_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bock-casemates_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bock-casemates_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "6be340b9-87e4-5ad7-8b66-78e16adb2f52",
+          "order": 0,
+          "title": "Bock Casemates | Casemates du Bock",
+          "caption": "On the Montée de Clausen, on the Bock rock, at the entrance cut into the cliff.",
+          "latitude": 49.6117926,
+          "longitude": 6.1365919,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-bock-casemates.mp3",
+          "audioDurationSeconds": 103,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-bock-casemates_hero.webp",
+          "transcriptText": "The city of Luxembourg started on this rock, and then it went inside it.\n\nYou are on the Montée de Clausen, on the Bock, the narrow promontory of rock that sticks out over the Alzette valley at the eastern edge of the old town. The entrance to the casemates is here, cut into the rock. Look over the wall, and the valley drops steeply away beneath you.\n\nThis is where the city began. In about nine sixty three, Count Siegfried acquired this rock and the land around it, and on top of it he built the castle that gave Luxembourg its name. Not much of his castle is left. What survives is what came later, inside.\n\nFrom the seventeenth century, under Spanish rule, engineers began carving galleries into the rock to defend the fortress. Successive rulers extended them, until there was a whole underground system of galleries and tunnels, more than twenty three kilometres of them, all cut into the stone. The Bock casemates are one section of it, and you can walk through them.\n\nHere's what to look for. Inside, find the gun ports, the openings in the rock that once held cannon. The city's tourist office promises a unique view of the lower town through them, and for once that isn't an exaggeration. You are looking out through holes in a cliff, over the rooftops of the Grund, the abbey and the river.\n\nThe point of all this was to make Luxembourg one of the strongest fortresses in Europe, a place nobody could take easily. Today the old town and its fortifications are a UNESCO World Heritage Site.\n\nFrom the Bock, walk along the Chemin de la Corniche, the old rampart walk that starts here. It runs along the top of the cliff, and it gives you the view the soldiers had, without the cannon."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 103,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6117926,
+      "centroidLongitude": 6.1365919,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "a9cb436e-396f-5a96-99be-f9a99f80b806"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Monument",
+        "History",
+        "War",
+        "Engineering",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7747e212-6df3-596e-af2c-c217b6642ce1",
+      "createdAt": "2026-12-10",
+      "title": "Luxembourg Center for Architecture (Luca)",
+      "shortDescription": "If you want to understand the buildings of this country, this is where to start.",
+      "longDescription": "If you want to understand the buildings of this country, this is where to start.\n\nLuca is a private, non-profit foundation, and its job, in its own words, is to promote good architecture as a cultural fact. In practice, that means exhibitions, talks, guided walks and debates about how the country is being built, along with a library and archive for anyone interested in Luxembourg's architecture.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luca_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luca_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luca_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "12d060a9-b3fa-584e-b5d9-043a4e6e1866",
+          "order": 0,
+          "title": "Luxembourg Center for Architecture (Luca)",
+          "caption": "In Clausen, at number one, Rue de la Tour Jacob, outside the old bottling plant.",
+          "latitude": 49.6135771,
+          "longitude": 6.1448947,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-luca.mp3",
+          "audioDurationSeconds": 112,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luca_hero.webp",
+          "transcriptText": "If you want to understand the buildings of this country, this is where to start.\n\nYou are in Clausen, in the valley below the old town, at number one, Rue de la Tour Jacob. Look for the sign for Luca, the Luxembourg Center for Architecture, on an old industrial building. If you've come from the bars along the Rives de Clausen, you're only a few steps away.\n\nLuca is a private, non-profit foundation, and its job, in its own words, is to promote good architecture as a cultural fact. In practice, that means exhibitions, talks, guided walks and debates about how the country is being built, along with a library and archive for anyone interested in Luxembourg's architecture.\n\nNow look at the building itself, because it's part of the message. This used to be a beer-bottling plant, where beer from the breweries a few metres away was put into bottles. It stood empty for many years. When Luca moved in, the architect Tatiana Fabeck, of Fabeck Architectes, reworked the outer walls, the circulation and the services so that the building could take the public. Inside, the old walls were left as they were found. Even the shelves for architectural models are made from reused scaffolding.\n\nAnd here's the thing. An architecture centre could easily have built itself a shiny new pavilion. Instead, Luca chose an old industrial shell and changed as little as it could. That's an argument in itself, and it's one you'll find made all over this city, at the Rotondes, at Belval and at neimënster: the most interesting new building is often an old one, used well.\n\nCheck what's on before you go in, because the exhibitions change often. Then walk back along the river to the Rives de Clausen, the old brewery buildings next door, to see a very different idea of what to do with an old industrial site."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 112,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6135771,
+      "centroidLongitude": 6.1448947,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "34014bcb-a8ad-5299-a84d-96ccf7d0a50c",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "6eef2c95-e97c-5047-9e18-df57c8bdbd9c",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Museum",
+        "Architecture",
+        "Hidden Gem",
+        "Designed by a Master",
+        "Tatiana Fabeck"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a68b3195-5e98-530b-a46a-c9619ed07ae4",
+      "createdAt": "2026-12-10",
+      "title": "Rotondes",
+      "shortDescription": "Two round sheds for steam engines, and now one of the liveliest places in town.",
+      "longDescription": "Two round sheds for steam engines, and now one of the liveliest places in town.\n\nThe Rotondes were built by the Luxembourg railways in eighteen seventy five, as a depot and repair shop for steam locomotives. Each one is fifty two metres across and fifteen metres high. Roundhouses like these were built for one job: to park and service engines in bays arranged round a central point. Round was simply the most efficient shape for it.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-rotondes_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-rotondes_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-rotondes_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-rotondes_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "7d680906-6448-5460-a431-7e6ad95ec4f5",
+          "order": 0,
+          "title": "Rotondes",
+          "caption": "On the Place des Rotondes behind the main station, between the two round engine sheds.",
+          "latitude": 49.6015277,
+          "longitude": 6.1366462,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-rotondes.mp3",
+          "audioDurationSeconds": 99,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-rotondes_hero.webp",
+          "transcriptText": "Two round sheds for steam engines, and now one of the liveliest places in town.\n\nYou are on the Place des Rotondes, just behind the main railway station, at the edge of the Bonnevoie district. In front of you are two big round buildings. These are the Rotondes, the roundhouses. Between them is a little village of shipping containers.\n\nThe Rotondes were built by the Luxembourg railways in eighteen seventy five, as a depot and repair shop for steam locomotives. Each one is fifty two metres across and fifteen metres high. Roundhouses like these were built for one job: to park and service engines in bays arranged round a central point. Round was simply the most efficient shape for it.\n\nWhen steam engines disappeared, the roundhouses lost their purpose. One was used for storage, and the other as a workshop for the railway's buses. Ideas for reusing them came and went for years, from a contemporary art centre to a bicycle museum. Renovation finally began in twenty thirteen, and the buildings reopened on the thirteenth of July, twenty fifteen, as a cultural centre.\n\nWhat's worth knowing is that the shape has turned out to be a gift. A round room with a central floor and bays all around it works very well for performances, workshops and gatherings, because everyone is close to the middle. Today the Rotondes host theatre, music, visual art, talks and workshops for all ages.\n\nBefore you leave, walk round the outside of the buildings and take in the size of the two drums. Then head back to the station. The railway lines that once brought engines here are still just behind the fence."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 99,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6015277,
+      "centroidLongitude": 6.1366462,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d",
+        "93fa3b5f-fa90-5f5a-8cbc-1baa949b6002",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Venue",
+        "Performance",
+        "History",
+        "Engineering"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "9f6c9c4e-6af7-588f-84b8-56a33e9aac71",
+      "createdAt": "2026-12-10",
+      "title": "Luxembourg Learning Centre",
+      "shortDescription": "A university library inside the building where iron ore was once prepared for the furnaces.",
+      "longDescription": "A university library inside the building where iron ore was once prepared for the furnaces.\n\nThe building is the old Möllerei, the hall where iron ore was prepared before it was carried up to the blast furnaces. The conversion was carried out with the Luxembourg practice Valentiny hvp architects, and the library opened in twenty eighteen. Inside it was stripped right back to its steel girders. The old structures were cleaned, strengthened and repainted, and the new floors were set into the old frame.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-learning-centre_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-learning-centre_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-learning-centre_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-learning-centre_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-learning-centre_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-learning-centre_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d9f3e1cc-559a-56ab-bf60-54450de82fed",
+          "order": 0,
+          "title": "Luxembourg Learning Centre",
+          "caption": "In Belval, facing the long steel-framed hall, with the two blast furnaces just beyond.",
+          "latitude": 49.5024573,
+          "longitude": 5.9477799,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-luxembourg-learning-centre.mp3",
+          "audioDurationSeconds": 115,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-learning-centre_hero.webp",
+          "transcriptText": "A university library inside the building where iron ore was once prepared for the furnaces.\n\nYou are in Belval, in Esch-sur-Alzette, in the south of the country, a short train ride from the capital. In front of you is a long, tall industrial hall with a steel frame and a huge number of windows. Just beyond it, the two old blast furnaces of Belval rise into the sky. This is the Luxembourg Learning Centre, the library of the University of Luxembourg.\n\nThe building is the old Möllerei, the hall where iron ore was prepared before it was carried up to the blast furnaces. The conversion was carried out with the Luxembourg practice Valentiny hvp architects, and the library opened in twenty eighteen. Inside it was stripped right back to its steel girders. The old structures were cleaned, strengthened and repainted, and the new floors were set into the old frame.\n\nNow look at the windows. There are four thousand eight hundred of them, and they are printed with an abstract pattern that looks like dust. It cuts the glare of the sun, and it's also a quiet nod to the building's past, when this hall would have been thick with ore dust. Inside, large open reading spaces more than a hundred metres long stretch across the floors. And at the foot of blast furnace B, an old ore silo has been kept, as a reminder of what this place used to be.\n\nAnd here's the thing. Belval was a steelworks for most of the twentieth century, and the last blast furnace here closed in nineteen ninety seven. The university moved here in twenty fifteen. Rather than clear the site and start again, the planners kept the biggest industrial buildings and put the new university among them. Studying here, you're never allowed to forget what the south of this country was built on.\n\nAfter the library, walk across to blast furnace A, right next door. You can climb it, and from the top you'll see the whole of Belval, old and new, laid out below you."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 115,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.5024573,
+      "centroidLongitude": 5.9477799,
+      "city": "Esch-sur-Alzette",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "f8a73dd8-6456-5c82-a472-c37b7f533666",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "0ad42d09-6a9b-5533-af7d-e47c81f6e947",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Library",
+        "Architecture",
+        "History",
+        "Engineering",
+        "Contemporary",
+        "Designed by a Master",
+        "Valentiny hvp"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+      "createdAt": "2026-12-10",
+      "title": "The Corniche | Chemin de la Corniche",
+      "shortDescription": "The most beautiful balcony in Europe, according to a writer who knew this city well.",
+      "longDescription": "The most beautiful balcony in Europe, according to a writer who knew this city well.\n\nThe Luxembourg writer Batty Weber called this the most beautiful balcony of Europe. It's quoted on almost every page written about the city, and once you've stood here, it's easy to see why.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chemin-de-la-corniche_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chemin-de-la-corniche_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chemin-de-la-corniche_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "13ca4ba6-7fa6-5e0d-ae84-3372a5902aa2",
+          "order": 0,
+          "title": "The Corniche | Chemin de la Corniche",
+          "caption": "On the rampart walk above the Grund, at the wall, looking down into the Alzette valley.",
+          "latitude": 49.6100363,
+          "longitude": 6.1342819,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-chemin-de-la-corniche.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-chemin-de-la-corniche_hero.webp",
+          "transcriptText": "The most beautiful balcony in Europe, according to a writer who knew this city well.\n\nYou are on the Chemin de la Corniche, the walkway along the top of the old ramparts on the eastern edge of the upper town. Stand at the wall and look down. Below you is the valley of the Alzette, the rooftops of the Grund, the river, and the long buildings of the old abbey of neimënster. Across the valley is the Rham plateau.\n\nThe Luxembourg writer Batty Weber called this the most beautiful balcony of Europe. It's quoted on almost every page written about the city, and once you've stood here, it's easy to see why.\n\nThe walls you're leaning on were built as ramparts by the Spanish and the French in the seventeenth century, when Luxembourg was one of the great fortresses of Europe. The walk runs along them from the Bock promontory, where the city began, to the foot of the Holy Ghost citadel, at a point known as the Rondellen.\n\nHere's the curious part. It wasn't always a balcony. Until eighteen seventy, the Corniche had flights of stairs in its steepest stretches, and much of it was hidden behind a protective wall pierced with loopholes for firing through. Only after the fortress was dismantled were the stairs levelled and most of that wall cleared away. And that's what opened up the panorama you're looking at.\n\nSo the view is the fortress's last gift. This was a military walkway, built so that soldiers could see the enemy coming up the valley. When the armies left, the city simply took the wall down, and what had been a firing line became the best place in Luxembourg for an evening walk.\n\nWalk the Corniche from end to end. It isn't long. Then find the steps down to the Grund, and look back up at the walls from below. They look rather different from the river."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6100363,
+      "centroidLongitude": 6.1342819,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "021a8a86-110c-5b0c-929b-75b255681c3f",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Monument",
+        "History",
+        "War",
+        "Viewpoint",
+        "Free to Visit",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "021a8a86-110c-5b0c-929b-75b255681c3f",
+      "createdAt": "2026-12-10",
+      "title": "Pfaffenthal Panoramic Lift | Ascenseur panoramique du Pfaffenthal",
+      "shortDescription": "A free ride, seventy one metres, and the best view of the valley you'll get without a helicopter.",
+      "longDescription": "A free ride, seventy one metres, and the best view of the valley you'll get without a helicopter.\n\nIt opened on the twenty second of July, twenty sixteen, and it links the upper town with the Pfaffenthal, the little district in the valley below. It cost around ten and a half million euros, and it's completely free to use. It runs every day from a quarter to six in the morning until one o'clock at night.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-panoramic-elevator_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-panoramic-elevator_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-panoramic-elevator_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-panoramic-elevator_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-panoramic-elevator_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d4741822-086c-5698-9fe3-4212e1833cb7",
+          "order": 0,
+          "title": "Pfaffenthal Panoramic Lift | Ascenseur panoramique du Pfaffenthal",
+          "caption": "In the Pescatore park, at the end of the footbridge to the tower at the cliff edge.",
+          "latitude": 49.6155201,
+          "longitude": 6.1297116,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-pfaffenthal-panoramic-elevator.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-panoramic-elevator_hero.webp",
+          "transcriptText": "A free ride, seventy one metres, and the best view of the valley you'll get without a helicopter.\n\nYou are in the Pescatore park, at the northern edge of the upper town. Walk out along the enclosed footbridge that leads from the park to a tall concrete tower standing at the very edge of the cliff. At the end of it is a glass lift. That's the panoramic lift of the Pfaffenthal.\n\nIt opened on the twenty second of July, twenty sixteen, and it links the upper town with the Pfaffenthal, the little district in the valley below. It cost around ten and a half million euros, and it's completely free to use. It runs every day from a quarter to six in the morning until one o'clock at night.\n\nBefore you get in, look down. At the end of the footbridge, there is a small panel of glass in the floor, right at the edge of the drop. It is not compulsory to stand on it. The lift itself runs in an open shaft about sixty metres tall, set against the concrete tower, and half of its cabin is glazed from floor to ceiling. So as you go down, the whole valley rises up in front of you.\n\nAnd here's the thing. Luxembourg has always had a problem. Its old town is up on a rock, and most of its other districts are either in the valleys below or on the plateaus across them. For centuries, that separation was the point, because the city was a fortress. Now it's a nuisance. This lift is one of the ways the city has tried to solve it, and it does so by turning a short trip into a view.\n\nAt the bottom, walk through the Pfaffenthal to the red bridge, the Pont Grande-Duchesse Charlotte. At its foot you'll find the funicular, which takes you up the other side of the valley to the Kirchberg plateau. Two free rides, and you've crossed the valley without climbing a single step."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6155201,
+      "centroidLongitude": 6.1297116,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "99372885-302b-5e79-84cf-f76c29cca4d5",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "a9cb436e-396f-5a96-99be-f9a99f80b806",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "207D677D-C2DA-505A-9BF3-48B676F688FB"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Tower",
+        "Engineering",
+        "Viewpoint",
+        "Free to Visit",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a9cb436e-396f-5a96-99be-f9a99f80b806",
+      "createdAt": "2026-12-10",
+      "title": "Adolphe Bridge | Pont Adolphe",
+      "shortDescription": "When this bridge opened in nineteen oh three, nobody in the world had a bigger stone arch.",
+      "longDescription": "When this bridge opened in nineteen oh three, nobody in the world had a bigger stone arch.\n\nThe bridge was built between nineteen hundred and nineteen oh three, during the reign of Grand Duke Adolphe, which is why it's named after him. It was designed by the French engineer Paul Séjourné together with the Luxembourger Albert Rodange. People here sometimes still call it the New Bridge, because the older bridge across this valley, known as the Passerelle, was already there.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pont-adolphe_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pont-adolphe_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pont-adolphe_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c0a9e2a7-ba87-5966-8917-60ae71fc7ec7",
+          "order": 0,
+          "title": "Adolphe Bridge | Pont Adolphe",
+          "caption": "In the middle of the great stone bridge over the Pétrusse valley.",
+          "latitude": 49.608513,
+          "longitude": 6.1269962,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-pont-adolphe.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pont-adolphe_hero.webp",
+          "transcriptText": "When this bridge opened in nineteen oh three, nobody in the world had a bigger stone arch.\n\nYou are on the Pont Adolphe, the great stone bridge across the Pétrusse valley, between the old town and the station district. Walk to the middle and look over the side. The valley floor is a long way down, and it's green with parkland.\n\nThe bridge was built between nineteen hundred and nineteen oh three, during the reign of Grand Duke Adolphe, which is why it's named after him. It was designed by the French engineer Paul Séjourné together with the Luxembourger Albert Rodange. People here sometimes still call it the New Bridge, because the older bridge across this valley, known as the Passerelle, was already there.\n\nThe great double arch spans more than eighty five metres, and it's forty two metres high. When it was built, its arch was the largest stone arch in the world, and its construction was followed with great interest abroad. The stone is local sandstone, from quarries in the Luxembourg countryside.\n\nNow, if you can, go down and look underneath the deck. In twenty eighteen a second level was added, a cycle and foot bridge suspended beneath the road, about a hundred and fifty metres long and four metres wide. And on top, since December twenty twenty, the trams have run across.\n\nWhat I love about that is the layering. An engineer of nineteen hundred built this to carry horses and carts. A century later, the city hung a bike path underneath it and ran trams across the top, and the old stone carried it all without complaint. It's a lesson in how to build something properly the first time.\n\nWalk across on the lower deck, the cycle path, and look up at the underside of the arch. Then follow the edge of the valley east, and you'll find the Passerelle, the older bridge, a little further along."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.608513,
+      "centroidLongitude": 6.1269962,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "5784B896-0743-5E31-A8EB-31E37C57AE53",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+        "99372885-302b-5e79-84cf-f76c29cca4d5",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Bridge",
+        "Engineering",
+        "History",
+        "Iconic Landmark",
+        "Free to Visit",
+        "Designed by a Master",
+        "Paul Séjourné",
+        "Albert Rodange"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "99372885-302b-5e79-84cf-f76c29cca4d5",
+      "createdAt": "2026-12-10",
+      "title": "Pfaffenthal-Kirchberg Funicular | Funiculaire Pfaffenthal-Kirchberg",
+      "shortDescription": "Two hundred metres, sixty three seconds, and free.",
+      "longDescription": "Two hundred metres, sixty three seconds, and free.\n\nIt opened on the tenth of December, twenty seventeen, and it's run by the national railway, the CFL. The figures are worth knowing. The ride covers two hundred metres and takes sixty three seconds. It climbs forty metres, on a slope of nearly twenty per cent. It can carry up to seven thousand two hundred people an hour. And like the lift on the other side of the valley, it's completely free, and takes bicycles, pushchairs and luggage.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-kirchberg-funicular_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-kirchberg-funicular_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-kirchberg-funicular_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-kirchberg-funicular_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "8f5a9ed9-eb62-579b-8241-c4a7dfd343c4",
+          "order": 0,
+          "title": "Pfaffenthal-Kirchberg Funicular | Funiculaire Pfaffenthal-Kirchberg",
+          "caption": "At the Pfaffenthal-Kirchberg station, at the foot of the red Grand Duchess Charlotte Bridge.",
+          "latitude": 49.6189403,
+          "longitude": 6.1359243,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-pfaffenthal-kirchberg-funicular.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-pfaffenthal-kirchberg-funicular_hero.webp",
+          "transcriptText": "Two hundred metres, sixty three seconds, and free.\n\nYou are at the Pfaffenthal-Kirchberg station, built into the side of the Alzette valley right at the foot of the Grand Duchess Charlotte Bridge. Look up. The big red steel bridge high above you is the one everyone calls the Pont Rouge, the red bridge. The funicular runs from this station up the slope to the Kirchberg plateau.\n\nIt opened on the tenth of December, twenty seventeen, and it's run by the national railway, the CFL. The figures are worth knowing. The ride covers two hundred metres and takes sixty three seconds. It climbs forty metres, on a slope of nearly twenty per cent. It can carry up to seven thousand two hundred people an hour. And like the lift on the other side of the valley, it's completely free, and takes bicycles, pushchairs and luggage.\n\nHere's why this station is so useful. Trains from the north stop here, and trains from the south and west now run through to it too. So you can get off a train in the valley, step into the funicular, and come out on the Kirchberg plateau, by the European institutions and the tram, without ever having to go through the city centre. By the spring of twenty twenty four, ten million people had already made the trip.\n\nAnd here's the thing. The Kirchberg plateau and the old town are separated by this valley. For decades, the main way between them was the red bridge, high above. This station, together with the panoramic lift on the other side of the valley, now joins them through the valley floor instead, and it does it without a ticket.\n\nTake the funicular up, and at the top, look back down the valley towards the old town. Then turn round. The tram stop is close by, and Mudam and the Philharmonie are only a short walk away."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6189403,
+      "centroidLongitude": 6.1359243,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "021a8a86-110c-5b0c-929b-75b255681c3f",
+        "a9cb436e-396f-5a96-99be-f9a99f80b806",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "207D677D-C2DA-505A-9BF3-48B676F688FB",
+        "a68b3195-5e98-530b-a46a-c9619ed07ae4",
+        "8d8976f3-f656-59d9-92d1-034b8ccda7a0",
+        "3b2c3297-4f4f-5816-ac0c-f592faaca829"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Civic",
+        "Engineering",
+        "Viewpoint",
+        "Free to Visit",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7d5074c8-643e-55a8-ac04-63722b660f8e",
+      "createdAt": "2026-12-10",
+      "title": "Cercle Cité",
+      "shortDescription": "On the tenth of September, nineteen forty four, a prince stood on that balcony and spoke to a free city.",
+      "longDescription": "On the tenth of September, nineteen forty four, a prince stood on that balcony and spoke to a free city.\n\nThere has been a building for gathering on this spot for a long time. The foundation stone of the old Literary Circle was laid here in eighteen thirty. The present building replaced it. It was designed by the father and son architects Pierre and Paul Funck, and built in nineteen oh four and nineteen oh five. It's in a style known as neo-baroque, which means a later building copying the grand, curving style of the seventeenth century. In nineteen oh nine it became the city's municipal palace.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cercle-cite_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cercle-cite_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cercle-cite_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cercle-cite_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "05c78d5b-5906-5a2a-8eb3-4b5d49e45a68",
+          "order": 0,
+          "title": "Cercle Cité",
+          "caption": "At the eastern end of the Place d'Armes, facing the ornate building with the balcony.",
+          "latitude": 49.6115695,
+          "longitude": 6.1301973,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-cercle-cite.mp3",
+          "audioDurationSeconds": 111,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-cercle-cite_hero.webp",
+          "transcriptText": "On the tenth of September, nineteen forty four, a prince stood on that balcony and spoke to a free city.\n\nYou are at the eastern end of the Place d'Armes, in the upper town. In front of you is a grand, ornate building, richly carved, with a balcony on the first floor. That's the Cercle Cité. Until its renovation in twenty eleven, everyone knew it as the Cercle Municipal.\n\nThere has been a building for gathering on this spot for a long time. The foundation stone of the old Literary Circle was laid here in eighteen thirty. The present building replaced it. It was designed by the father and son architects Pierre and Paul Funck, and built in nineteen oh four and nineteen oh five. It's in a style known as neo-baroque, which means a later building copying the grand, curving style of the seventeenth century. In nineteen oh nine it became the city's municipal palace.\n\nNow look up at the balcony. On the tenth of September, nineteen forty four, at the very end of the German occupation, Prince Félix gave a patriotic speech from it. That's why this building matters so much to people here. Later, from the early nineteen fifties to the late nineteen sixties, the Cercle was used for meetings of the European Coal and Steel Community, one of the first building blocks of what became the European Union.\n\nWhat's worth knowing is that this building has always been the city's front room. It has been a literary club, a town hall and a European meeting place. Today it holds exhibitions in the old Ratskeller, the city library, conference rooms and grand parlours for private celebrations. It's the place where Luxembourg comes together to celebrate, and occasionally to remember.\n\nWalk round the side of the building, along the Rue Genistre, and look up. A bridge over the street connects the Cercle to a newer building across the road. Then go in and see what's showing in the Ratskeller."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 111,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6115695,
+      "centroidLongitude": 6.1301973,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "a55b4ed6-55ee-5a9f-9faf-6d9ff1a9db28",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "93fa3b5f-fa90-5f5a-8cbc-1baa949b6002",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Civic",
+        "History",
+        "Power",
+        "War",
+        "Beaux-Arts",
+        "Designed by a Master",
+        "Pierre & Paul Funck"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "f8a73dd8-6456-5c82-a472-c37b7f533666",
+      "createdAt": "2026-12-10",
+      "title": "Blast Furnace A | Haut fourneau A",
+      "shortDescription": "Eighty metres of steel, and you can climb halfway up.",
+      "longDescription": "Eighty metres of steel, and you can climb halfway up.\n\nFurnace A was built in nineteen sixty five. It's eighty metres high, and the hearth at its base, where the molten iron collected, is eight metres across. It was one of three new furnaces built here between nineteen sixty five and nineteen seventy nine to replace the old ones. The third and biggest, furnace C, was shut down in nineteen ninety five, taken apart, and sold to China.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-blast-furnace-a-belval_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-blast-furnace-a-belval_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-blast-furnace-a-belval_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-blast-furnace-a-belval_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d4422fc7-3833-577f-926d-9756da538a40",
+          "order": 0,
+          "title": "Blast Furnace A | Haut fourneau A",
+          "caption": "In Belval, at the foot of the great rusty tower of pipes and stairways.",
+          "latitude": 49.5015033,
+          "longitude": 5.9480369,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-blast-furnace-a-belval.mp3",
+          "audioDurationSeconds": 121,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-blast-furnace-a-belval_hero.webp",
+          "transcriptText": "Eighty metres of steel, and you can climb halfway up.\n\nYou are in Belval, in Esch-sur-Alzette, standing at the foot of blast furnace A. It's the enormous rusty tower of pipes, platforms and stairways in front of you. Its twin, blast furnace B, stands beside it. Look up. The viewing platform is forty metres above you.\n\nFurnace A was built in nineteen sixty five. It's eighty metres high, and the hearth at its base, where the molten iron collected, is eight metres across. It was one of three new furnaces built here between nineteen sixty five and nineteen seventy nine to replace the old ones. The third and biggest, furnace C, was shut down in nineteen ninety five, taken apart, and sold to China.\n\nSo why did A survive? Here's the curious part. Furnace A was refurbished for the last time in nineteen eighty seven, and after that it was used only as a reserve. Because it was hardly ever fired, its lining of heat-resistant bricks has survived intact, which is very unusual. In nineteen ninety seven, furnace B was shut down for good, and with it, iron-making at Belval ended.\n\nIn two thousand, the two furnaces were added to the national register of protected monuments. Now you can climb up to the platform at the top of the furnace, at what's called the throat, the opening where ore and coke were tipped in, forty metres up. You can even go inside the furnace itself.\n\nAnd here's the thing. For most of the twentieth century, the south of Luxembourg was steel country, and it made the country rich long before the banks did. Belval has chosen to keep these two great furnaces standing in the middle of its new university district, so the past is always in view.\n\nFrom the top, look across at the Luxembourg Learning Centre, the university library, just next door. It's housed in the old ore preparation hall that fed this furnace. Go and see it, once you're back on the ground."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 121,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.5015033,
+      "centroidLongitude": 5.9480369,
+      "city": "Esch-sur-Alzette",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "9f6c9c4e-6af7-588f-84b8-56a33e9aac71",
+        "37ADD14A-5DD3-5A25-91E1-A950695D7CB5",
+        "4e8b2a91-6d3c-4f57-8a1e-9c0b5d7e2f43",
+        "2ed7186f-6b2e-5baf-85bd-a9ad19149510",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "d3da65f8-885c-4807-a1f8-50dc2bb0494b",
+        "996b8d38-5432-5429-835c-7482bfc4dbb9"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Monument",
+        "Engineering",
+        "History",
+        "Viewpoint",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3a322b3e-66ec-5d5d-a816-994849f317f4",
+      "createdAt": "2026-12-10",
+      "title": "Luxembourg American Cemetery and Memorial",
+      "shortDescription": "Five thousand and seventy graves, laid out in a curve, in a clearing in the woods.",
+      "longDescription": "Five thousand and seventy graves, laid out in a curve, in a clearing in the woods.\n\nThe cemetery was established on the twenty ninth of December, nineteen forty four, by the six hundred and ninth Quartermaster Company of the United States Third Army. That was in the middle of the Battle of the Bulge, the last great German offensive of the war, fought in the Ardennes forests to the north of here. The city of Luxembourg was the headquarters of General George S. Patton's Third Army. Five thousand and seventy American service members are buried here, many of whom died in that battle and in the advance to the Rhine.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-american-cemetery_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-american-cemetery_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-american-cemetery_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-american-cemetery_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "277da4d7-aa13-52d5-88be-d3af4786d28d",
+          "order": 0,
+          "title": "Luxembourg American Cemetery and Memorial",
+          "caption": "At Hamm, just inside the gates, facing the stone chapel above the rows of headstones.",
+          "latitude": 49.6127643,
+          "longitude": 6.1852884,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-luxembourg-american-cemetery.mp3",
+          "audioDurationSeconds": 120,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-luxembourg-american-cemetery_hero.webp",
+          "transcriptText": "Five thousand and seventy graves, laid out in a curve, in a clearing in the woods.\n\nYou are at Hamm, about three miles east of the city centre, just inside the gates of the Luxembourg American Cemetery and Memorial. In front of you is a stone chapel on a terrace. Beyond it, the lawns slope gently away, with row after row of white headstones. Around the whole site is woodland.\n\nThe cemetery was established on the twenty ninth of December, nineteen forty four, by the six hundred and ninth Quartermaster Company of the United States Third Army. That was in the middle of the Battle of the Bulge, the last great German offensive of the war, fought in the Ardennes forests to the north of here. The city of Luxembourg was the headquarters of General George S. Patton's Third Army. Five thousand and seventy American service members are buried here, many of whom died in that battle and in the advance to the Rhine.\n\nHave a look at the chapel first. It has massive bronze doors, with bronze panels showing military virtues, a mosaic ceiling and stained-glass windows with the insignia of the army units. Then find the two stone pylons facing each other across an inscription quoting Eisenhower. They carry maps of the fighting, and on their reverse are the names of three hundred and seventy one Americans missing in action.\n\nGeneral Patton himself is buried here. He died in December nineteen forty five, and he lies among his soldiers. In July nineteen forty six, Winston Churchill came to place a wreath on his grave.\n\nHere's the thing about the way this place is laid out. The graves are arranged in a softly curving fan shape, in nine sections, broken up by four fountains. It's the opposite of a parade ground. Nothing is lined up to impress. It is a garden, designed so that you take your time.\n\nBefore you leave, look for the bronze dolphins and turtles on the fountains. The staff take the turtles in every winter."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 120,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6127643,
+      "centroidLongitude": 6.1852884,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "3b88f7fd-8d6a-515c-a481-4b08f037767d",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "8ade2e48-d120-5d4f-982f-75f03d86b7b7",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "1b600dc7-7d0c-53e3-a07d-0d0294083316",
+        "2960494e-6715-5905-ad89-35c509562492"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Monument",
+        "Remembrance",
+        "War",
+        "History",
+        "Green Escape",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+      "createdAt": "2026-12-10",
+      "title": "Court of Justice of the European Union | Cour de justice de l'Union européenne",
+      "shortDescription": "Look for the golden towers. The newest of them is the tallest building in Luxembourg, and they're full of translators.",
+      "longDescription": "Look for the golden towers. The newest of them is the tallest building in Luxembourg, and they're full of translators.\n\nThe story has several layers. The first court building here, the Palais, was designed by the Belgian architects Jamagne and Vander Elst with the Luxembourg architect Conzemius, and opened on the ninth of January, nineteen seventy three. As the Union grew, the court outgrew it, and annexes were added in the nineteen eighties and nineties.",
+      "makerId": "bf9dc75f-b8e5-5f3c-9645-3bb8c3330045",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-court-of-justice-eu_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-court-of-justice-eu_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-court-of-justice-eu_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-court-of-justice-eu_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-court-of-justice-eu_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "6270c017-9b8f-517c-885d-4b6476ab6081",
+          "order": 0,
+          "title": "Court of Justice of the European Union | Cour de justice de l'Union européenne",
+          "caption": "On the Kirchberg plateau, facing the court's golden towers and the ring building.",
+          "latitude": 49.6210484,
+          "longitude": 6.140965,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/lux-court-of-justice-eu.mp3",
+          "audioDurationSeconds": 127,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/lux-court-of-justice-eu_hero.webp",
+          "transcriptText": "Look for the golden towers. The newest of them is the tallest building in Luxembourg, and they're full of translators.\n\nYou are on the Kirchberg plateau, by the Court of Justice of the European Union. In front of you are its golden towers, rising high above a long, low building that wraps round the older court like a ring. This is the highest court of the European Union, and it decides questions of European law for every country in it.\n\nThe story has several layers. The first court building here, the Palais, was designed by the Belgian architects Jamagne and Vander Elst with the Luxembourg architect Conzemius, and opened on the ninth of January, nineteen seventy three. As the Union grew, the court outgrew it, and annexes were added in the nineteen eighties and nineties.\n\nThen the French architect Dominique Perrault took over. His design rebuilt the old Palais and wrapped it in what's called the Anneau, the ring, a two-storey building raised up so that the ground floor is open, and the public square runs right under it. Perrault added the first two golden towers, finished in two thousand eight, and a long gallery that ties the whole site together, more than six hundred metres long.\n\nThen, in twenty nineteen, came a third tower. It stands a hundred and eighteen metres high, which makes it the tallest building in Luxembourg. It has a golden part, like its two older neighbours, and a darker, mirrored part, like the ring.\n\nAnd here's the thing about those golden towers. They aren't for judges. They house most of the court's officials, and a large number of them are lawyers and translators. The court works across all the official languages of the Union, so translation is a huge part of what goes on here. The tallest building in Luxembourg is, in a sense, a monument to translation. I find that rather fitting, in a country that speaks three languages every day.\n\nWalk under the ring, through the open ground floor, into the square by the Palais. Then look up at the underside of the Anneau above you. It's the best way to understand how the whole building is meant to work."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 127,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 49.6210484,
+      "centroidLongitude": 6.140965,
+      "city": "Luxembourg City",
+      "country": "Luxembourg",
+      "relatedTourIds": [
+        "207D677D-C2DA-505A-9BF3-48B676F688FB",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
+        "2960494e-6715-5905-ad89-35c509562492",
+        "C16669E8-FC9D-5C28-B9D7-C0A1ED0CE98A",
+        "7747e212-6df3-596e-af2c-c217b6642ce1"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Civic",
+        "Power",
+        "Architecture",
+        "Contemporary",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Dominique Perrault"
       ],
       "priceUSD": 0
     }
@@ -184769,7 +186669,7 @@
       "description": "Christian de Portzamparc's concert hall of 2005 on the Kirchberg plateau, wrapped in an oval colonnade of 823 slender white steel columns standing in several ranks, so the building reads as a filter rather than a wall.",
       "latitude": 49.61849444,
       "longitude": 6.14208889,
-      "city": "Luxembourg",
+      "city": "Luxembourg City",
       "address": null,
       "heroImageURL": null,
       "additionalImageURLs": null,
@@ -194893,8 +196793,18 @@
       "walkingDistanceMeters": null,
       "centroidLatitude": 49.61849444,
       "centroidLongitude": 6.14208889,
-      "city": "Luxembourg",
+      "city": "Luxembourg City",
       "country": "Luxembourg",
+      "relatedTourIds": [
+        "C16669E8-FC9D-5C28-B9D7-C0A1ED0CE98A",
+        "93fa3b5f-fa90-5f5a-8cbc-1baa949b6002",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "44d32590-eb5c-51f3-84b2-1389ce2b604d"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Venue",
@@ -336081,6 +337991,16 @@
       "centroidLongitude": 6.14208889,
       "city": "Luxembourg City",
       "country": "Luxembourg",
+      "relatedTourIds": [
+        "207D677D-C2DA-505A-9BF3-48B676F688FB",
+        "93fa3b5f-fa90-5f5a-8cbc-1baa949b6002",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "3b44de34-1196-5961-b2f6-db32f9146c37",
+        "18c70d38-226d-57e4-a011-0a06b8d04be1",
+        "4ecd145c-25c1-5d1e-a8d1-b962f73c2980",
+        "0d98330d-a5e8-54f2-b53f-a3a94d8bb0cb",
+        "7d5074c8-643e-55a8-ac04-63722b660f8e"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Venue",
@@ -455717,6 +457637,10 @@
       "centroidLongitude": 6.1269245,
       "city": "Luxembourg City",
       "country": "Luxembourg",
+      "relatedTourIds": [
+        "a9cb436e-396f-5a96-99be-f9a99f80b806",
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Bridge",
@@ -455763,6 +457687,11 @@
       "centroidLongitude": 6.1293598,
       "city": "Luxembourg City",
       "country": "Luxembourg",
+      "relatedTourIds": [
+        "6edc37ef-2d1a-5d81-a51b-661392b7ba62",
+        "728d9c4c-5b26-57ce-b922-be249fb96a21",
+        "3b44de34-1196-5961-b2f6-db32f9146c37"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Monument",
