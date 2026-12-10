@@ -1,0 +1,80 @@
+RUN check-coordinates.py · rev 02bd1f9f · 2026-12-10T17:05:53Z · args: --drop /tmp/claude-0/s/026837549929/scratchpad/drop/x --city Luxembourg City, Luxembourg --out /tmp/claude-0/s/026837549929/scratchpad/coords.txt
+auditing 33 coordinate(s) against 'Luxembourg City, Luxembourg'  (~1.2 min at Nominatim's rate limit)
+
+  [  1/33] Luxembourg Learning Centre         fwd     33m  at: -
+  [  2/33] Court of Justice of the European U fwd     23m  at: -
+  [  3/33] De Gudde W#U00ebllen               fwd    n/a  at: Galerie Clairefontaine
+  [  4/33] Ernster                            fwd   4934m  at: Institut luxembourgeois de Rég
+  [  5/33] H#U00f4tel Simoncini               fwd    n/a  at: -
+  [  6/33] Philharmonie Luxembourg            fwd     31m  at: Grand Auditorium
+  [  7/33] Mudam Caf#U00e9                    fwd    n/a  at: -
+  [  8/33] Rotondes                           fwd     19m  at: Place des Rotondes
+  [  9/33] Chocolate House                    fwd     20m  at: Clees Meunier
+  [ 10/33] Um Plateau                         fwd   6818m  at: -
+  [ 11/33] MUDAM                              fwd     46m  at: Gardens + Fountains + Summer C
+  [ 12/33] Sofitel Luxembourg Le Grand Ducal  fwd     48m  at: Origine
+  [ 13/33] Haut fourneau A                    fwd     34m  at: Schmelz
+  [ 14/33] Chemin de la Corniche              fwd    176m  at: -
+  [ 15/33] Luxembourg Center for Architecture fwd     25m  at: -
+  [ 16/33] Centre culturel de rencontre Abbay fwd    n/a  at: -
+  [ 17/33] Biblioth#U00e8que Nationale        fwd    n/a  at: -
+  [ 18/33] Ma Langue Sourit                   fwd     19m  at: Ma langue sourit
+  [ 19/33] Panorama-Aufzug Pfaffenthal        fwd     68m  at: -
+  [ 20/33] Pfaffenthal-Kirchberg              fwd    n/a  at: -
+  [ 21/33] Casemates du Bock                  fwd    n/a  at: -
+  [ 22/33] Cercle Cit#U00e9                   fwd    n/a  at: Lëtzebuerg City Bibliothèque
+  [ 23/33] Les Jardins d'Ana#U00efs           fwd    n/a  at: Les Jardins d’Anais
+  [ 24/33] Golden Bean                        fwd     15m  at: Eltrona
+  [ 25/33] Scott's                            fwd     11m  at: Scott's
+  [ 26/33] Oberweis                           fwd  44121m  at: Oberweis
+  [ 27/33] Luxembourg American Cemetery and M fwd    n/a  at: -
+  [ 28/33] Mus#U00e9e national d'histoire et  fwd    n/a  at: Musée national d'histoire et d
+  [ 29/33] Le Place d'Armes                   fwd    n/a  at: -
+  [ 30/33] Pont Adolphe                       fwd    n/a  at: Pont Adolphe
+  [ 31/33] Ak#U00e9 by Kamakura               fwd    n/a  at: Kamakura
+  [ 32/33] Villeroy & Boch (Magasin d'Usine)  fwd    n/a  at: -
+  [ 33/33] Caf#U00e9 des Artistes             fwd    n/a  at: Café des Artistes
+
+========================================================================
+GROSS - 1 coordinate(s) may not be at their venue
+Check each by hand. Reverse-geocoding the SUPPLIED point is what
+settles it: a motorway or an unrelated office means it is wrong;
+a neighbour on the right street means it is fine.
+
+  Ernster
+    supplied      49.6105801, 6.1320637
+    sits on       Institut luxembourgeois de Régulation  [office]
+    venue geocode 4934 m away - Ernster, 80, Route de Longwy, City Concorde, Bertrange, Cant
+
+UNVERIFIABLE - 19: no automatic verdict, and that is
+not the same as a pass. A towpath, a square and a long street have no
+single point to measure against; read the script and judge by hand.
+    De Gudde W#U00ebllen                     venue could not be geocoded
+    H#U00f4tel Simoncini                     venue could not be geocoded
+    Mudam Caf#U00e9                          venue could not be geocoded
+    Um Plateau                               venue geocodes to a street, not a point
+    Chemin de la Corniche                    venue geocodes to a street, not a point
+    Centre culturel de rencontre Abbaye de N venue could not be geocoded
+    Biblioth#U00e8que Nationale              venue could not be geocoded
+    Pfaffenthal-Kirchberg                    venue could not be geocoded
+    Casemates du Bock                        venue could not be geocoded
+    Cercle Cit#U00e9                         venue could not be geocoded
+    Les Jardins d'Ana#U00efs                 venue could not be geocoded
+    Oberweis                                 match is 44 km away - probably a different place
+    Luxembourg American Cemetery and Memoria venue could not be geocoded
+    Mus#U00e9e national d'histoire et d'art  venue could not be geocoded
+    Le Place d'Armes                         venue could not be geocoded
+    Pont Adolphe                             venue could not be geocoded
+    Ak#U00e9 by Kamakura                     venue could not be geocoded
+    Villeroy & Boch (Magasin d'Usine)        venue could not be geocoded
+    Caf#U00e9 des Artistes                   venue could not be geocoded
+  (a GROSS verdict needs the geocoder to have found the venue itself;
+   where it did not, the distance is reported and not acted on)
+
+========================================================================
+BIAS - 15/26 north of true position, median +3.2 m, p = 0.56
+  reference, measured 2026-08-22:
+    old-sourced cities (NYC, London)   24/51   -0.9 m   p = 1.0
+    drop-pipeline cities (BCN, MIL)    41/50  +10.3 m   p = 5.6e-06
+
+  >> No significant directional bias. Consistent with upstream fixed.
