@@ -25,7 +25,7 @@ Every script has a `[beat]`, so every tour has a TTS version.
 | 08 | Dine | Hải Sản Bé Mặn | 16.081809, 108.247275 | 229 (~90s) | thin: no official site; Michelin via search |
 | 09 | Dine | Madame Lân | 16.081355, 108.222966 | 267 (~100s) |  |
 | 10 | Drink | XLIII Specialty Coffee (formerly 43 Factory Coffee Roaster) | 16.048077, 108.245975 | 290 (~110s) |  |
-| 11 | Drink | The Local Beans | 16.064121, 108.220639 | 218 (~80s) | which branch the OSM node is: confirm |
+| 11 | Drink | The Local Beans (186–190 Phan Châu Trinh) | 16.061471, 108.219501 | 280 (~104s) | moved 2026-12-12: the Lê Hồng Phong shop has closed; concrete interior and outdoor tables from one source |
 | 12 | Drink | Cộng Cà Phê, Bạch Đằng | 16.069025, 108.224971 | 249 (~100s) |  |
 | 13 | Drink | SKY36 | 16.077257, 108.223641 | 245 (~90s) |  |
 | 14 | Shop | Chợ Hàn (Han Market) | 16.068352, 108.224283 | 340 (~130s) |  |

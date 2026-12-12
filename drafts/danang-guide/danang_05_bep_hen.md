@@ -1,6 +1,6 @@
 # Bếp Hên — Dine · 47 Lê Hồng Phong, Hải Châu
 
-**Address:** 47 Lê Hồng Phong, Phước Ninh, Hải Châu, Đà Nẵng · **Coordinate (WGS-84):** 16.063990, 108.221035 · **Length:** 217 words, about 80 seconds
+**Address:** 47 Lê Hồng Phong, Phước Ninh, Hải Châu, Đà Nẵng · **Coordinate (WGS-84):** 16.063990, 108.221035 · **Length:** 219 words, about 80 seconds
 
 ---
 
@@ -16,7 +16,7 @@ And here's what I like about it. A great many restaurants now dress themselves u
 
 [beat]
 
-It's busy, and there's no booking through Michelin, so ring ahead if you can. And if you'd like a coffee afterwards, the Local Beans is just along the same street, at number fifty-six.
+It's busy, and there's no booking through Michelin, so ring ahead if you can. And if you'd like a coffee afterwards, the Local Beans roastery is about five minutes' walk away, on Phan Châu Trinh.
 
 
 ---
@@ -25,7 +25,7 @@ It's busy, and there's no booking through Michelin, so ring ahead if you can. An
 
 - [Michelin Guide, Bếp Hên (family business since 2015; kitchen run by the owner's mother; vintage décor of about the 1990s; menu from across Vietnam; 'mum's favourites', fried garlic prawn, stir-fried morning glory; reservations not via Michelin, call). ⚠️ The page itself returned a CloudFront block to every fetch; these facts were read from the page's content as returned by web search, not from a direct fetch](https://guide.michelin.com/en/da-nang-region/da-nang_2984390/restaurant/bep-hen)
 - [Foodle, Bếp Hên (address 47 Lê Hồng Phong, Phước Ninh, Hải Châu)](https://foodle.pro/restaurants/da-nang/bep-hen-restaurant)
-- [The Local Beans, official site (a shop at 56 Lê Hồng Phong)](https://thelocalbeans.com/)
+- [The Local Beans, Liên hệ (roastery café at 186–190 Phan Châu Trinh, about 330 m from Bếp Hên)](https://thelocalbeans.com/lien-he/)
 - [Nominatim/OSM: Bếp Hên, 47 Đường Lê Hồng Phong, Phước Ninh (16.06399, 108.22104), matches the address](https://www.openstreetmap.org/search?query=B%E1%BA%BFp%20H%C3%AAn%20%C4%90%C3%A0%20N%E1%BA%B5ng)
 
 ## Fact-check notes
