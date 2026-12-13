@@ -12,7 +12,7 @@ names fine, no Vallet tag". Full record: `drafts/danang-batch1/README.md`. gh-pa
 **Coordinates:** 29 supplied points kept; Mỹ Sơn moved off the visitor car park onto the temple groups (~1.9 km).
 The upstream northward offset is still present (median +14.4 m, p = 0.004).
 **Architect tags (Job 5), 6:** Bill Bensley, Vo Trong Nghia Architects, 85 Architecture, TA Landscape Architecture,
-Ammann & Whitney, Delaval & Auclair. Not tagged: Louis Vallet (contributor's call), Louis Berger Group (unanswered).
+Ammann & Whitney, Delaval & Auclair. Not tagged: Louis Vallet (contributor's call). Louis Berger Group added afterwards in a follow-up PR, on the contributor's word.
 **Place questions:** none.
 
 **Checks:** `validate-tours-mirror` 0 errors, no warnings on the new tours (Hyatt +Architecture, SKY36 +Food, My Khe

@@ -34,11 +34,11 @@ Slugs carry the studio prefix: `audio/dad-<slug>.mp3`, `images/dad-<slug>_hero.w
   the upstream northward offset is still present**; inside the 15–60 m radii, so not acted on.
 - **Trigger radii:** 15–20 m small venues, 25–30 m buildings, 40 m large sites, 60 m for My Khe Beach and Mỹ Sơn.
   No overlaps.
-- **Architect tags (Job 5), 6 new:** Bill Bensley (InterContinental), Vo Trong Nghia Architects (Naman Retreat),
+- **Architect tags (Job 5), 7 new:** Bill Bensley (InterContinental), Vo Trong Nghia Architects (Naman Retreat),
   85 Architecture (XLIII), TA Landscape Architecture (Golden Bridge), Ammann & Whitney (Dragon Bridge), Delaval & Auclair
   (Museum of Cham Sculpture). Deliberately NOT tagged: Father Louis Vallet, who sketched the cathedral (contributor:
-  "no Vallet tag"); the Louis Berger Group, credited alongside Ammann & Whitney (question left unanswered, so only the
-  lead firm was tagged).
+  "no Vallet tag"). **Added 2026-12-13 in a follow-up PR:** Louis Berger Group (Dragon Bridge, credited alongside
+  Ammann & Whitney), on the contributor's word.
 - **Dated lines, shipped as written:** Michelin listings (Bếp Hên, Bé Mặn), Cộng's Paris opening "in 2025", the Điện Hải
   restoration "only just completed".
 - **Place questions:** none. `check-place-candidates` and `join-places --max-move 100` raise nothing in Da Nang.
