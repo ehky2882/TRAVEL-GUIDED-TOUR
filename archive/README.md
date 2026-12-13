@@ -430,3 +430,4 @@ Full text for every one of them is in
 - [HANDOFF-261207-triage-batch.md](HANDOFF-261207-triage-batch.md) — **21-pin triage batch** from 21 Instagram creators (12 new); 2 place questions for Edward (Botín, Denmark Street).
 - [HANDOFF-261208-seville.md](HANDOFF-261208-seville.md) — **Seville batch:** Atlas Studio SVQ (86th studio) launches with 44 singles; 7 new architect tags; three place questions (Metropol Parasol, Seville Cathedral, Eslava) for Edward.
 - [HANDOFF-261210-luxembourg.md](HANDOFF-261210-luxembourg.md) — **Luxembourg batch:** Atlas Studio LUX (87th studio) launches with 33 singles; 10 new architect tags; three place questions (Philharmonie, Pont Adolphe, Mudam + Mudam Café) for Edward.
+- [HANDOFF-261213-san-sebastian-scripts.md](HANDOFF-261213-san-sebastian-scripts.md) — **San Sebastián scripts:** 44 single-stop scripts (clean + TTS-safe, txt + md) drafted from an architect's city guide; no audio or wiring yet.
