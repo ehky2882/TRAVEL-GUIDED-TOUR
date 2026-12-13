@@ -440,6 +440,7 @@ let architectTags: Set<String> = [
     "Louis Kahn", "Terunobu Fujimori", "Hiroshi Sugimoto", "Takeshi Hosaka", "Zhu Pei", "Yung Ho Chang", "Vector Architects", "Hugh Stubbins", "John Carl Warnecke",
     "Bolles+Wilson", "Valentiny hvp", "Tatiana Fabeck", "Christian Bauer & Associés", "Pierre & Paul Funck", "Paul Séjourné", "Albert Rodange", "Georges Reuter", "Ronan & Erwan Bouroullec", "Hubert Laloir",
     "Bill Bensley", "Vo Trong Nghia Architects", "85 Architecture", "TA Landscape Architecture", "Ammann & Whitney", "Delaval & Auclair",
+    "Louis Berger Group",
 ]
 let validTags: Set<String> = placeTypeTags
     .union(themeTags).union(styleEraTags)
