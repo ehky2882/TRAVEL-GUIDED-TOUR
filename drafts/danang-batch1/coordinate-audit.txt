@@ -1,0 +1,86 @@
+RUN check-coordinates.py · rev 02bd1f9f · 2026-12-13T19:43:57Z · args: --drop /tmp/claude-0/s/959613307764/scratchpad/drop/x --city Da Nang, Vietnam --out drafts/danang-batch1/coordinate-audit.txt
+auditing 30 coordinate(s) against 'Da Nang, Vietnam'  (~1.1 min at Nominatim's rate limit)
+
+  [  1/30] XLIII Specialty Coffee             fwd     26m  at: -
+  [  2/30] B#U00e3i bi#U1ec3n M#U1ef9 Kh#U00e fwd    n/a  at: -
+  [  3/30] B#U1ea3o t#U00e0ng Ngh#U1ec7 thu#U fwd    n/a  at: -
+  [  4/30] B#U1ea3o t#U00e0ng #U0110#U1ed3ng  fwd    n/a  at: Dinh Dong Museum and Café
+  [  5/30] Ch#U1ee3 H#U00e0n (Han Market)     fwd    n/a  at: Chợ Hàn
+  [  6/30] Hyatt Regency Danang               fwd     84m  at: Hyatt Regency Danang Resort an
+  [  7/30] Nh#U00e0 th#U1edd Ch#U00ednh t#U00 fwd    n/a  at: Nhà thờ Chính tòa Đà Nẵng
+  [  8/30] C#U1ea7u V#U00e0ng (Golden Bridge) fwd    n/a  at: Cầu Vàng
+  [  9/30] B#U1ebfp H#U00ean                  fwd    n/a  at: Ba Vui Xoi Ga 25k
+  [ 10/30] The Local Beans                    fwd    295m  at: cô bảy
+  [ 11/30] H#U1ea3i S#U1ea3n B#U00e9 M#U1eb7n fwd    n/a  at: Buffet Hải Sản Đà Nẵng Mr Mộc
+  [ 12/30] Naman Retreat                      fwd    121m  at: Naman Retreat
+  [ 13/30] Th#U00e0nh #U0110i#U1ec7n H#U1ea3i fwd    n/a  at: Thành Điện Hải
+  [ 14/30] InterContinental Danang            fwd     14m  at: InterContinental Danang Sun Pe
+  [ 15/30] C#U1ea7u S#U00f4ng H#U00e0n (Han R fwd    n/a  at: Cầu Sông Hàn
+  [ 16/30] Nh#U00e0 h#U00e1t Tu#U1ed3ng Nguy# fwd    n/a  at: Nhà sách Phương Nam
+  [ 17/30] B#U00e1nh X#U00e8o B#U00e0 D#U01b0 fwd    n/a  at: Kiệt 266 Hoàng Diệu
+  [ 18/30] Ch#U1ee3 C#U1ed3n (Con Market)     fwd    n/a  at: Chợ Cồn
+  [ 19/30] Ch#U1ee3 B#U1eafc M#U1ef9 An       fwd    n/a  at: -
+  [ 20/30] My Son Sanctuary Di s#U1ea3n V#U01 fwd    n/a  at: Bãi Đỗ Xe Khu Di Tích Thánh Đị
+  [ 21/30] M#U00ec Qu#U1ea3ng B#U00e0 Mua     fwd    n/a  at: -
+  [ 22/30] Ch#U00f9a Linh #U1ee8ng (Linh Ung  fwd    n/a  at: -
+  [ 23/30] SKY36                              fwd     22m  at: SKY36 NIGHTCLUB
+  [ 24/30] output                             fwd    n/a  at: cô tâm
+  [ 25/30] H#U1ea3i V#U00e2n Quan (Hai Van Ga fwd    n/a  at: Hải Vân Quan
+  [ 26/30] Ng#U0169 H#U00e0nh S#U01a1n (Marbl fwd    n/a  at: Hard to climb
+  [ 27/30] C#U1ea7u R#U1ed3ng (Dragon Bridge) fwd    n/a  at: -
+  [ 28/30] C#U1ed9ng C#U00e0 Ph#U00ea, B#U1ea fwd    n/a  at: Kon Cofi
+  [ 29/30] TIA Wellness Resort                fwd    101m  at: Tia Wellness Resort
+  [ 30/30] Madame L#U00e2n                    fwd    n/a  at: Đường Trần Quý Cáp
+
+========================================================================
+GROSS - 1 coordinate(s) may not be at their venue
+Check each by hand. Reverse-geocoding the SUPPLIED point is what
+settles it: a motorway or an unrelated office means it is wrong;
+a neighbour on the right street means it is fine.
+
+  The Local Beans
+    supplied      16.0616853, 108.2195515
+    sits on       cô bảy  [shop]
+    venue geocode 295 m away - The Local Beans Cafe, Đường Nguyễn Chí Thanh, Tổ dân phố 40 
+
+UNVERIFIABLE - 23: no automatic verdict, and that is
+not the same as a pass. A towpath, a square and a long street have no
+single point to measure against; read the script and judge by hand.
+    B#U00e3i bi#U1ec3n M#U1ef9 Kh#U00ea (My  venue could not be geocoded
+    B#U1ea3o t#U00e0ng Ngh#U1ec7 thu#U1eadt  venue could not be geocoded
+    B#U1ea3o t#U00e0ng #U0110#U1ed3ng #U0110 venue could not be geocoded
+    Ch#U1ee3 H#U00e0n (Han Market)           venue could not be geocoded
+    Nh#U00e0 th#U1edd Ch#U00ednh t#U00f2a #U venue could not be geocoded
+    C#U1ea7u V#U00e0ng (Golden Bridge)       venue could not be geocoded
+    B#U1ebfp H#U00ean                        venue could not be geocoded
+    H#U1ea3i S#U1ea3n B#U00e9 M#U1eb7n       venue could not be geocoded
+    Th#U00e0nh #U0110i#U1ec7n H#U1ea3i (Dien venue could not be geocoded
+    C#U1ea7u S#U00f4ng H#U00e0n (Han River B venue could not be geocoded
+    Nh#U00e0 h#U00e1t Tu#U1ed3ng Nguy#U1ec5n venue could not be geocoded
+    B#U00e1nh X#U00e8o B#U00e0 D#U01b0#U1ee1 venue could not be geocoded
+    Ch#U1ee3 C#U1ed3n (Con Market)           venue could not be geocoded
+    Ch#U1ee3 B#U1eafc M#U1ef9 An             venue could not be geocoded
+    My Son Sanctuary Di s#U1ea3n V#U0103n ho venue could not be geocoded
+    M#U00ec Qu#U1ea3ng B#U00e0 Mua           venue could not be geocoded
+    Ch#U00f9a Linh #U1ee8ng (Linh Ung Pagoda venue could not be geocoded
+    output                                   venue could not be geocoded
+    H#U1ea3i V#U00e2n Quan (Hai Van Gate)    venue could not be geocoded
+    Ng#U0169 H#U00e0nh S#U01a1n (Marble Moun venue could not be geocoded
+    C#U1ea7u R#U1ed3ng (Dragon Bridge)       venue could not be geocoded
+    C#U1ed9ng C#U00e0 Ph#U00ea, B#U1ea1ch #U venue could not be geocoded
+    Madame L#U00e2n                          venue could not be geocoded
+  (a GROSS verdict needs the geocoder to have found the venue itself;
+   where it did not, the distance is reported and not acted on)
+
+========================================================================
+BIAS - 20/25 north of true position, median +14.4 m, p = 0.0041
+  reference, measured 2026-08-22:
+    old-sourced cities (NYC, London)   24/51   -0.9 m   p = 1.0
+    drop-pipeline cities (BCN, MIL)    41/50  +10.3 m   p = 5.6e-06
+
+  >> SYSTEMATIC NORTHWARD OFFSET STILL PRESENT.
+  >> Upstream has NOT been fixed. Whatever converts a map position
+  >> to lat/lon is applying a constant offset in screen pixels;
+  >> it is small here only because these subjects were framed at
+  >> high zoom. The same fault produces kilometre errors on any
+  >> subject far enough out of town to need zooming out.

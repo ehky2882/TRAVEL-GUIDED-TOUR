@@ -5991,6 +5991,16 @@
       "websiteURL": null
     },
     {
+      "id": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "displayName": "Atlas Studio DAD",
+      "platform": "dozent",
+      "handle": "atlas.dad",
+      "avatarURL": null,
+      "avatarEmoji": "🇻🇳",
+      "bio": "Atlas Studio's Da Nang bureau: a steel dragon that breathes fire at weekends, a bridge the city paid for and that swings open at night, a pair of fibreglass hands holding a path in the clouds, the Cham towers of Mỹ Sơn, and the city's real business, coffee before dawn and noodles with hardly any broth.",
+      "websiteURL": null
+    },
+    {
       "id": "AC52DD77-1381-5650-8B5F-62BC5EF4D2B3",
       "displayName": "TikTok @agathusstudios",
       "platform": "tiktok",
@@ -180853,6 +180863,1431 @@
         "Iconic Landmark",
         "Designed by a Master",
         "Dominique Perrault"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a5c40d5b-c0c2-5c36-b682-5232dcaca545",
+      "createdAt": "2026-12-13",
+      "title": "InterContinental Danang Sun Peninsula Resort",
+      "shortDescription": "Two banyan trees stand either side of the door here, and they were kept on purpose.",
+      "longDescription": "Two banyan trees stand either side of the door here, and they were kept on purpose.\n\nThe resort opened in 2012, and the designer was Bill Bensley. Two of his habits are worth knowing before you go in. The first is black and white, used all over the resort as a nod to yin and yang. The second is trees. He set out to cut down as few as possible, which is why the buildings seem to have been fitted in between them, rather than the other way round.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-intercontinental-sun-peninsula_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-intercontinental-sun-peninsula_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-intercontinental-sun-peninsula_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-intercontinental-sun-peninsula_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-intercontinental-sun-peninsula_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "7e66e288-9d15-5a1e-9bba-0d3d55291142",
+          "order": 0,
+          "title": "InterContinental Danang Sun Peninsula Resort",
+          "caption": "At the lobby entrance, between the two great banyan trees, high on the Son Tra peninsula.",
+          "latitude": 16.120982,
+          "longitude": 108.3062047,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-intercontinental-sun-peninsula.mp3",
+          "audioDurationSeconds": 135,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-intercontinental-sun-peninsula_hero.webp",
+          "transcriptText": "Two banyan trees stand either side of the door here, and they were kept on purpose.\n\nAt the entrance to the lobby of the InterContinental Danang Sun Peninsula Resort, high on the Sơn Trà peninsula, find those two great banyans first. Then turn round. Opposite the entrance is a gate with three doors, a tam quan, the kind you'd find at a Vietnamese temple or palace, where the middle door was kept for the most important person present.\n\nThe resort opened in 2012, and the designer was Bill Bensley. Two of his habits are worth knowing before you go in. The first is black and white, used all over the resort as a nod to yin and yang. The second is trees. He set out to cut down as few as possible, which is why the buildings seem to have been fitted in between them, rather than the other way round.\n\nStep into the lobby and look up. The great curving shape above you is a turtle shell. Look down, and the Tree of Life is set into the floor. Then the reception desks: they're marble, a nod to the Marble Mountains a little way down the coast. And just before the balcony, a round skylight, an oculus, sits over a reflecting pond.\n\nHere's the thing about this place. A lot of resorts try to look like nowhere in particular. Bensley went the other way. The peaked roofs come from Vietnamese temples and grand houses. Upside-down conical hats become the tables at Citron, the restaurant. The carriage of the funicular is shaped like a round basket boat. It's theatre, certainly, but all of it is borrowed from this country.\n\nThat funicular is called the Nam Tram, and it runs eighty metres down the hillside through the resort's four levels, which Bensley named Heaven, Sky, Earth and Sea.\n\nBefore you go, walk out onto the lobby balcony. Bensley wanted every room to look onto what he called the true heart of the resort: the rainforest, the beach and the sea. And keep an eye out for monkeys, carved in stone, some covering their eyes, some their ears, some their mouths. See no evil, hear no evil, speak no evil. Once you start looking, they're everywhere."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 135,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.120982,
+      "centroidLongitude": 108.3062047,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Contemporary",
+        "Viewpoint",
+        "Designed by a Master",
+        "Bill Bensley"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "73962e7a-44ec-5d61-940a-d5dbd3e7fa65",
+      "createdAt": "2026-12-13",
+      "title": "Naman Retreat",
+      "shortDescription": "Everything holding this roof up was growing in the ground not long before it was built.",
+      "longDescription": "Everything holding this roof up was growing in the ground not long before it was built.\n\nThe architects were Vo Trong Nghia Architects, a Vietnamese practice known for building seriously in bamboo, and the bar was finished in 2015. Have a look at the joints. Each frame is a mix of bent and straight poles, and they're held together with nails and rope.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-naman-retreat_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-naman-retreat_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-naman-retreat_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-naman-retreat_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-naman-retreat_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2e694462-ea16-5752-bb7a-ec85682d78e1",
+          "order": 0,
+          "title": "Naman Retreat",
+          "caption": "At the beach bar beside the infinity pool, under the bamboo roof, with the sea beyond.",
+          "latitude": 15.9699527,
+          "longitude": 108.2842913,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-naman-retreat.mp3",
+          "audioDurationSeconds": 133,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-naman-retreat_hero.webp",
+          "transcriptText": "Everything holding this roof up was growing in the ground not long before it was built.\n\nYou want the beach bar at Naman Retreat, on the coast road between Da Nang and Hội An, right beside the infinity pool, with the sea beyond. Stand where you can see up into the roof: a pitched frame of bamboo poles, some straight and some bent, resting on stone walls, with thatch on top. It's open at the sides deliberately, so the breeze can blow straight through.\n\nThe architects were Vo Trong Nghia Architects, a Vietnamese practice known for building seriously in bamboo, and the bar was finished in 2015. Have a look at the joints. Each frame is a mix of bent and straight poles, and they're held together with nails and rope.\n\nThen there's the bamboo itself. Untreated, it rots and gets eaten by insects. Here it was treated on site, in three natural ways: by fire, by soaking, and by smoking.\n\nIf you get the chance, look at the resort's conference hall too, by the same architects in the same year. There they used two kinds of bamboo. Luồng, strong and straight, for the columns, in lengths of up to eight metres. And tầm vông, which bends, for the curves. The hall spans thirteen and a half metres with nothing in the way, under a roof nine and a half metres high.\n\nAnd here's what I find rather lovely. Bamboo is about as ordinary a building material as Vietnam has. When Da Nang's cathedral went up in 1923, more than five thousand bamboo poles went into its scaffolding. What Vo Trong Nghia did was to take that everyday material and ask it to do serious structural work, in a luxury resort, where nobody could mistake it for the cheap option.\n\nBefore you leave, stand under the beach bar roof and look straight up. You can see how each frame was bent and tied by hand, joint by joint. Then compare it with the curving arches of the conference hall. Same material, same architects, and a completely different feel."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 133,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 15.9699527,
+      "centroidLongitude": 108.2842913,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Engineering",
+        "Contemporary",
+        "Designed by a Master",
+        "Vo Trong Nghia Architects"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "ff8f642c-a9ed-578d-af1c-9ded607cb17d",
+      "createdAt": "2026-12-13",
+      "title": "TIA Wellness Resort",
+      "shortDescription": "There are no ordinary rooms here. Only villas, each with its own walled courtyard garden and its own pool.",
+      "longDescription": "There are no ordinary rooms here. Only villas, each with its own walled courtyard garden and its own pool.\n\nIt opened in 2008 as Fusion Maia, and it claims to have brought Vietnam its first spa-inclusive concept. The idea was simple. Treatments aren't an extra you book at the desk. They come with the night: two treatments for every night you stay, eighty minutes in all.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-tia-wellness-resort_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-tia-wellness-resort_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-tia-wellness-resort_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-tia-wellness-resort_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-tia-wellness-resort_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-tia-wellness-resort_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "5f5e10b1-d599-5fc3-b12f-922c9c97cb9b",
+          "order": 0,
+          "title": "TIA Wellness Resort",
+          "caption": "On Võ Nguyên Giáp, the beach road, outside the resort's gate.",
+          "latitude": 16.0315153,
+          "longitude": 108.2543214,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-tia-wellness-resort.mp3",
+          "audioDurationSeconds": 94,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-tia-wellness-resort_hero.webp",
+          "transcriptText": "There are no ordinary rooms here. Only villas, each with its own walled courtyard garden and its own pool.\n\nYou're on Võ Nguyên Giáp, the long beach road south of the city centre, outside TIA Wellness Resort. From the road you won't see very much, and that's rather the point. The resort is laid out as private pool villas around quiet courtyard gardens, running down to the sand.\n\nIt opened in 2008 as Fusion Maia, and it claims to have brought Vietnam its first spa-inclusive concept. The idea was simple. Treatments aren't an extra you book at the desk. They come with the night: two treatments for every night you stay, eighty minutes in all.\n\nHave a think about what that does to a building. If everyone uses the spa every day, it can't be tucked away in a basement. And if the whole point of being here is to switch off, the plan has to put privacy first: a gate, a courtyard, a garden and a pool, all before you reach a door.\n\nSince then it's been rebranded and upgraded as TIA, but the idea underneath hasn't changed. A beach resort that faces inwards, onto its own gardens, as much as out towards the sea.\n\nFrom here the beach road runs north towards Mỹ Khê and south towards the Marble Mountains. If you fancy a walk, cross over to the beach and head south. About three kilometres on, the five limestone hills start to rise to your right."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 94,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0315153,
+      "centroidLongitude": 108.2543214,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Waterfront",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6b508365-67f3-5851-b852-986b0c1ca11f",
+      "createdAt": "2026-12-13",
+      "title": "Hyatt Regency Danang",
+      "shortDescription": "Turn your back on the sea for a moment. The view behind you is the reason this resort is here.",
+      "longDescription": "Turn your back on the sea for a moment. The view behind you is the reason this resort is here.\n\nThe Hyatt opened at the end of October 2011, and it's large: two hundred guest rooms, a hundred and eighty-two residences, and twenty-seven ocean villas, each with its own pool.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hyatt-regency-danang_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hyatt-regency-danang_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hyatt-regency-danang_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ea47b2aa-903a-5c33-bb8f-b8f287994bb7",
+          "order": 0,
+          "title": "Hyatt Regency Danang",
+          "caption": "On the beach in front of the resort, facing inland towards the Marble Mountains.",
+          "latitude": 16.0131999,
+          "longitude": 108.2642301,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-hyatt-regency-danang.mp3",
+          "audioDurationSeconds": 94,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hyatt-regency-danang_hero.webp",
+          "transcriptText": "Turn your back on the sea for a moment. The view behind you is the reason this resort is here.\n\nOn the beach in front of the Hyatt Regency Danang, face inland. The limestone hills rising beyond the resort are the Marble Mountains, about a kilometre to the south. Now turn and look north, up the coast. On a clear day you'll see the long green ridge of the Sơn Trà peninsula closing off the far end of the bay.\n\nThe Hyatt opened at the end of October 2011, and it's large: two hundred guest rooms, a hundred and eighty-two residences, and twenty-seven ocean villas, each with its own pool.\n\nWhen it opened, two details tied it to this particular spot. In the Green House, its all-day restaurant, the stone came from the Marble Mountains behind you. And on the terrace sat a thúng chai, one of the round woven basket boats the fishermen use along this coast.\n\nHere's why that stone is worth noticing. The mountains gave this area its craft for centuries, and the carvers' village at their foot is still there. But quarrying the mountains themselves is now banned, and the carvers bring their stone in from other provinces. So stone from those hills, set into a building, is no longer something anyone can simply go and get.\n\nIf you've got an hour, walk round to the foot of the mountains. Thủy Sơn, the largest of the five, is the one you can climb, and from the top you can look back down on this beach."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 94,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0131999,
+      "centroidLongitude": 108.2642301,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Waterfront",
+        "Viewpoint",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "41eb0792-191d-50eb-86e1-e0a8326599fc",
+      "createdAt": "2026-12-13",
+      "title": "Bếp Hên",
+      "shortDescription": "The person cooking your lunch here is the owner's mother.",
+      "longDescription": "The person cooking your lunch here is the owner's mother.\n\nThe Michelin Guide lists it, and its inspectors point you towards one part of the menu in particular: the section of mum's favourites. Two dishes they name are fried prawns with garlic, and stir-fried morning glory, the hollow-stemmed green you'll find at almost every Vietnamese meal.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-bep-hen_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-bep-hen_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-bep-hen_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-bep-hen_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2e3c6868-6192-544c-bc54-4d5979a8bc54",
+          "order": 0,
+          "title": "Bếp Hên",
+          "caption": "Outside number forty-seven Lê Hồng Phong, in the old centre of Hải Châu.",
+          "latitude": 16.0641326,
+          "longitude": 108.2210361,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-bep-hen.mp3",
+          "audioDurationSeconds": 78,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-bep-hen_hero.webp",
+          "transcriptText": "The person cooking your lunch here is the owner's mother.\n\nNumber forty-seven Lê Hồng Phong, a quiet street in the old centre of Hải Châu. Bếp Hên is a family business, and it has been since 2015. Bếp simply means kitchen. Step inside and you'll find a room done out in a vintage style, taking you back to Vietnam in roughly the nineteen-nineties.\n\nThe Michelin Guide lists it, and its inspectors point you towards one part of the menu in particular: the section of mum's favourites. Two dishes they name are fried prawns with garlic, and stir-fried morning glory, the hollow-stemmed green you'll find at almost every Vietnamese meal.\n\nThe menu itself ranges across the whole country, rather than sticking to the cooking of the centre. That makes it a good first lunch, if you've only just arrived.\n\nAnd here's what I like about it. A great many restaurants now dress themselves up as an old Vietnamese family home. This one actually is a family kitchen, with a mother at the stove. The vintage room is the setting. The family is the point.\n\nIt's busy, and there's no booking through Michelin, so ring ahead if you can. And if you'd like a coffee afterwards, the Local Beans roastery is about five minutes' walk away, on Phan Châu Trinh."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 78,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0641326,
+      "centroidLongitude": 108.2210361,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "137ab68d-b6b5-55c6-8991-723194a5c20e",
+      "createdAt": "2026-12-13",
+      "title": "Bánh Xèo Bà Dưỡng",
+      "shortDescription": "To find one of the best-loved pancakes in Da Nang, you have to walk to the very end of an alley.",
+      "longDescription": "To find one of the best-loved pancakes in Da Nang, you have to walk to the very end of an alley.\n\nThe dish is bánh xèo, a crisp rice pancake. The batter is made from Quảng Nam rice, soaked for about four hours, ground, and coloured yellow with turmeric. It's cooked over charcoal rather than gas, and filled with shrimp, meat and bean sprouts. Pancakes are made to order, so they arrive hot.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-banh-xeo-ba-duong_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-banh-xeo-ba-duong_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-banh-xeo-ba-duong_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-banh-xeo-ba-duong_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-banh-xeo-ba-duong_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "7169b174-2c74-5081-ba8d-bf55966bc1a9",
+          "order": 0,
+          "title": "Bánh Xèo Bà Dưỡng",
+          "caption": "At the end of the alley at 280 Hoàng Diệu, among the plain tables.",
+          "latitude": 16.0590731,
+          "longitude": 108.2161553,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-banh-xeo-ba-duong.mp3",
+          "audioDurationSeconds": 96,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-banh-xeo-ba-duong_hero.webp",
+          "transcriptText": "To find one of the best-loved pancakes in Da Nang, you have to walk to the very end of an alley.\n\nOn Hoàng Diệu Street, look for the alley at number two hundred and eighty, and follow it until it stops. That's Bà Dưỡng: plain tables, about twenty of them, and nearly always full. It began as a small street stall, and the name has been known here for more than thirty years.\n\nThe dish is bánh xèo, a crisp rice pancake. The batter is made from Quảng Nam rice, soaked for about four hours, ground, and coloured yellow with turmeric. It's cooked over charcoal rather than gas, and filled with shrimp, meat and bean sprouts. Pancakes are made to order, so they arrive hot.\n\nYou don't eat it with a knife and fork. You take a sheet of rice paper, lay in a piece of pancake and a few leaves from the great plate of herbs and greens on the table, roll it up, and dip. Order nem lụi as well, minced pork grilled on skewers, and roll those the same way.\n\nThen there's the sauce, which is honestly why people come. It's thick and dark, made from liver pâté, peanuts and sesame. One food writer called it, without much exaggeration, a sauce that makes everything taste good.\n\nSome regulars will tell you it isn't what it used to be. Others, like that writer, keep coming back regardless. The only way to settle it is to sit down, so if every table's taken, wait. They turn over quickly."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 96,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0590731,
+      "centroidLongitude": 108.2161553,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7a6572da-1159-5b55-a2da-a7e5c0aa3e38",
+      "createdAt": "2026-12-13",
+      "title": "Mì Quảng Bà Mua",
+      "shortDescription": "Most noodle soups arrive swimming in broth. This one barely has any.",
+      "longDescription": "Most noodle soups arrive swimming in broth. This one barely has any.\n\nMì Quảng is the noodle dish of this region, and it takes its name from Quảng Nam. Where exactly it began is honestly unclear. It simply grew up here, between Hội An and Da Nang. Chewy rice noodles sit under just a ladle of rich broth, more sauce than soup, with herbs, chilli and lime alongside, and a big toasted rice cracker to break over the top.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-mi-quang-ba-mua_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-mi-quang-ba-mua_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-mi-quang-ba-mua_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "01c16bd0-76b3-5483-b914-7522c163b3a0",
+          "order": 0,
+          "title": "Mì Quảng Bà Mua",
+          "caption": "On Trần Bình Trọng, outside numbers nineteen to twenty-one.",
+          "latitude": 16.0661851,
+          "longitude": 108.2191917,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-mi-quang-ba-mua.mp3",
+          "audioDurationSeconds": 102,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-mi-quang-ba-mua_hero.webp",
+          "transcriptText": "Most noodle soups arrive swimming in broth. This one barely has any.\n\nTrần Bình Trọng is a short street in the old centre, and Mì Quảng Bà Mua is at numbers nineteen to twenty-one. It's one of a whole family of Bà Mua shops around Da Nang and the old province of Quảng Nam, which tells you how far the name has travelled.\n\nMì Quảng is the noodle dish of this region, and it takes its name from Quảng Nam. Where exactly it began is honestly unclear. It simply grew up here, between Hội An and Da Nang. Chewy rice noodles sit under just a ladle of rich broth, more sauce than soup, with herbs, chilli and lime alongside, and a big toasted rice cracker to break over the top.\n\nHave a look at the menu and you'll see the combinations: pork, shrimp, chicken, beef, egg. The Vietnam Airlines food guide picks out one more as Bà Mua's speciality: frog. Its cook, the guide says, has more than forty years at the stove.\n\nHere's the thing about mì Quảng. Visitors come to Vietnam expecting phở, the great northern soup. In the centre, this is what people actually eat for breakfast and lunch, and it's a completely different idea: less a soup than a dressed bowl of noodles.\n\nIf you're eating your way round the city, keep this bowl in mind when you get to Chợ Cồn, the big market a few streets west. Mì Quảng turns up there too, at a stall rather than a table. Try both, and make up your own mind."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 102,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0661851,
+      "centroidLongitude": 108.2191917,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "9043d3c1-6560-5525-bf5f-ef55c46aea76",
+      "createdAt": "2026-12-13",
+      "title": "Hải Sản Bé Mặn",
+      "shortDescription": "Here you don't order from the menu so much as from the tanks.",
+      "longDescription": "Here you don't order from the menu so much as from the tanks.\n\nThis is how it works. You walk along the tanks, point at what you'd like, and then say how it should be cooked: grilled, stir-fried, or steamed. Then you sit down and wait for it.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-san-be-man_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-san-be-man_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-san-be-man_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-san-be-man_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-san-be-man_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "cdf42b01-b139-5f07-9086-75986ea41c58",
+          "order": 0,
+          "title": "Hải Sản Bé Mặn",
+          "caption": "On Võ Nguyên Giáp, the beach road, among the seafood tanks, with the sea across the street.",
+          "latitude": 16.082286,
+          "longitude": 108.2474187,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-hai-san-be-man.mp3",
+          "audioDurationSeconds": 79,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-san-be-man_hero.webp",
+          "transcriptText": "Here you don't order from the menu so much as from the tanks.\n\nBé Mặn is on Võ Nguyên Giáp, the beach road on the Sơn Trà side of the river, with the sea just across the street. Hải sản means seafood, and the moment you walk in you'll see the rows of tanks: fish, shellfish and crabs, all still alive.\n\nThis is how it works. You walk along the tanks, point at what you'd like, and then say how it should be cooked: grilled, stir-fried, or steamed. Then you sit down and wait for it.\n\nThe Michelin Guide lists the place, and it recommends one dish in particular: squid, steamed with ginger. The restaurant's own favourite picture is of grilled oysters dressed with spring-onion oil, which is about as Da Nang as seafood gets.\n\nWhat I like about a place like this is where it puts the decision. A fine-dining kitchen chooses for you. Here, the menu is whatever's swimming in front of you, and the cooking is your call. It's the oldest way of eating on this coast, with the fishing boats a stroll away.\n\nWhen you've finished, cross the road to the beach and look north. That long green ridge ahead of you is the Sơn Trà peninsula. Follow the coast road round it and you'll reach the great white statue at Linh Ứng pagoda."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 79,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.082286,
+      "centroidLongitude": 108.2474187,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Maritime",
+        "Waterfront"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "61870688-3428-5639-b672-419d53f9db3d",
+      "createdAt": "2026-12-13",
+      "title": "Madame Lân",
+      "shortDescription": "One family story, and several hundred dishes from right across Vietnam.",
+      "longDescription": "One family story, and several hundred dishes from right across Vietnam.\n\nThe name comes from a person, or at least from a story. The restaurant tells it as a family meal centred on a mother, Mẹ Lân, and the idea behind the whole place is what it calls trọn vẹn: wholeness. Everyone at one table, with a little of everything.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-madame-lan_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-madame-lan_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-madame-lan_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-madame-lan_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "01542075-39c7-5ab9-b034-0411dddc094a",
+          "order": 0,
+          "title": "Madame Lân",
+          "caption": "At number four Bạch Đằng, on the bank of the Hàn River.",
+          "latitude": 16.0815815,
+          "longitude": 108.2232743,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-madame-lan.mp3",
+          "audioDurationSeconds": 101,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-madame-lan_hero.webp",
+          "transcriptText": "One family story, and several hundred dishes from right across Vietnam.\n\nMadame Lân is at number four Bạch Đằng, on the bank of the Hàn River, towards the northern end of the riverside road. It opened in 2012. The building is large, set among greenery, and the restaurant describes it as a meeting of old and new architecture.\n\nThe name comes from a person, or at least from a story. The restaurant tells it as a family meal centred on a mother, Mẹ Lân, and the idea behind the whole place is what it calls trọn vẹn: wholeness. Everyone at one table, with a little of everything.\n\nThat's why the menu is so long. It runs to hundreds of dishes from all the regions of the country, the traditional sitting beside the modern. You could, in one sitting, eat your way from north to south.\n\nHere's the thing. For a visitor, Vietnamese food can feel like a hundred separate addresses, one dish to each shop: noodles on this street, pancakes down that alley, seafood on the beach. A place like this does the opposite, and puts the whole country on one table. That's not how most people here eat from day to day. But it's a very good way of finding out what you'd like to go looking for afterwards.\n\nIt opens at half past six in the morning, so it works for breakfast. Afterwards, walk south along Bạch Đằng, with the river on your left. In about a quarter of an hour you'll reach the Hàn River Bridge, the one that swings open at night."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 101,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0815815,
+      "centroidLongitude": 108.2232743,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Waterfront"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "32a6d680-0f16-513d-ae11-4d5a0486f4ab",
+      "createdAt": "2026-12-13",
+      "title": "XLIII Specialty Coffee",
+      "shortDescription": "In Da Nang, the number forty-three is on the front of every local car.",
+      "longDescription": "In Da Nang, the number forty-three is on the front of every local car.\n\nThe building is by a Da Nang practice, 85 Architecture, in double clay brick, steel and glass. Have a look at how you get in. There's a koi pond, and the way through it is a concrete walkway, straight across the water. Inside there are sunken stone booths, a tree that grows up to the floor above, and a roof that's been compared to a bird's wing.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-xliii-specialty-coffee_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-xliii-specialty-coffee_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-xliii-specialty-coffee_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-xliii-specialty-coffee_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-xliii-specialty-coffee_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "0295d9a6-f41e-565f-8c94-8a2807ecdd2c",
+          "order": 0,
+          "title": "XLIII Specialty Coffee",
+          "caption": "On Ngô Thì Sĩ, at the edge of the koi pond in front of the brick-and-glass roastery.",
+          "latitude": 16.048314,
+          "longitude": 108.2460018,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-xliii-specialty-coffee.mp3",
+          "audioDurationSeconds": 103,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-xliii-specialty-coffee_hero.webp",
+          "transcriptText": "In Da Nang, the number forty-three is on the front of every local car.\n\nOn Ngô Thì Sĩ, a few streets back from the beach, look for a building of brick, steel and glass with a pond in front of it. This opened in 2019 as 43 Factory Coffee Roaster, and it has since been renamed XLIII, which is forty-three in Roman numerals. Forty-three is the code on Da Nang's number plates. The name is a quiet bit of civic pride from its co-founder, Lê Đắc Thành, who was born and raised here.\n\nThe building is by a Da Nang practice, 85 Architecture, in double clay brick, steel and glass. Have a look at how you get in. There's a koi pond, and the way through it is a concrete walkway, straight across the water. Inside there are sunken stone booths, a tree that grows up to the floor above, and a roof that's been compared to a bird's wing.\n\nThen the coffee. This is a specialty roaster, and it only uses arabica, imported from individual farms abroad and traced lot by lot. It roasts light, on purpose, to let the character of each bean come through, rather than burning it into the dark, strong flavour much of the city grew up on.\n\nAnd that's rather the point. Da Nang drinks coffee from before dawn till late at night. This place takes that habit, and pours it the way the rest of the specialty world does.\n\nBefore you go in, stand at the edge of the pond and look at the building's reflection. And if you'd like a contrast afterwards, Chợ Bắc Mỹ An, the neighbourhood market, is about ten minutes' walk away, at its liveliest in the afternoon."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 103,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.048314,
+      "centroidLongitude": 108.2460018,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Architecture",
+        "Contemporary",
+        "Designed by a Master",
+        "85 Architecture"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2133f3c2-db4e-5395-adce-14003107a729",
+      "createdAt": "2026-12-13",
+      "title": "The Local Beans",
+      "shortDescription": "In Da Nang, people don't just have a coffee in the morning. They have one before dawn, another mid-morning, another after lunch, and quite often…",
+      "longDescription": "In Da Nang, people don't just have a coffee in the morning. They have one before dawn, another mid-morning, another after lunch, and quite often one more very late at night.\n\nThe Local Beans started in 2013 at a single address, number seventy-two Lê Đình Dương, and grew from there. Its stated aim is to look after a good local habit, using beans from growing regions right across Vietnam, and here they roast them as well as pour them. At the tables, you'll usually find people with laptops, because this branch doubles as a co-working space.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-the-local-beans_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-the-local-beans_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-the-local-beans_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-the-local-beans_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "7cc62616-db29-5dfd-bd08-09130f45c12e",
+          "order": 0,
+          "title": "The Local Beans",
+          "caption": "On Phan Châu Trinh, outside the roastery café at numbers 186 to 190.",
+          "latitude": 16.0616853,
+          "longitude": 108.2195515,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-the-local-beans.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-the-local-beans_hero.webp",
+          "transcriptText": "In Da Nang, people don't just have a coffee in the morning. They have one before dawn, another mid-morning, another after lunch, and quite often one more very late at night.\n\nThat isn't my observation. It's how the Local Beans describes its own city. You're on Phan Châu Trinh, in Hải Châu, outside the chain's roastery café. It's a wide one, taking up three street numbers, one eighty-six to one ninety, with tables out front and a good deal of bare concrete inside.\n\nThe Local Beans started in 2013 at a single address, number seventy-two Lê Đình Dương, and grew from there. Its stated aim is to look after a good local habit, using beans from growing regions right across Vietnam, and here they roast them as well as pour them. At the tables, you'll usually find people with laptops, because this branch doubles as a co-working space.\n\nIf you're ordering, the phin is the one to have: the little metal filter that sits on top of the glass and drips, slowly, while you wait. Pandan coffee is the local twist.\n\nAnd they put the habit rather nicely. There's an old Vietnamese saying that a piece of betel is how a conversation begins. In Da Nang, they say, it isn't betel. It's a cup of coffee. And when somebody says cà phê đi, let's go for coffee, it's a greeting as much as an invitation.\n\nFrom here, walk north up Phan Châu Trinh to number one fifty-five, the home of tuồng, central Vietnam's classical opera. And if you find yourself saying cà phê đi to someone before you leave the city, you'll know exactly where you picked it up."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0616853,
+      "centroidLongitude": 108.2195515,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "78d1e966-794c-5785-9893-63b5b79dde4e",
+      "createdAt": "2026-12-13",
+      "title": "Cộng Cà Phê, Bạch Đằng",
+      "shortDescription": "Olive-green walls, military surplus, and the feel of a canteen from forty years ago. All of it is deliberate.",
+      "longDescription": "Olive-green walls, military surplus, and the feel of a canteen from forty years ago. All of it is deliberate.\n\nCộng began in 2007 in Hanoi, on Triệu Việt Vương Street, and its founder was Linh Dung, a former singer. The look is borrowed from what Vietnamese call the subsidy period, the nineteen-seventies and eighties, and it's done with a wink: olive-green walls and army memorabilia.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cong-ca-phe-bach-dang_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cong-ca-phe-bach-dang_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cong-ca-phe-bach-dang_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cong-ca-phe-bach-dang_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cong-ca-phe-bach-dang_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "6601887f-13d2-55e6-b1d6-306884b1c545",
+          "order": 0,
+          "title": "Cộng Cà Phê, Bạch Đằng",
+          "caption": "On Bạch Đằng, the riverside road, outside the army-green café front.",
+          "latitude": 16.0692754,
+          "longitude": 108.2248874,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-cong-ca-phe-bach-dang.mp3",
+          "audioDurationSeconds": 96,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cong-ca-phe-bach-dang_hero.webp",
+          "transcriptText": "Olive-green walls, military surplus, and the feel of a canteen from forty years ago. All of it is deliberate.\n\nOn Bạch Đằng, the riverside road, find the Cộng Cà Phê with its army-green front. Face the river, then look left, to the north. A few hundred metres away you'll see the Hàn River Bridge.\n\nCộng began in 2007 in Hanoi, on Triệu Việt Vương Street, and its founder was Linh Dung, a former singer. The look is borrowed from what Vietnamese call the subsidy period, the nineteen-seventies and eighties, and it's done with a wink: olive-green walls and army memorabilia.\n\nThat nostalgia has travelled a very long way. There are now more than a hundred Cộng cafés across three continents, with the first in North America opening in Toronto in 2023, and the first in Europe in Paris in 2025.\n\nThe coffee is Vietnamese style, made with condensed milk or with coconut milk. If you've never had coconut coffee, that's the one to try here.\n\nHere's what I find interesting about it. For many people who lived through them, those were not easy years. Their grandchildren have turned them into a style, and then exported it. You can read that as kitsch, or as a country comfortable enough to look back with a smile. It's probably a bit of both.\n\nWhen you've finished, walk north along the river to the western ramp of the Hàn River Bridge. There's a plaque there, listing what was donated to build it."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 96,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0692754,
+      "centroidLongitude": 108.2248874,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Waterfront"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "8359501b-0470-5bbd-aad2-87a3ba71cf84",
+      "createdAt": "2026-12-13",
+      "title": "SKY36",
+      "shortDescription": "From up here, Da Nang stops being a list of places and turns into a map.",
+      "longDescription": "From up here, Da Nang stops being a list of places and turns into a map.\n\nStart with the river itself, the Hàn, flowing north into the bay off to your left. Now count the bridges. Nearest, just down to your right, is the Hàn River Bridge, the swing bridge, opened in 2000. Further south, look for the Dragon Bridge. And far to your left, where the river meets the bay, the long suspension bridge at Thuận Phước, nearly two kilometres from end to end.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-sky36_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-sky36_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-sky36_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "1531fb0a-1a2e-53fc-bf01-28599cf09da9",
+          "order": 0,
+          "title": "SKY36",
+          "caption": "At the top of the Novotel tower on Bạch Đằng, at the east-facing edge above the river.",
+          "latitude": 16.0774124,
+          "longitude": 108.2237707,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-sky36.mp3",
+          "audioDurationSeconds": 94,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-sky36_hero.webp",
+          "transcriptText": "From up here, Da Nang stops being a list of places and turns into a map.\n\nYou're at SKY36, at the top of the Novotel tower on Bạch Đằng, spread over the thirty-fifth, thirty-sixth and thirty-seventh floors. It calls itself the highest skybar in Da Nang. Find a place at the edge facing east, over the river.\n\nStart with the river itself, the Hàn, flowing north into the bay off to your left. Now count the bridges. Nearest, just down to your right, is the Hàn River Bridge, the swing bridge, opened in 2000. Further south, look for the Dragon Bridge. And far to your left, where the river meets the bay, the long suspension bridge at Thuận Phước, nearly two kilometres from end to end.\n\nAcross the water lies the Sơn Trà side of the city, and beyond it Mỹ Khê, a beach that runs for about ten kilometres down the coast. Away to the north-east is the dark ridge of the Sơn Trà peninsula, where a white statue of the bodhisattva of mercy stands sixty-seven metres tall.\n\nAnd here's the thing worth noticing. Those three bridges opened in 2000, 2009 and 2013. The crossings that tie this city together are, almost all of them, younger than most of the people drinking up here.\n\nThe bar opens at six in the evening. If you're here at a weekend, stay on, keep your eyes on the Dragon Bridge, and you'll see it breathe fire."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 94,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0774124,
+      "centroidLongitude": 108.2237707,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Tower",
+        "Viewpoint",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a731ff65-9808-55fe-94e6-3577bff0d5cb",
+      "createdAt": "2026-12-13",
+      "title": "Han Market | Chợ Hàn",
+      "shortDescription": "In the seventeenth century, a route map of this coast told travellers where to stop and eat. Right here.",
+      "longDescription": "In the seventeenth century, a route map of this coast told travellers where to stop and eat. Right here.\n\nA seventeenth-century route map of the country describes the road south from the Hải Vân Pass as a list of stops, which runs, roughly: eat at Hải Vân, stay the night, eat at Hàn Market, stay again, eat at the storehouse in Hội An. And a temple stele carved in 1657 records that the local commune came into being at the same time as this market. So the market is older than almost everything around it.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-han_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-han_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-han_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "1c82a568-c7c2-5356-99bf-1fb7afa3769f",
+          "order": 0,
+          "title": "Han Market | Chợ Hàn",
+          "caption": "On the Bạch Đằng side of the market, the river at your back.",
+          "latitude": 16.0685682,
+          "longitude": 108.2242205,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-cho-han.mp3",
+          "audioDurationSeconds": 122,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-han_hero.webp",
+          "transcriptText": "In the seventeenth century, a route map of this coast told travellers where to stop and eat. Right here.\n\nThis is Chợ Hàn, the Hàn Market, filling the block between Trần Phú, Bạch Đằng, Hùng Vương and Nguyễn Thái Học streets, a short walk from the Hàn River Bridge. Stand on the Bạch Đằng side for a moment, with the river behind you, and face the market.\n\nA seventeenth-century route map of the country describes the road south from the Hải Vân Pass as a list of stops, which runs, roughly: eat at Hải Vân, stay the night, eat at Hàn Market, stay again, eat at the storehouse in Hội An. And a temple stele carved in 1657 records that the local commune came into being at the same time as this market. So the market is older than almost everything around it.\n\nMuch later, when Da Nang, then called Tourane, became a French concession at the end of the nineteenth century, the French rebuilt the market solidly, with stalls and kiosks. They even gave it a little railway station of its own, to carry goods to the main line. The building in front of you is from 1990, two floors, with the stalls laid out by trade.\n\nInside, look for the food that Da Nang is known for: fish sauce, dried fish, and local dried goods. And look for the fabric. This market is famous for áo dài, the long Vietnamese tunic, which tailors here will sew by hand and have ready for you within the hour.\n\nWhat I love about Chợ Hàn is that the building is fairly ordinary, and the institution isn't. The walls have been rebuilt more than once. The habit of stopping here to eat and trade has lasted for centuries.\n\nBefore you leave, buy a bottle of fish sauce or a bag of dried squid, and you'll be doing just what that seventeenth-century traveller was told to do. Then head south along Trần Phú. The cathedral is a couple of minutes' walk away."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 122,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0685682,
+      "centroidLongitude": 108.2242205,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Market",
+        "Commerce",
+        "Food",
+        "History",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "00730781-3ca7-5038-be31-62adc7e5bbec",
+      "createdAt": "2026-12-13",
+      "title": "Con Market | Chợ Cồn",
+      "shortDescription": "This market is named after the ground it was built on, which was a sand dune.",
+      "longDescription": "This market is named after the ground it was built on, which was a sand dune.\n\nCồn means a mound, or a dune. The first stalls here stood on a sandy rise among reeds and little creeks, and they were simple bamboo huts. People called it the market on the dune, and by the nineteen-forties the name was fixed.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-con_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-con_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-con_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-con_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e5db2af7-e32a-5c83-b891-6711ee48390a",
+          "order": 0,
+          "title": "Con Market | Chợ Cồn",
+          "caption": "Where Hùng Vương meets Ông Ích Khiêm, facing the cluster of market buildings.",
+          "latitude": 16.0680143,
+          "longitude": 108.2144942,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-cho-con.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-con_hero.webp",
+          "transcriptText": "This market is named after the ground it was built on, which was a sand dune.\n\nWhere Hùng Vương meets Ông Ích Khiêm, in Hải Châu, look for the cluster of market buildings. Chợ Cồn is one of the largest markets in Da Nang, and it's not one building but several: a three-storey block, two two-storey ones, and six single-storey halls.\n\nCồn means a mound, or a dune. The first stalls here stood on a sandy rise among reeds and little creeks, and they were simple bamboo huts. People called it the market on the dune, and by the nineteen-forties the name was fixed.\n\nIn 1984 the market was rebuilt in three storeys and officially renamed the Da Nang Commercial Centre. In 2012, at the residents' request, the city council gave it its old name back.\n\nNow, the real reason to come is to eat. There's a tidy indoor food court and an outdoor street-food area. Inside, look for bánh bèo, the little water-fern cakes; bánh căn, mini pancakes; snails; and mì Quảng, the region's noodles. Outside, there's bánh canh, a thick noodle soup, a sweet banana tapioca pudding, and grilled dried squid.\n\nI've always rather liked the story of the name. A city builds a commercial centre and gives it a proper official title. The people carry on calling it after a sand dune. And, nearly thirty years later, the city gives in.\n\nOn your way out, wander through the dried goods: squid, shrimp, fish and all kinds of fermented sauces. It's where a lot of people buy the flavours of Da Nang to take home."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0680143,
+      "centroidLongitude": 108.2144942,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Market",
+        "Food",
+        "Commerce",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "64e7ae8a-b21f-50eb-90d7-db256e03a6f6",
+      "createdAt": "2026-12-13",
+      "title": "Non Nuoc Stone Carving Village | Làng đá mỹ nghệ Non Nước",
+      "shortDescription": "Every workshop on this road traces its craft back to one man who came here from the north.",
+      "longDescription": "Every workshop on this road traces its craft back to one man who came here from the north.\n\nThe craft is said to have been brought here by Huỳnh Bá Quát, a stonemason from Thanh Hóa province, far to the north, who settled here. Exactly when depends on whom you ask. The city's tourism office says the seventeenth century. A newspaper report in 2014 said the late eighteenth. Either way, the skill has been handed down for generations, traditionally from father to son, and taught by hand.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-non-nuoc-stone-village_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-non-nuoc-stone-village_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-non-nuoc-stone-village_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c3539b2b-2070-5d12-8e93-5e33e4dba641",
+          "order": 0,
+          "title": "Non Nuoc Stone Carving Village | Làng đá mỹ nghệ Non Nước",
+          "caption": "On the road of carving workshops at the foot of the Marble Mountains.",
+          "latitude": 16.00308,
+          "longitude": 108.2612046,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-non-nuoc-stone-village.mp3",
+          "audioDurationSeconds": 115,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-non-nuoc-stone-village_hero.webp",
+          "transcriptText": "Every workshop on this road traces its craft back to one man who came here from the north.\n\nYou're at the foot of the Marble Mountains, in Non Nước, the stone carving village. Look along the road: workshop after workshop, with finished pieces standing out the front, from teacups to life-size statues.\n\nThe craft is said to have been brought here by Huỳnh Bá Quát, a stonemason from Thanh Hóa province, far to the north, who settled here. Exactly when depends on whom you ask. The city's tourism office says the seventeenth century. A newspaper report in 2014 said the late eighteenth. Either way, the skill has been handed down for generations, traditionally from father to son, and taught by hand.\n\nHave a look at what's on display, and you'll see three broad kinds of work. Things for everyday life: teapots, bowls, vases and column bases. Things for faith: Buddhas and Arhats, the Virgin Mary and the Infant Jesus, quite often side by side. And a speciality of this coast, reproductions of Cham sculpture: Shiva and Ganesha, dancing maidens, the sacred bull and the sacred bird. Between them, the village turns out more than eighty thousand pieces a year.\n\nHere's the twist. For centuries, the mountains above you supplied the stone. Today, quarrying them is banned. The stone you see now is brought in: white from Nghệ An, black from Ninh Bình, sandstone from Quảng Nam.\n\nIn 2014 the village was added to Vietnam's national list of intangible cultural heritage, as a traditional craft. So if you'd like to see the heritage rather than the shop, look for a workshop where somebody is actually carving, and ask whether you might watch for a minute."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 115,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.00308,
+      "centroidLongitude": 108.2612046,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "District",
+        "Art",
+        "Commerce",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "d70ab8e3-357e-5d25-9da9-510ad95d3e9a",
+      "createdAt": "2026-12-13",
+      "title": "Bac My An Market | Chợ Bắc Mỹ An",
+      "shortDescription": "This market has fed generations of economics students, and that's the best recommendation a food market can get.",
+      "longDescription": "This market has fed generations of economics students, and that's the best recommendation a food market can get.\n\nIt's not one of the big tourist markets like Hàn or Cồn. It's a neighbourhood market, and it runs on a neighbourhood's clock. From early morning until about eleven it's fresh food, vegetables, and breakfast, things like fish-cake noodles and mì Quảng. Then it goes quiet. Somewhere around two in the afternoon, the snack stalls wake up, and from then until about half past five is the time to come.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-bac-my-an_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-bac-my-an_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "5ee23e83-5a80-52e7-8306-3756ef41c0cf",
+          "order": 0,
+          "title": "Bac My An Market | Chợ Bắc Mỹ An",
+          "caption": "At number twenty-five Nguyễn Bá Lân, a few streets back from Mỹ Khê beach.",
+          "latitude": 16.0418164,
+          "longitude": 108.2421947,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-cho-bac-my-an.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-cho-bac-my-an_hero.webp",
+          "transcriptText": "This market has fed generations of economics students, and that's the best recommendation a food market can get.\n\nYou're at Chợ Bắc Mỹ An, number twenty-five Nguyễn Bá Lân, a few streets back from Mỹ Khê beach. Right next door is the Da Nang University of Economics, and for years this market has been, as one guide puts it, the students' second kitchen.\n\nIt's not one of the big tourist markets like Hàn or Cồn. It's a neighbourhood market, and it runs on a neighbourhood's clock. From early morning until about eleven it's fresh food, vegetables, and breakfast, things like fish-cake noodles and mì Quảng. Then it goes quiet. Somewhere around two in the afternoon, the snack stalls wake up, and from then until about half past five is the time to come.\n\nSo what do you eat? Start with kem bơ: avocado, blended by hand into something halfway between ice cream and a milkshake, rich and not too sweet. Then ốc hút, snails you suck out of the shell. And if you're properly hungry, bún mắm nêm: rice noodles with roast pork and beef sausage, green jackfruit, peanuts and herbs, under a fermented anchovy sauce sharpened with pineapple, garlic and chilli.\n\nHere's what I like about it. Nobody designed this for visitors. It's where people who live here come to eat cheaply, between lectures or after work. You're very welcome, but you're a guest in somebody else's afternoon.\n\nFrom about four o'clock, look out by the motorbike parking for the cart selling bánh bột lọc, little translucent tapioca dumplings, sold by the boxful. Get there before six, mind. After that, the best stalls start to sell out."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0418164,
+      "centroidLongitude": 108.2421947,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Market",
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "fe760413-579e-5ef1-a220-db09d5ceb187",
+      "createdAt": "2026-12-13",
+      "title": "Museum of Cham Sculpture | Bảo tàng Điêu khắc Chăm Đà Nẵng",
+      "shortDescription": "Before there was a museum here, there was simply a garden full of statues, and nowhere to put them.",
+      "longDescription": "Before there was a museum here, there was simply a garden full of statues, and nowhere to put them.\n\nFor twenty years before it was built, French scholars of the École française d'Extrême-Orient had been bringing Cham sculpture here from ruined temples across the region, and leaving it in the garden. In 1902 the archaeologist Henri Parmentier proposed a proper museum. Work began in 1915, and it opened in 1919 as the Musée de Tourane, with a little over a hundred and sixty pieces.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-museum-of-cham-sculpture_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-museum-of-cham-sculpture_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-museum-of-cham-sculpture_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-museum-of-cham-sculpture_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "79fe7b79-3b39-5809-b8e4-b1cb7aafc1fb",
+          "order": 0,
+          "title": "Museum of Cham Sculpture | Bảo tàng Điêu khắc Chăm Đà Nẵng",
+          "caption": "Facing the old museum building with the pointed roofs, above the Hàn River.",
+          "latitude": 16.0604863,
+          "longitude": 108.2232784,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-museum-of-cham-sculpture.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-museum-of-cham-sculpture_hero.webp",
+          "transcriptText": "Before there was a museum here, there was simply a garden full of statues, and nowhere to put them.\n\nYou're at the Museum of Cham Sculpture, on a low rise above the Hàn River, a few minutes' walk from the western end of the Dragon Bridge. Stand back far enough to take in the old building at the front: pale walls, tall pointed roofs, and long galleries open to the daylight.\n\nFor twenty years before it was built, French scholars of the École française d'Extrême-Orient had been bringing Cham sculpture here from ruined temples across the region, and leaving it in the garden. In 1902 the archaeologist Henri Parmentier proposed a proper museum. Work began in 1915, and it opened in 1919 as the Musée de Tourane, with a little over a hundred and sixty pieces.\n\nHave a look at the building itself. The architects, Delaval and Auclair, took European lines and dressed them with motifs from Cham temple towers. Those pointed roofs are the giveaway. It's a colonial building, certainly, but one designed to look as though it belonged to the things it was built to hold.\n\nInside, Parmentier arranged the collection by where each piece was found, and that's worth knowing as you walk round. Each room is, in effect, a different place: Mỹ Sơn, Trà Kiệu, Đồng Dương. It's the largest collection of Cham sculpture anywhere.\n\nLook out for the national treasures. The museum holds twelve, among them an altar from Mỹ Sơn and a figure of Durga. And take a moment in the 2002 annex too. It gives you a sense of just how much there was to house."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0604863,
+      "centroidLongitude": 108.2232784,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Museum",
+        "Art",
+        "History",
+        "Colonial",
+        "Designed by a Master",
+        "Delaval & Auclair"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c28f1fff-0297-518d-befe-4cd8bf63aecd",
+      "createdAt": "2026-12-13",
+      "title": "Da Nang Cathedral | Nhà thờ Chính tòa Đà Nẵng",
+      "shortDescription": "Look right to the top of the spire. That bird up there is not the French cockerel.",
+      "longDescription": "Look right to the top of the spire. That bird up there is not the French cockerel.\n\nThe parish priest, Father Louis Vallet, sketched the design himself. Work began in February 1923, and the church was consecrated in September 1924. Who actually built it is the more interesting story. Contractors came and went, until three brothers named Võ, from the woodworking village of Kim Bồng near Hội An, took it on, for twenty thousand đồng. At times there were three hundred people on site, and more than five thousand bamboo poles holding up the scaffolding.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-da-nang-cathedral_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-da-nang-cathedral_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-da-nang-cathedral_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "9896896a-208c-5cbe-a37d-1741084a729a",
+          "order": 0,
+          "title": "Da Nang Cathedral | Nhà thờ Chính tòa Đà Nẵng",
+          "caption": "On Trần Phú, outside number 156, in front of the main door and its two statues.",
+          "latitude": 16.0668631,
+          "longitude": 108.2232088,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-da-nang-cathedral.mp3",
+          "audioDurationSeconds": 110,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-da-nang-cathedral_hero.webp",
+          "transcriptText": "Look right to the top of the spire. That bird up there is not the French cockerel.\n\nYou're on Trần Phú, outside number one hundred and fifty-six, in front of Da Nang Cathedral. In front of the main door stand two statues, Saint Peter and Saint Paul. Now let your eye climb the bell tower, past the pointed Gothic windows, all the way to the lightning rod at the very top. On it sits a grey metal bird. That's why everyone in Da Nang calls this Nhà thờ Con Gà: the Rooster Church.\n\nThe parish priest, Father Louis Vallet, sketched the design himself. Work began in February 1923, and the church was consecrated in September 1924. Who actually built it is the more interesting story. Contractors came and went, until three brothers named Võ, from the woodworking village of Kim Bồng near Hội An, took it on, for twenty thousand đồng. At times there were three hundred people on site, and more than five thousand bamboo poles holding up the scaffolding.\n\nNow, back to that bird. It's a weathervane, hollow and light, so it can turn with the wind. People here once said you could read the weather from it. And the parish is quite clear about what it means. Not the Gallic cockerel of France, but the cock that crowed when Saint Peter denied Christ three times. It's a symbol of repentance, sitting right above the statue of Peter at the door.\n\nSo this is a French priest's Gothic church, built by craftsmen from a Vietnamese village, topped with a reminder about getting things wrong. If you have a few minutes, walk round to the back right-hand corner. There's a grotto there modelled on Lourdes, opened in February 1940."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 110,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0668631,
+      "centroidLongitude": 108.2232088,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "Gothic",
+        "Colonial",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6e85b048-2369-5638-a2fc-b3ccba9c5189",
+      "createdAt": "2026-12-13",
+      "title": "Dien Hai Citadel | Thành Điện Hải",
+      "shortDescription": "The first version of this fortress was made of earth, and the sea simply ate it.",
+      "longDescription": "The first version of this fortress was made of earth, and the sea simply ate it.\n\nThat shape tells you a great deal. In 1813 the emperor Gia Long built an earth battery on the shore here, to guard the mouth of the Hàn. The sea kept eroding it. So in 1823 his son, Minh Mạng, moved it two hundred metres inland, to higher ground, and five thousand people were set to work. In 1847 it was rebuilt again, after French warships sank Vietnamese vessels in the harbour. This time it followed the system of Vauban, the great French military engineer: a square, with those four projecting corners, double walls more than five metres high, and a moat over three metres deep. Inside stood thirty cannon emplacements.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dien-hai-citadel_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dien-hai-citadel_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dien-hai-citadel_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "eec2f38a-1a80-5e08-9e60-92d5d77712d2",
+          "order": 0,
+          "title": "Dien Hai Citadel | Thành Điện Hải",
+          "caption": "In Thạch Thang, facing the brick walls and the moat in front of them.",
+          "latitude": 16.0763909,
+          "longitude": 108.2216441,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-dien-hai-citadel.mp3",
+          "audioDurationSeconds": 117,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dien-hai-citadel_hero.webp",
+          "transcriptText": "The first version of this fortress was made of earth, and the sea simply ate it.\n\nYou're at Thành Điện Hải, the Điện Hải Citadel, in the Thạch Thang quarter, just back from the river. Look for the brick walls and the moat in front of them, and notice how the walls bend: each side curves slightly inwards, so that the four corners push outwards.\n\nThat shape tells you a great deal. In 1813 the emperor Gia Long built an earth battery on the shore here, to guard the mouth of the Hàn. The sea kept eroding it. So in 1823 his son, Minh Mạng, moved it two hundred metres inland, to higher ground, and five thousand people were set to work. In 1847 it was rebuilt again, after French warships sank Vietnamese vessels in the harbour. This time it followed the system of Vauban, the great French military engineer: a square, with those four projecting corners, double walls more than five metres high, and a moat over three metres deep. Inside stood thirty cannon emplacements.\n\nHere's the irony. The Vietnamese built this, in the French style, to keep the French out. And on the first of September 1858, a French and Spanish fleet came and bombarded it. The French took the citadel, and lost it, and took it again the next April. But after eighteen months and twenty-two days, they still hadn't taken Da Nang, and they withdrew.\n\nThey came back for good later in the century. From 1888 to 1954 this was a French military hospital. They cleared out everything inside, and kept only the walls and the moat.\n\nIn 2017 the citadel became a special national monument, and a further stage of its restoration has only just been completed. Take a walk round the line of the walls. The Da Nang Museum is just next door, on Trần Phú, if you'd like to see the rest of the story."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 117,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0763909,
+      "centroidLongitude": 108.2216441,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "history",
+      "tags": [
+        "Monument",
+        "History",
+        "War",
+        "Power"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "812d4207-9b7c-57a5-9b04-9221a523155c",
+      "createdAt": "2026-12-13",
+      "title": "Marble Mountains | Ngũ Hành Sơn",
+      "shortDescription": "Five hills, five elements, and only one of them you're allowed to climb.",
+      "longDescription": "Five hills, five elements, and only one of them you're allowed to climb.\n\nEach has its own colour of stone. On Thủy Sơn it's pink; on Mộc Sơn, white; on Hỏa Sơn, red; on Kim Sơn, a grey like ink washed thin; and on Thổ Sơn, brown.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-marble-mountains_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-marble-mountains_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-marble-mountains_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-marble-mountains_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-marble-mountains_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-marble-mountains_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "bb31edf9-d143-55b8-ba2a-0ad302a4a931",
+          "order": 0,
+          "title": "Marble Mountains | Ngũ Hành Sơn",
+          "caption": "At the foot of Thủy Sơn, the Mountain of Water, at the start of the climb.",
+          "latitude": 16.0039476,
+          "longitude": 108.2632141,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-marble-mountains.mp3",
+          "audioDurationSeconds": 115,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-marble-mountains_hero.webp",
+          "transcriptText": "Five hills, five elements, and only one of them you're allowed to climb.\n\nYou're at the foot of Thủy Sơn, the Mountain of Water, the largest of the Marble Mountains, at the start of the climb. Look around and you'll see the others rising out of the flat coastal land: limestone and marble outcrops, each named by the emperor Minh Mạng after an element. Kim, metal. Mộc, wood. Hỏa, fire, which has two peaks of its own. Thổ, earth. And this one, Thủy, water.\n\nEach has its own colour of stone. On Thủy Sơn it's pink; on Mộc Sơn, white; on Hỏa Sơn, red; on Kim Sơn, a grey like ink washed thin; and on Thổ Sơn, brown.\n\nThủy Sơn has three summits, and the climb takes you through a whole landscape of shrines. On the upper summit is Tam Thai pagoda, first built in 1630. Near it, the Huyền Không cave, a great hollow in the rock with an altar inside, lit from an opening high above. On the lowest summit is another pagoda, Linh Ứng, and a viewpoint over the sea.\n\nAnd here's the thing about this place. We call them the Marble Mountains as if they were a quarry, and for centuries they were one. The carvers' village at their foot lived off this stone. Today quarrying the mountains is banned, and they're protected as a national monument. What's left is the oldest version of Da Nang there is: caves, pagodas and a view.\n\nWhen you reach the top, look east to the beach and north up the coast towards the Sơn Trà peninsula. Then, coming down, find the Huyền Không cave, and stand still for a minute. Give your eyes time to adjust to the dark."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 115,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0039476,
+      "centroidLongitude": 108.2632141,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Park",
+        "Faith",
+        "Viewpoint",
+        "Green Escape",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c9493203-6d31-5f38-9e52-5d472ee50b8c",
+      "createdAt": "2026-12-13",
+      "title": "Golden Bridge | Cầu Vàng",
+      "shortDescription": "A pair of stone hands, reaching out of the mountainside, holding up a golden ribbon. Except they aren't stone at all.",
+      "longDescription": "A pair of stone hands, reaching out of the mountainside, holding up a golden ribbon. Except they aren't stone at all.\n\nThey've been there since 2018. The bridge opened in June that year, and the hands are fibreglass over wire mesh, made to look like ancient stone. The bridge is a hundred and fifty metres long and five metres wide, and it links the cable car station to the gardens.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-golden-bridge-ba-na_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-golden-bridge-ba-na_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-golden-bridge-ba-na_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-golden-bridge-ba-na_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "3232dc03-2e3d-562f-8d3e-fdf500130d02",
+          "order": 0,
+          "title": "Golden Bridge | Cầu Vàng",
+          "caption": "On the walkway high in the Bà Nà Hills, looking back at the two giant hands.",
+          "latitude": 15.9951747,
+          "longitude": 107.9964874,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-golden-bridge-ba-na.mp3",
+          "audioDurationSeconds": 101,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-golden-bridge-ba-na_hero.webp",
+          "transcriptText": "A pair of stone hands, reaching out of the mountainside, holding up a golden ribbon. Except they aren't stone at all.\n\nYou're on Cầu Vàng, the Golden Bridge, high in the Bà Nà Hills west of Da Nang. Walk out towards the middle, then turn and look back at the two giant hands that seem to carry the walkway. They're weathered, cracked, mossy, and they look as if they've been in that mountain for a thousand years.\n\nThey've been there since 2018. The bridge opened in June that year, and the hands are fibreglass over wire mesh, made to look like ancient stone. The bridge is a hundred and fifty metres long and five metres wide, and it links the cable car station to the gardens.\n\nThe designers were TA Landscape Architecture, a Vietnamese practice, with its founder, Vũ Việt Anh, as principal designer. The whole thing was built in about nine months, from July 2017 to April 2018.\n\nHere's what I think is clever about it. On its own, a curving walkway across a slope is nothing much. The hands do all the work. They make you read it as a story, as if the mountain itself were holding the path out for you. That single idea is why photographs of it went round the world within weeks.\n\nYes, it's a theme park, and yes, it gets very crowded. So if you can, take one of the first cable cars of the day and come straight here, before the crowds do. Then stand at the far end and look back along the curve. That's the view the designers drew."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 101,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 15.9951747,
+      "centroidLongitude": 107.9964874,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Bridge",
+        "Engineering",
+        "Contemporary",
+        "Viewpoint",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "TA Landscape Architecture"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "f00123d9-d0ab-5d71-9797-4b28ec80ca63",
+      "createdAt": "2026-12-13",
+      "title": "Dragon Bridge | Cầu Rồng",
+      "shortDescription": "Six hundred and sixty-six metres of steel dragon, and at weekends it breathes fire.",
+      "longDescription": "Six hundred and sixty-six metres of steel dragon, and at weekends it breathes fire.\n\nIt opened on the twenty-ninth of March 2013, after nearly four years of work, designed by the American engineers Ammann and Whitney with the Louis Berger Group. It's thirty-seven and a half metres wide, with a main span of two hundred metres.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dragon-bridge_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dragon-bridge_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dragon-bridge_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dragon-bridge_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dragon-bridge_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "442c673a-e787-5b0e-a006-fa7b24bce0ef",
+          "order": 0,
+          "title": "Dragon Bridge | Cầu Rồng",
+          "caption": "On the pavement of the Dragon Bridge, over the Hàn River.",
+          "latitude": 16.0614857,
+          "longitude": 108.2304177,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-dragon-bridge.mp3",
+          "audioDurationSeconds": 98,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dragon-bridge_hero.webp",
+          "transcriptText": "Six hundred and sixty-six metres of steel dragon, and at weekends it breathes fire.\n\nYou're on the Dragon Bridge, on the pavement, over the Hàn River. Look along it and you'll see the body: a great golden-yellow steel spine rising and falling in waves above the traffic. The head is at the eastern end, on the Sơn Trà side, facing out towards the sea. The tail is at the western end, behind you as you face the head.\n\nIt opened on the twenty-ninth of March 2013, after nearly four years of work, designed by the American engineers Ammann and Whitney with the Louis Berger Group. It's thirty-seven and a half metres wide, with a main span of two hundred metres.\n\nNow, here's a curious thing. The Hàn River Bridge, a little way upstream, also opened on the twenty-ninth of March, thirteen years earlier. Da Nang likes to open its big bridges on the same date.\n\nAnd that's rather the story of this city. Other places build a bridge and then, if they're lucky, it becomes a symbol. Da Nang set out to build a symbol that was also a bridge. A dragon was a natural choice in Vietnam, where it stands for power and good fortune. But the real decision was to make a working road crossing into the city's logo.\n\nIf it's a Saturday or a Sunday evening, stay for the show. At about nine, the head breathes fire, and then water. Watch from the river bank near the head, rather than on the bridge itself. You'll see the whole dragon at once, and you'll stay dry."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 98,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0614857,
+      "centroidLongitude": 108.2304177,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Bridge",
+        "Engineering",
+        "Contemporary",
+        "Iconic Landmark",
+        "After Dark",
+        "Free to Visit",
+        "Designed by a Master",
+        "Ammann & Whitney"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "73d0b044-c894-5ccd-bfdc-6095784f24cf",
+      "createdAt": "2026-12-13",
+      "title": "Han River Bridge | Cầu Sông Hàn",
+      "shortDescription": "This bridge was paid for, in part, by the people who cross it, and it says so right here.",
+      "longDescription": "This bridge was paid for, in part, by the people who cross it, and it says so right here.\n\nIt opened on the twenty-ninth of March 2000, a cable-stayed bridge with a trick. The middle section, more than a hundred and twenty metres long, sits on a single central pier, and at night it can swing round to lie along the river, opening a channel for ships. It was the first swing bridge in Vietnam, and it's still the only one. On weekend nights, traffic is stopped late in the evening and the span takes around a quarter of an hour to turn.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-han-river-bridge_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-han-river-bridge_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d597ee96-1715-56e1-9228-dfae2d34617d",
+          "order": 0,
+          "title": "Han River Bridge | Cầu Sông Hàn",
+          "caption": "On the Hàn River Bridge; the donors' plaque is on the western ramp, on Bạch Đằng.",
+          "latitude": 16.0721501,
+          "longitude": 108.2260129,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-han-river-bridge.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-han-river-bridge_hero.webp",
+          "transcriptText": "This bridge was paid for, in part, by the people who cross it, and it says so right here.\n\nYou're at the western end of the Hàn River Bridge, at the ramp on Bạch Đằng, the riverside road. Look for the plaque on the western ramp. It records donations of more than twenty-seven billion đồng, from Vietnamese companies and from people in Da Nang, towards the cost of building it.\n\nIt opened on the twenty-ninth of March 2000, a cable-stayed bridge with a trick. The middle section, more than a hundred and twenty metres long, sits on a single central pier, and at night it can swing round to lie along the river, opening a channel for ships. It was the first swing bridge in Vietnam, and it's still the only one. On weekend nights, traffic is stopped late in the evening and the span takes around a quarter of an hour to turn.\n\nNow look north, downstream, towards the bay. On a clear day you can make out a much longer bridge where the river meets the sea. That's Thuận Phước, a suspension bridge opened in 2009. It's one thousand eight hundred and fifty metres long, with towers eighty metres high, and the longest suspension bridge in Vietnam.\n\nAnd that's what I find quite moving about this spot. Of the three big bridges you can see from the riverbank, this was the first, and the city chipped in to build it. In the next thirteen years Da Nang added a suspension bridge to the north and a dragon to the south, but this is the one that started it.\n\nIf you're up late at a weekend, come back to watch it turn. And if you're here by day, walk out along the pavement to the middle of the span, and look down at the joint where the bridge comes apart."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0721501,
+      "centroidLongitude": 108.2260129,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Bridge",
+        "Engineering",
+        "Civic",
+        "After Dark",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "557cd8d8-4414-597e-8723-f890bca80f53",
+      "createdAt": "2026-12-13",
+      "title": "Linh Ung Pagoda | Chùa Linh Ứng",
+      "shortDescription": "The statue in front of you is about as tall as a thirty-storey building, and it's hollow.",
+      "longDescription": "The statue in front of you is about as tall as a thirty-storey building, and it's hollow.\n\nThe figures are simple, and impressive. The statue is sixty-seven metres tall, and the lotus it stands on is thirty-five metres across. Work on the pagoda began in 2004, and the statue was nearly finished by the summer of 2008.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-linh-ung-pagoda-bai-but_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-linh-ung-pagoda-bai-but_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-linh-ung-pagoda-bai-but_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-linh-ung-pagoda-bai-but_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-linh-ung-pagoda-bai-but_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ff5127c8-2971-5e0d-8380-4e6d94d40a13",
+          "order": 0,
+          "title": "Linh Ung Pagoda | Chùa Linh Ứng",
+          "caption": "At Bãi Bụt on the Sơn Trà peninsula, at the foot of the great white statue.",
+          "latitude": 16.09925,
+          "longitude": 108.2776665,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-linh-ung-pagoda-bai-but.mp3",
+          "audioDurationSeconds": 98,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-linh-ung-pagoda-bai-but_hero.webp",
+          "transcriptText": "The statue in front of you is about as tall as a thirty-storey building, and it's hollow.\n\nYou're at Linh Ứng pagoda at Bãi Bụt, on the Sơn Trà peninsula, at the foot of the great white statue. Stand back far enough to see it whole: the figure of Quán Thế Âm, the bodhisattva of compassion, standing on a lotus.\n\nThe figures are simple, and impressive. The statue is sixty-seven metres tall, and the lotus it stands on is thirty-five metres across. Work on the pagoda began in 2004, and the statue was nearly finished by the summer of 2008.\n\nHere's the part most people miss. It isn't solid. Inside, it's divided into seventeen floors, and on each floor is a group of twenty-one Buddha figures. So this is not only a monument, it's a building, stacked with shrines, the whole height of the figure.\n\nNow turn round, away from the statue. From here you can look back across the bay to the whole of Da Nang: the river mouth, the city, the long sweep of the beach running south towards the Marble Mountains. And that's rather the point of the place. Quán Thế Âm is the one who hears the cries of the world. Putting her here, high on the headland, lets her keep the whole city in view.\n\nTake the road down slowly. Not far below the pagoda is the Đồng Đình Museum, a private garden of memory hidden in the forest, which hardly anyone stops at."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 98,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.09925,
+      "centroidLongitude": 108.2776665,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "Monument",
+        "Viewpoint",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "04ccd932-ccaf-50bc-94b3-563e6c8c38a1",
+      "createdAt": "2026-12-13",
+      "title": "Dong Dinh Museum | Bảo tàng Đồng Đình",
+      "shortDescription": "Forty years of collecting, by a man whose job was making documentaries about the rest of the country.",
+      "longDescription": "Forty years of collecting, by a man whose job was making documentaries about the rest of the country.\n\nIt belongs to Đoàn Huy Giao, a poet and maker of television documentaries. He came across this plot in 1999, an old hillside farm, and he says the forest woke up his own childhood in the countryside. It became the first private museum licensed to be built in central Vietnam, inside the protected forest of Sơn Trà.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dong-dinh-museum_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dong-dinh-museum_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dong-dinh-museum_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dong-dinh-museum_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "785df1fd-0fac-504e-b97d-21ced0da5d4a",
+          "order": 0,
+          "title": "Dong Dinh Museum | Bảo tàng Đồng Đình",
+          "caption": "In the forest on the Sơn Trà peninsula, near Linh Ứng pagoda, above the Bụt stream.",
+          "latitude": 16.1013599,
+          "longitude": 108.2753686,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-dong-dinh-museum.mp3",
+          "audioDurationSeconds": 124,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-dong-dinh-museum_hero.webp",
+          "transcriptText": "Forty years of collecting, by a man whose job was making documentaries about the rest of the country.\n\nYou're at Bảo tàng Đồng Đình, the Đồng Đình Museum, in the forest on the Sơn Trà peninsula, near Linh Ứng pagoda, above the Bụt stream. Its full name adds Khu vườn ký ức: the Garden of Memory. It covers nearly ten thousand square metres, a cluster of houses set into the slope among the trees.\n\nIt belongs to Đoàn Huy Giao, a poet and maker of television documentaries. He came across this plot in 1999, an old hillside farm, and he says the forest woke up his own childhood in the countryside. It became the first private museum licensed to be built in central Vietnam, inside the protected forest of Sơn Trà.\n\nThe first house you'll come to is the Memory of the Fishing Village. Look for the patched-up pieces of boats inside: the remains of two wooden boats, three woven ones, and five round thúng chai basket boats, from the Nam Thọ fishing village on this peninsula, all wrecked in a storm and saved from the scrap heap.\n\nFurther in, two old wooden nhà rường houses hold the antiques: ceramics between a hundred and two and a half thousand years old, from the Sa Huỳnh and Cham cultures, from Đại Việt and from China. One of the houses belonged to Lê Tuất, honoured as the father of pottery in Quảng Nam.\n\nHere's what I find rather lovely about it. Sơn Trà has been fought over by developers, and the owner says that's what made him think about what he was doing here. Rather than clear the hillside, he built the museum into it.\n\nIt's not built for crowds, and he says it isn't run for profit. So take your time. Before you leave, find the small room called Góc quê nhà, the corner of home, where he keeps the things from his own childhood: an old cargo bicycle, his parents' photographs."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 124,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.1013599,
+      "centroidLongitude": 108.2753686,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Museum",
+        "History",
+        "Hidden Gem",
+        "Green Escape"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "ea843feb-1f9a-5aa3-92b5-c3b7349d83dc",
+      "createdAt": "2026-12-13",
+      "title": "Hai Van Gate | Hải Vân Quan",
+      "shortDescription": "Two gates, back to back, and each one says something different depending on which way you're travelling.",
+      "longDescription": "Two gates, back to back, and each one says something different depending on which way you're travelling.\n\nThe emperor Minh Mạng ordered the gates built in 1826. Now look up at the inscriptions. The gate facing Da Nang simply names the place: Hải Vân Quan, the Hải Vân Gate. But the gate facing Huế carries six characters that mean, roughly, the mightiest pass under heaven. That title is said to go back to the emperor Lê Thánh Tông, who stopped his army here in 1470.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-van-gate_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-van-gate_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-van-gate_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "4d809ba7-69ee-512e-94aa-8ed42f44bf6f",
+          "order": 0,
+          "title": "Hai Van Gate | Hải Vân Quan",
+          "caption": "At the top of the Hải Vân Pass, between the two arched brick gateways.",
+          "latitude": 16.1877609,
+          "longitude": 108.1312944,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-hai-van-gate.mp3",
+          "audioDurationSeconds": 112,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-hai-van-gate_hero.webp",
+          "transcriptText": "Two gates, back to back, and each one says something different depending on which way you're travelling.\n\nYou're at the top of the Hải Vân Pass, the old road over the mountains between Da Nang and Huế, at the summit gate, Hải Vân Quan. Stand between the two arched brick gateways. One faces south, towards Da Nang. The other faces north, towards Huế, the old imperial capital.\n\nThe emperor Minh Mạng ordered the gates built in 1826. Now look up at the inscriptions. The gate facing Da Nang simply names the place: Hải Vân Quan, the Hải Vân Gate. But the gate facing Huế carries six characters that mean, roughly, the mightiest pass under heaven. That title is said to go back to the emperor Lê Thánh Tông, who stopped his army here in 1470.\n\nThe arches are built in the same style as the gates of the citadel at Huế, with a flat roof on top for watching all four directions. Inside the walls there were barracks and an armoury. And for most of the nineteenth century, this line was a border: north of the pass was the capital's province, and south of it was Quảng Nam.\n\nHere's what tells you how times changed. In 1876, a French traveller counted fifty soldiers guarding the gate. By 1885, there were about five. By the early twentieth century, there was nobody at all. The French built their own blockhouses up here in 1926, and you can still see the remains of them.\n\nThe gate was restored between 2021 and 2024. Before you go back down, walk up onto the walls if they're open, and look south. On a clear day, you'll see the whole bay of Da Nang laid out below you, the reason anyone fought over this hilltop in the first place."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 112,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.1877609,
+      "centroidLongitude": 108.1312944,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "history",
+      "tags": [
+        "Monument",
+        "History",
+        "War",
+        "Power",
+        "Viewpoint"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "eee82b04-86bc-59ed-b1da-79ae952f1c3a",
+      "createdAt": "2026-12-13",
+      "title": "My Khe Beach | Bãi biển Mỹ Khê",
+      "shortDescription": "Ten kilometres of sand, and it starts at the end of a city street.",
+      "longDescription": "Ten kilometres of sand, and it starts at the end of a city street.\n\nForbes magazine once named Mỹ Khê among the six most attractive beaches on the planet. It listed the reasons: it's easy to get to, long and flat, with good weather, and sun and waves well suited to sport. That's not a romantic list. It's practical, and that's rather the point.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-khe-beach_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-khe-beach_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-khe-beach_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "474bea62-cd79-54bc-8a34-a2fd50230aeb",
+          "order": 0,
+          "title": "My Khe Beach | Bãi biển Mỹ Khê",
+          "caption": "On the sand at Mỹ Khê, across the beach road from the hotels.",
+          "latitude": 16.0569032,
+          "longitude": 108.2476133,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-my-khe-beach.mp3",
+          "audioDurationSeconds": 94,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-khe-beach_hero.webp",
+          "transcriptText": "Ten kilometres of sand, and it starts at the end of a city street.\n\nYou're on Mỹ Khê beach, on the Sơn Trà side of Da Nang, across the beach road from the hotels. Stand at the water's edge and look both ways. To your left, to the north, the long green ridge of the Sơn Trà peninsula. To your right, the sand runs south, more or less unbroken, all the way to the Marble Mountains, about ten kilometres away.\n\nForbes magazine once named Mỹ Khê among the six most attractive beaches on the planet. It listed the reasons: it's easy to get to, long and flat, with good weather, and sun and waves well suited to sport. That's not a romantic list. It's practical, and that's rather the point.\n\nBefore 1975, part of this beach was run by the American military, which built facilities here for soldiers stationed in Vietnam to rest and relax. The beach has been a place to get away from something for a long time.\n\nAnd here's the thing I'd like you to notice. Most of the world's famous beaches are somewhere you travel to. This one is simply where the city ends. The people swimming here may well have come straight from work, or be on their way to it. It's a city's back garden that happens to be the sea.\n\nIf you can, come back at dawn. The light comes up over the water, straight in front of you, and that's the best time to see who this beach really belongs to."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 94,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0569032,
+      "centroidLongitude": 108.2476133,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Waterfront",
+        "History",
+        "Green Escape",
+        "Free to Visit",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5d004bfc-d940-5c7a-bdd2-c9abe94d2427",
+      "createdAt": "2026-12-13",
+      "title": "Nguyen Hien Dinh Tuồng Theatre | Nhà hát Tuồng Nguyễn Hiển Dĩnh",
+      "shortDescription": "In this theatre, the make-up tells you who the villain is before he's opened his mouth.",
+      "longDescription": "In this theatre, the make-up tells you who the villain is before he's opened his mouth.\n\nTuồng, which is also called hát bội, is Vietnam's classical theatre: stylised, sung, and usually about loyalty, righteousness and love of country. It came to this region with the settlers moving south as early as the seventeenth century, and played in village courtyards and private houses long before it had stages of its own.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-nguyen-hien-dinh-tuong-theatre_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-nguyen-hien-dinh-tuong-theatre_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-nguyen-hien-dinh-tuong-theatre_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-nguyen-hien-dinh-tuong-theatre_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e42204c2-354f-5d33-a91b-c1cf4249ef12",
+          "order": 0,
+          "title": "Nguyen Hien Dinh Tuồng Theatre | Nhà hát Tuồng Nguyễn Hiển Dĩnh",
+          "caption": "Outside number 155 Phan Châu Trinh, in the city centre.",
+          "latitude": 16.0645068,
+          "longitude": 108.2200229,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-nguyen-hien-dinh-tuong-theatre.mp3",
+          "audioDurationSeconds": 111,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-nguyen-hien-dinh-tuong-theatre_hero.webp",
+          "transcriptText": "In this theatre, the make-up tells you who the villain is before he's opened his mouth.\n\nYou're outside number one hundred and fifty-five Phan Châu Trinh, in the city centre. This is the Nguyễn Hiển Dĩnh Tuồng Theatre, the home of professional tuồng in Da Nang.\n\nTuồng, which is also called hát bội, is Vietnam's classical theatre: stylised, sung, and usually about loyalty, righteousness and love of country. It came to this region with the settlers moving south as early as the seventeenth century, and played in village courtyards and private houses long before it had stages of its own.\n\nThe theatre takes its name from Nguyễn Hiển Dĩnh, who lived from 1853 to 1926. He gathered performers, set up theatres, made the costumes and props, and wrote many of the classic tuồng plays that are still performed across the country today. So he's rather the Shakespeare and the impresario of Da Nang tuồng, rolled into one.\n\nNow, about that make-up. Tuồng is not realistic theatre. Every character is a type: the young hero, the loyal minister, the general, the traitor, the demon. The colours and lines painted on a face tell you at once which one you're watching, loyal or treacherous, good or evil. And the music is loud. Battle drums, ceremonial drums, a two-stringed fiddle, cymbals and gongs.\n\nIf you can, come for a performance. Short programmes for visitors mix tuồng extracts with folk dance and Cham music. And even if there's nothing on, ask to see the exhibition inside, of tuồng masks, costumes, headdresses and armour. They're the best way to learn to read a painted face."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 111,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 16.0645068,
+      "centroidLongitude": 108.2200229,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "musicAndPerformance",
+      "tags": [
+        "Venue",
+        "Performance",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "d93d0f63-8a37-5530-83ef-9258ca565787",
+      "createdAt": "2026-12-13",
+      "title": "My Son Sanctuary | Thánh địa Mỹ Sơn",
+      "shortDescription": "In 1969, the finest tower in this valley was destroyed in the war. The experts call it A1. It stood twenty-four metres tall, and it had been…",
+      "longDescription": "In 1969, the finest tower in this valley was destroyed in the war. The experts call it A1. It stood twenty-four metres tall, and it had been there for about a thousand years.\n\nFrom the fourth century to the thirteenth, this valley was the religious heart of the Champa kingdom. The first temple was wooden, raised by King Bhadravarman to a god who carried his own name joined to Shiva's: Bhadreśvara. King and god, worshipped as one. It burned, and the building never really stopped after that. The inscribed stone doorjamb at B1's entrance is in Old Cham, and dates from about 1234, from one of the last kings known to have built here.",
+      "makerId": "54fcd9d7-3d5b-5234-a185-8dd35b0354db",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-son-sanctuary_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-son-sanctuary_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-son-sanctuary_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-son-sanctuary_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-son-sanctuary_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ff5abf55-d022-53fb-9076-040fa4c09353",
+          "order": 0,
+          "title": "My Son Sanctuary | Thánh địa Mỹ Sơn",
+          "caption": "Among the red-brick towers of groups B, C and D, in the middle of the sanctuary.",
+          "latitude": 15.76552,
+          "longitude": 108.123453,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/dad-my-son-sanctuary.mp3",
+          "audioDurationSeconds": 164,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/dad-my-son-sanctuary_hero.webp",
+          "transcriptText": "In 1969, the finest tower in this valley was destroyed in the war. The experts call it A1. It stood twenty-four metres tall, and it had been there for about a thousand years.\n\nYou're in the middle of Mỹ Sơn, among groups B, C and D, the largest cluster of towers still standing. Red brick all round you, and green hills closing in on every side. Find the low base in group B, with the doorway at its front. That's B1, the main sanctuary.\n\nFrom the fourth century to the thirteenth, this valley was the religious heart of the Champa kingdom. The first temple was wooden, raised by King Bhadravarman to a god who carried his own name joined to Shiva's: Bhadreśvara. King and god, worshipped as one. It burned, and the building never really stopped after that. The inscribed stone doorjamb at B1's entrance is in Old Cham, and dates from about 1234, from one of the last kings known to have built here.\n\nNow get close to a wall. Much of the decoration was cut straight into the brick itself. Each tower stands for Mount Meru, the home of the Hindu gods, and most of their doors face east, to the rising sun.\n\nThe names come from a French scholar, Henri Parmentier, who counted sixty-eight buildings here early in the twentieth century and sorted them into groups lettered A to N. Which is why a thousand-year-old temple has a name like a parking space.\n\nAnd here's the thing. What you're looking at isn't only Cham. It's also a hundred years of argument about how to save it. The French repaired several of these towers around the Second World War. From the 1980s a Polish architect, Kazimierz Kwiatkowski, Kazik to everyone here, led the work; a former local official said there'd be no heritage here without him. Since 2017 a team from India has rebuilt groups A, H and K with lime, brick powder and tree resin, and a Vietnamese archaeologist called parts of it careless. Every patch of newer brick is somebody's answer to a hard question: how much do you rebuild of a thing nobody will see whole again?\n\nWalk a couple of minutes south-east to group A. Where A1 stood, there's a raised base and the line of its walls, and that's all. Inside A10, right beside it, the Indian team found a Shiva linga. And on the way, look out for the deep round hollows near some of the towers. They're bomb craters, and they're part of the story too."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 164,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 15.76552,
+      "centroidLongitude": 108.123453,
+      "city": "Da Nang",
+      "country": "Vietnam",
+      "relatedTourIds": [],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "History",
+        "War",
+        "Iconic Landmark"
       ],
       "priceUSD": 0
     }
