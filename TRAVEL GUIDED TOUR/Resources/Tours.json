@@ -176535,7 +176535,16 @@
       "centroidLongitude": 19.048075068997846,
       "city": "Budapest",
       "country": "Hungary",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6eaace7b-5873-541e-8898-dae51288125d",
+        "B016A73B-2437-504E-B9CE-0992B7A68360",
+        "A5AB08B2-58B8-5173-95FB-6607312CF3FE",
+        "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
+        "56B4B123-F707-5A78-A710-D4BDC79DE233",
+        "6FA5F990-772F-50BC-A31A-9C6C7C8ED3AA",
+        "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
+        "75702E65-97C9-59DE-9163-B14B5A274B65"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Viewpoint",
@@ -176585,7 +176594,16 @@
       "centroidLongitude": 19.070434122205388,
       "city": "Budapest",
       "country": "Hungary",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "691bf011-97bd-55da-89db-d4fce600343d",
+        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
+        "6701BCCB-7D69-5144-A0A4-C3FFC3CAA709",
+        "c4581486-2095-5592-985c-2be1c3b70234",
+        "5763E638-426E-5373-A5BB-8264A850D7F8",
+        "15C4DA37-9388-5E81-BBB2-B889F0A12148",
+        "B5631277-742B-5686-B185-79A34432ED13",
+        "38DF0452-689A-5463-AEC8-D1DB7DE29E2A"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176635,7 +176653,16 @@
       "centroidLongitude": 19.11466883914808,
       "city": "Budapest",
       "country": "Hungary",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "c4581486-2095-5592-985c-2be1c3b70234",
+        "8d4e1739-f89f-5162-af63-44d6fd214abf",
+        "EB6F3FA7-857E-5F3C-814B-C96A76AD2219",
+        "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB",
+        "8ED0B227-4601-512C-B2EF-39E41516A178",
+        "28EBDF0F-37C2-5A90-AD84-8E6B591F1911",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
+        "6701BCCB-7D69-5144-A0A4-C3FFC3CAA709"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176680,7 +176707,16 @@
       "centroidLongitude": 19.057830212159203,
       "city": "Budapest",
       "country": "Hungary",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "691bf011-97bd-55da-89db-d4fce600343d",
+        "8d4e1739-f89f-5162-af63-44d6fd214abf",
+        "15C4DA37-9388-5E81-BBB2-B889F0A12148",
+        "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
+        "53794B1F-B8FC-5554-95F0-C2FF5FA6F6AA",
+        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
+        "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB",
+        "EB6F3FA7-857E-5F3C-814B-C96A76AD2219"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176728,7 +176764,16 @@
       "centroidLongitude": 19.050953,
       "city": "Budapest",
       "country": "Hungary",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
+        "75702E65-97C9-59DE-9163-B14B5A274B65",
+        "14685B7D-79FC-569C-B282-3C5A36D96DBF",
+        "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
+        "8331C09E-A7F0-578C-BB89-39AC6E4AC6C1",
+        "D7A8755C-E7F7-5D2D-8E0F-BC93CC87E857",
+        "B57A53C9-B280-51F2-BFC4-7D784C479BEB",
+        "691bf011-97bd-55da-89db-d4fce600343d"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Notable Building",
@@ -176780,7 +176825,16 @@
       "centroidLongitude": 20.182382667917203,
       "city": "Szeged",
       "country": "Hungary",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "f3d3f599-b800-5c1b-bd9b-19e3e13567d5",
+        "691bf011-97bd-55da-89db-d4fce600343d",
+        "6eaace7b-5873-541e-8898-dae51288125d",
+        "cc4de8f5-7589-5c42-95cd-8c3c7e7aa2e9",
+        "3a06ffd3-af64-5a4a-b097-54224616d67d",
+        "824c0c6e-c104-511d-bc83-131831982977",
+        "01deaa74-c2af-5cab-b0bb-cbf71651d47b",
+        "23af7918-9f65-54f6-82be-e3d4dd03cf1d"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -176828,7 +176882,16 @@
       "centroidLongitude": 20.151112,
       "city": "Szeged",
       "country": "Hungary",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "5061b34d-d248-5289-ba70-5a63053afb7c",
+        "ee5be70b-02db-5294-aef8-be93d4304251",
+        "d7574936-364f-5015-ad5c-0202b5a26888",
+        "ac8ddfc9-726e-576b-a3f5-8b0226ba4c0f",
+        "fe2cbf01-fba7-57c4-8788-5ca761c33e81",
+        "983ce3b3-610b-5a66-8354-9c23ef6df197",
+        "8331C09E-A7F0-578C-BB89-39AC6E4AC6C1",
+        "762c63b0-84e1-5636-87a9-a5d8ab11157c"
+      ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
         "Venue",
@@ -297828,12 +297891,12 @@
       "relatedTourIds": [
         "AA41DCD3-D243-5514-9A3F-639DF499F6DA",
         "A5AB08B2-58B8-5173-95FB-6607312CF3FE",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
         "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
         "6FA5F990-772F-50BC-A31A-9C6C7C8ED3AA",
         "A56E5270-868B-5BAD-A732-AE4EEC28F31E",
         "56B4B123-F707-5A78-A710-D4BDC79DE233",
-        "B57A53C9-B280-51F2-BFC4-7D784C479BEB",
-        "419D5862-BD3D-5731-B74F-920E4C6F8753"
+        "B57A53C9-B280-51F2-BFC4-7D784C479BEB"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -351115,12 +351178,12 @@
       "relatedTourIds": [
         "866506B7-FE3A-5B81-9211-B2934A0391DC",
         "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
+        "691bf011-97bd-55da-89db-d4fce600343d",
         "8ED0B227-4601-512C-B2EF-39E41516A178",
         "28EBDF0F-37C2-5A90-AD84-8E6B591F1911",
         "B57A53C9-B280-51F2-BFC4-7D784C479BEB",
         "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB",
-        "38DF0452-689A-5463-AEC8-D1DB7DE29E2A",
-        "537599D4-D46D-5830-BC96-EA3338E62CE9"
+        "38DF0452-689A-5463-AEC8-D1DB7DE29E2A"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -351971,7 +352034,7 @@
         "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
         "EB6F3FA7-857E-5F3C-814B-C96A76AD2219",
         "43AB37E8-1948-5432-B52A-7CADF06CEF4C",
-        "0C0044EC-E6BC-5080-B91F-5B2ED9E57B12"
+        "691bf011-97bd-55da-89db-d4fce600343d"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -352287,8 +352350,8 @@
         "B5631277-742B-5686-B185-79A34432ED13",
         "56B4B123-F707-5A78-A710-D4BDC79DE233",
         "EA6E9A93-7E87-5F20-A710-35902D92D513",
-        "6701BCCB-7D69-5144-A0A4-C3FFC3CAA709",
-        "51904F6B-9B48-5CAA-9D3F-2FFBD016D242"
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
+        "6701BCCB-7D69-5144-A0A4-C3FFC3CAA709"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -352434,14 +352497,14 @@
       "city": "Budapest",
       "country": "Hungary",
       "relatedTourIds": [
+        "6eaace7b-5873-541e-8898-dae51288125d",
         "D18C69A5-9FE6-5D0B-9AE9-844843F3BA3F",
         "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
         "F72F47FB-F06C-5F17-B723-50E49DF462F0",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
         "14685B7D-79FC-569C-B282-3C5A36D96DBF",
         "B5631277-742B-5686-B185-79A34432ED13",
-        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
-        "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
-        "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB"
+        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -353566,9 +353629,9 @@
         "B5631277-742B-5686-B185-79A34432ED13",
         "8ED0B227-4601-512C-B2EF-39E41516A178",
         "27A4AA5E-D736-55B1-8259-78E4F39E0B12",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
         "9F2BCD06-44A5-55F6-8982-BCF63A0A785D",
-        "75702E65-97C9-59DE-9163-B14B5A274B65",
-        "37ADD14A-5DD3-5A25-91E1-A950695D7CB5"
+        "75702E65-97C9-59DE-9163-B14B5A274B65"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -353674,7 +353737,7 @@
         "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
         "8ED0B227-4601-512C-B2EF-39E41516A178",
         "3BA1A797-5FC3-5E45-9B1A-ED16BDF6011C",
-        "866506B7-FE3A-5B81-9211-B2934A0391DC"
+        "691bf011-97bd-55da-89db-d4fce600343d"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -403552,10 +403615,10 @@
         "AA41DCD3-D243-5514-9A3F-639DF499F6DA",
         "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
         "6FA5F990-772F-50BC-A31A-9C6C7C8ED3AA",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
         "419D5862-BD3D-5731-B74F-920E4C6F8753",
         "E84FAA01-59E2-51C5-91FB-36BADC491EAA",
-        "56B4B123-F707-5A78-A710-D4BDC79DE233",
-        "B57A53C9-B280-51F2-BFC4-7D784C479BEB"
+        "56B4B123-F707-5A78-A710-D4BDC79DE233"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -410752,12 +410815,12 @@
       "relatedTourIds": [
         "0C0044EC-E6BC-5080-B91F-5B2ED9E57B12",
         "5763E638-426E-5373-A5BB-8264A850D7F8",
+        "6eaace7b-5873-541e-8898-dae51288125d",
         "38DF0452-689A-5463-AEC8-D1DB7DE29E2A",
         "1271F265-A2BB-522E-AEE9-069923C0CE9B",
         "75702E65-97C9-59DE-9163-B14B5A274B65",
         "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
-        "51904F6B-9B48-5CAA-9D3F-2FFBD016D242",
-        "3BA1A797-5FC3-5E45-9B1A-ED16BDF6011C"
+        "51904F6B-9B48-5CAA-9D3F-2FFBD016D242"
       ],
       "primaryCategory": "history",
       "tags": [
