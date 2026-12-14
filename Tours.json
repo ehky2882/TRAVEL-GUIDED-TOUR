@@ -48536,9 +48536,9 @@
         "B6FFE1B1-3DC1-50D7-82CC-F029807CB922",
         "bc042fda-60f8-560f-92d4-3d478816d9ee",
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
+        "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
         "C7775855-C915-534D-9B39-530AC025702A",
-        "89fa0677-9165-5507-9d25-a769338ed8df",
-        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D"
+        "89fa0677-9165-5507-9d25-a769338ed8df"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -49102,10 +49102,10 @@
         "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "407f8416-3a6d-54c3-af84-775b448fd96f",
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
         "6b48cbd2-3f97-5887-9060-fde4750001d0",
         "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
-        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
-        "dc3ac0b7-aa92-5036-a93b-64dc80dee56d"
+        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -49503,8 +49503,8 @@
         "C0FB8DC8-27F8-516C-9630-191AB3AB0262",
         "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
         "28427603-2539-5712-8d8f-33e5261fdc2a",
-        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
-        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D"
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
+        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -49611,14 +49611,14 @@
       "city": "Seoul",
       "country": "South Korea",
       "relatedTourIds": [
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
         "FED40890-5ADF-5CD0-8751-732232799E8A",
         "C0FB8DC8-27F8-516C-9630-191AB3AB0262",
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "bc042fda-60f8-560f-92d4-3d478816d9ee",
         "407f8416-3a6d-54c3-af84-775b448fd96f",
         "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
-        "8B0CB3EE-89AF-50E7-BD3F-338375FC4AB8",
-        "C7775855-C915-534D-9B39-530AC025702A"
+        "8B0CB3EE-89AF-50E7-BD3F-338375FC4AB8"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -176900,6 +176900,114 @@
         "History",
         "Designed by a Master",
         "Endre Sebestyén"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a27dfac1-10e0-5abe-8b52-4da354894994",
+      "createdAt": "2026-12-14",
+      "title": "Garak Market | 가락시장",
+      "shortDescription": "This market opens at two in the morning, and its busiest hours are between five and seven, while the rest of Seoul is still asleep.  You should…",
+      "longDescription": "This market opens at two in the morning, and its busiest hours are between five and seven, while the rest of Seoul is still asleep.\n\nGarak opened in June 1985, Korea's first public wholesale market for farm produce and seafood. Close to half of what the capital region eats passes through here. In October 2014 Bourdain's old friend and producer Nari Kye brought him to the fish market, \"where you find,\" he said, \"the kinds of casual joints that I love.\" The restaurants then were stalls lined with tanks of live fish, with raised wooden platforms where you sit cross-legged at low tables. A year later the market's retail fish sellers moved into this new building.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-garak-market_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-garak-market_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-garak-market_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "95c2316c-d70d-56bc-89c5-3437aea02d47",
+          "order": 0,
+          "title": "Garak Market | 가락시장",
+          "caption": "Garak Mall, the big modern block at the edge of the wholesale market, by the fish halls.",
+          "latitude": 37.495358,
+          "longitude": 127.115692,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-garak-market.mp3",
+          "audioDurationSeconds": 127,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-garak-market_hero.webp",
+          "transcriptText": "This market opens at two in the morning, and its busiest hours are between five and seven, while the rest of Seoul is still asleep.\n\nYou should be at Garak Mall, the big modern block beside Garak Market station, with the old wholesale market spread out behind it: sheds, lorries, crates, and a great deal of fish. If you can smell the sea this far from it, you're in the right place.\n\nGarak opened in June 1985, Korea's first public wholesale market for farm produce and seafood. Close to half of what the capital region eats passes through here. In October 2014 Bourdain's old friend and producer Nari Kye brought him to the fish market, \"where you find,\" he said, \"the kinds of casual joints that I love.\" The restaurants then were stalls lined with tanks of live fish, with raised wooden platforms where you sit cross-legged at low tables. A year later the market's retail fish sellers moved into this new building.\n\nThey ordered maeuntang, the spicy seafood stew, a bubbling pot of crab and fish. \"Fishermen's stews all over the world,\" said Bourdain. And soju, with the etiquette that goes with it. \"You never pour your own drink,\" as he put it. \"Younger pours for the older, and you never drink alone.\"\n\nOver that pot, Nari explained Han, which became Bourdain's favourite Korean word. In his words it's \"a mixture of endurance, yearning, sorrow, regret, bitterness, spite, hatred, and a grim determination to bide your time until revenge can at last be exacted.\" He liked that very much.\n\nHere's the thing, though. Nari insisted there's another word that matters just as much: jeong, a deep fondness Koreans have for one another. \"We love being together in a space,\" she said, \"huddled around a bubbling pot of something.\" Bourdain came for the Han. What he actually filmed, if you ask me, was the jeong: two old friends, one pot, and someone always topping up the other's glass.\n\nIf you're hungry, go inside to the fish floor on the ground level of the sales building, where some of the shops will serve you what you've picked out. And if you can face the hour, come back before dawn to see the wholesale market working flat out."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 127,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 37.495358,
+      "centroidLongitude": 127.115692,
+      "city": "Seoul",
+      "country": "South Korea",
+      "relatedTourIds": [
+        "dc3ac0b7-aa92-5036-a93b-64dc80dee56d",
+        "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
+        "FED40890-5ADF-5CD0-8751-732232799E8A",
+        "cfbcb0a7-d377-5846-bca8-8073d3b36796",
+        "407f8416-3a6d-54c3-af84-775b448fd96f",
+        "bc042fda-60f8-560f-92d4-3d478816d9ee",
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
+        "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Market",
+        "Food",
+        "Commerce",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
+      "createdAt": "2026-12-14",
+      "title": "Mapo Jeong Daepo | 마포정대포",
+      "shortDescription": "Galmaegisal sounds as if it means seagull meat. It doesn't. It's pork, a thin strip from the pig's diaphragm, and the name is an old word for…",
+      "longDescription": "Galmaegisal sounds as if it means seagull meat. It doesn't. It's pork, a thin strip from the pig's diaphragm, and the name is an old word for the diaphragm worn smooth over time. This is one of the places in Seoul that made its name grilling it.\n\nIn October 2014 Bourdain came here for hoesik, the Korean company dinner. He called it \"a one night corporate retreat, if you will, which is how I ended up at my appointment with the fates, a barbecue joint popular with the salary man.\" The plan nearly collapsed. The businessmen booked for the scene pulled out on the day, and the crew found replacements here, already eating and drinking. Those strangers became Bourdain's companions for the night: Mr Ha, Mr Park, Mr Noh.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mapo-jeong-daepo_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mapo-jeong-daepo_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "1cde5d67-aba7-51bb-9422-f5eee861a39c",
+          "order": 0,
+          "title": "Mapo Jeong Daepo | 마포정대포",
+          "caption": "Outside the restaurant on Dohwa-gil, a short walk from Gongdeok station, under the red 마포정대포 sign.",
+          "latitude": 37.541983,
+          "longitude": 126.951144,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-mapo-jeong-daepo.mp3",
+          "audioDurationSeconds": 122,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mapo-jeong-daepo_hero.webp",
+          "transcriptText": "Galmaegisal sounds as if it means seagull meat. It doesn't. It's pork, a thin strip from the pig's diaphragm, and the name is an old word for the diaphragm worn smooth over time. This is one of the places in Seoul that made its name grilling it.\n\nYou should be on Dohwa-gil, a short walk from Gongdeok station, outside a busy pork house with a smoky, crowded dining room. This is Mapo Jeong Daepo. If the smell of grilling pork reaches you before you see the sign, you're in the right place.\n\nIn October 2014 Bourdain came here for hoesik, the Korean company dinner. He called it \"a one night corporate retreat, if you will, which is how I ended up at my appointment with the fates, a barbecue joint popular with the salary man.\" The plan nearly collapsed. The businessmen booked for the scene pulled out on the day, and the crew found replacements here, already eating and drinking. Those strangers became Bourdain's companions for the night: Mr Ha, Mr Park, Mr Noh.\n\nHave a look at a table if you can. Around the edge of the grill there's a ring of egg, cooking slowly while the meat sizzles in the middle. Bourdain was told to eat the egg before it got cooked too much. Soju came next, as it always does.\n\nHoesik runs on rank: who sits where, who pours for whom, who drinks when the boss raises a glass. Then the soju does its work. \"We are no longer Mr Ha, Mr Park, Mr Noh, and Mr Tony,\" Bourdain said, later that night. \"We move as one, a band of bros through the night.\" And looking back on the barbecue, \"Well past soju bottle number nine, the idea that only an hour earlier we sat like gentlemen and had barbecue. A rapidly fading memory.\"\n\nIf you fancy comparing, Mapo is full of old pork houses. A few minutes' walk away, by Gongdeok station, is Choi Daepo, open since the 1950s and now on Seoul's list of Future Heritage. Its sign calls it the \"real original\". Mapo has quite a few of those."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 122,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 37.541983,
+      "centroidLongitude": 126.951144,
+      "city": "Seoul",
+      "country": "South Korea",
+      "relatedTourIds": [
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
+        "407f8416-3a6d-54c3-af84-775b448fd96f",
+        "B6FFE1B1-3DC1-50D7-82CC-F029807CB922",
+        "3310B7FB-17CD-56A1-B2E4-FE2E7A0E766B",
+        "bc042fda-60f8-560f-92d4-3d478816d9ee",
+        "2489b022-457b-5927-b73e-82fa367b5e76",
+        "E2D873FD-4A6E-58CE-A305-8A97E79568CD",
+        "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "After Dark"
       ],
       "priceUSD": 0
     },
@@ -365192,9 +365300,9 @@
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "C7775855-C915-534D-9B39-530AC025702A",
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
         "dc3ac0b7-aa92-5036-a93b-64dc80dee56d",
-        "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
-        "407f8416-3a6d-54c3-af84-775b448fd96f"
+        "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -409821,10 +409929,10 @@
         "C7775855-C915-534D-9B39-530AC025702A",
         "0538DFD8-C7CB-54DA-9487-8429AC9D2899",
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
+        "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
         "2489b022-457b-5927-b73e-82fa367b5e76",
         "c758134d-e7a7-51e5-8e5b-fb2027b6fc0c",
-        "407f8416-3a6d-54c3-af84-775b448fd96f",
-        "DC7E122A-A4FD-5306-AF45-8B485E8C2668"
+        "407f8416-3a6d-54c3-af84-775b448fd96f"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
