@@ -176499,6 +176499,411 @@
       "priceUSD": 0
     },
     {
+      "id": "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
+      "createdAt": "2026-12-14",
+      "title": "Gellért Hill | Gellért-hegy",
+      "shortDescription": "\"If you can look down, you're always in Buda. If you look up to something, then you're in Pest.\" Well, you're looking down. So you're in Buda. …",
+      "longDescription": "\"If you can look down, you're always in Buda. If you look up to something, then you're in Pest.\" Well, you're looking down. So you're in Buda.\n\nThat rule of thumb came from the poet Péter Zilahy, who brought Anthony Bourdain up here in the winter of 2015. Bourdain looked out at all this. \"It's beautiful here. They say that, of course, that Budapest is beautiful. But it is, in fact, almost ludicrously beautiful.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-hill_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-hill_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-hill_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-hill_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a18268c1-94fd-5dd0-a28e-0197344a0f9b",
+          "order": 0,
+          "title": "Gellért Hill | Gellért-hegy",
+          "caption": "The terrace below the Liberty Statue, at the top of Gellért Hill, looking out over the Danube.",
+          "latitude": 47.48694142749735,
+          "longitude": 19.048075068997846,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-gellert-hill.mp3",
+          "audioDurationSeconds": 129,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-hill_hero.webp",
+          "transcriptText": "\"If you can look down, you're always in Buda. If you look up to something, then you're in Pest.\" Well, you're looking down. So you're in Buda.\n\nYou should be at the foot of the Liberty Statue, high on Gellért Hill: a bronze woman on a tall stone column, holding a palm leaf over her head. Put her at your back and the Danube below you. The white suspension bridge off to your left is Elisabeth Bridge. The green one, further round to your right, is Liberty Bridge. Everything across the water is Pest.\n\nThat rule of thumb came from the poet Péter Zilahy, who brought Anthony Bourdain up here in the winter of 2015. Bourdain looked out at all this. \"It's beautiful here. They say that, of course, that Budapest is beautiful. But it is, in fact, almost ludicrously beautiful.\"\n\nNow, the hill. It's named for Gellért, a Venetian monk who became one of Hungary's first bishops. He was killed in a pagan uprising in 1046, and the best-known version of the story says he was put in a barrel and thrown from this hill. You can find him further down, cast in bronze above Elisabeth Bridge, holding up a cross.\n\nThe big walls beside you are the Citadella. The Austrians built it after Hungary's revolution of 1848 was crushed, and they didn't build it to keep anyone out. They built it so that almost the whole city could be watched, and if need be shelled, from here. It held sixty cannon.\n\nThe statue came in 1947, put up to thank the Soviet army for driving out the Nazis. She's about fourteen metres tall, on a pedestal nearly twice that. And when the city rose against the Soviets in 1956, Soviet troops held this hilltop and fired down into the streets below.\n\nThat's the thing about this view. Bourdain put it plainly: \"They've all been here: the Celts, the Romans, the Mongols, the Ottoman Turks. All had their way or tried.\" Most of them, sooner or later, wanted to stand exactly where you are.\n\nIf you've got the legs for it, take the path down the Danube side of the hill to Gellért's statue, then on to the river. Or head the other way, down towards Liberty Bridge, and you'll come out by the Gellért Baths."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 129,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 47.48694142749735,
+      "centroidLongitude": 19.048075068997846,
+      "city": "Budapest",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "6eaace7b-5873-541e-8898-dae51288125d",
+        "B016A73B-2437-504E-B9CE-0992B7A68360",
+        "A5AB08B2-58B8-5173-95FB-6607312CF3FE",
+        "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
+        "56B4B123-F707-5A78-A710-D4BDC79DE233",
+        "6FA5F990-772F-50BC-A31A-9C6C7C8ED3AA",
+        "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
+        "75702E65-97C9-59DE-9163-B14B5A274B65"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Viewpoint",
+        "Monument",
+        "War",
+        "History",
+        "Free to Visit",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "8d4e1739-f89f-5162-af63-44d6fd214abf",
+      "createdAt": "2026-12-14",
+      "title": "New York Café | New York Kávéház",
+      "shortDescription": "\"The New York Café is one of the last remnants of a society where artists and writers were valued citizens, regardless of financial means.\" That…",
+      "longDescription": "\"The New York Café is one of the last remnants of a society where artists and writers were valued citizens, regardless of financial means.\" That was Anthony Bourdain, in 2015, about the building in front of you.\n\nThe palace was finished in 1894, for the New York Life Insurance Company, which wanted a headquarters in Budapest grand enough to say so. The architect was Alajos Hauszmann. Inside, there are twisted marble columns, painted ceilings and Venetian chandeliers.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-new-york-cafe_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-new-york-cafe_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-new-york-cafe_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-new-york-cafe_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-new-york-cafe_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "b6911780-1059-5d03-a88f-39dd2b4228f2",
+          "order": 0,
+          "title": "New York Café | New York Kávéház",
+          "caption": "Outside the New York Palace, Erzsébet körút 9-11, on the Grand Boulevard.",
+          "latitude": 47.49887076613204,
+          "longitude": 19.070434122205388,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-new-york-cafe.mp3",
+          "audioDurationSeconds": 125,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-new-york-cafe_hero.webp",
+          "transcriptText": "\"The New York Café is one of the last remnants of a society where artists and writers were valued citizens, regardless of financial means.\" That was Anthony Bourdain, in 2015, about the building in front of you.\n\nErzsébet körút, the Grand Boulevard, at the corner of Dohány Street. The great carved palace on this corner is the New York Palace, and the café is on its ground floor. Before you go in, run your eye along the front. There are bronze devils up there, little faun-like figures holding lanterns. Fourteen of them, by the sculptor Károly Senyei.\n\nThe palace was finished in 1894, for the New York Life Insurance Company, which wanted a headquarters in Budapest grand enough to say so. The architect was Alajos Hauszmann. Inside, there are twisted marble columns, painted ceilings and Venetian chandeliers.\n\nThe famous story is that on opening night, someone threw the key into the Danube, so the place could never close. The café itself will tell you that's a legend, and probably about a later reopening, in 1927. It's still a good story.\n\nWhat's true is that it became a home for writers. Bourdain came here with the poet Péter Zilahy, who described how it worked: \"If you looked like a writer, they would bring you paper and ink.\" A coffee could buy you the whole day. Bourdain asked him why a café would bother. \"It was a different time,\" said Zilahy. \"It was not simply about the money.\" It was about identity.\n\nBourdain had the goose liver terrine, because \"foie gras is everywhere in Hungary, all over every menu. And it's good, really good.\" And then a pork throttle stew, \"mostly because I like the sound of throttle.\"\n\nAt the end, the two of them agreed on one thing. \"Those days will never return,\" said Bourdain. And it's true: the writers' tables are mostly tourists' tables now. But the room is still here, still open, still asking to be looked at.\n\nFrom here, walk down Dohány Street, away from the boulevard, for about ten minutes. You'll come to the Dohány Street Synagogue, the largest in Europe, and worth seeing from the outside even if you don't go in."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 125,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 47.49887076613204,
+      "centroidLongitude": 19.070434122205388,
+      "city": "Budapest",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "691bf011-97bd-55da-89db-d4fce600343d",
+        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
+        "6701BCCB-7D69-5144-A0A4-C3FFC3CAA709",
+        "c4581486-2095-5592-985c-2be1c3b70234",
+        "5763E638-426E-5373-A5BB-8264A850D7F8",
+        "15C4DA37-9388-5E81-BBB2-B889F0A12148",
+        "B5631277-742B-5686-B185-79A34432ED13",
+        "38DF0452-689A-5463-AEC8-D1DB7DE29E2A"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Literature",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Alajos Hauszmann"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "691bf011-97bd-55da-89db-d4fce600343d",
+      "createdAt": "2026-12-14",
+      "title": "Pléh Csárda",
+      "shortDescription": "\"If the big wave came, I could surf this thing back to my hotel.\" Anthony Bourdain, about a schnitzel he was served in here.  Kolozsvár utca…",
+      "longDescription": "\"If the big wave came, I could surf this thing back to my hotel.\" Anthony Bourdain, about a schnitzel he was served in here.\n\nNo tips: don't even try, we won't take them. No Coke: there's homemade raspberry syrup instead. And no half portions, because, as the sign puts it, \"Do they give you half a car at the Mercedes dealership?\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-pleh-csarda_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-pleh-csarda_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-pleh-csarda_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-pleh-csarda_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "73ca7e42-8036-565e-b45c-13a77a01d29e",
+          "order": 0,
+          "title": "Pléh Csárda",
+          "caption": "Kolozsvár utca 48, in Rákosfalva, by the blue-and-white counter.",
+          "latitude": 47.53649086636608,
+          "longitude": 19.11466883914808,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-pleh-csarda.mp3",
+          "audioDurationSeconds": 113,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-pleh-csarda_hero.webp",
+          "transcriptText": "\"If the big wave came, I could surf this thing back to my hotel.\" Anthony Bourdain, about a schnitzel he was served in here.\n\nKolozsvár utca, out in the fifteenth district, on the working-class north-eastern edge of Pest, where very few visitors ever come. Pléh Csárda is the little eatery at the Kolozsvár utca market. Have a look for the house rules, because they're the best introduction you'll get.\n\nNo tips: don't even try, we won't take them. No Coke: there's homemade raspberry syrup instead. And no half portions, because, as the sign puts it, \"Do they give you half a car at the Mercedes dealership?\"\n\nThe name means, more or less, the Tin Tavern. Locals also call it the Bádog Gundel, the Tin Gundel, which is a joke at the expense of Gundel, the grandest old restaurant in Budapest. István Bábel opened it in 1988, and it has refused to change ever since.\n\nBourdain came here in 2015, on a local food writer's tip, and of everything in the episode, this was the scene Budapest talked about most. First, a golden pancake filled with chicken livers and drowned in bone marrow sauce. He'd had complaints that he didn't describe food any more, so he obliged. \"Look at it. It's chicken livers, bone marrow, paprika. It's a delicious pancake.\"\n\nThen the schnitzel arrived. \"Good lord,\" he said. \"Behold the massiveness, the surfboard-sized schnitzel of justice.\" It's sold by weight here, and it hangs off the plate. Hardly anyone finishes one. Whatever's left goes home in a carrier bag, which Hungarians call the bag of shame, and wear with pride.\n\n\"I kid you not,\" said Bourdain, \"this is a testament to a great culture.\" And then he added, \"also gout. But who's counting?\"\n\nBefore you go, have a wander round the market itself. And if you're coming back to eat, come hungry, and not on a Sunday or Monday, when it's shut."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 113,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 47.53649086636608,
+      "centroidLongitude": 19.11466883914808,
+      "city": "Budapest",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "c4581486-2095-5592-985c-2be1c3b70234",
+        "8d4e1739-f89f-5162-af63-44d6fd214abf",
+        "EB6F3FA7-857E-5F3C-814B-C96A76AD2219",
+        "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB",
+        "8ED0B227-4601-512C-B2EF-39E41516A178",
+        "28EBDF0F-37C2-5A90-AD84-8E6B591F1911",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
+        "6701BCCB-7D69-5144-A0A4-C3FFC3CAA709"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c4581486-2095-5592-985c-2be1c3b70234",
+      "createdAt": "2026-12-14",
+      "title": "Belvárosi Disznótoros",
+      "shortDescription": "\"A field of dreams, a landscape of braised, and fried, and cured delights that seem, under glass, to go on forever.\" Anthony Bourdain wasn't…",
+      "longDescription": "\"A field of dreams, a landscape of braised, and fried, and cured delights that seem, under glass, to go on forever.\" Anthony Bourdain wasn't describing a fancy restaurant. He was describing the counter just inside this door.\n\nThe name translates, roughly, as the downtown pig-killing. A disznótor is the old country feast that follows a family's pig slaughter, when everything gets made at once: sausages, black puddings, roasts, the lot. This place brings that to the city, and you eat it standing up. There are no chairs, just high tables and counters, and at lunchtime a queue of office workers.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-disznotoros_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-disznotoros_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-disznotoros_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "073e698f-6eeb-50d8-8cdb-4d4ec10b9037",
+          "order": 0,
+          "title": "Belvárosi Disznótoros",
+          "caption": "Károlyi utca 17, in the Inner City, at the butcher's counter.",
+          "latitude": 47.49167405923384,
+          "longitude": 19.057830212159203,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-belvarosi-disznotoros.mp3",
+          "audioDurationSeconds": 120,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-disznotoros_hero.webp",
+          "transcriptText": "\"A field of dreams, a landscape of braised, and fried, and cured delights that seem, under glass, to go on forever.\" Anthony Bourdain wasn't describing a fancy restaurant. He was describing the counter just inside this door.\n\nKárolyi utca, in the old Inner City of Pest, at number seventeen. Belvárosi Disznótoros is the shop with the long glass counter of meat. Across the street is the long neoclassical palace of the Károlyi family, which is now the Petőfi Literary Museum.\n\nThe name translates, roughly, as the downtown pig-killing. A disznótor is the old country feast that follows a family's pig slaughter, when everything gets made at once: sausages, black puddings, roasts, the lot. This place brings that to the city, and you eat it standing up. There are no chairs, just high tables and counters, and at lunchtime a queue of office workers.\n\nBourdain was brought here by Daniel Maté, an economist with an unusual hobby: Budapest's butcher shops. He goes two or three times a week, and his fan club for butchers has thousands of followers. \"Wherever you are,\" Bourdain was told, \"in five minutes, you can find a butcher where you can eat something.\"\n\nThat's the point. A good Hungarian butcher, he heard, should be able to cut meat, cure meat, make sausage, and cook as well. Bourdain noticed that in France, in Germany and at home in the States, \"the old school butchers who know how to do all of these things, they're disappearing.\" Here, cooking is part of how they've survived.\n\nThey were making blood sausage that day. Paprika, marjoram, allspice, rice, and then the blood. He ate it with red cabbage and pickles.\n\n\"Let there be blood,\" said Bourdain, \"delicious, delicious blood, in tube form, served still steaming.\"\n\nBefore you go, cross over and find the Károlyi garden, the palace's old park, now a public one. It's a quiet patch of green, and a good place to finish whatever you've bought."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 120,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 47.49167405923384,
+      "centroidLongitude": 19.057830212159203,
+      "city": "Budapest",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "691bf011-97bd-55da-89db-d4fce600343d",
+        "8d4e1739-f89f-5162-af63-44d6fd214abf",
+        "15C4DA37-9388-5E81-BBB2-B889F0A12148",
+        "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
+        "53794B1F-B8FC-5554-95F0-C2FF5FA6F6AA",
+        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
+        "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB",
+        "EB6F3FA7-857E-5F3C-814B-C96A76AD2219"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6eaace7b-5873-541e-8898-dae51288125d",
+      "createdAt": "2026-12-14",
+      "title": "Gellért Baths | Gellért gyógyfürdő",
+      "shortDescription": "There's been a bath on this spot, give or take, since the Middle Ages. The one in front of you is closed, but only for a while.  Kelenhegyi út…",
+      "longDescription": "There's been a bath on this spot, give or take, since the Middle Ages. The one in front of you is closed, but only for a while.\n\nAnthony Bourdain came here in 2015 with the cinematographer Vilmos Zsigmond, the man who shot The Deer Hunter and Close Encounters of the Third Kind. \"One thing that hasn't changed through the years,\" said Bourdain, \"is the Hungarian affection for taking the waters: marinating in thermal baths, a tradition going back to the Romans, continued by the Ottomans, and something that survived right through two wars and communism.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-baths_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-baths_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-baths_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-baths_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-baths_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-baths_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "6b3c4226-a335-54de-912f-c8ad8185c12d",
+          "order": 0,
+          "title": "Gellért Baths | Gellért gyógyfürdő",
+          "caption": "The baths entrance, Kelenhegyi út 4, round the corner from the Buda end of Liberty Bridge.",
+          "latitude": 47.483816,
+          "longitude": 19.050953,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-gellert-baths.mp3",
+          "audioDurationSeconds": 116,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-gellert-baths_hero.webp",
+          "transcriptText": "There's been a bath on this spot, give or take, since the Middle Ages. The one in front of you is closed, but only for a while.\n\nKelenhegyi út, just round the corner from the Buda end of Liberty Bridge. The long, pale building rising against the hill is the Hotel Gellért, and the baths are part of the same building, with their own entrance here at number four. Since the first of October 2025, the doors have been shut for a full renovation. The plan is to reopen in 2028.\n\nAnthony Bourdain came here in 2015 with the cinematographer Vilmos Zsigmond, the man who shot The Deer Hunter and Close Encounters of the Third Kind. \"One thing that hasn't changed through the years,\" said Bourdain, \"is the Hungarian affection for taking the waters: marinating in thermal baths, a tradition going back to the Romans, continued by the Ottomans, and something that survived right through two wars and communism.\"\n\nThe hot springs here come straight out of Gellért Hill, at around thirty-five to forty degrees. The Ottomans bathed in them in the sixteenth century. For a long time this was known as the muddy bath, because of the mineral mud that settled at the bottom of the pools.\n\nThe building you see went up between 1912 and 1918, in Hungarian Art Nouveau, full of Zsolnay tiles and mosaics, with a great glass-roofed hall inside and a wave pool added in the twenties. Bourdain called the city's grand baths \"elaborate wedding cakes,\" and said there were \"none more storied than the Gellért.\"\n\nZsigmond arrived in Budapest as a film student at twenty-one, just after the war, when half the city was still in ruins and he was often too poor for lunch. Bourdain asked who came here back then. Everybody, he said. It was cheap.\n\nThat's what I like about it. A palace, built round a bath that ordinary people could afford.\n\nWhile the Gellért is closed, the Rudas is the nearest of the old baths, about fifteen minutes north along the river, at the Buda end of Elisabeth Bridge. And the footpath up Gellért Hill starts just behind this building."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 116,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 47.483816,
+      "centroidLongitude": 19.050953,
+      "city": "Budapest",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
+        "75702E65-97C9-59DE-9163-B14B5A274B65",
+        "14685B7D-79FC-569C-B282-3C5A36D96DBF",
+        "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
+        "8331C09E-A7F0-578C-BB89-39AC6E4AC6C1",
+        "D7A8755C-E7F7-5D2D-8E0F-BC93CC87E857",
+        "B57A53C9-B280-51F2-BFC4-7D784C479BEB",
+        "691bf011-97bd-55da-89db-d4fce600343d"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Ármin Hegedűs",
+        "Artúr Sebestyén",
+        "Izidor Sterk"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5061b34d-d248-5289-ba70-5a63053afb7c",
+      "createdAt": "2026-12-14",
+      "title": "Öreg Kőrössy Fish Restaurant | Öreg Kőrössy Halászcsárda",
+      "shortDescription": "Somewhere on the wall of this restaurant is a plaque showing how high the Tisza rose in the great flood of the early seventies. Have a look for…",
+      "longDescription": "Somewhere on the wall of this restaurant is a plaque showing how high the Tisza rose in the great flood of the early seventies. Have a look for it. This place has spent nearly a century beside that river.\n\nJózsef Kőrössy and his son opened a fishermen's tavern here at the start of the 1930s. A few years later a boy of about seven started coming with his father. That boy was Vilmos Zsigmond, who grew up to shoot The Deer Hunter, and won an Oscar for Close Encounters of the Third Kind. In January 2015 he brought Anthony Bourdain back here. \"In many ways,\" Bourdain said, \"Vilmos Zsigmond's career as one of the great cinematographers in film history begins here in Szeged.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-oreg-korossy_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-oreg-korossy_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-oreg-korossy_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-oreg-korossy_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-oreg-korossy_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "74a126ac-8cd7-587c-a9da-069227102e0b",
+          "order": 0,
+          "title": "Öreg Kőrössy Fish Restaurant | Öreg Kőrössy Halászcsárda",
+          "caption": "Outside the restaurant on the bank of the Tisza, by the flood plaque.",
+          "latitude": 46.256018955956684,
+          "longitude": 20.182382667917203,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-oreg-korossy.mp3",
+          "audioDurationSeconds": 142,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-oreg-korossy_hero.webp",
+          "transcriptText": "Somewhere on the wall of this restaurant is a plaque showing how high the Tisza rose in the great flood of the early seventies. Have a look for it. This place has spent nearly a century beside that river.\n\nThis is the Öreg Kőrössy, the Old Kőrössy, out among the riverside holiday plots a few kilometres from the centre of Szeged. In front of you, the restaurant, with its terraces running down behind it towards the water. If you can see the Tisza beyond, you're in the right place.\n\nJózsef Kőrössy and his son opened a fishermen's tavern here at the start of the 1930s. A few years later a boy of about seven started coming with his father. That boy was Vilmos Zsigmond, who grew up to shoot The Deer Hunter, and won an Oscar for Close Encounters of the Third Kind. In January 2015 he brought Anthony Bourdain back here. \"In many ways,\" Bourdain said, \"Vilmos Zsigmond's career as one of the great cinematographers in film history begins here in Szeged.\"\n\nHis father, Zsigmond remembered, was a busy man, but he loved this place and he loved the fish soup. After lunch they'd swim in the river. At night there was music.\n\nThe soup is halászlé, fishermen's soup, and Szeged makes it the Tisza way. The fish is cooked down and strained into a thick red broth, thick enough, they say, for a spoon to stand up in it. The pieces of fish go in only at the very end, so they stay tender. Bourdain described it as \"pike from the river, simmered low and slow in a rich fish stock with a healthy amount of onions and the near ubiquitous but always good paprika.\" His first thought, quite sensibly, was bread.\n\nHere's what I find rather moving. Zsigmond's happy childhood here ended with the war, and Bourdain asked him what growing up through times like that teaches you. \"It's about survival, actually,\" he said. This place survived too. It got through the war, being taken over by the state, and the flood, and it has been back in private hands since 1993. The soup never left the menu. Zsigmond died at the start of 2016, barely a year after this lunch.\n\nIf you're staying to eat, ask for a table on the terrace, nearest the water. And if you've time in town afterwards, the old cinema where Zsigmond saw his first films is still showing them, on Vaszy Viktor Square in the centre of Szeged."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 142,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 46.256018955956684,
+      "centroidLongitude": 20.182382667917203,
+      "city": "Szeged",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "f3d3f599-b800-5c1b-bd9b-19e3e13567d5",
+        "691bf011-97bd-55da-89db-d4fce600343d",
+        "6eaace7b-5873-541e-8898-dae51288125d",
+        "cc4de8f5-7589-5c42-95cd-8c3c7e7aa2e9",
+        "3a06ffd3-af64-5a4a-b097-54224616d67d",
+        "824c0c6e-c104-511d-bc83-131831982977",
+        "01deaa74-c2af-5cab-b0bb-cbf71651d47b",
+        "23af7918-9f65-54f6-82be-e3d4dd03cf1d"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Waterfront",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "f3d3f599-b800-5c1b-bd9b-19e3e13567d5",
+      "createdAt": "2026-12-14",
+      "title": "Belvárosi Mozi",
+      "shortDescription": "On the sixth of June 1930, this cinema showed Szeged its first talking picture. Ten days later, in this same city, Vilmos Zsigmond was born. …",
+      "longDescription": "On the sixth of June 1930, this cinema showed Szeged its first talking picture. Ten days later, in this same city, Vilmos Zsigmond was born.\n\nIt opened in September 1920, an Art Deco palace designed by a local architect, Endre Sebestyén, with seats for twelve hundred and a proper stage, so it could take plays and concerts as well as films. The cinema will tell you it's the only one in Hungary that was built as a cinema and has been showing films, without any long break, ever since.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-mozi_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-mozi_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-mozi_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-mozi_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-mozi_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d34072f8-8c51-5d7f-abb9-ef960e2efba6",
+          "order": 0,
+          "title": "Belvárosi Mozi",
+          "caption": "Vaszy Viktor tér 3, under the Belvárosi Mozi sign, beside the National Theatre.",
+          "latitude": 46.253043,
+          "longitude": 20.151112,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-belvarosi-mozi.mp3",
+          "audioDurationSeconds": 121,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-belvarosi-mozi_hero.webp",
+          "transcriptText": "On the sixth of June 1930, this cinema showed Szeged its first talking picture. Ten days later, in this same city, Vilmos Zsigmond was born.\n\nThe building in front of you is the Belvárosi Mozi, the City Centre Cinema, on Vaszy Viktor Square in the middle of Szeged. Its next-door neighbour, a few steps away, is the National Theatre. If you can read Belvárosi Mozi over the entrance, you're in the right place.\n\nIt opened in September 1920, an Art Deco palace designed by a local architect, Endre Sebestyén, with seats for twelve hundred and a proper stage, so it could take plays and concerts as well as films. The cinema will tell you it's the only one in Hungary that was built as a cinema and has been showing films, without any long break, ever since.\n\nZsigmond grew up to be one of the great cinematographers. McCabe and Mrs. Miller, Deliverance, The Deer Hunter, and an Oscar for Close Encounters of the Third Kind. When he brought Anthony Bourdain to Szeged in January 2015, this was one of the places he chose. Bourdain called it \"a very special place for a boy growing up during wartime: the movie house where he saw his first films.\" Asked what he remembered seeing here, Zsigmond named Chaplin's The Great Dictator. \"Films could be inspiring,\" Bourdain said, \"but they could be dangerous.\"\n\nOne more thing. The biggest hall inside is the Zsigmond Vilmos hall, named after him, with one of the largest screens in the country, fifteen metres across. The cinema says he was proud that the room where he saw his first film as a small child carried his name.\n\nAnd that's the question Bourdain kept circling on this trip. \"Do we emerge fully formed with a god-given eye for pictures,\" he asked, \"or are we the end result of all the things we've seen?\" Standing here, I know which way I lean. Somewhere in that dark room, a boy from Szeged was learning how light falls.\n\nBefore you go, walk a couple of minutes west to Széchenyi Square, the big green square with the town hall on it. It was one of the things Zsigmond said he never forgot about growing up here: the square, and its plane trees."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 121,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 46.253043,
+      "centroidLongitude": 20.151112,
+      "city": "Szeged",
+      "country": "Hungary",
+      "relatedTourIds": [
+        "5061b34d-d248-5289-ba70-5a63053afb7c",
+        "ee5be70b-02db-5294-aef8-be93d4304251",
+        "d7574936-364f-5015-ad5c-0202b5a26888",
+        "ac8ddfc9-726e-576b-a3f5-8b0226ba4c0f",
+        "fe2cbf01-fba7-57c4-8788-5ca761c33e81",
+        "983ce3b3-610b-5a66-8354-9c23ef6df197",
+        "8331C09E-A7F0-578C-BB89-39AC6E4AC6C1",
+        "762c63b0-84e1-5636-87a9-a5d8ab11157c"
+      ],
+      "primaryCategory": "musicAndPerformance",
+      "tags": [
+        "Venue",
+        "Performance",
+        "Art Deco",
+        "History",
+        "Designed by a Master",
+        "Endre Sebestyén"
+      ],
+      "priceUSD": 0
+    },
+    {
       "id": "84055312-74c1-5042-8c10-f291ff5b69ee",
       "createdAt": "2026-12-08",
       "title": "Hotel Alfonso XIII",
@@ -297486,12 +297891,12 @@
       "relatedTourIds": [
         "AA41DCD3-D243-5514-9A3F-639DF499F6DA",
         "A5AB08B2-58B8-5173-95FB-6607312CF3FE",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
         "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
         "6FA5F990-772F-50BC-A31A-9C6C7C8ED3AA",
         "A56E5270-868B-5BAD-A732-AE4EEC28F31E",
         "56B4B123-F707-5A78-A710-D4BDC79DE233",
-        "B57A53C9-B280-51F2-BFC4-7D784C479BEB",
-        "419D5862-BD3D-5731-B74F-920E4C6F8753"
+        "B57A53C9-B280-51F2-BFC4-7D784C479BEB"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -350773,12 +351178,12 @@
       "relatedTourIds": [
         "866506B7-FE3A-5B81-9211-B2934A0391DC",
         "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
+        "691bf011-97bd-55da-89db-d4fce600343d",
         "8ED0B227-4601-512C-B2EF-39E41516A178",
         "28EBDF0F-37C2-5A90-AD84-8E6B591F1911",
         "B57A53C9-B280-51F2-BFC4-7D784C479BEB",
         "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB",
-        "38DF0452-689A-5463-AEC8-D1DB7DE29E2A",
-        "537599D4-D46D-5830-BC96-EA3338E62CE9"
+        "38DF0452-689A-5463-AEC8-D1DB7DE29E2A"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -351629,7 +352034,7 @@
         "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
         "EB6F3FA7-857E-5F3C-814B-C96A76AD2219",
         "43AB37E8-1948-5432-B52A-7CADF06CEF4C",
-        "0C0044EC-E6BC-5080-B91F-5B2ED9E57B12"
+        "691bf011-97bd-55da-89db-d4fce600343d"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -351945,8 +352350,8 @@
         "B5631277-742B-5686-B185-79A34432ED13",
         "56B4B123-F707-5A78-A710-D4BDC79DE233",
         "EA6E9A93-7E87-5F20-A710-35902D92D513",
-        "6701BCCB-7D69-5144-A0A4-C3FFC3CAA709",
-        "51904F6B-9B48-5CAA-9D3F-2FFBD016D242"
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
+        "6701BCCB-7D69-5144-A0A4-C3FFC3CAA709"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -352092,14 +352497,14 @@
       "city": "Budapest",
       "country": "Hungary",
       "relatedTourIds": [
+        "6eaace7b-5873-541e-8898-dae51288125d",
         "D18C69A5-9FE6-5D0B-9AE9-844843F3BA3F",
         "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
         "F72F47FB-F06C-5F17-B723-50E49DF462F0",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
         "14685B7D-79FC-569C-B282-3C5A36D96DBF",
         "B5631277-742B-5686-B185-79A34432ED13",
-        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
-        "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
-        "26D135D8-A87C-55A0-BBAB-26C9C5BD46DB"
+        "8CB9E9A6-F1B0-5FD6-91DF-87836E541078"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -353224,9 +353629,9 @@
         "B5631277-742B-5686-B185-79A34432ED13",
         "8ED0B227-4601-512C-B2EF-39E41516A178",
         "27A4AA5E-D736-55B1-8259-78E4F39E0B12",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
         "9F2BCD06-44A5-55F6-8982-BCF63A0A785D",
-        "75702E65-97C9-59DE-9163-B14B5A274B65",
-        "37ADD14A-5DD3-5A25-91E1-A950695D7CB5"
+        "75702E65-97C9-59DE-9163-B14B5A274B65"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -353332,7 +353737,7 @@
         "57A8B3B3-DDA0-54B0-9380-DCF68258F7BC",
         "8ED0B227-4601-512C-B2EF-39E41516A178",
         "3BA1A797-5FC3-5E45-9B1A-ED16BDF6011C",
-        "866506B7-FE3A-5B81-9211-B2934A0391DC"
+        "691bf011-97bd-55da-89db-d4fce600343d"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -403210,10 +403615,10 @@
         "AA41DCD3-D243-5514-9A3F-639DF499F6DA",
         "85965BA9-EFDC-5A81-A88F-E24D560C6CCD",
         "6FA5F990-772F-50BC-A31A-9C6C7C8ED3AA",
+        "6cdc72ec-4f6f-5fba-879e-c5597248b84a",
         "419D5862-BD3D-5731-B74F-920E4C6F8753",
         "E84FAA01-59E2-51C5-91FB-36BADC491EAA",
-        "56B4B123-F707-5A78-A710-D4BDC79DE233",
-        "B57A53C9-B280-51F2-BFC4-7D784C479BEB"
+        "56B4B123-F707-5A78-A710-D4BDC79DE233"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -410410,12 +410815,12 @@
       "relatedTourIds": [
         "0C0044EC-E6BC-5080-B91F-5B2ED9E57B12",
         "5763E638-426E-5373-A5BB-8264A850D7F8",
+        "6eaace7b-5873-541e-8898-dae51288125d",
         "38DF0452-689A-5463-AEC8-D1DB7DE29E2A",
         "1271F265-A2BB-522E-AEE9-069923C0CE9B",
         "75702E65-97C9-59DE-9163-B14B5A274B65",
         "8CB9E9A6-F1B0-5FD6-91DF-87836E541078",
-        "51904F6B-9B48-5CAA-9D3F-2FFBD016D242",
-        "3BA1A797-5FC3-5E45-9B1A-ED16BDF6011C"
+        "51904F6B-9B48-5CAA-9D3F-2FFBD016D242"
       ],
       "primaryCategory": "history",
       "tags": [
