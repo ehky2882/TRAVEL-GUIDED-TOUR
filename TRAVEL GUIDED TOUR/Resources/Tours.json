@@ -176904,6 +176904,96 @@
       "priceUSD": 0
     },
     {
+      "id": "a27dfac1-10e0-5abe-8b52-4da354894994",
+      "createdAt": "2026-12-14",
+      "title": "Garak Market | 가락시장",
+      "shortDescription": "This market opens at two in the morning, and its busiest hours are between five and seven, while the rest of Seoul is still asleep.  You should…",
+      "longDescription": "This market opens at two in the morning, and its busiest hours are between five and seven, while the rest of Seoul is still asleep.\n\nGarak opened in June 1985, Korea's first public wholesale market for farm produce and seafood. Close to half of what the capital region eats passes through here. In October 2014 Bourdain's old friend and producer Nari Kye brought him to the fish market, \"where you find,\" he said, \"the kinds of casual joints that I love.\" The restaurants then were stalls lined with tanks of live fish, with raised wooden platforms where you sit cross-legged at low tables. A year later the market's retail fish sellers moved into this new building.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-garak-market_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-garak-market_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-garak-market_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "95c2316c-d70d-56bc-89c5-3437aea02d47",
+          "order": 0,
+          "title": "Garak Market | 가락시장",
+          "caption": "Garak Mall, the big modern block at the edge of the wholesale market, by the fish halls.",
+          "latitude": 37.495358,
+          "longitude": 127.115692,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-garak-market.mp3",
+          "audioDurationSeconds": 127,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-garak-market_hero.webp",
+          "transcriptText": "This market opens at two in the morning, and its busiest hours are between five and seven, while the rest of Seoul is still asleep.\n\nYou should be at Garak Mall, the big modern block beside Garak Market station, with the old wholesale market spread out behind it: sheds, lorries, crates, and a great deal of fish. If you can smell the sea this far from it, you're in the right place.\n\nGarak opened in June 1985, Korea's first public wholesale market for farm produce and seafood. Close to half of what the capital region eats passes through here. In October 2014 Bourdain's old friend and producer Nari Kye brought him to the fish market, \"where you find,\" he said, \"the kinds of casual joints that I love.\" The restaurants then were stalls lined with tanks of live fish, with raised wooden platforms where you sit cross-legged at low tables. A year later the market's retail fish sellers moved into this new building.\n\nThey ordered maeuntang, the spicy seafood stew, a bubbling pot of crab and fish. \"Fishermen's stews all over the world,\" said Bourdain. And soju, with the etiquette that goes with it. \"You never pour your own drink,\" as he put it. \"Younger pours for the older, and you never drink alone.\"\n\nOver that pot, Nari explained Han, which became Bourdain's favourite Korean word. In his words it's \"a mixture of endurance, yearning, sorrow, regret, bitterness, spite, hatred, and a grim determination to bide your time until revenge can at last be exacted.\" He liked that very much.\n\nHere's the thing, though. Nari insisted there's another word that matters just as much: jeong, a deep fondness Koreans have for one another. \"We love being together in a space,\" she said, \"huddled around a bubbling pot of something.\" Bourdain came for the Han. What he actually filmed, if you ask me, was the jeong: two old friends, one pot, and someone always topping up the other's glass.\n\nIf you're hungry, go inside to the fish floor on the ground level of the sales building, where some of the shops will serve you what you've picked out. And if you can face the hour, come back before dawn to see the wholesale market working flat out."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 127,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 37.495358,
+      "centroidLongitude": 127.115692,
+      "city": "Seoul",
+      "country": "South Korea",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Market",
+        "Food",
+        "Commerce",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
+      "createdAt": "2026-12-14",
+      "title": "Mapo Jeong Daepo | 마포정대포",
+      "shortDescription": "Galmaegisal sounds as if it means seagull meat. It doesn't. It's pork, a thin strip from the pig's diaphragm, and the name is an old word for…",
+      "longDescription": "Galmaegisal sounds as if it means seagull meat. It doesn't. It's pork, a thin strip from the pig's diaphragm, and the name is an old word for the diaphragm worn smooth over time. This is one of the places in Seoul that made its name grilling it.\n\nIn October 2014 Bourdain came here for hoesik, the Korean company dinner. He called it \"a one night corporate retreat, if you will, which is how I ended up at my appointment with the fates, a barbecue joint popular with the salary man.\" The plan nearly collapsed. The businessmen booked for the scene pulled out on the day, and the crew found replacements here, already eating and drinking. Those strangers became Bourdain's companions for the night: Mr Ha, Mr Park, Mr Noh.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mapo-jeong-daepo_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mapo-jeong-daepo_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "1cde5d67-aba7-51bb-9422-f5eee861a39c",
+          "order": 0,
+          "title": "Mapo Jeong Daepo | 마포정대포",
+          "caption": "Outside the restaurant on Dohwa-gil, a short walk from Gongdeok station, under the red 마포정대포 sign.",
+          "latitude": 37.541983,
+          "longitude": 126.951144,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-mapo-jeong-daepo.mp3",
+          "audioDurationSeconds": 122,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mapo-jeong-daepo_hero.webp",
+          "transcriptText": "Galmaegisal sounds as if it means seagull meat. It doesn't. It's pork, a thin strip from the pig's diaphragm, and the name is an old word for the diaphragm worn smooth over time. This is one of the places in Seoul that made its name grilling it.\n\nYou should be on Dohwa-gil, a short walk from Gongdeok station, outside a busy pork house with a smoky, crowded dining room. This is Mapo Jeong Daepo. If the smell of grilling pork reaches you before you see the sign, you're in the right place.\n\nIn October 2014 Bourdain came here for hoesik, the Korean company dinner. He called it \"a one night corporate retreat, if you will, which is how I ended up at my appointment with the fates, a barbecue joint popular with the salary man.\" The plan nearly collapsed. The businessmen booked for the scene pulled out on the day, and the crew found replacements here, already eating and drinking. Those strangers became Bourdain's companions for the night: Mr Ha, Mr Park, Mr Noh.\n\nHave a look at a table if you can. Around the edge of the grill there's a ring of egg, cooking slowly while the meat sizzles in the middle. Bourdain was told to eat the egg before it got cooked too much. Soju came next, as it always does.\n\nHoesik runs on rank: who sits where, who pours for whom, who drinks when the boss raises a glass. Then the soju does its work. \"We are no longer Mr Ha, Mr Park, Mr Noh, and Mr Tony,\" Bourdain said, later that night. \"We move as one, a band of bros through the night.\" And looking back on the barbecue, \"Well past soju bottle number nine, the idea that only an hour earlier we sat like gentlemen and had barbecue. A rapidly fading memory.\"\n\nIf you fancy comparing, Mapo is full of old pork houses. A few minutes' walk away, by Gongdeok station, is Choi Daepo, open since the 1950s and now on Seoul's list of Future Heritage. Its sign calls it the \"real original\". Mapo has quite a few of those."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 122,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 37.541983,
+      "centroidLongitude": 126.951144,
+      "city": "Seoul",
+      "country": "South Korea",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
       "id": "84055312-74c1-5042-8c10-f291ff5b69ee",
       "createdAt": "2026-12-08",
       "title": "Hotel Alfonso XIII",
