@@ -1,0 +1,1323 @@
+{
+"01": {
+"title": "Pepino's Spaghetti House",
+"map": [
+[
+"Pepino's",
+"peh peenoze"
+],
+[
+"Felicella",
+"fella chella"
+],
+[
+"Stanghetta",
+"stan getta"
+],
+[
+"Savio Volpe",
+"savvy oh vol pay"
+],
+[
+"Ste. Marie",
+"saint marie"
+],
+[
+"La Tana",
+"la tahna"
+],
+[
+"piccata",
+"pick ah ta"
+],
+[
+"Spumoni",
+"spoo moe nee"
+],
+[
+"Negroni",
+"neh grow nee"
+],
+[
+"Lasagne",
+"la zan ya"
+],
+[
+"six thirty-one",
+"six thirty one"
+],
+[
+"six thirty-five",
+"six thirty five"
+],
+[
+"Sixty-two",
+"sixty two"
+],
+[
+"sixty-two",
+"sixty two"
+]
+]
+},
+"02": {
+"title": "Lunch Lady",
+"map": [
+[
+"Nguyễn Thị Thanh",
+"win tee tahn"
+],
+[
+"Thanh",
+"tahn"
+],
+[
+"Bourdain",
+"bore dane"
+],
+[
+"lúc lắc",
+"look lak"
+],
+[
+"two thousand and five",
+"two thousand and five"
+],
+[
+"ten forty-six",
+"ten forty six"
+],
+[
+"twenty twenty-five",
+"twenty twenty five"
+],
+[
+"fifty-eight",
+"fifty eight"
+],
+[
+"Benedict Lim",
+"benedict lim"
+],
+[
+"Saigon",
+"sigh gon"
+],
+[
+"Bib Gourmand",
+"bib goor mon"
+],
+[
+"caramelised",
+"caramelised"
+]
+]
+},
+"03": {
+"title": "Chez Céline",
+"tts_title": "shay say leen",
+"map": [
+[
+"Chez Céline",
+"shay say leen"
+],
+[
+"J-C Poirier",
+"jay see pwah ree ay"
+],
+[
+"Poirier",
+"pwah ree ay"
+],
+[
+"Dara Dammann Poirier",
+"dara dam an pwah ree ay"
+],
+[
+"Dammann",
+"dam an"
+],
+[
+"Margaux Herder",
+"mar go her der"
+],
+[
+"Fraserhood",
+"frayzer hood"
+],
+[
+"forty-two ninety-eight",
+"forty two ninety eight"
+],
+[
+"Twenty-Seventh",
+"twenty seventh"
+],
+[
+"twenty twenty-five",
+"twenty twenty five"
+],
+[
+"crème caramel",
+"krem caramel"
+],
+[
+"casse-croûte",
+"kass kroot"
+],
+[
+"Québec",
+"kay beck"
+],
+[
+"poutine",
+"poo teen"
+],
+[
+"Montreal Canadiens",
+"montreal canady ens"
+]
+]
+},
+"_global": {
+"title": "",
+"map": [
+[
+"St. Lawrence",
+"saint lawrence"
+],
+[
+"Ste. Marie",
+"saint marie"
+],
+[
+"Michelin",
+"mish lan"
+],
+[
+"Bib Gourmand",
+"bib goor mon"
+],
+[
+"Vancouver's",
+"vancouver's"
+],
+[
+"SFU",
+"ess eff you"
+],
+[
+"DJ",
+"dee jay"
+],
+[
+"CBC",
+"see bee see"
+],
+[
+"UBC",
+"you bee see"
+]
+]
+},
+"04": {
+"title": "Thank You Pizza",
+"map": [
+[
+"seven eighty-nine",
+"seven eighty nine"
+],
+[
+"twenty twenty-one",
+"twenty twenty one"
+],
+[
+"Hunnybee",
+"honey bee"
+],
+[
+"bruncheonette",
+"brunch on ett"
+],
+[
+"capocollo",
+"capa coal oh"
+],
+[
+"mozzarella",
+"mots a rella"
+],
+[
+"frisée",
+"free zay"
+],
+[
+"Strathcona",
+"strath cona"
+]
+]
+},
+"05": {
+"title": "Sushi Hil",
+"map": [
+[
+"Sushi Hil",
+"sushi hill"
+],
+[
+"Chef Hil",
+"chef hill"
+],
+[
+"Hilary Nguy",
+"hilary nwee"
+],
+[
+"thirty-three thirty",
+"thirty three thirty"
+],
+[
+"Temaki",
+"teh mah kee"
+],
+[
+"Kitsilano",
+"kitsa lanno"
+],
+[
+"twenty twenty-two",
+"twenty twenty two"
+],
+[
+"à la carte",
+"ah la cart"
+],
+[
+"nigiri",
+"nee geery"
+],
+[
+"sashimi",
+"sa shee mee"
+],
+[
+"omakase",
+"oh ma kah say"
+],
+[
+"shiso",
+"shee so"
+],
+[
+"Hokkaido",
+"hock eye doe"
+],
+[
+"toro",
+"toe roe"
+],
+[
+"sixteen",
+"sixteen"
+]
+]
+},
+"06": {
+"title": "Como Taperia",
+"map": [
+[
+"Como Taperia",
+"koh moh tap a ree a"
+],
+[
+"Como",
+"koh moh"
+],
+[
+"two oh one",
+"two oh one"
+],
+[
+"fino",
+"fee no"
+],
+[
+"gilda",
+"geel da"
+],
+[
+"guindilla",
+"gin dee ya"
+],
+[
+"patatas bravas",
+"pa ta tas bra vas"
+],
+[
+"Shaun Layton",
+"shawn layton"
+],
+[
+"Barcelona",
+"barcelona"
+],
+[
+"croquetas",
+"crow kettas"
+]
+]
+},
+"07": {
+"title": "LaLa",
+"tts_title": "lah lah",
+"map": [
+[
+"LaLa",
+"lah lah"
+],
+[
+"thirty-three oh five",
+"thirty three oh five"
+],
+[
+"twenty twenty-five",
+"twenty twenty five"
+],
+[
+"Héctor Esrawe",
+"ek tor ess rah way"
+],
+[
+"genmaicha",
+"gen my cha"
+],
+[
+"madeleines",
+"mad a lens"
+],
+[
+"tartare",
+"tar tar"
+],
+[
+"Keenan Hood",
+"keenan hood"
+]
+]
+},
+"08": {
+"title": "Bleach Listening Room",
+"map": [
+[
+"Danny Shah",
+"danny shah"
+],
+[
+"Mishaal Rinch",
+"mee shahl rinch"
+],
+[
+"Sarah Stierli",
+"sarah steer lee"
+],
+[
+"Barbora Stodulkova",
+"bar bora stoe dool koh va"
+],
+[
+"Naveed Azad",
+"na veed a zad"
+],
+[
+"Czechia",
+"check ee a"
+],
+[
+"twenty twenty-four",
+"twenty twenty four"
+],
+[
+"laksa",
+"lak sa"
+],
+[
+"kofta",
+"koff ta"
+],
+[
+"Laowai",
+"lao why"
+],
+[
+"Meo",
+"mee oh"
+]
+]
+},
+"09": {
+"title": "Meo",
+"tts_title": "mee oh",
+"map": [
+[
+"mee-oh",
+"mee oh"
+],
+[
+"Meo",
+"mee oh"
+],
+[
+"two sixty-five",
+"two sixty five"
+],
+[
+"Kissa Tanto",
+"kissa tanto"
+],
+[
+"Tannis Ling",
+"tannis ling"
+],
+[
+"Joël Watanabe",
+"joe el watta nah bay"
+],
+[
+"Alain Chow",
+"a lan chow"
+],
+[
+"twenty twenty-four",
+"twenty twenty four"
+],
+[
+"Greg Girard",
+"greg jer ard"
+],
+[
+"Ste. Marie",
+"saint marie"
+],
+[
+"Glasfurd",
+"glass ferd"
+],
+[
+"fideuà",
+"fee day oo ah"
+],
+[
+"Valencian",
+"va len see an"
+],
+[
+"lacto-fermented",
+"lacto fermented"
+],
+[
+"lychee",
+"lie chee"
+],
+[
+"paella",
+"pie ay ya"
+],
+[
+"tartare",
+"tar tar"
+]
+]
+},
+"10": {
+"title": "33 Acres Brewing Company",
+"tts_title": "thirty three acres brewing company",
+"map": [
+[
+"33 Acres",
+"thirty three acres"
+],
+[
+"33 Brewing Experiment",
+"thirty three brewing experiment"
+],
+[
+"Josh Michnik",
+"josh mick nick"
+],
+[
+"twenty thirteen",
+"twenty thirteen"
+],
+[
+"six-pack",
+"six pack"
+]
+]
+},
+"11": {
+"title": "Wedgewood Hotel & Spa",
+"tts_title": "wedgewood hotel and spa",
+"map": [
+[
+"eight forty-five",
+"eight forty five"
+],
+[
+"Eleni Skalbania",
+"eh lenny skal bah nee a"
+],
+[
+"Nelson Skalbania",
+"nelson skal bah nee a"
+],
+[
+"Skalbania",
+"skal bah nee a"
+],
+[
+"Santorini",
+"santa reeny"
+],
+[
+"nineteen eighty-four",
+"nineteen eighty four"
+],
+[
+"eighty-three",
+"eighty three"
+],
+[
+"female-owned",
+"female owned"
+],
+[
+"Bacchus",
+"back us"
+],
+[
+"Rubens",
+"roo bens"
+],
+[
+"Elpie",
+"el pee"
+],
+[
+"Marousa",
+"ma roo sa"
+],
+[
+"Wedgwood",
+"wedge wood"
+]
+]
+},
+"12": {
+"title": "Fairmont Hotel Vancouver",
+"map": [
+[
+"château-style",
+"shatto style"
+],
+[
+"Château Frontenac",
+"shatto front en ak"
+],
+[
+"Québec City",
+"kay beck city"
+],
+[
+"Loire Valley",
+"lwahr valley"
+],
+[
+"nineteen twenty-eight",
+"nineteen twenty eight"
+],
+[
+"nineteen thirty-nine",
+"nineteen thirty nine"
+],
+[
+"nineteen seventy-two",
+"nineteen seventy two"
+],
+[
+"thirteen-year-old",
+"thirteen year old"
+],
+[
+"Dal Richards",
+"dal richards"
+],
+[
+"Juliette",
+"julie ett"
+],
+[
+"George the Sixth",
+"george the sixth"
+],
+[
+"twenty eighteen",
+"twenty eighteen"
+],
+[
+"grown-up",
+"grown up"
+]
+]
+},
+"13": {
+"title": "Sylvia Hotel",
+"map": [
+[
+"Kenvyn",
+"ken vin"
+],
+[
+"Malcolm Lowry",
+"malcolm lowry"
+],
+[
+"Mr. Got To Go",
+"mister got to go"
+]
+]
+},
+"14": {
+"title": "Granville Island Hotel",
+"map": []
+},
+"15": {
+"title": "NEIGHBOUR",
+"map": [
+[
+"Saager Dilawri",
+"sah gur dil lao ree"
+],
+[
+"Karyna Schultz",
+"ka reena shults"
+],
+[
+"Our Legacy",
+"our legacy"
+],
+[
+"Auralee",
+"or a lee"
+],
+[
+"Comoli",
+"ko mo lee"
+]
+],
+"tts_title": "neighbour"
+},
+"16": {
+"title": "Vancouver Special",
+"map": [
+[
+"Alessi",
+"a less ee"
+],
+[
+"Muuto",
+"moo toe"
+],
+[
+"Normann Copenhagen",
+"norman copenhagen"
+],
+[
+"Hasami",
+"ha sah mee"
+]
+]
+},
+"17": {
+"title": "Alterior / A Living Taste",
+"map": [
+[
+"Alterior",
+"al teer ee or"
+],
+[
+"Chreptyk",
+"krep tick"
+],
+[
+"Venables",
+"ven a bulls"
+]
+],
+"tts_title": "al teer ee or, and a living taste"
+},
+"18": {
+"title": "Wallace Mercantile Shop",
+"map": [
+[
+"Goldwin",
+"gold win"
+],
+[
+"Soulland",
+"soul land"
+],
+[
+"FrizmWORKS",
+"frizm works"
+],
+[
+"Laperruque",
+"la peh rook"
+]
+]
+},
+"19": {
+"title": "Museum of Anthropology at UBC",
+"map": [
+[
+"Oberlander",
+"oh ber lander"
+],
+[
+"Haida",
+"hyda"
+]
+],
+"tts_title": "museum of anthropology at u b c"
+},
+"20": {
+"title": "Vancouver Art Gallery",
+"map": [
+[
+"Rattenbury",
+"rattenbury"
+]
+]
+},
+"21": {
+"title": "The Chan Centre for the Performing Arts",
+"map": [
+[
+"Bing Thom",
+"bing tom"
+],
+[
+"Chan Shun",
+"chan shoon"
+]
+]
+},
+"22": {
+"title": "Vancouver City Hall",
+"map": [
+[
+"Marega",
+"ma ray ga"
+],
+[
+"McGeer",
+"mick geer"
+],
+[
+"Townley and Matheson",
+"townley and matheson"
+]
+]
+},
+"23": {
+"title": "Vancouver Public Library – Central Library",
+"map": [
+[
+"Moshe Safdie",
+"mo sheh saf dee"
+],
+[
+"Oberlander",
+"oh ber lander"
+]
+]
+},
+"24": {
+"title": "Marine Building",
+"map": [
+[
+"McCarter and Nairne",
+"mick carter and nairn"
+]
+]
+},
+"25": {
+"title": "Vancouver House",
+"map": [
+[
+"Bjarke Ingels",
+"byar keh ing els"
+],
+[
+"BIG",
+"big"
+]
+]
+},
+"26": {
+"title": "St. Lawrence",
+"map": [
+[
+"J-C Poirier",
+"jay see pwah ree ay"
+],
+[
+"Québécois",
+"kay beck wah"
+],
+[
+"Québec",
+"kay beck"
+],
+[
+"Komura",
+"ko moo ra"
+],
+[
+"Pâté en croûte",
+"pah tay on kroot"
+],
+[
+"ballottine",
+"bal oh teen"
+],
+[
+"tourtière",
+"tour tee air"
+]
+],
+"tts_title": "saint lawrence"
+},
+"27": {
+"title": "Published on Main",
+"map": [
+[
+"Stieffenhofer-Brandson",
+"steef en hoffer brandson"
+],
+[
+"Allmin",
+"all min"
+]
+]
+},
+"28": {
+"title": "Kissa Tanto",
+"map": [
+[
+"Kissa Tanto",
+"kissa tahnto"
+],
+[
+"Tanto",
+"tahnto"
+],
+[
+"Tannis Ling",
+"tannis ling"
+],
+[
+"Joël Watanabe",
+"joel wah ta nah bay"
+],
+[
+"umami",
+"oo mah mee"
+]
+],
+"tts_title": "kissa tahnto"
+},
+"29": {
+"title": "Phnom Penh",
+"map": [
+[
+"Phnom Penh",
+"puh nom pen"
+],
+[
+"Huynh",
+"win"
+],
+[
+"Solange",
+"so lonj"
+]
+],
+"tts_title": "puh nom pen"
+},
+"30": {
+"title": "Burdock & Co",
+"map": [],
+"tts_title": "burdock and co"
+},
+"31": {
+"title": "Anh and Chị",
+"map": [
+[
+"Anh and Chị",
+"an and chee"
+],
+[
+"Hoàng",
+"hwang"
+],
+[
+"Lý",
+"lee"
+],
+[
+"Nguyễn",
+"win"
+],
+[
+"Phở",
+"fuh"
+],
+[
+"phở",
+"fuh"
+],
+[
+"Amélie",
+"amelie"
+]
+],
+"tts_title": "an and chee"
+},
+"32": {
+"title": "The Keefer Bar",
+"map": [
+[
+"Tatarin",
+"tatter in"
+]
+]
+},
+"33": {
+"title": "Revolver",
+"map": [
+[
+"Giannakos",
+"yah nah koss"
+]
+]
+},
+"34": {
+"title": "Prototype Coffee",
+"map": []
+},
+"35": {
+"title": "Rosewood Hotel Georgia",
+"map": []
+},
+"36": {
+"title": "Skwachàys Lodge",
+"map": [
+[
+"Skwachàys",
+"skwatch eyes"
+]
+],
+"tts_title": "skwatch eyes lodge"
+},
+"37": {
+"title": "Inform Interiors",
+"map": [
+[
+"Bendtsen",
+"bent sen"
+],
+[
+"Omer Arbel",
+"omer ar bel"
+]
+]
+},
+"38": {
+"title": "Old Faithful Shop",
+"map": []
+},
+"39": {
+"title": "Massy Books",
+"map": [
+[
+"Métis",
+"may tee"
+],
+[
+"Laowai",
+"lao why"
+],
+[
+"Phnom Penh",
+"puh nom pen"
+]
+]
+},
+"40": {
+"title": "Dr. Sun Yat-Sen Classical Chinese Garden",
+"map": [
+[
+"Dr. Sun Yat-Sen",
+"doctor sun yat sen"
+],
+[
+"Sun Yat-Sen",
+"sun yat sen"
+],
+[
+"Suzhou",
+"soo joe"
+],
+[
+"Joe Wai",
+"joe why"
+]
+],
+"tts_title": "doctor sun yat sen classical chinese garden"
+},
+"41": {
+"title": "Bloedel Conservatory",
+"map": [
+[
+"Bloedel",
+"blow dell"
+],
+[
+"triodetic",
+"try oh det ick"
+]
+],
+"tts_title": "blow dell conservatory"
+},
+"42": {
+"title": "Arthur Erickson House & Garden",
+"map": [
+[
+"Courtenay",
+"court nee"
+],
+[
+"Nureyev",
+"noo ray ev"
+]
+],
+"tts_title": "arthur erickson house and garden"
+},
+"43": {
+"title": "The Polygon Gallery",
+"map": [
+[
+"Patkau",
+"pat cow"
+],
+[
+"SeaBus",
+"sea bus"
+]
+]
+},
+"44": {
+"title": "Bill Reid Gallery of Northwest Coast Art",
+"map": [
+[
+"Haida Gwaii",
+"hyda gwhy"
+],
+[
+"Haida",
+"hyda"
+],
+[
+"Wasgo",
+"wass go"
+]
+]
+},
+"45": {
+"title": "Granville Island Public Market",
+"map": [
+[
+"B.C. Equipment",
+"bee see equipment"
+]
+]
+},
+"46": {
+"title": "Academic Quadrangle (SFU)",
+"map": [],
+"tts_title": "academic quadrangle, simon fraser university"
+},
+"47": {
+"title": "Law Courts",
+"map": [
+[
+"Oberlander",
+"oh ber lander"
+]
+]
+},
+"48": {
+"title": "MacMillan Bloedel Building",
+"map": [
+[
+"MacMillan Bloedel",
+"macmillan blow dell"
+]
+],
+"tts_title": "macmillan blow dell building"
+},
+"49": {
+"title": "Evergreen Building",
+"map": [
+[
+"Oberlander",
+"oh ber lander"
+],
+[
+"Jervis",
+"jervis"
+]
+]
+},
+"50": {
+"title": "The Electra",
+"map": [
+[
+"BC Electric",
+"bee see electric"
+],
+[
+"BC Hydro",
+"bee see hydro"
+],
+[
+"Ron Thom",
+"ron tom"
+],
+[
+"Dal Grauer",
+"dal grower"
+]
+]
+},
+"51": {
+"title": "Vancouver Convention Centre West",
+"map": [
+[
+"LMN",
+"el em en"
+],
+[
+"MCM",
+"em see em"
+],
+[
+"DA Architects",
+"dee ay architects"
+]
+]
+},
+"52": {
+"title": "Woodward's Building",
+"map": [
+[
+"Henriquez",
+"en ree kez"
+]
+]
+},
+"53": {
+"title": "Sun Tower",
+"map": [
+[
+"L. D. Taylor",
+"el dee taylor"
+],
+[
+"caryatids",
+"carry at ids"
+],
+[
+"Marega",
+"ma ray ga"
+]
+]
+},
+"54": {
+"title": "Alberni by Kengo Kuma",
+"map": [
+[
+"Alberni",
+"al bur nee"
+],
+[
+"Kengo Kuma",
+"ken go koo ma"
+],
+[
+"Kuma",
+"koo ma"
+],
+[
+"Fazioli",
+"fats ee oh lee"
+]
+],
+"tts_title": "al bur nee by ken go koo ma"
+},
+"55": {
+"title": "Burrard Bridge",
+"map": [
+[
+"G. L. Thornton Sharp",
+"jee el thornton sharp"
+],
+[
+"Burrard-Neale",
+"burrard neel"
+],
+[
+"Kitsilano",
+"kit sa lah no"
+]
+]
+},
+"56": {
+"title": "Laowai",
+"map": [
+[
+"Laowai",
+"lao why"
+],
+[
+"BLND TGER",
+"blind tiger"
+],
+[
+"baijiu",
+"bye joe"
+]
+],
+"tts_title": "lao why"
+},
+"57": {
+"title": "Robson Square",
+"map": [
+[
+"Oberlander",
+"oh ber lander"
+]
+]
+}
+}
