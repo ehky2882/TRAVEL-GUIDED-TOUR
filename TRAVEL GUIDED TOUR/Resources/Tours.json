@@ -48536,9 +48536,9 @@
         "B6FFE1B1-3DC1-50D7-82CC-F029807CB922",
         "bc042fda-60f8-560f-92d4-3d478816d9ee",
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
+        "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
         "C7775855-C915-534D-9B39-530AC025702A",
-        "89fa0677-9165-5507-9d25-a769338ed8df",
-        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D"
+        "89fa0677-9165-5507-9d25-a769338ed8df"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -49102,10 +49102,10 @@
         "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "407f8416-3a6d-54c3-af84-775b448fd96f",
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
         "6b48cbd2-3f97-5887-9060-fde4750001d0",
         "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
-        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
-        "dc3ac0b7-aa92-5036-a93b-64dc80dee56d"
+        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -49503,8 +49503,8 @@
         "C0FB8DC8-27F8-516C-9630-191AB3AB0262",
         "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
         "28427603-2539-5712-8d8f-33e5261fdc2a",
-        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC",
-        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D"
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
+        "A68042FE-BE95-5CCF-80D2-ED571AB4BFAC"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -49611,14 +49611,14 @@
       "city": "Seoul",
       "country": "South Korea",
       "relatedTourIds": [
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
         "FED40890-5ADF-5CD0-8751-732232799E8A",
         "C0FB8DC8-27F8-516C-9630-191AB3AB0262",
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "bc042fda-60f8-560f-92d4-3d478816d9ee",
         "407f8416-3a6d-54c3-af84-775b448fd96f",
         "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
-        "8B0CB3EE-89AF-50E7-BD3F-338375FC4AB8",
-        "C7775855-C915-534D-9B39-530AC025702A"
+        "8B0CB3EE-89AF-50E7-BD3F-338375FC4AB8"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -176939,7 +176939,16 @@
       "centroidLongitude": 127.115692,
       "city": "Seoul",
       "country": "South Korea",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "dc3ac0b7-aa92-5036-a93b-64dc80dee56d",
+        "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
+        "FED40890-5ADF-5CD0-8751-732232799E8A",
+        "cfbcb0a7-d377-5846-bca8-8073d3b36796",
+        "407f8416-3a6d-54c3-af84-775b448fd96f",
+        "bc042fda-60f8-560f-92d4-3d478816d9ee",
+        "3F8D58A2-6E87-529F-9736-013B3F4A2D8D",
+        "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Market",
@@ -176984,7 +176993,16 @@
       "centroidLongitude": 126.951144,
       "city": "Seoul",
       "country": "South Korea",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
+        "407f8416-3a6d-54c3-af84-775b448fd96f",
+        "B6FFE1B1-3DC1-50D7-82CC-F029807CB922",
+        "3310B7FB-17CD-56A1-B2E4-FE2E7A0E766B",
+        "bc042fda-60f8-560f-92d4-3d478816d9ee",
+        "2489b022-457b-5927-b73e-82fa367b5e76",
+        "E2D873FD-4A6E-58CE-A305-8A97E79568CD",
+        "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -365282,9 +365300,9 @@
         "cfbcb0a7-d377-5846-bca8-8073d3b36796",
         "C7775855-C915-534D-9B39-530AC025702A",
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
         "dc3ac0b7-aa92-5036-a93b-64dc80dee56d",
-        "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25",
-        "407f8416-3a6d-54c3-af84-775b448fd96f"
+        "FAE18FD1-9ABE-5EC3-9D07-E78936BFEA25"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -409911,10 +409929,10 @@
         "C7775855-C915-534D-9B39-530AC025702A",
         "0538DFD8-C7CB-54DA-9487-8429AC9D2899",
         "DC54CC4E-F8CD-571B-84FF-6D7DC6C7A42A",
+        "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
         "2489b022-457b-5927-b73e-82fa367b5e76",
         "c758134d-e7a7-51e5-8e5b-fb2027b6fc0c",
-        "407f8416-3a6d-54c3-af84-775b448fd96f",
-        "DC7E122A-A4FD-5306-AF45-8B485E8C2668"
+        "407f8416-3a6d-54c3-af84-775b448fd96f"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
