@@ -51581,12 +51581,12 @@
       "relatedTourIds": [
         "e22f888b-f47f-5f4e-9cfe-cd6842e7d671",
         "c3d9ceb1-304d-510b-b7be-2e764d927496",
+        "e287bd99-0bfe-51d7-b801-2ddd9329c821",
         "6ce910a9-068b-5a23-a756-ba8fb4bc79be",
         "21EA3E2B-51F7-5194-BFF5-A20BFDC0A7EB",
         "e27804a4-a867-5594-bfe2-2e0120420905",
         "F1F59415-AA33-5001-A4F4-AA0D9B696556",
-        "cb2cb004-4846-50b0-b234-67baaff1fee1",
-        "49424a7b-75a0-5675-8a6c-3b0213c9ab15"
+        "cb2cb004-4846-50b0-b234-67baaff1fee1"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -148132,8 +148132,8 @@
         "e22d016c-8f54-5600-a12b-8bf341649795",
         "ada17ad9-8c2d-5e74-b104-88c92eec5299",
         "1568941f-1ef1-5297-b6f8-829cc2efe3ef",
-        "0e413d04-05d5-5e98-9c22-fbdef73beb27",
-        "5fe721f4-2bf9-5d47-afcf-6eda222ac5a3"
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "0e413d04-05d5-5e98-9c22-fbdef73beb27"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -177008,6 +177008,496 @@
         "Venue",
         "Food",
         "After Dark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "10119a00-8d74-5250-864c-44df3a6a252d",
+      "createdAt": "2026-12-14",
+      "title": "Koreatown Plaza | 코리아타운 플라자",
+      "shortDescription": "For three days in the spring of 1992, the roof of the building in front of you was a command post.  Western Avenue, at the corner of James M.…",
+      "longDescription": "For three days in the spring of 1992, the roof of the building in front of you was a command post.\n\nIn 2013 Anthony Bourdain came up here with the chef Roy Choi, the man behind the Kogi taco trucks. Choi was twenty-two in 1992, and he'd stood on this roof. \"This was the command post,\" he told Bourdain. \"From here, you know you could look and you could see if fires were going on.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-koreatown-plaza_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-koreatown-plaza_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-koreatown-plaza_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "9f59c76b-ea2f-5fbb-a07f-30ed210f7d12",
+          "order": 0,
+          "title": "Koreatown Plaza | 코리아타운 플라자",
+          "caption": "Western Avenue at James M. Wood Boulevard, far enough back on the pavement to see the roofline.",
+          "latitude": 34.055328152348714,
+          "longitude": -118.30884130326248,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-koreatown-plaza.mp3",
+          "audioDurationSeconds": 122,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-koreatown-plaza_hero.webp",
+          "transcriptText": "For three days in the spring of 1992, the roof of the building in front of you was a command post.\n\nWestern Avenue, at the corner of James M. Wood Boulevard. The big shopping centre here is Koreatown Plaza. Stand back far enough on the pavement to see the roofline, because that's where this story happens.\n\nIn 2013 Anthony Bourdain came up here with the chef Roy Choi, the man behind the Kogi taco trucks. Choi was twenty-two in 1992, and he'd stood on this roof. \"This was the command post,\" he told Bourdain. \"From here, you know you could look and you could see if fires were going on.\"\n\nHere's the background. On the twenty-ninth of April, 1992, four Los Angeles police officers were acquitted of beating Rodney King, and the city erupted. Korean families had been arriving since the late sixties, and many had opened shops, groceries and dry cleaners in neighbourhoods the big chains had left alone. Those shops were in the path. Choi remembered calling the emergency line and getting no answer. \"I was here all three days. I didn't see any cops.\"\n\nBourdain's verdict was blunt: \"Koreatown was left to its own devices.\" So the shopkeepers organised from up there, with radios and patrols. Choi was careful about what that meant: \"All that was happening was just don't break down my store.\"\n\nMore than fifty people died across the city, and over two thousand Korean-owned businesses were looted, damaged or destroyed.\n\nAnd yet, as Bourdain put it: \"Today, Koreatown is bigger and better and forever changed by what happened in 1992.\" He also drew the map for us. Third Street to the north, Olympic Boulevard to the south, Vermont Avenue to the east, and Western, this street, to the west. You're standing on its edge.\n\nIf you fancy a walk, head north up Western for about ten minutes to Wilshire Boulevard. On the corner is the Wiltern, a blue-green terracotta Art Deco theatre from 1931, named for the two streets it stands on. It was nearly demolished once, too, and people saved it."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 122,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.055328152348714,
+      "centroidLongitude": -118.30884130326248,
+      "city": "Los Angeles",
+      "country": "United States",
+      "relatedTourIds": [
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+        "e22f888b-f47f-5f4e-9cfe-cd6842e7d671",
+        "6ce910a9-068b-5a23-a756-ba8fb4bc79be",
+        "cb2cb004-4846-50b0-b234-67baaff1fee1",
+        "de3e074a-dfc1-51d1-a1ad-437aad4f1ad8",
+        "13c93799-efad-5b2b-b76e-b0002d14aa2a",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Venue",
+        "History",
+        "Immigration",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+      "createdAt": "2026-12-14",
+      "title": "Jollibee",
+      "shortDescription": "In there, Anthony Bourdain once took a photograph of a Filipino fast-food dessert and called it \"oddly beautiful.\"  Beverly Boulevard, on the…",
+      "longDescription": "In there, Anthony Bourdain once took a photograph of a Filipino fast-food dessert and called it \"oddly beautiful.\"\n\nBourdain came here in 2013 with the chef Roy Choi, who chose it to make a point. Filipino food, Choi said, was where Korean food had been a few years earlier: proud, delicious, and underrated outside its own community. \"They're going through what we went through.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-jollibee-beverly_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-jollibee-beverly_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e05d548c-2043-5f89-83d7-1c5452d9f74d",
+          "order": 0,
+          "title": "Jollibee",
+          "caption": "Beverly Boulevard, on the north edge of Koreatown, under the red and yellow sign with the grinning bee.",
+          "latitude": 34.07675446435033,
+          "longitude": -118.29293877495917,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-jollibee-beverly.mp3",
+          "audioDurationSeconds": 116,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-jollibee-beverly_hero.webp",
+          "transcriptText": "In there, Anthony Bourdain once took a photograph of a Filipino fast-food dessert and called it \"oddly beautiful.\"\n\nBeverly Boulevard, on the north edge of Koreatown. Look for the red and yellow sign with the grinning bee. That bee has been the logo since 1978, the year the first Jollibee opened in Quezon City, in the Philippines. It had started three years earlier as an ice cream parlour run by Tony Tan Caktiong and his family. The first American branch came in 1998, up in Daly City, near San Francisco.\n\nBourdain came here in 2013 with the chef Roy Choi, who chose it to make a point. Filipino food, Choi said, was where Korean food had been a few years earlier: proud, delicious, and underrated outside its own community. \"They're going through what we went through.\"\n\nThey ordered three things. An Aloha burger, which has pineapple in it. \"Hence the aloha,\" said Bourdain. \"That's a very tasty burger. Nice char.\" A Spam sandwich called the Little Big Bite. And a halo-halo, which is the dessert he couldn't stop talking about.\n\nHalo-halo means, more or less, mix-mix. Bourdain dug down through it on camera: red beans, white beans and chickpeas, cubes of red and green jelly, young coconut, shaved ice, \"and is that flan?\" And then, simply: \"I love it.\"\n\nHere's what I like about this scene. Bourdain had eaten almost everywhere by then, and still, most of this was new to him. Choi called it \"fast food, but it's made like just a single family-owned restaurant.\" And Bourdain, after a few mouthfuls, said the most honest thing a food writer can say.\n\n\"Wow, there's so much I don't know.\"\n\nIf you've room for one more stop from the same episode, walk about ten minutes due south to Third Street. The Monte Carlo is a small dive bar there, the one with the sign Bourdain loved. It opens in the evening, and bring cash."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 116,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.07675446435033,
+      "centroidLongitude": -118.29293877495917,
+      "city": "Los Angeles",
+      "country": "United States",
+      "relatedTourIds": [
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "0383B334-4BE5-59AC-9BB3-E4A7A4F8D32B",
+        "53E5C693-9A25-5C99-966F-9320C9A9AF1C",
+        "0538DFD8-C7CB-54DA-9487-8429AC9D2899",
+        "C5AB955F-0F6B-5DA2-AD52-EF315E63D5E1"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Immigration"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+      "createdAt": "2026-12-14",
+      "title": "Myung In Dumplings | 명인만두",
+      "shortDescription": "The artist David Choe found this place through his mother, who used to leave bags of these dumplings outside his door. \"Because,\" he explained…",
+      "longDescription": "The artist David Choe found this place through his mother, who used to leave bags of these dumplings outside his door. \"Because,\" he explained, \"she's not let in my house.\"\n\nChoe had to work to get the name out of her. \"My mom likes to withhold information. I finally got it out of her.\" Bourdain filled in the rest. Myung In opened here on Olympic in 2007, making dumplings that sit somewhere between Korean and Chinese, each plate made by hand to order. Its owner is Korean, by way of north-east China.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-myung-in-dumplings_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-myung-in-dumplings_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-myung-in-dumplings_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "bbf7d06e-df17-5991-9726-bbe9fb2be294",
+          "order": 0,
+          "title": "Myung In Dumplings | 명인만두",
+          "caption": "Olympic Boulevard, at the shop window in the mini-mall, where the dumplings are folded by hand.",
+          "latitude": 34.05308292146416,
+          "longitude": -118.30349017495936,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-myung-in-dumplings.mp3",
+          "audioDurationSeconds": 123,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-myung-in-dumplings_hero.webp",
+          "transcriptText": "The artist David Choe found this place through his mother, who used to leave bags of these dumplings outside his door. \"Because,\" he explained, \"she's not let in my house.\"\n\nOlympic Boulevard, the main drag of Koreatown, in one of the mini-malls that line it. Bourdain's description when he arrived, in 2013, was \"another mini mall among many.\" Find the shopfront that says Myung In Dumplings and look through the window. With any luck someone will be folding.\n\nChoe had to work to get the name out of her. \"My mom likes to withhold information. I finally got it out of her.\" Bourdain filled in the rest. Myung In opened here on Olympic in 2007, making dumplings that sit somewhere between Korean and Chinese, each plate made by hand to order. Its owner is Korean, by way of north-east China.\n\nNow, the thing to order. The king dumpling. Bourdain described it with real admiration: \"Thick dough, stuffed to the gills with pork, kimchi, vegetables, precisely made, weighed and crimped. Steam until soft, eat.\" Then he picked one up. \"Wow, nearly the size of your head.\" Choe said he ate them like pizza, cold, the next day.\n\nThere were the smaller mandu too, with thinner skins and red chilli paste, and a sweet one Choe called the dessert dumpling. Bourdain's review was short: \"Boy, these are delicious.\"\n\nAnd here's the curious bit. Choe swore that every time he came, the place was empty. \"I don't understand how they're open. They're the best dumpling you've ever had.\" That was the Koreatown Bourdain kept finding. The best of it wasn't on any list. It was in a strip mall, and you heard about it from somebody's mother.\n\nIt seems the word got out. Myung In is still here, and it's opened more branches across Southern California since.\n\nWhen you've eaten, walk west along Olympic to Western Avenue, and a block north to James M. Wood Boulevard. Koreatown Plaza is on the corner, and it has a story of its own from 1992."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 123,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.05308292146416,
+      "centroidLongitude": -118.30349017495936,
+      "city": "Los Angeles",
+      "country": "United States",
+      "relatedTourIds": [
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "10119a00-8d74-5250-864c-44df3a6a252d",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "FED40890-5ADF-5CD0-8751-732232799E8A",
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
+        "cfbcb0a7-d377-5846-bca8-8073d3b36796",
+        "AA0C04E5-6DD9-5874-8684-E7648224C0D1"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Immigration",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "690b5d57-dedf-505f-9828-1a626e55cde3",
+      "createdAt": "2026-12-14",
+      "title": "Monte Carlo Bar",
+      "shortDescription": "\"If that sign does not sing to you, then we cannot be friends.\" Anthony Bourdain said that about the sign above you.  West Third Street, the…",
+      "longDescription": "\"If that sign does not sing to you, then we cannot be friends.\" Anthony Bourdain said that about the sign above you.\n\nBourdain came here in 2013, straight from a plate of dumplings, with the artist David Choe. He liked it before he'd sat down. \"I like this place already. Good signage. That's important.\" Choe agreed: \"The sign's awesome.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-monte-carlo-bar_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-monte-carlo-bar_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e09cd758-6076-539c-aab5-6d25f861d3d0",
+          "order": 0,
+          "title": "Monte Carlo Bar",
+          "caption": "West Third Street, on the northern edge of Koreatown, under the Monte Carlo sign.",
+          "latitude": 34.06909884499202,
+          "longitude": -118.29221814612283,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-monte-carlo-bar.mp3",
+          "audioDurationSeconds": 112,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-monte-carlo-bar_hero.webp",
+          "transcriptText": "\"If that sign does not sing to you, then we cannot be friends.\" Anthony Bourdain said that about the sign above you.\n\nWest Third Street, the northern edge of Koreatown. This is the Monte Carlo, a dive bar of the old school: one small room, cash only, the sort of place that has simply kept going for decades. Before you do anything else, look up at the sign. That's the one.\n\nBourdain came here in 2013, straight from a plate of dumplings, with the artist David Choe. He liked it before he'd sat down. \"I like this place already. Good signage. That's important.\" Choe agreed: \"The sign's awesome.\"\n\nThe odd thing is that Choe barely drinks. He said so on camera: \"I don't really drink. Just falling to peer pressure here, just to be one of the cool guys.\" But his friends were waiting inside, and Bourdain described them, rather fondly, as \"a very thirsty and diverse bunch.\"\n\nThat episode was about what Choe and Roy Choi called being a bad Korean. The children of immigrant parents, expected to become doctors or lawyers, who became artists and cooks instead. In this bar, Choe's friends showed Bourdain the punishments they'd been given as children, holding a stress position for up to an hour, and they could still drop into it without thinking. Bourdain said he'd noticed that all his Korean friends, however successful, \"seemed strangely haunted by something\", and that night he began to see what.\n\nThen they raised their glasses. \"Cheers,\" said Bourdain. \"Koreans gone bad.\" And Choe, the man who doesn't drink, gave him the verdict: \"You're Korean now officially.\"\n\nBefore you go, walk the few steps to Vermont Avenue and a block south to Fourth Street. That's the Koreatown Sizzler, where Choe took Bourdain to the salad bar earlier in the same episode. For a lot of Koreans, Choe said, \"it's the best food in Koreatown.\" He was only half joking."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 112,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.06909884499202,
+      "centroidLongitude": -118.29221814612283,
+      "city": "Los Angeles",
+      "country": "United States",
+      "relatedTourIds": [
+        "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "10119a00-8d74-5250-864c-44df3a6a252d",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
+        "a27dfac1-10e0-5abe-8b52-4da354894994"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "After Dark",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "e287bd99-0bfe-51d7-b801-2ddd9329c821",
+      "createdAt": "2026-12-14",
+      "title": "Cielito Lindo",
+      "shortDescription": "This little stand has been making taquitos at the top of Olvera Street since 1934, and when Anthony Bourdain came in 2017, his description of…",
+      "longDescription": "This little stand has been making taquitos at the top of Olvera Street since 1934, and when Anthony Bourdain came in 2017, his description of them was hard to improve on: \"Rolled up, fried, smothered in avocado sauce.\"\n\nThe story starts in the 1920s, when Aurora Guerrero came here from Zacatecas, in Mexico, with three small children. She sold taquitos from a wooden cart and, in time, got this stand. Her great-grandchildren run it now, with the same recipe.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cielito-lindo_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cielito-lindo_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cielito-lindo_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "61c59d41-aea6-53da-a77e-1945958236bd",
+          "order": 0,
+          "title": "Cielito Lindo",
+          "caption": "The small stand at the northern end of Olvera Street, by Cesar Chavez Avenue, probably with a queue.",
+          "latitude": 34.05814856657673,
+          "longitude": -118.23736801728886,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-cielito-lindo.mp3",
+          "audioDurationSeconds": 120,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cielito-lindo_hero.webp",
+          "transcriptText": "This little stand has been making taquitos at the top of Olvera Street since 1934, and when Anthony Bourdain came in 2017, his description of them was hard to improve on: \"Rolled up, fried, smothered in avocado sauce.\"\n\nOlvera Street, at its northern end, by Cesar Chavez Avenue. Look for the small stand called Cielito Lindo, and very likely a queue. The thin green sauce over everything is the avocado sauce, and it's been the house signature for generations.\n\nThe story starts in the 1920s, when Aurora Guerrero came here from Zacatecas, in Mexico, with three small children. She sold taquitos from a wooden cart and, in time, got this stand. Her great-grandchildren run it now, with the same recipe.\n\nBourdain sat down here with two guests. Al Madrigal, the comedian, and Gustavo Arellano, then the editor of the OC Weekly. The question for the afternoon was a big one: how Mexican do you have to be? Madrigal admitted his Spanish is close to non-existent, and that he gets teased for it. Arellano explained the word pocho, for a Mexican-American who's supposed to have lost touch with his roots. Arellano wrote afterwards that Bourdain \"quickly devoured\" the taquitos.\n\nIt was here, too, that the conversation turned to who could possibly unite Mexican America. The answer they landed on was the actor Danny Trejo. Bourdain was delighted: \"I would totally vote for him. He looks good with his shirt off. Donald Trump can't say that.\"\n\nWhat's worth knowing, standing here, is how close this stand came to the end. In May 2026, rising costs and empty streets forced Cielito Lindo to close. About a thousand people gave more than fifty-three thousand dollars, and after six weeks it reopened.\n\nWhen you've got your plate, walk down Olvera Street towards the Plaza and look for the Avila Adobe on your left as you go. Built in 1818, it's the oldest house still standing in Los Angeles, and it's been on this street longer than the taquitos."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 120,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.05814856657673,
+      "centroidLongitude": -118.23736801728886,
+      "city": "Los Angeles",
+      "country": "United States",
+      "relatedTourIds": [
+        "638caa09-33bc-510e-a77a-2137e87fc671",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "4BE3D12D-166C-5BE3-AAC4-FB5CBC0539EE",
+        "3df7a354-dcd1-5533-9860-446e6f02cc13",
+        "1c607a07-db95-59c2-98ef-8e5c8c9aac88",
+        "59648c0e-9b8e-5991-bba3-43c11afec233",
+        "799af2cb-a13a-501d-845f-5a051627b7a7"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Immigration"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+      "createdAt": "2026-12-14",
+      "title": "Trejo's Cantina",
+      "shortDescription": "When Anthony Bourdain sat down here in 2017, the place hadn't even opened yet. \"Grand opening is still a few days away,\" he explained, \"but I…",
+      "longDescription": "When Anthony Bourdain sat down here in 2017, the place hadn't even opened yet. \"Grand opening is still a few days away,\" he explained, \"but I thought since I'm in town I'd advise Danny on the new menu.\"\n\nBourdain admitted he came in doubtful. Can a movie star run a good restaurant? Then the food arrived. Jidori chicken in a chipotle cream. Charred branzino with summer squash and poblano peppers. Crispy pork tacos with black garlic mole and uni. \"This is delicious,\" he said. Trejo explained why so much of it was light: he wanted food that was good for people and still tasted good. Bourdain's verdict: \"Clean, healthier, lighter, locally sourced versions of classics are not exactly what I'd expected.\" He promised, too, to make no rude cracks about vegan tacos. \"To be fair, he's like the nicest guy in the world.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-trejos-cantina_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-trejos-cantina_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-trejos-cantina_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-trejos-cantina_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-trejos-cantina_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a598923c-9967-519a-965e-c780b3418f6a",
+          "order": 0,
+          "title": "Trejo's Cantina",
+          "caption": "Cahuenga Boulevard in Hollywood, just north of Sunset, outside the cantina.",
+          "latitude": 34.0996736406617,
+          "longitude": -118.32891663077996,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-trejos-cantina.mp3",
+          "audioDurationSeconds": 115,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-trejos-cantina_hero.webp",
+          "transcriptText": "When Anthony Bourdain sat down here in 2017, the place hadn't even opened yet. \"Grand opening is still a few days away,\" he explained, \"but I thought since I'm in town I'd advise Danny on the new menu.\"\n\nCahuenga Boulevard, in Hollywood, just north of Sunset. This is Trejo's Cantina, and the Danny is Danny Trejo, the actor with the moustache and the tattoos, who has played a great many hard men. Find the sign, and if the doors are open, have a look at the room.\n\nBourdain admitted he came in doubtful. Can a movie star run a good restaurant? Then the food arrived. Jidori chicken in a chipotle cream. Charred branzino with summer squash and poblano peppers. Crispy pork tacos with black garlic mole and uni. \"This is delicious,\" he said. Trejo explained why so much of it was light: he wanted food that was good for people and still tasted good. Bourdain's verdict: \"Clean, healthier, lighter, locally sourced versions of classics are not exactly what I'd expected.\" He promised, too, to make no rude cracks about vegan tacos. \"To be fair, he's like the nicest guy in the world.\"\n\nThe life story is worth hearing. Trejo was born in Echo Park, here in Los Angeles, and spent much of his early life in and out of prison. In 1968, inside, he made a vow and stopped. He came out a drug counsellor, and it was on a call to help someone on a film set that he met the writer Eddie Bunker, an old friend from prison. That's how he got his first job in films: teaching an actor to box. He's made hundreds since.\n\nAnd here's what he told Bourdain, which is the whole thing, really.\n\n\"Everything good that has happened to me has happened as a direct result of helping someone else.\"\n\nEarlier in the same episode, over taquitos on Olvera Street, Bourdain had said of Trejo: \"I would totally vote for him.\" If you'd like to see where Hollywood keeps its own heroes, walk two blocks north on Cahuenga to Hollywood Boulevard and the stars on the pavement of the Walk of Fame."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 115,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.0996736406617,
+      "centroidLongitude": -118.32891663077996,
+      "city": "Los Angeles",
+      "country": "United States",
+      "relatedTourIds": [
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "e287bd99-0bfe-51d7-b801-2ddd9329c821",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "bab2bf3d-fa57-50f8-acef-a5f504b95fec",
+        "e64345c2-0087-5327-ad46-c66bd4840c94",
+        "811c4ea2-3f08-5b28-89eb-354f803cab14"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4bdf40b5-5bca-5f75-903e-85b53698e921",
+      "createdAt": "2026-12-14",
+      "title": "Caña Rum Bar",
+      "shortDescription": "The hardest conversation in Anthony Bourdain's second Los Angeles episode happened in a rum bar, behind a door on Olympic Boulevard.  Olympic…",
+      "longDescription": "The hardest conversation in Anthony Bourdain's second Los Angeles episode happened in a rum bar, behind a door on Olympic Boulevard.\n\nThe name means sugarcane, and the shelves hold hundreds of rums. Before it was Caña, this was the Doheny, a very private club whose annual dues ran to more than two thousand dollars. In 2010 it became a rum bar instead. The old name comes from Edward Doheny, the oil baron, and the bar's own story is that the space began as his office, with a greenhouse for his wife where the cigar patio is now.",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cana-rum-bar_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cana-rum-bar_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cana-rum-bar_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cana-rum-bar_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "b64e9091-4f15-5069-8ba1-ab58a5aec8c9",
+          "order": 0,
+          "title": "Caña Rum Bar",
+          "caption": "Number 714 West Olympic Boulevard, at Flower Street, by the bar's door in the ground floor of a car park.",
+          "latitude": 34.04435162248951,
+          "longitude": -118.26324907495977,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-cana-rum-bar.mp3",
+          "audioDurationSeconds": 124,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-cana-rum-bar_hero.webp",
+          "transcriptText": "The hardest conversation in Anthony Bourdain's second Los Angeles episode happened in a rum bar, behind a door on Olympic Boulevard.\n\nOlympic Boulevard at Flower Street, in the south of downtown. Find number seven fourteen. Caña is a members' bar, tucked into the ground floor of a parking structure, and you'll need a small annual membership to get in. The story works perfectly well from the pavement.\n\nThe name means sugarcane, and the shelves hold hundreds of rums. Before it was Caña, this was the Doheny, a very private club whose annual dues ran to more than two thousand dollars. In 2010 it became a rum bar instead. The old name comes from Edward Doheny, the oil baron, and the bar's own story is that the space began as his office, with a greenhouse for his wife where the cigar patio is now.\n\nBourdain came here in 2017 to meet a former police officer called Alex Salazar, and he didn't soften the introduction. \"Former police officer Alex Salazar was a bad cop. By his own admission, very bad.\"\n\nSalazar told him how it happened. \"If I was going to arrest the bad guys, I never thought I would become a bad guy myself.\" Bourdain asked him straight: \"Did you become a bad guy?\" \"I did, yes.\" Beating people, he said. Losing control. Using force when there was no need.\n\nThen Bourdain asked the question the whole episode turns on. If you're a Mexican-American in East Los Angeles and you call the police, do you expect the same response as someone calling from Beverly Hills? Salazar's answer was honest in both directions. There are good officers, he said, and there are others who lose their empathy. But he wanted them helped as well as held to account, \"because they are out there and they are the ones that are going to show up at your home.\"\n\nBefore you go, cross to the other side of Olympic and find number ten fifty, South Flower Street. That was Broken Spanish, where Bourdain ate the same week with the chef Ray Garcia. It closed in 2020, and Garcia brought it back in Culver City in 2025."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 124,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.04435162248951,
+      "centroidLongitude": -118.26324907495977,
+      "city": "Los Angeles",
+      "country": "United States",
+      "relatedTourIds": [
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "e287bd99-0bfe-51d7-b801-2ddd9329c821",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "e64345c2-0087-5327-ad46-c66bd4840c94",
+        "d69649e9-8561-502f-813e-4e3672e8b3bb",
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "0af166e3-d41d-5f23-9338-49d6f0f95cba"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "After Dark",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "e64345c2-0087-5327-ad46-c66bd4840c94",
+      "createdAt": "2026-12-14",
+      "title": "Mariscos Chente",
+      "shortDescription": "Three of the toughest men in mixed martial arts, and a plate of drunken shrimp. That's the scene Anthony Bourdain filmed in this restaurant in…",
+      "longDescription": "Three of the toughest men in mixed martial arts, and a plate of drunken shrimp. That's the scene Anthony Bourdain filmed in this restaurant in 2017.\n\nBourdain's guests were Gilbert Melendez and the brothers Nick and Nate Diaz, who grew up in Stockton, up in the Central Valley, and still trained there. He introduced them with real relish. Nate Diaz, he reminded viewers, had stepped in at short notice in 2016 and submitted Conor McGregor in the second round, \"one of the greatest fights in UFC history.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mariscos-chente_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mariscos-chente_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mariscos-chente_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "0cf330e0-c0e6-59ba-8f80-913e0b8aa7ec",
+          "order": 0,
+          "title": "Mariscos Chente",
+          "caption": "Number 10020 South Inglewood Avenue, a couple of miles east of the airport, under the Mariscos Chente sign.",
+          "latitude": 33.94495838267947,
+          "longitude": -118.3612348903064,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-mariscos-chente.mp3",
+          "audioDurationSeconds": 116,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-mariscos-chente_hero.webp",
+          "transcriptText": "Three of the toughest men in mixed martial arts, and a plate of drunken shrimp. That's the scene Anthony Bourdain filmed in this restaurant in 2017.\n\nSouth Inglewood Avenue, a couple of miles east of the airport. You'll probably hear the planes coming in. Find number ten thousand and twenty, a modest seafood place in a row of shops, with Mariscos Chente over the door. Mariscos just means seafood.\n\nBourdain's guests were Gilbert Melendez and the brothers Nick and Nate Diaz, who grew up in Stockton, up in the Central Valley, and still trained there. He introduced them with real relish. Nate Diaz, he reminded viewers, had stepped in at short notice in 2016 and submitted Conor McGregor in the second round, \"one of the greatest fights in UFC history.\"\n\nThe food here is from Mexico's Pacific coast, the states of Sinaloa and Nayarit, and Bourdain put the menu simply. Mariscos Chente \"serves shrimp, lots and lots of shrimp.\" The house speciality is camarones borrachos, which means drunken shrimp. Sautéed in butter and garlic over high heat, with cilantro and crushed pepper, then finished with tequila.\n\nWhat the fighters wanted to talk about, as it turned out, was food. Diets, mostly. Years of eating vegetarian, cutting weight, and what they ate when they got off a plane. And then, inevitably, the fights. One of them told Bourdain about the first proper fight of his life, as a schoolboy, over a foul ball at a baseball game. \"I've never been punched in the face so many times in my life.\"\n\nHere's the thing I find rather lovely about this scene. Bourdain could have filmed these three anywhere glamorous. He brought them to a strip mall in Inglewood, because that's where the shrimp was.\n\nIf you're driving on, head about five minutes north to Manchester Boulevard, where Randy's Donuts has been frying since 1952 under the giant doughnut on its roof. It's turned up in films and television for decades, and you'll recognise it the moment you see it."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 116,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 33.94495838267947,
+      "centroidLongitude": -118.3612348903064,
+      "city": "Inglewood",
+      "country": "United States",
+      "relatedTourIds": [
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "bab2bf3d-fa57-50f8-acef-a5f504b95fec",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "e287bd99-0bfe-51d7-b801-2ddd9329c821",
+        "63637f65-a356-5877-8afb-1d8677b5c364",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "54948D64-DA1D-541D-8A3B-9C45FAF75106"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Immigration"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+      "createdAt": "2026-12-14",
+      "title": "Sizzler",
+      "shortDescription": "Anthony Bourdain had eaten in more countries than most people could name, and he had never once been inside a Sizzler. In 2013, he walked…",
+      "longDescription": "Anthony Bourdain had eaten in more countries than most people could name, and he had never once been inside a Sizzler. In 2013, he walked through the door of this one.\n\nBourdain admitted it on camera: \"I know it by name, but never have I managed to actually cross its doors.\" His guide was the artist David Choe, who was, in his own words, \"super-embarrassed, because we're in Koreatown, and I'm taking you to Sizzler, which for a lot of Koreans, it's the best food in Koreatown.\"",
+      "makerId": "3828547b-6366-5090-bd7c-7f7c86d3c31d",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-sizzler-vermont_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-sizzler-vermont_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-sizzler-vermont_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "fa82eb24-8c8d-523f-ab03-41a11dc6cb65",
+          "order": 0,
+          "title": "Sizzler",
+          "caption": "Vermont Avenue at Fourth Street, on the eastern edge of Koreatown, by the Sizzler sign.",
+          "latitude": 34.067106925626376,
+          "longitude": -118.2913360172879,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/unfiltered-route-sizzler-vermont.mp3",
+          "audioDurationSeconds": 125,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/unfiltered-route-sizzler-vermont_hero.webp",
+          "transcriptText": "Anthony Bourdain had eaten in more countries than most people could name, and he had never once been inside a Sizzler. In 2013, he walked through the door of this one.\n\nVermont Avenue, at the corner of Fourth Street, on the eastern edge of Koreatown. The steakhouse sign says Sizzler, and that's the one. It may not look like a stop on anyone's food pilgrimage. Stay with me.\n\nBourdain admitted it on camera: \"I know it by name, but never have I managed to actually cross its doors.\" His guide was the artist David Choe, who was, in his own words, \"super-embarrassed, because we're in Koreatown, and I'm taking you to Sizzler, which for a lot of Koreans, it's the best food in Koreatown.\"\n\nThe reason was his childhood. Choe's family almost never ate out. \"If we did, it was McDonald's. If it was a birthday or special celebration and wanted to kick it up a notch, then it was Sizzler.\" For a lot of second-generation Korean-Americans, that made this a special-occasion restaurant, and Bourdain took that seriously.\n\nChoe went straight to the salad bar, and built his signature dish. A taco shell, three meatballs, guacamole and nacho cheese. Italian-Mexican, he called it, and \"there's nowhere else in the world where you can have this.\" Then came the cheese toast, and Bourdain's slow dawning: \"Now, wait a minute. Are you saying that the cheese bread is complimentary?\" It was. Choe's family used to order stacks of it.\n\nThe chain itself was born a few miles west of here. Del and Helen Johnson opened the first Sizzler in Culver City in 1958, with the idea that a decent steak shouldn't cost a fortune.\n\nWhat I love about this scene is how Bourdain met it. No sneering. He called Sizzler \"a judgment-free zone, where there are no mistakes,\" and meant it kindly.\n\n\"I get why it could be a wonderland,\" he said. And then: \"When I go back, I might have to have a meatball taco.\"\n\nBefore you go, walk a block north on Vermont to Third Street and turn left. A few doors along is the Monte Carlo, the little dive bar where Choe and Bourdain ended the same night. Have a look at the sign."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 125,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 34.067106925626376,
+      "centroidLongitude": -118.2913360172879,
+      "city": "Los Angeles",
+      "country": "United States",
+      "relatedTourIds": [
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "0383B334-4BE5-59AC-9BB3-E4A7A4F8D32B",
+        "607A8E0D-9476-5509-BBBD-C61A3FB0BA5F",
+        "6ce910a9-068b-5a23-a756-ba8fb4bc79be"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
       ],
       "priceUSD": 0
     },
@@ -313625,9 +314115,9 @@
         "5E8C2124-8324-5F22-A3A9-8FBDBD36C198",
         "2D5CEE42-2B99-5BC8-9C3C-803641E027EE",
         "53E5C693-9A25-5C99-966F-9320C9A9AF1C",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
         "607A8E0D-9476-5509-BBBD-C61A3FB0BA5F",
-        "372F6F54-7271-5BBF-9D4F-E8309A1342E3",
-        "E6BEF8CC-A5E9-5E69-B6D4-FB0CA285D925"
+        "372F6F54-7271-5BBF-9D4F-E8309A1342E3"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
