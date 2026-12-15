@@ -51581,12 +51581,12 @@
       "relatedTourIds": [
         "e22f888b-f47f-5f4e-9cfe-cd6842e7d671",
         "c3d9ceb1-304d-510b-b7be-2e764d927496",
+        "e287bd99-0bfe-51d7-b801-2ddd9329c821",
         "6ce910a9-068b-5a23-a756-ba8fb4bc79be",
         "21EA3E2B-51F7-5194-BFF5-A20BFDC0A7EB",
         "e27804a4-a867-5594-bfe2-2e0120420905",
         "F1F59415-AA33-5001-A4F4-AA0D9B696556",
-        "cb2cb004-4846-50b0-b234-67baaff1fee1",
-        "49424a7b-75a0-5675-8a6c-3b0213c9ab15"
+        "cb2cb004-4846-50b0-b234-67baaff1fee1"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -148132,8 +148132,8 @@
         "e22d016c-8f54-5600-a12b-8bf341649795",
         "ada17ad9-8c2d-5e74-b104-88c92eec5299",
         "1568941f-1ef1-5297-b6f8-829cc2efe3ef",
-        "0e413d04-05d5-5e98-9c22-fbdef73beb27",
-        "5fe721f4-2bf9-5d47-afcf-6eda222ac5a3"
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "0e413d04-05d5-5e98-9c22-fbdef73beb27"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -177047,7 +177047,16 @@
       "centroidLongitude": -118.30884130326248,
       "city": "Los Angeles",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+        "e22f888b-f47f-5f4e-9cfe-cd6842e7d671",
+        "6ce910a9-068b-5a23-a756-ba8fb4bc79be",
+        "cb2cb004-4846-50b0-b234-67baaff1fee1",
+        "de3e074a-dfc1-51d1-a1ad-437aad4f1ad8",
+        "13c93799-efad-5b2b-b76e-b0002d14aa2a",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Venue",
@@ -177092,7 +177101,16 @@
       "centroidLongitude": -118.29293877495917,
       "city": "Los Angeles",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "0383B334-4BE5-59AC-9BB3-E4A7A4F8D32B",
+        "53E5C693-9A25-5C99-966F-9320C9A9AF1C",
+        "0538DFD8-C7CB-54DA-9487-8429AC9D2899",
+        "C5AB955F-0F6B-5DA2-AD52-EF315E63D5E1"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -177137,7 +177155,16 @@
       "centroidLongitude": -118.30349017495936,
       "city": "Los Angeles",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "10119a00-8d74-5250-864c-44df3a6a252d",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "FED40890-5ADF-5CD0-8751-732232799E8A",
+        "a27dfac1-10e0-5abe-8b52-4da354894994",
+        "cfbcb0a7-d377-5846-bca8-8073d3b36796",
+        "AA0C04E5-6DD9-5874-8684-E7648224C0D1"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -177182,7 +177209,16 @@
       "centroidLongitude": -118.29221814612283,
       "city": "Los Angeles",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "10119a00-8d74-5250-864c-44df3a6a252d",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "7af566c3-c9b5-5b75-b995-c7ccb62ec691",
+        "a27dfac1-10e0-5abe-8b52-4da354894994"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -177228,7 +177264,16 @@
       "centroidLongitude": -118.23736801728886,
       "city": "Los Angeles",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "638caa09-33bc-510e-a77a-2137e87fc671",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "4BE3D12D-166C-5BE3-AAC4-FB5CBC0539EE",
+        "3df7a354-dcd1-5533-9860-446e6f02cc13",
+        "1c607a07-db95-59c2-98ef-8e5c8c9aac88",
+        "59648c0e-9b8e-5991-bba3-43c11afec233",
+        "799af2cb-a13a-501d-845f-5a051627b7a7"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -177276,7 +177321,16 @@
       "centroidLongitude": -118.32891663077996,
       "city": "Los Angeles",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "e287bd99-0bfe-51d7-b801-2ddd9329c821",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "bab2bf3d-fa57-50f8-acef-a5f504b95fec",
+        "e64345c2-0087-5327-ad46-c66bd4840c94",
+        "811c4ea2-3f08-5b28-89eb-354f803cab14"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -177321,7 +177375,16 @@
       "centroidLongitude": -118.26324907495977,
       "city": "Los Angeles",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "e287bd99-0bfe-51d7-b801-2ddd9329c821",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "e64345c2-0087-5327-ad46-c66bd4840c94",
+        "d69649e9-8561-502f-813e-4e3672e8b3bb",
+        "78a51416-0a83-502f-9bdc-19bd6178af2b",
+        "0af166e3-d41d-5f23-9338-49d6f0f95cba"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -177366,7 +177429,16 @@
       "centroidLongitude": -118.3612348903064,
       "city": "Inglewood",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "bab2bf3d-fa57-50f8-acef-a5f504b95fec",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
+        "e287bd99-0bfe-51d7-b801-2ddd9329c821",
+        "63637f65-a356-5877-8afb-1d8677b5c364",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "54948D64-DA1D-541D-8A3B-9C45FAF75106"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -177411,7 +177483,16 @@
       "centroidLongitude": -118.2913360172879,
       "city": "Los Angeles",
       "country": "United States",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "690b5d57-dedf-505f-9828-1a626e55cde3",
+        "25e687ab-3a44-5bee-8a82-9d0511ade7b3",
+        "2df69da6-e8f9-51ee-ad70-04671fceb41a",
+        "e93fff31-2dfe-5d5c-8bef-65883841ba81",
+        "4bdf40b5-5bca-5f75-903e-85b53698e921",
+        "0383B334-4BE5-59AC-9BB3-E4A7A4F8D32B",
+        "607A8E0D-9476-5509-BBBD-C61A3FB0BA5F",
+        "6ce910a9-068b-5a23-a756-ba8fb4bc79be"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -314034,9 +314115,9 @@
         "5E8C2124-8324-5F22-A3A9-8FBDBD36C198",
         "2D5CEE42-2B99-5BC8-9C3C-803641E027EE",
         "53E5C693-9A25-5C99-966F-9320C9A9AF1C",
+        "5f34e9fd-698b-5d5a-8d6d-738edca6824c",
         "607A8E0D-9476-5509-BBBD-C61A3FB0BA5F",
-        "372F6F54-7271-5BBF-9D4F-E8309A1342E3",
-        "E6BEF8CC-A5E9-5E69-B6D4-FB0CA285D925"
+        "372F6F54-7271-5BBF-9D4F-E8309A1342E3"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
