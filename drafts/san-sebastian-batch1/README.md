@@ -1,4 +1,4 @@
-# San Sebastián batch 1: audio-tour scripts (44 singles), written 2026-12-13
+# San Sebastián batch 1: audio-tour scripts (43 singles; tour 13 Sakona dropped 2026-12-17 — closed, the address is now Simona Specialty Coffee Club), written 2026-12-13
 
 Scripts only: no audio, no images, nothing wired into `Tours.json`. Written from the city guide drafted in the same
 session (an Architecture Hunter-style list: Stay · Dine · Drink · Shop · Visit · Observe), one single-stop tour per
@@ -10,7 +10,7 @@ venue, in the Atlas British voice (`atlas-audio-tour` skill).
 - `scripts/NN_<slug>_tts-safe.txt` and `.md`: for ElevenLabs. Phonetic respelling of every Basque and Spanish name,
   including titles (lowercase syllables, no caps, no hyphens). `[beat]` is replaced by a paragraph break. No
   markup, and every number is in words.
-- `SAN-SEBASTIAN-clean.md` and `SAN-SEBASTIAN-tts-safe.md`: all 44 in one document, for reading.
+- `SAN-SEBASTIAN-clean.md` and `SAN-SEBASTIAN-tts-safe.md`: all 43 in one document, for reading.
 - `coordinates.tsv`: number · slug · title · lat · lon · guide tab. WGS-84, from OpenStreetMap (Nominatim).
 - `tools/make_tts.py`: builds every TTS-safe and `.md` file from the `_clean.txt` files and holds the single
   respelling table. **Edit the clean text, then re-run it.** It exits 1 if any accented letter, `tx`/`tz`/`ñ`,
@@ -32,7 +32,6 @@ after drafting, not hedged.
 - 05 Bar Nestor: no official site is readable. The founding date conflicts between sources, so the script gives none.
 - 06 La Cuchara de San Telmo: the official site returned 503. The founding date conflicts (1999 vs 2010), so none is
   given.
-- 13 Sakona: the official domain did not resolve. Facts come from Sprudge and Devour.
 - 15 Antonio Bar: no history from any source. The script is deliberately short on claims.
 - 23 Kaxilda: the official domain did not resolve. Facts come from city book-fair records.
 - 36 Koldo Mitxelena: a renovation was planned to reopen in spring 2026. Its current status is not confirmed, so the
@@ -63,7 +62,6 @@ they are place candidates (`docs/places.md`).
 | 10 | Txepetxa | Dine | 43.32377, -1.98398 | bartxepetxa.es and /nuestra-historia; theinfatuation.com; devourtours.com |
 | 11 | Mugaritz | Dine | 43.27236, -1.91723 | mugaritz.com, /about, /andoni-luis-aduriz; sansebastianturismoa.eus Michelin page |
 | 12 | Elkano | Dine | 43.303, -2.20499 | restauranteelkano.com and /mari-jose-y-el-legado-de-pedro; sansebastianturismoa.eus Michelin page |
-| 13 | Sakona Coffee Roasters | Drink | 43.32337, -1.97876 | sprudge.com; devourtours.com; afar.com (official domain did not resolve from here) |
 | 14 | La Viña | Drink | 43.32439, -1.98474 | lavinarestaurante.com (home page: since 1959, Santiago Rivera bio, 1990 cheesecake) |
 | 15 | Antonio Bar | Drink | 43.31973, -1.9806 | sansebastianturismoa.eus listing; guide-du-paysbasque.com; OAD via enprimeurclub/joinpearl (thin: no official history) |
 | 16 | Bodega Donostiarra | Drink | 43.3232, -1.97746 | guiarepsol.com Gros guide and ficha; jancisrobinson.com; bartxepetxa.es (grandfather link) |
