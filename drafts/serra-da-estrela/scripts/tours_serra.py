@@ -586,7 +586,7 @@ When you leave, take the road back down towards Manteigas slowly. It runs along 
 "body": """\
 You're standing on the highest point of mainland Portugal. It isn't, I'm afraid, a very pretty one.
 
-The summit of the Serra da Estrela. Find the stone tower, the little round-topped pillar that gives this place its name, Torre. Behind you, the white domes of the old radar station, and the summit buildings with their restaurant and shops.
+The summit of the Serra da Estrela. Find the round stone tower with battlements along its top. That tower is what gives this place its name, Torre. Behind you, the white domes of the old radar station, and the summit buildings with their restaurant and shops.
 
 The height is nineteen hundred and ninety-three metres. Seven short of two thousand, which has bothered people for a long time. The story goes that early in the nineteenth century, King João the Sixth had the stone tower built here to make up the difference, so that Portugal could have its two thousand metres. Nobody's ever proved it. But it's too good a story to leave out.
 
@@ -604,7 +604,7 @@ So turn your back on all of that and look out, east and south, over the plateau.
  ("Wikipedia (en), Torre (Serra da Estrela) ('Air Force radar station built in 1957'; trig point; 1,993 m per the Instituto Geográfico do Exército)", "https://en.wikipedia.org/wiki/Torre_(Serra_da_Estrela)"),
  ("Nominatim/OSM: Torre, Estrada Nacional 338-1 (40.321817, -7.613810); Estrela peak at 40.321882, -7.612926", "https://www.openstreetmap.org/search?query=Torre%20Seia"),
 ],
-"notes": "The King João VI story is explicitly unconfirmed in the source, and the script presents it as a story. 'Round-topped pillar' describes the trig tower generally; check on site. Whether the radar domes are still in use is not stated; the script says 'old radar station' and 'belong to an Air Force radar station', which may need adjusting. The Boa Estrela carving is about 1 km east of the summit on the road towards Covilhã and Penhas da Saúde; confirm the direction.",
+"notes": "The King João VI story is explicitly unconfirmed in the source, and the script presents it as a story. The tower described is the crenellated round stone tower seen in the 2026-12 Pexels candidates (e.g. Catarina Paulo, 38016580); a separate stone pillar topped with a cross stands nearby and is not named in the script. Whether the radar domes are still in use is not stated; the script says 'old radar station' and 'belong to an Air Force radar station', which may need adjusting. The Boa Estrela carving is about 1 km east of the summit on the road towards Covilhã and Penhas da Saúde; confirm the direction.",
 },
 {
 "slug": "serra_19_castelo_de_linhares",
