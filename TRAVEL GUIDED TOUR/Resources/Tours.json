@@ -196453,6 +196453,7 @@
         "02E1FBE1-36CA-5558-89B6-BD89BE6118DE",
         "B6A730B0-1751-55F1-A12A-B4CD1E996B2A",
         "FF7C8FE0-E773-51D9-83A0-0A32404CB144",
+        "91DF29C2-9B3D-5529-9505-BE109146FB0D",
         "45DE065A-2C34-5E75-935D-CE117CFDF9A3"
       ],
       "primaryCategory": "culturalHeritage",
@@ -196504,7 +196505,8 @@
         "02E1FBE1-36CA-5558-89B6-BD89BE6118DE",
         "FF7C8FE0-E773-51D9-83A0-0A32404CB144",
         "82EDAC91-8D0E-5C4F-9853-0E36E087528C",
-        "210B9379-830A-5B77-A390-F8E7EA7DBBE4"
+        "210B9379-830A-5B77-A390-F8E7EA7DBBE4",
+        "91DF29C2-9B3D-5529-9505-BE109146FB0D"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -197047,6 +197049,7 @@
         "39382523-94C5-5F29-A704-71DE08E980AA",
         "02E1FBE1-36CA-5558-89B6-BD89BE6118DE",
         "B6A730B0-1751-55F1-A12A-B4CD1E996B2A",
+        "91DF29C2-9B3D-5529-9505-BE109146FB0D",
         "82EDAC91-8D0E-5C4F-9853-0E36E087528C",
         "150DA42D-4F99-590B-967B-03232DCFD6D5",
         "210B9379-830A-5B77-A390-F8E7EA7DBBE4",
@@ -198181,6 +198184,7 @@
       "city": "Atlanta",
       "country": "United States",
       "relatedTourIds": [
+        "5EFF6E6A-DE9F-5742-8402-0E224EA96C51",
         "C50C25B1-26F6-5E8D-A563-AE89FFC84960"
       ],
       "primaryCategory": "architecture",
@@ -237313,7 +237317,8 @@
       "city": "Macau",
       "country": "Macau",
       "relatedTourIds": [
-        "2CF58949-45FD-550C-8F6A-6E8C68F1420D"
+        "2CF58949-45FD-550C-8F6A-6E8C68F1420D",
+        "2FCA62DD-9F41-5324-8792-7C633B5FD849"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -247083,12 +247088,12 @@
       "relatedTourIds": [
         "F838D83F-7075-547B-ACE8-C8E59BF8A4C4",
         "FADB5A3C-FF81-57C3-82C1-A5D8D7906107",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
         "1BFB996E-1BD4-5DB1-B4A4-A4B99D463060",
         "01B0A849-D577-564D-B4A2-CC61F4FA7B3A",
         "3C2CA2BF-C951-5FE8-9DEC-86E3E1111AE7",
         "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF",
-        "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1",
-        "327754AD-BC1C-58E6-BBAC-B754E7D2DE37"
+        "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -249489,6 +249494,7 @@
       "relatedTourIds": [
         "40E6A5FA-2AC6-5E4B-9CD3-38853F6C9896",
         "EC96EDDE-ABFE-5D9B-8461-8124897DE5D2",
+        "2FCA62DD-9F41-5324-8792-7C633B5FD849",
         "2CF58949-45FD-550C-8F6A-6E8C68F1420D"
       ],
       "primaryCategory": "culturalHeritage",
@@ -249591,13 +249597,13 @@
       "country": "Germany",
       "relatedTourIds": [
         "327754AD-BC1C-58E6-BBAC-B754E7D2DE37",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
         "1BFB996E-1BD4-5DB1-B4A4-A4B99D463060",
         "F838D83F-7075-547B-ACE8-C8E59BF8A4C4",
         "29D08E75-D519-5CD3-B3DD-B68AF66C95E3",
         "01B0A849-D577-564D-B4A2-CC61F4FA7B3A",
         "4AFD0AF4-14D8-545F-8AF1-CF93C70844D8",
-        "3C2CA2BF-C951-5FE8-9DEC-86E3E1111AE7",
-        "751D5948-306A-507E-BF8F-3448AD903848"
+        "3C2CA2BF-C951-5FE8-9DEC-86E3E1111AE7"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -250333,7 +250339,7 @@
         "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1",
         "751D5948-306A-507E-BF8F-3448AD903848",
         "F838D83F-7075-547B-ACE8-C8E59BF8A4C4",
-        "FADB5A3C-FF81-57C3-82C1-A5D8D7906107"
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -250590,13 +250596,13 @@
       "country": "Germany",
       "relatedTourIds": [
         "01B0A849-D577-564D-B4A2-CC61F4FA7B3A",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
         "FADB5A3C-FF81-57C3-82C1-A5D8D7906107",
         "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1",
         "02A89AB7-F9DE-5F4B-A23F-CC075BDC2B59",
         "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF",
         "F838D83F-7075-547B-ACE8-C8E59BF8A4C4",
-        "B2A228DE-6134-5848-AF18-369DA21911F9",
-        "1BFB996E-1BD4-5DB1-B4A4-A4B99D463060"
+        "B2A228DE-6134-5848-AF18-369DA21911F9"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -260310,6 +260316,7 @@
       "city": "Orlando",
       "country": "United States",
       "relatedTourIds": [
+        "91DF29C2-9B3D-5529-9505-BE109146FB0D",
         "72460599-919F-5CF3-9D51-761135B9D715",
         "7FFE776E-9B5D-5E9D-87E5-986081940F6C",
         "4315AE2A-0E10-585D-BE97-18DB0BF4C3DA",
@@ -266949,7 +266956,7 @@
         "B2A228DE-6134-5848-AF18-369DA21911F9",
         "FADB5A3C-FF81-57C3-82C1-A5D8D7906107",
         "327754AD-BC1C-58E6-BBAC-B754E7D2DE37",
-        "1BFB996E-1BD4-5DB1-B4A4-A4B99D463060"
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -267002,6 +267009,7 @@
         "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1",
         "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF",
         "0AC73F15-FADA-5670-89B7-4AFAE1B5217F",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
         "01B0A849-D577-564D-B4A2-CC61F4FA7B3A"
       ],
       "primaryCategory": "sacredSites",
@@ -273774,7 +273782,8 @@
         "F1089873-76D8-5055-A0DF-EF376C64C7FA",
         "0AC73F15-FADA-5670-89B7-4AFAE1B5217F",
         "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF",
-        "B2A228DE-6134-5848-AF18-369DA21911F9"
+        "B2A228DE-6134-5848-AF18-369DA21911F9",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -274192,7 +274201,7 @@
         "01B0A849-D577-564D-B4A2-CC61F4FA7B3A",
         "1BFB996E-1BD4-5DB1-B4A4-A4B99D463060",
         "FADB5A3C-FF81-57C3-82C1-A5D8D7906107",
-        "327754AD-BC1C-58E6-BBAC-B754E7D2DE37"
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -302502,10 +302511,10 @@
         "FCD15E21-EDFE-51A2-8200-74C97C3CBC44",
         "210B9379-830A-5B77-A390-F8E7EA7DBBE4",
         "7FFE776E-9B5D-5E9D-87E5-986081940F6C",
+        "91DF29C2-9B3D-5529-9505-BE109146FB0D",
         "BA6B21F6-5565-5D12-A17B-60D1F00E82CE",
         "0EE0D317-110E-5CB7-ADB4-9055C502192E",
-        "7F7FD4CC-DC66-5BBA-A74C-CE15EE3B0EDE",
-        "02E1FBE1-36CA-5558-89B6-BD89BE6118DE"
+        "7F7FD4CC-DC66-5BBA-A74C-CE15EE3B0EDE"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -328116,14 +328125,14 @@
       "city": "Orlando",
       "country": "United States",
       "relatedTourIds": [
+        "91DF29C2-9B3D-5529-9505-BE109146FB0D",
         "82EDAC91-8D0E-5C4F-9853-0E36E087528C",
         "FF7C8FE0-E773-51D9-83A0-0A32404CB144",
         "39382523-94C5-5F29-A704-71DE08E980AA",
         "210B9379-830A-5B77-A390-F8E7EA7DBBE4",
         "B6A730B0-1751-55F1-A12A-B4CD1E996B2A",
         "150DA42D-4F99-590B-967B-03232DCFD6D5",
-        "45DE065A-2C34-5E75-935D-CE117CFDF9A3",
-        "4315AE2A-0E10-585D-BE97-18DB0BF4C3DA"
+        "45DE065A-2C34-5E75-935D-CE117CFDF9A3"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -342518,6 +342527,7 @@
       "relatedTourIds": [
         "E46E08B2-16DB-529C-AC5C-34B8CCD9EABE",
         "4C0FA428-2DC2-5D10-A004-4ADD858B589F",
+        "580FF17E-DD47-59AD-8C1D-8CC5ED4BF02D",
         "4C15E845-D754-5D47-9AC0-1ED0CB947132"
       ],
       "primaryCategory": "architecture",
@@ -343821,7 +343831,8 @@
         "06c23128-ddce-5c2f-b727-ddd2c286871f",
         "a4b03a0f-0494-564e-b708-60967e476b45",
         "CD067A56-7E89-58D9-97FA-92706C677C6D",
-        "9AD98FC2-1525-5C30-A2D6-3DD41A89D9EB"
+        "9AD98FC2-1525-5C30-A2D6-3DD41A89D9EB",
+        "5EFF6E6A-DE9F-5742-8402-0E224EA96C51"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -348149,6 +348160,7 @@
       "relatedTourIds": [
         "4C0FA428-2DC2-5D10-A004-4ADD858B589F",
         "52F24385-548C-54FB-8060-F198D8ADCF0E",
+        "580FF17E-DD47-59AD-8C1D-8CC5ED4BF02D",
         "4C15E845-D754-5D47-9AC0-1ED0CB947132"
       ],
       "primaryCategory": "architecture",
@@ -348600,7 +348612,8 @@
       "city": "Chengdu",
       "country": "China",
       "relatedTourIds": [
-        "67ECD204-48FE-581B-BD09-2ED4AC53A196"
+        "67ECD204-48FE-581B-BD09-2ED4AC53A196",
+        "90A402C5-608D-58E3-9640-08FF99653FBB"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -349148,6 +349161,7 @@
       "relatedTourIds": [
         "E46E08B2-16DB-529C-AC5C-34B8CCD9EABE",
         "52F24385-548C-54FB-8060-F198D8ADCF0E",
+        "580FF17E-DD47-59AD-8C1D-8CC5ED4BF02D",
         "4C15E845-D754-5D47-9AC0-1ED0CB947132",
         "F88C4C15-BEA5-52BB-8484-BE7DF0F1CEBF",
         "6F2E7F65-3E80-5402-A112-38448E1CC499"
@@ -371680,8 +371694,8 @@
         "19B53959-656D-5A37-B33C-6E2EF29A6001",
         "1BE97272-8B4C-5006-AB11-96DC56A46C92",
         "C16559E7-91EB-5DA1-86AC-20AD054D8DA3",
-        "310354FF-7003-5860-A474-04CB260FE88D",
-        "5398A277-7B0E-5B48-8C00-859C184D9066"
+        "B88AB3BB-33A0-5642-BFCB-8FDBD9E7D0FF",
+        "310354FF-7003-5860-A474-04CB260FE88D"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -384825,6 +384839,7 @@
       "country": "China",
       "relatedTourIds": [
         "0613FB3A-6E47-5EA3-86F4-ABE7A92344E2",
+        "580FF17E-DD47-59AD-8C1D-8CC5ED4BF02D",
         "4C15E845-D754-5D47-9AC0-1ED0CB947132",
         "4A1E7C9A-1C88-58E3-96FA-4EA1AB37DE7C",
         "4C0FA428-2DC2-5D10-A004-4ADD858B589F"
@@ -384876,6 +384891,7 @@
       "country": "China",
       "relatedTourIds": [
         "6F2E7F65-3E80-5402-A112-38448E1CC499",
+        "580FF17E-DD47-59AD-8C1D-8CC5ED4BF02D",
         "4A1E7C9A-1C88-58E3-96FA-4EA1AB37DE7C"
       ],
       "primaryCategory": "architecture",
@@ -399320,7 +399336,7 @@
         "7FFE776E-9B5D-5E9D-87E5-986081940F6C",
         "72CB3475-B4C3-59EB-9151-539E63F1A721",
         "72460599-919F-5CF3-9D51-761135B9D715",
-        "7F7FD4CC-DC66-5BBA-A74C-CE15EE3B0EDE"
+        "91DF29C2-9B3D-5529-9505-BE109146FB0D"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -400314,7 +400330,8 @@
         "150DA42D-4F99-590B-967B-03232DCFD6D5",
         "7FFE776E-9B5D-5E9D-87E5-986081940F6C",
         "294F8C20-EC37-5B6C-8995-C3C5646A20C1",
-        "FCD15E21-EDFE-51A2-8200-74C97C3CBC44"
+        "FCD15E21-EDFE-51A2-8200-74C97C3CBC44",
+        "91DF29C2-9B3D-5529-9505-BE109146FB0D"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -411943,8 +411960,8 @@
         "9FCAF543-2495-5959-9570-9DA323E33C3F",
         "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
         "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
-        "C2EB53CF-8509-5D97-B8F4-2374816A6FF6",
-        "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E"
+        "ECA4B42A-B531-5C89-A376-11A586DB7720",
+        "C2EB53CF-8509-5D97-B8F4-2374816A6FF6"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -416615,6 +416632,7 @@
       "relatedTourIds": [
         "4A1E7C9A-1C88-58E3-96FA-4EA1AB37DE7C",
         "4C0FA428-2DC2-5D10-A004-4ADD858B589F",
+        "580FF17E-DD47-59AD-8C1D-8CC5ED4BF02D",
         "52F24385-548C-54FB-8060-F198D8ADCF0E",
         "E46E08B2-16DB-529C-AC5C-34B8CCD9EABE",
         "6F2E7F65-3E80-5402-A112-38448E1CC499"
@@ -416713,6 +416731,7 @@
       "country": "China",
       "relatedTourIds": [
         "4C15E845-D754-5D47-9AC0-1ED0CB947132",
+        "580FF17E-DD47-59AD-8C1D-8CC5ED4BF02D",
         "6F2E7F65-3E80-5402-A112-38448E1CC499",
         "0613FB3A-6E47-5EA3-86F4-ABE7A92344E2"
       ],
@@ -432108,6 +432127,9 @@
       "centroidLongitude": -0.632086,
       "city": "Compton",
       "country": "United Kingdom",
+      "relatedTourIds": [
+        "79A9D73D-AD60-5843-B816-03DD084BB128"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -445770,8 +445792,8 @@
         "C2EB53CF-8509-5D97-B8F4-2374816A6FF6",
         "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
         "9FCAF543-2495-5959-9570-9DA323E33C3F",
-        "D2D6EE2E-0C8C-5D66-9361-238C98D10583",
-        "0E70629E-58F8-556A-91C9-489307480FCD"
+        "ECA4B42A-B531-5C89-A376-11A586DB7720",
+        "D2D6EE2E-0C8C-5D66-9361-238C98D10583"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -450331,9 +450353,9 @@
         "01B0A849-D577-564D-B4A2-CC61F4FA7B3A",
         "327754AD-BC1C-58E6-BBAC-B754E7D2DE37",
         "FADB5A3C-FF81-57C3-82C1-A5D8D7906107",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
         "B2A228DE-6134-5848-AF18-369DA21911F9",
-        "4AFD0AF4-14D8-545F-8AF1-CF93C70844D8",
-        "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1"
+        "4AFD0AF4-14D8-545F-8AF1-CF93C70844D8"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -450654,8 +450676,8 @@
         "B2A228DE-6134-5848-AF18-369DA21911F9",
         "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1",
         "751D5948-306A-507E-BF8F-3448AD903848",
-        "FADB5A3C-FF81-57C3-82C1-A5D8D7906107",
-        "F1089873-76D8-5055-A0DF-EF376C64C7FA"
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
+        "FADB5A3C-FF81-57C3-82C1-A5D8D7906107"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -453194,9 +453216,9 @@
         "18E887EA-808C-5B92-BCB5-20639E9FFB8E",
         "3F54E25C-3A48-5311-BD96-79C358F4AE25",
         "5398A277-7B0E-5B48-8C00-859C184D9066",
+        "B88AB3BB-33A0-5642-BFCB-8FDBD9E7D0FF",
         "0975AD41-D74D-5002-9065-9BCC1CC8DF69",
-        "9AFC2863-E33D-590B-9739-DC50497FD8A6",
-        "52c5e3dd-828a-4316-b841-1325f7ccb122"
+        "9AFC2863-E33D-590B-9739-DC50497FD8A6"
       ],
       "primaryCategory": "hiddenGems",
       "tags": [
@@ -453993,6 +454015,7 @@
       "country": "China",
       "relatedTourIds": [
         "CB585C35-0A9E-57A2-8D5E-F291FFB47CA3",
+        "90A402C5-608D-58E3-9640-08FF99653FBB",
         "5315D723-4FA4-5D19-8BFC-14976A6AC629"
       ],
       "primaryCategory": "architecture",
@@ -463519,9 +463542,9 @@
         "F838D83F-7075-547B-ACE8-C8E59BF8A4C4",
         "B2A228DE-6134-5848-AF18-369DA21911F9",
         "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
         "327754AD-BC1C-58E6-BBAC-B754E7D2DE37",
-        "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF",
-        "F1089873-76D8-5055-A0DF-EF376C64C7FA"
+        "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -463574,10 +463597,10 @@
         "327754AD-BC1C-58E6-BBAC-B754E7D2DE37",
         "751D5948-306A-507E-BF8F-3448AD903848",
         "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
         "F838D83F-7075-547B-ACE8-C8E59BF8A4C4",
         "0AC73F15-FADA-5670-89B7-4AFAE1B5217F",
-        "B2A228DE-6134-5848-AF18-369DA21911F9",
-        "F1089873-76D8-5055-A0DF-EF376C64C7FA"
+        "B2A228DE-6134-5848-AF18-369DA21911F9"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -463627,13 +463650,13 @@
       "country": "Germany",
       "relatedTourIds": [
         "327754AD-BC1C-58E6-BBAC-B754E7D2DE37",
+        "DD4696CF-13B5-54C5-8089-042B2D25AFD4",
         "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF",
         "FADB5A3C-FF81-57C3-82C1-A5D8D7906107",
         "F838D83F-7075-547B-ACE8-C8E59BF8A4C4",
         "B2A228DE-6134-5848-AF18-369DA21911F9",
         "0AC73F15-FADA-5670-89B7-4AFAE1B5217F",
-        "4AFD0AF4-14D8-545F-8AF1-CF93C70844D8",
-        "3C2CA2BF-C951-5FE8-9DEC-86E3E1111AE7"
+        "4AFD0AF4-14D8-545F-8AF1-CF93C70844D8"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -463826,6 +463849,10 @@
       "centroidLongitude": -84.3851103,
       "city": "Atlanta",
       "country": "United States",
+      "relatedTourIds": [
+        "CD067A56-7E89-58D9-97FA-92706C677C6D",
+        "C50C25B1-26F6-5E8D-A563-AE89FFC84960"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -463873,6 +463900,9 @@
       "centroidLongitude": -0.6320864,
       "city": "Compton",
       "country": "United Kingdom",
+      "relatedTourIds": [
+        "34B430CA-F19D-5260-A17E-9FD85ED0910F"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -463919,6 +463949,10 @@
       "centroidLongitude": 104.0677215,
       "city": "Chengdu",
       "country": "China",
+      "relatedTourIds": [
+        "67ECD204-48FE-581B-BD09-2ED4AC53A196",
+        "CB585C35-0A9E-57A2-8D5E-F291FFB47CA3"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -463967,6 +464001,10 @@
       "centroidLongitude": 113.5645527,
       "city": "Macau",
       "country": "Macau",
+      "relatedTourIds": [
+        "947C94A6-4B67-579D-AA4C-60388F8BEAFD",
+        "E784F326-7E6C-5D0F-9B67-094689245E88"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -464015,6 +464053,16 @@
       "centroidLongitude": -81.4709187,
       "city": "Orlando",
       "country": "United States",
+      "relatedTourIds": [
+        "294F8C20-EC37-5B6C-8995-C3C5646A20C1",
+        "02E1FBE1-36CA-5558-89B6-BD89BE6118DE",
+        "FF7C8FE0-E773-51D9-83A0-0A32404CB144",
+        "39382523-94C5-5F29-A704-71DE08E980AA",
+        "4315AE2A-0E10-585D-BE97-18DB0BF4C3DA",
+        "72460599-919F-5CF3-9D51-761135B9D715",
+        "82EDAC91-8D0E-5C4F-9853-0E36E087528C",
+        "7FFE776E-9B5D-5E9D-87E5-986081940F6C"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -464060,6 +464108,13 @@
       "centroidLongitude": 2.3561525,
       "city": "Paris",
       "country": "France",
+      "relatedTourIds": [
+        "A957C31E-38FE-564B-8F0D-C11F7EA24456",
+        "9b93d74b-505a-5886-9cf7-a5ca235c12de",
+        "65b6d9fa-9ae0-558e-9de3-e4de825ba97a",
+        "589560DA-82CB-5B1F-B0D1-BCC59D176D6E",
+        "DB2251A3-AE1A-5FD5-B44E-7FB21E823F9F"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -464105,6 +464160,16 @@
       "centroidLongitude": 121.4510109,
       "city": "Shanghai",
       "country": "China",
+      "relatedTourIds": [
+        "E51A1042-8712-5D39-BC7D-1C1C25C60549",
+        "1CEFCC4E-532C-5D00-A01D-588E3D01A646",
+        "9FCAF543-2495-5959-9570-9DA323E33C3F",
+        "B2126B06-4CBA-5BA8-8038-B2C754CDBA7F",
+        "CDA99C5D-2398-55FB-A8D9-A8307741592E",
+        "ABA095CE-FD15-5FB6-8A81-6C8D92A73D7E",
+        "C2EB53CF-8509-5D97-B8F4-2374816A6FF6",
+        "01C9B328-1C76-5819-9FB1-E5035DD7A6A7"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Food",
@@ -464149,6 +464214,11 @@
       "centroidLongitude": -73.9733602,
       "city": "New York",
       "country": "United States",
+      "relatedTourIds": [
+        "A415DAA4-92DC-5AF9-8A28-1C113D449D5E",
+        "08B7B509-FC93-58CB-AE8E-34302CBE5752",
+        "3D9BE41B-35AD-59C7-8786-DBDE0F8DD8C0"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -464196,6 +464266,16 @@
       "centroidLongitude": -0.1105609,
       "city": "London",
       "country": "United Kingdom",
+      "relatedTourIds": [
+        "B6731CE1-1CB1-5E4D-86CD-3A82219219C4",
+        "4504C57C-22F3-5903-AFE7-8645E10F5283",
+        "0975AD41-D74D-5002-9065-9BCC1CC8DF69",
+        "df1b9acf-5fb5-4ef0-b186-be992e69fb8f",
+        "3F54E25C-3A48-5311-BD96-79C358F4AE25",
+        "aac3cee7-3ce2-4f28-a78b-2b1db53bf8da",
+        "cd87391c-47c0-4b6c-a341-a9f334ab84a2",
+        "023B1C82-BBCB-5A33-847E-547328FA10B1"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Commerce",
@@ -464241,6 +464321,16 @@
       "centroidLongitude": 11.5662014,
       "city": "Munich",
       "country": "Germany",
+      "relatedTourIds": [
+        "01B0A849-D577-564D-B4A2-CC61F4FA7B3A",
+        "327754AD-BC1C-58E6-BBAC-B754E7D2DE37",
+        "FADB5A3C-FF81-57C3-82C1-A5D8D7906107",
+        "8E4BB84C-9BEC-5754-B11B-0E4BA91C0AFF",
+        "F838D83F-7075-547B-ACE8-C8E59BF8A4C4",
+        "2A2692F4-38DE-540A-9C5D-FC3C3E21ADD1",
+        "751D5948-306A-507E-BF8F-3448AD903848",
+        "0AC73F15-FADA-5670-89B7-4AFAE1B5217F"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Museum",
@@ -464332,6 +464422,15 @@
       "centroidLongitude": 116.7085389,
       "city": "Beijing",
       "country": "China",
+      "relatedTourIds": [
+        "4C0FA428-2DC2-5D10-A004-4ADD858B589F",
+        "0613FB3A-6E47-5EA3-86F4-ABE7A92344E2",
+        "6F2E7F65-3E80-5402-A112-38448E1CC499",
+        "52F24385-548C-54FB-8060-F198D8ADCF0E",
+        "4C15E845-D754-5D47-9AC0-1ED0CB947132",
+        "E46E08B2-16DB-529C-AC5C-34B8CCD9EABE",
+        "4A1E7C9A-1C88-58E3-96FA-4EA1AB37DE7C"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Library",
