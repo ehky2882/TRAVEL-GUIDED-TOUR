@@ -430,5 +430,6 @@ Full text for every one of them is in
 - [HANDOFF-261207-triage-batch.md](HANDOFF-261207-triage-batch.md) — **21-pin triage batch** from 21 Instagram creators (12 new); 2 place questions for Edward (Botín, Denmark Street).
 - [HANDOFF-261208-seville.md](HANDOFF-261208-seville.md) — **Seville batch:** Atlas Studio SVQ (86th studio) launches with 44 singles; 7 new architect tags; three place questions (Metropol Parasol, Seville Cathedral, Eslava) for Edward.
 - [HANDOFF-261210-luxembourg.md](HANDOFF-261210-luxembourg.md) — **Luxembourg batch:** Atlas Studio LUX (87th studio) launches with 33 singles; 10 new architect tags; three place questions (Philharmonie, Pont Adolphe, Mudam + Mudam Café) for Edward.
+| `HANDOFF-261222-serra-da-estrela.md` | Serra da Estrela launched as Atlas Studio COV: 19 singles, 4 architect tags, 2 coordinates moved |
 - [HANDOFF-261213-danang.md](HANDOFF-261213-danang.md) — **Da Nang batch:** Atlas Studio DAD (88th studio) launches with 30 singles; 6 new architect tags; Mỹ Sơn moved off the car park; no place questions.
 - [HANDOFF-261214-triage.md](HANDOFF-261214-triage.md) — **Instagram triage batch:** 20 pins from 18 creators, 3 new creators, 5 posts held; four place questions (Komiyama, Shun Hing, Rievaulx, Wells chapter house) for Edward.
