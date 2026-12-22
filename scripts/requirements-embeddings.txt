@@ -8,5 +8,6 @@
 #   pip3 install -r scripts/requirements-embeddings.txt
 
 onnxruntime>=1.17
-tokenizers>=0.15
+# 1.0 removed Tokenizer.no_padding(), which build-embeddings.py calls (2026-12-22).
+tokenizers>=0.15,<1
 numpy>=1.24
