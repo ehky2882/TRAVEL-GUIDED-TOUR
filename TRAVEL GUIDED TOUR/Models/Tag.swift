@@ -264,6 +264,7 @@ enum Tag {
             "Bolles+Wilson", "Valentiny hvp", "Tatiana Fabeck", "Christian Bauer & Associés", "Pierre & Paul Funck", "Paul Séjourné", "Albert Rodange", "Georges Reuter", "Ronan & Erwan Bouroullec", "Hubert Laloir",
             "Bill Bensley", "Vo Trong Nghia Architects", "85 Architecture", "TA Landscape Architecture", "Ammann & Whitney", "Delaval & Auclair",
             "Louis Berger Group",
+            "Cottinelli Telmo", "Rogério de Azevedo", "Site Specific Arquitectura", "João Luís Carrilho da Graça",
             "Alajos Hauszmann", "Endre Sebestyén", "Ármin Hegedűs", "Artúr Sebestyén", "Izidor Sterk",
         ]),
     ]

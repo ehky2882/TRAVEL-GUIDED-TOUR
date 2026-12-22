@@ -6001,6 +6001,16 @@
       "websiteURL": null
     },
     {
+      "id": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "displayName": "Atlas Studio COV",
+      "platform": "dozent",
+      "handle": "atlas.cov",
+      "avatarURL": null,
+      "avatarEmoji": "🇵🇹",
+      "bio": "Atlas Studio's Serra da Estrela bureau, based in Covilhã: a mill town that climbs its hill by lift and footbridge, a sanatorium turned hotel, a Madonna cut into the granite below the highest point in mainland Portugal, and the wool and cheese that come off the same sheep.",
+      "websiteURL": null
+    },
+    {
       "id": "AC52DD77-1381-5650-8B5F-62BC5EF4D2B3",
       "displayName": "TikTok @agathusstudios",
       "platform": "tiktok",
@@ -183615,6 +183625,896 @@
         "History",
         "War",
         "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+      "createdAt": "2026-12-22",
+      "title": "Pousada Serra da Estrela",
+      "shortDescription": "People used to come up this mountain to breathe. Not for the view, though there's plenty of that. For the air.",
+      "longDescription": "People used to come up this mountain to breathe. Not for the view, though there's plenty of that. For the air.\n\nIt began as a sanatorium for tuberculosis, built for Portugal's railway workers to drawings by the architect Cottinelli Telmo. Work started in 1928. In those days the treatment was altitude, sunshine and rest, so the building is, in effect, a machine for lying in the sun. That front runs for more than a hundred and sixty metres, and the plan behind it is shaped like a comb, so that every single room looks out over the mountains. Have a look along the third floor: the old curative balconies are still there, where patients were brought out to lie in the open air.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-pousada-serra-da-estrela_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-pousada-serra-da-estrela_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-pousada-serra-da-estrela_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-pousada-serra-da-estrela_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-pousada-serra-da-estrela_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-pousada-serra-da-estrela_6.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-pousada-serra-da-estrela_7.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ccb0e648-e128-5e48-b303-f9cfd60dc713",
+          "order": 0,
+          "title": "Pousada Serra da Estrela",
+          "caption": "On the approach road below the hotel, far enough back to take in the whole front.",
+          "latitude": 40.2920668,
+          "longitude": -7.5333395,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-pousada-serra-da-estrela.mp3",
+          "audioDurationSeconds": 133,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-pousada-serra-da-estrela_hero.webp",
+          "transcriptText": "People used to come up this mountain to breathe. Not for the view, though there's plenty of that. For the air.\n\nStand on the approach road below the hotel, far enough back to take in the whole front. A long, orange-coloured building, stretched across the hillside among the granite boulders, with row after row of windows all facing the same way. This is the Pousada Serra da Estrela, at Penhas da Saúde, a little over twelve hundred metres up.\n\nIt began as a sanatorium for tuberculosis, built for Portugal's railway workers to drawings by the architect Cottinelli Telmo. Work started in 1928. In those days the treatment was altitude, sunshine and rest, so the building is, in effect, a machine for lying in the sun. That front runs for more than a hundred and sixty metres, and the plan behind it is shaped like a comb, so that every single room looks out over the mountains. Have a look along the third floor: the old curative balconies are still there, where patients were brought out to lie in the open air.\n\nIn 2014 it reopened as a hotel, converted by Eduardo Souto de Moura, one of Portugal's two winners of the Pritzker Prize. He went back to old photographs to understand what the building had been, and on the whole he restored rather than reinvented. Inside it's white, grey and blue. The bathrooms, quite deliberately, still have something of the hospital ward about them. The two big halls on the main floor became the bar and the restaurant, with period furniture, and the kitchen sticks to the mountain: roast kid, juniper rice, and pastel de molho, Covilhã's pastry served in its sauce.\n\nAnd here's the thing. Nothing about the architecture needed changing, because the building was always about the sun, the air and the view. Only the reason changed. Nobody prescribes it any more.\n\nBefore you go, look at where the building meets the hill. The boulders come right up to it; it was set among the rocks rather than cleared out of them. Then carry on up the road towards the Torre, and notice how few buildings up here face the sun quite this deliberately."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 133,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.2920668,
+      "centroidLongitude": -7.5333395,
+      "city": "Covilhã",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Viewpoint",
+        "Designed by a Master",
+        "Eduardo Souto de Moura",
+        "Cottinelli Telmo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "11948eb3-6c06-55f3-b74c-8d2ebe51f5e7",
+      "createdAt": "2026-12-22",
+      "title": "Casa de São Lourenço",
+      "shortDescription": "In the 1940s, Portugal began building a chain of state inns for travellers, the pousadas. This was one of the very first.",
+      "longDescription": "In the 1940s, Portugal began building a chain of state inns for travellers, the pousadas. This was one of the very first.\n\nInside, the first interiors were by Maria Keil, better known for the tile panels she designed for the Lisbon underground. Here she did the furniture, the details, even the little graphic symbols. In 2018 the building reopened as Casa de São Lourenço, under the Burel Mountain Hotels group, reworked by the architects Site Specific, with new interiors by the studio P06 and pieces from the Burel wool mill down in the valley.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-de-sao-lourenco_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-de-sao-lourenco_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-de-sao-lourenco_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-de-sao-lourenco_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-de-sao-lourenco_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "9b938a33-d436-5fbd-807a-4355c61cb1d3",
+          "order": 0,
+          "title": "Casa de São Lourenço",
+          "caption": "By the hotel entrance, with the Zêzere valley falling away below.",
+          "latitude": 40.4189173,
+          "longitude": -7.5398065,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-casa-de-sao-lourenco.mp3",
+          "audioDurationSeconds": 102,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-de-sao-lourenco_hero.webp",
+          "transcriptText": "In the 1940s, Portugal began building a chain of state inns for travellers, the pousadas. This was one of the very first.\n\nStand by the entrance and turn round, so the hotel is behind you and the valley falls away below. That's the Zêzere valley, the deepest cut in the whole mountain, and you're perched right on its lip, high above the town of Manteigas. The original inn was drawn in 1940 by the Porto architect Rogério de Azevedo, and you can see why he put it here. There's nothing between you and the far side.\n\nInside, the first interiors were by Maria Keil, better known for the tile panels she designed for the Lisbon underground. Here she did the furniture, the details, even the little graphic symbols. In 2018 the building reopened as Casa de São Lourenço, under the Burel Mountain Hotels group, reworked by the architects Site Specific, with new interiors by the studio P06 and pieces from the Burel wool mill down in the valley.\n\nHave a look at the restaurant if you can. It's called Fatiga, and it cooks the old recipes of the Beira region. The ceiling is covered in golden stars made of burel, the felted local wool. Which is rather a good joke, once you remember that Estrela, the name of this mountain, means star.\n\nWhat's worth knowing, standing here, is that the idea hasn't changed in eighty-odd years. Put the traveller right on the edge, keep the building modest, and let the valley do the talking.\n\nIf you've got a few minutes, look down into the valley and find the town, then just beyond it the long sheds of the Burel Factory. That's where the wool on the restaurant ceiling was woven, on looms from the nineteenth century, and they're still running. You can book a visit."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 102,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.4189173,
+      "centroidLongitude": -7.5398065,
+      "city": "Manteigas",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Contemporary",
+        "Viewpoint",
+        "Designed by a Master",
+        "Rogério de Azevedo",
+        "Site Specific Arquitectura"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5302b242-beff-5203-86d4-459651229fad",
+      "createdAt": "2026-12-22",
+      "title": "Casa das Penhas Douradas",
+      "shortDescription": "In August 1881, a party of about a hundred men came up this mountain, carrying thermometers.",
+      "longDescription": "In August 1881, a party of about a hundred men came up this mountain, carrying thermometers.\n\nThat expedition was organised by the Geographical Society of Lisbon, and among the men on it was a physician called Sousa Martins. One of the aims was to set up a weather station, among the first in Europe. What Sousa Martins took back to Lisbon was an argument: that the climate up here could treat tuberculosis. And so a little resort grew up on these slopes, its houses turned south and east, towards the sun, as sanatoria.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-das-penhas-douradas_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-das-penhas-douradas_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-das-penhas-douradas_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-das-penhas-douradas_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-das-penhas-douradas_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-das-penhas-douradas_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "38292097-25b0-50e4-9d45-88e64bb4158f",
+          "order": 0,
+          "title": "Casa das Penhas Douradas",
+          "caption": "In front of the hotel, on the high ground above Manteigas.",
+          "latitude": 40.4086609,
+          "longitude": -7.5674148,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-casa-das-penhas-douradas.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-casa-das-penhas-douradas_hero.webp",
+          "transcriptText": "In August 1881, a party of about a hundred men came up this mountain, carrying thermometers.\n\nPenhas Douradas, around fifteen hundred metres up, on the high ground above Manteigas. In front of you is Casa das Penhas Douradas: low buildings sitting into the rock, and one of them, if you look closely, wrapped in cork.\n\nThat expedition was organised by the Geographical Society of Lisbon, and among the men on it was a physician called Sousa Martins. One of the aims was to set up a weather station, among the first in Europe. What Sousa Martins took back to Lisbon was an argument: that the climate up here could treat tuberculosis. And so a little resort grew up on these slopes, its houses turned south and east, towards the sun, as sanatoria.\n\nThe hotel was born from the ruin of one of them, and it's also the heir of an older guesthouse up here, the Hotel Pensão Estrela. It opened in 2006, the first of the Burel group's mountain hotels. Have a look at that cork first. It's on the outside of the building to insulate it, and it's about as Portuguese a material as you can find. Inside, the walls and ceilings of the rooms are lined in birch, with colour coming from burel, the felted wool woven down in Manteigas. The restaurant, Nubbin, cooks with regional ingredients.\n\nHere's what I like about this place. The whole resort was a scientific argument made in stone: the air up here is good for you. The hotel makes exactly the same argument, only in cork, birch and wool.\n\nIf you're heading on towards Guarda, look out for the great sanatorium there that carries Sousa Martins's name. It's empty now, but it's the clearest picture you'll get of what that August expedition set in motion."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.4086609,
+      "centroidLongitude": -7.5674148,
+      "city": "Manteigas",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "ff5e93ba-0872-5e36-809a-6a149101f67d",
+      "createdAt": "2026-12-22",
+      "title": "Queijaria Manteigas",
+      "shortDescription": "The name means the cheese shop. It's rather more than that.",
+      "longDescription": "The name means the cheese shop. It's rather more than that.\n\nStart with the cheese, because the whole region does. Proper Serra da Estrela cheese is made only from the milk of one breed of sheep, the Bordaleira. It's curdled not with animal rennet but with the flower of a wild thistle, and it's left to cure for at least thirty days. In the good ones the middle goes soft enough to spoon. It's no coincidence that the town you're standing in is called Manteigas, which means, more or less, butters.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-queijaria-manteigas_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-queijaria-manteigas_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-queijaria-manteigas_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-queijaria-manteigas_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a7d4b9cd-7d13-5233-ac27-c4898f1c2d4c",
+          "order": 0,
+          "title": "Queijaria Manteigas",
+          "caption": "At number forty-nine, Rua Primeiro de Maio, in the middle of Manteigas.",
+          "latitude": 40.4015424,
+          "longitude": -7.5370358,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-queijaria-manteigas.mp3",
+          "audioDurationSeconds": 86,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-queijaria-manteigas_hero.webp",
+          "transcriptText": "The name means the cheese shop. It's rather more than that.\n\nRua Primeiro de Maio, in the middle of Manteigas, number forty-nine. You're looking at a wine bar and a place for petiscos, the Portuguese small plates, where you can also buy the cheeses of the Serra da Estrela to take away.\n\nStart with the cheese, because the whole region does. Proper Serra da Estrela cheese is made only from the milk of one breed of sheep, the Bordaleira. It's curdled not with animal rennet but with the flower of a wild thistle, and it's left to cure for at least thirty days. In the good ones the middle goes soft enough to spoon. It's no coincidence that the town you're standing in is called Manteigas, which means, more or less, butters.\n\nOn the menu here, the cheese turns up in everything: in rissóis, little fried pastries filled with it, and on wooden boards next to cured meats and ham, with a glass of something from the wine list. Regulars will tell you to ask for table twelve when you book. It has the view straight across the valley.\n\nWhat's worth knowing is that up here, cheese isn't a course at the end of a meal. It's a summary of the landscape. Sheep on the high pasture in summer, a thistle off the hillside, and cold winters to cure it in.\n\nIf you've time after lunch, walk south out of the centre to the Burel Factory, about fifteen minutes on foot. Same sheep, different product: that's where the wool goes."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 86,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.4015424,
+      "centroidLongitude": -7.5370358,
+      "city": "Manteigas",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c186c838-17c3-520f-a85f-0a7adaddaac7",
+      "createdAt": "2026-12-22",
+      "title": "Paço 100 Pressa",
+      "shortDescription": "The name is a pun, and it's the best advice you'll get in Covilhã.",
+      "longDescription": "The name is a pun, and it's the best advice you'll get in Covilhã.\n\nThe building is a manor house more than a century old, and it's been given a new life as a small bed and breakfast with restaurants inside. One of them, Tradição, cooks the regional food, and sums up its own menu as flavour, refinement and irreverence. The other, Itália, does exactly what you'd guess: fresh pasta, pizzas made by hand, and the classics.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-paco-100-pressa_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-paco-100-pressa_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-paco-100-pressa_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-paco-100-pressa_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-paco-100-pressa_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "3118da67-95c6-5308-85de-7ec91e337c69",
+          "order": 0,
+          "title": "Paço 100 Pressa",
+          "caption": "At number three, Travessa de São Tiago, in the old centre of Covilhã.",
+          "latitude": 40.2799024,
+          "longitude": -7.5034105,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-paco-100-pressa.mp3",
+          "audioDurationSeconds": 84,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-paco-100-pressa_hero.webp",
+          "transcriptText": "The name is a pun, and it's the best advice you'll get in Covilhã.\n\nTravessa de São Tiago, a narrow lane in the old centre of the town. Look for the tall old townhouse at number three. Paço 100 Pressa. Say the number in Portuguese, cem, and it sounds exactly like sem, which means without. So it's the house without hurry.\n\nThe building is a manor house more than a century old, and it's been given a new life as a small bed and breakfast with restaurants inside. One of them, Tradição, cooks the regional food, and sums up its own menu as flavour, refinement and irreverence. The other, Itália, does exactly what you'd guess: fresh pasta, pizzas made by hand, and the classics.\n\nOld Covilhã is full of houses like this one, built when wool made the town rich, stacked up a hillside so steep that half the streets are stairs. Most of them stayed what they were. This one decided to feed people.\n\nAnd that's really the point of coming here. Covilhã is a town you climb, and a long lunch in an old house is the right answer to a town you climb. Take the name at its word.\n\nWhen you've finished, walk north through the old town for about ten minutes to the Carpinteira footbridge, a long, bending walkway slung high over a ravine. It's the most surprising piece of modern architecture in this part of Portugal, and it's free."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 84,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.2799024,
+      "centroidLongitude": -7.5034105,
+      "city": "Covilhã",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Notable Building",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7a96c1ec-b7af-5529-b867-67bad7c4363e",
+      "createdAt": "2026-12-22",
+      "title": "Bread Museum Restaurant | Restaurante Museu do Pão",
+      "shortDescription": "There's a museum here entirely about bread. And, very sensibly, it has a restaurant.",
+      "longDescription": "There's a museum here entirely about bread. And, very sensibly, it has a restaurant.\n\nIt's a private museum. The project began in 1996, and it opened in September 2002, built by rebuilding and extending an old building in local stone and wood. It's bigger than you'd expect: more than three and a half thousand square metres under cover.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-do-pao_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-do-pao_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-do-pao_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-do-pao_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f9e490c2-b90d-5a8d-b75a-fb1a927abbd2",
+          "order": 0,
+          "title": "Bread Museum Restaurant | Restaurante Museu do Pão",
+          "caption": "At the Quinta Fonte do Marrão, on the edge of Seia.",
+          "latitude": 40.4178448,
+          "longitude": -7.6945044,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-museu-do-pao.mp3",
+          "audioDurationSeconds": 89,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-do-pao_hero.webp",
+          "transcriptText": "There's a museum here entirely about bread. And, very sensibly, it has a restaurant.\n\nOn the edge of Seia, at the foot of the mountain: a cluster of stone and timber buildings at the Quinta Fonte do Marrão. That's the Museu do Pão, the Bread Museum, and the restaurant is part of it.\n\nIt's a private museum. The project began in 1996, and it opened in September 2002, built by rebuilding and extending an old building in local stone and wood. It's bigger than you'd expect: more than three and a half thousand square metres under cover.\n\nHave a look, if you go in, at the first room, on the cycle of bread. There's an old bakery recreated in full, and three working mills. Then comes a room on the art of bread, and one I find quite moving, on bread in politics, society and religion, which runs from 1640 to 1974.\n\nThose two dates are worth a moment. Sixteen forty is the year Portugal won back its independence; nineteen seventy-four is the year of the revolution that brought back democracy. In between, more or less every argument this country had was, sooner or later, about bread: who had it, what it cost, and who went without.\n\nSo eat in the restaurant, where the dishes are built around bread, and then go through to the old-style grocery shop and buy a loaf of the regional bread for the road. You're about to drive up a mountain. It's the right thing to have in the car."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 89,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.4178448,
+      "centroidLongitude": -7.6945044,
+      "city": "Seia",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Museum",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "eef4670e-4cda-53d0-8cf6-e547051d6edf",
+      "createdAt": "2026-12-22",
+      "title": "Café Primor",
+      "shortDescription": "Every town has a café where its teenagers grew up. In Covilhã, it's this one.",
+      "longDescription": "Every town has a café where its teenagers grew up. In Covilhã, it's this one.\n\nThe Primor has been here for more than fifty years. For generations it was where the pupils of the Frei Heitor Pinto secondary school came after class, and its terrace has been a meeting point for the town's students ever since. A few years ago it changed hands and had a thorough wash and brush-up, but the regulars kept coming, which tells you most of what you need to know.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-cafe-primor_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-cafe-primor_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2e66dba4-ad33-55bb-bb0c-aeb24f936510",
+          "order": 0,
+          "title": "Café Primor",
+          "caption": "On Rua João Alves da Silva, by the terrace, near the courthouse.",
+          "latitude": 40.2764746,
+          "longitude": -7.4995683,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-cafe-primor.mp3",
+          "audioDurationSeconds": 69,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-cafe-primor_hero.webp",
+          "transcriptText": "Every town has a café where its teenagers grew up. In Covilhã, it's this one.\n\nRua João Alves da Silva, near the courthouse. Look for the Primor sign and the terrace out front, which, on a fine day, will be full.\n\nThe Primor has been here for more than fifty years. For generations it was where the pupils of the Frei Heitor Pinto secondary school came after class, and its terrace has been a meeting point for the town's students ever since. A few years ago it changed hands and had a thorough wash and brush-up, but the regulars kept coming, which tells you most of what you need to know.\n\nOrder a coffee and a croissant, which is what it's known for. If you're here at the weekend, it does a brunch.\n\nThe interesting bit is this. Covilhã is a university town now, and a café like this is where the old town and the new students actually meet. Nobody designed that. It just happened, one coffee at a time, over half a century.\n\nBefore you leave, look up the hill to the old town stacked above you. That's where you're going next, and you don't have to walk it: Covilhã has a set of public lifts and funiculars built for exactly that climb. Look for the Santo André lift."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 69,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.2764746,
+      "centroidLongitude": -7.4995683,
+      "city": "Covilhã",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "895ae1f0-8481-5d01-9946-69c41b70ecea",
+      "createdAt": "2026-12-22",
+      "title": "Burel Factory",
+      "shortDescription": "If the doors are open, listen. Some of the machinery in there has been making that noise since the nineteenth century.",
+      "longDescription": "If the doors are open, listen. Some of the machinery in there has been making that noise since the nineteenth century.\n\nThis was Lanifícios Império, founded in 1947 and, in its day, the most important wool mill in the Serra da Estrela. It ended up insolvent, and in 2011 it was rescued by a new company, Burel Factory, which restored it. Their decision, in their own words, was simple: \"We kept the nineteenth-century machines.\" The looms and the carding machines are the originals, and they're still in use.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-burel-factory_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-burel-factory_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-burel-factory_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "bcd57ce3-5a6e-5d15-b497-5a3d3606b376",
+          "order": 0,
+          "title": "Burel Factory",
+          "caption": "At Amieiros Verdes, on the southern edge of Manteigas, in front of the mill.",
+          "latitude": 40.3936396,
+          "longitude": -7.5413711,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-burel-factory.mp3",
+          "audioDurationSeconds": 92,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-burel-factory_hero.webp",
+          "transcriptText": "If the doors are open, listen. Some of the machinery in there has been making that noise since the nineteenth century.\n\nAmieiros Verdes, on the southern edge of Manteigas. The long mill building in front of you is the Burel Factory, and the shop is inside, by the way in.\n\nThis was Lanifícios Império, founded in 1947 and, in its day, the most important wool mill in the Serra da Estrela. It ended up insolvent, and in 2011 it was rescued by a new company, Burel Factory, which restored it. Their decision, in their own words, was simple: \"We kept the nineteenth-century machines.\" The looms and the carding machines are the originals, and they're still in use.\n\nWhat they make is burel: a dense, felted wool cloth, traditional to this mountain. It goes through the old sequence, warping, carding, spinning, weaving, and then fulling, which means working the woven cloth wet until it shrinks and thickens into something close to felt. It started with the wool of the Bordaleira, the local sheep, which is the same breed whose milk makes the cheese.\n\nAnd here's the thing. A modernised mill would have been worth nothing by 2011. This one was worth saving precisely because nobody had got round to modernising it.\n\nBook a tour: they run Monday to Saturday, at eleven and at four, and they cost five euros. Then, if you're staying the night up the hill at Casa de São Lourenço, look up at the restaurant ceiling. The golden stars are burel, from these looms."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 92,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.3936396,
+      "centroidLongitude": -7.5413711,
+      "city": "Manteigas",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Notable Building",
+        "History",
+        "Engineering",
+        "Commerce",
+        "Fashion"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6678a052-2c9c-52da-a2f3-ed6b11ce1784",
+      "createdAt": "2026-12-22",
+      "title": "Cheese Manor | Solar do Queijo",
+      "shortDescription": "Serra da Estrela cheese has three ingredients worth knowing: the milk of one breed of sheep, the flower of a thistle, and time.",
+      "longDescription": "Serra da Estrela cheese has three ingredients worth knowing: the milk of one breed of sheep, the flower of a thistle, and time.\n\nInside are the tools of the old way of making it, laid out in order, from the milking to the tasting table. Take the ingredients one at a time. The milk comes only from the Bordaleira, the sheep of these hills. It's curdled with cardo, the flower of a wild thistle gathered from the local countryside, rather than with rennet from an animal. And the cheese is left to cure for at least thirty days. Follow all of that, in this region, and it can carry the protected name.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-solar-do-queijo_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-solar-do-queijo_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-solar-do-queijo_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-solar-do-queijo_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e0858fc7-d27c-519a-b9e6-6818f99a9315",
+          "order": 0,
+          "title": "Cheese Manor | Solar do Queijo",
+          "caption": "On Largo de Santa Maria, a short walk below the castle.",
+          "latitude": 40.6382859,
+          "longitude": -7.3913784,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-solar-do-queijo.mp3",
+          "audioDurationSeconds": 89,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-solar-do-queijo_hero.webp",
+          "transcriptText": "Serra da Estrela cheese has three ingredients worth knowing: the milk of one breed of sheep, the flower of a thistle, and time.\n\nLargo de Santa Maria, in the old part of Celorico da Beira, a short walk below the castle. The grand stone house in front of you is the Solar do Queijo, the cheese manor. It's a museum to the cheese, and a shop for it.\n\nInside are the tools of the old way of making it, laid out in order, from the milking to the tasting table. Take the ingredients one at a time. The milk comes only from the Bordaleira, the sheep of these hills. It's curdled with cardo, the flower of a wild thistle gathered from the local countryside, rather than with rennet from an animal. And the cheese is left to cure for at least thirty days. Follow all of that, in this region, and it can carry the protected name.\n\nThe thistle is the bit I love. It gives the cheese a faintly bitter, vegetal edge, and it means a sheep's cheese that has never needed anything from inside an animal. It's an old solution, and a rather elegant one.\n\nCelorico calls itself the capital of this cheese, and every year it backs the claim with a cheese fair. If you're here in the season, you'll see the farmers come down with their wheels of cheese.\n\nBefore you go in, look up the hill. The castle is a couple of minutes' walk away, and from the top you can see the north face of the Serra da Estrela, the pastures where the milk comes from. Then come back down and buy a cheese."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 89,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.6382859,
+      "centroidLongitude": -7.3913784,
+      "city": "Celorico da Beira",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Museum",
+        "Notable Building",
+        "Food",
+        "Commerce"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "520c51dc-9caf-5e04-962c-2fa153f84a1b",
+      "createdAt": "2026-12-22",
+      "title": "Carpinteira Footbridge | Ponte Pedonal da Ribeira da Carpinteira",
+      "shortDescription": "Covilhã has a problem, and the problem is the ground.",
+      "longDescription": "Covilhã has a problem, and the problem is the ground.\n\nThe bridge was designed by the Lisbon architect João Luís Carrilho da Graça and finished in 2009. It's about two hundred and twenty metres long, and in 2012 it won the Ibero-American Biennial of Architecture and Urbanism award. Have a look at the line of it first. It isn't straight, and it isn't a curve either. It comes in three pieces. The middle section crosses the valley head on, at right angles, the shortest way over. The two end sections then turn, each one swinging round to meet its own anchoring point on the slopes.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-carpinteira-footbridge_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-carpinteira-footbridge_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-carpinteira-footbridge_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-carpinteira-footbridge_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "dcc10aee-a7c5-5604-8055-353f008b4171",
+          "order": 0,
+          "title": "Carpinteira Footbridge | Ponte Pedonal da Ribeira da Carpinteira",
+          "caption": "At one end of the footbridge, looking out over the ravine.",
+          "latitude": 40.285514,
+          "longitude": -7.503011,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-carpinteira-footbridge.mp3",
+          "audioDurationSeconds": 97,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-carpinteira-footbridge_hero.webp",
+          "transcriptText": "Covilhã has a problem, and the problem is the ground.\n\nStand at one end of the footbridge, where it leaves solid ground. Ahead of you, a long, narrow walkway striking out over the ravine of the Carpinteira stream, and bending as it goes. On the far side is the old town; behind you, the newer neighbourhood of Penedos Altos.\n\nThe bridge was designed by the Lisbon architect João Luís Carrilho da Graça and finished in 2009. It's about two hundred and twenty metres long, and in 2012 it won the Ibero-American Biennial of Architecture and Urbanism award. Have a look at the line of it first. It isn't straight, and it isn't a curve either. It comes in three pieces. The middle section crosses the valley head on, at right angles, the shortest way over. The two end sections then turn, each one swinging round to meet its own anchoring point on the slopes.\n\nNow walk out to the middle and look down. Before this bridge, getting from one side to the other meant going all the way down into the valley and all the way back up the other side. In a town built on a slope this steep, that's a proper walk.\n\nHere's what I like about it. It's a piece of public transport disguised as a sculpture. Covilhã has spent the last twenty years building lifts, funiculars and bridges to get its people up and down the hill, and this is the one that also happens to be beautiful.\n\nWhen you reach the town side, carry on to the Public Garden, the Jardim Público. There's a pair of lifts there, opened in 2015, that finish the job the bridge starts: from Penedos Altos to the centre without climbing a single step."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 97,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.285514,
+      "centroidLongitude": -7.503011,
+      "city": "Covilhã",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Bridge",
+        "Architecture",
+        "Engineering",
+        "Contemporary",
+        "Viewpoint",
+        "Free to Visit",
+        "Designed by a Master",
+        "João Luís Carrilho da Graça"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2971d97f-9e21-5261-9ce9-f954903a4774",
+      "createdAt": "2026-12-22",
+      "title": "Wool Museum | Museu de Lanifícios",
+      "shortDescription": "In 1764, the most powerful man in Portugal decided this town would make the country's cloth.",
+      "longDescription": "In 1764, the most powerful man in Portugal decided this town would make the country's cloth.\n\nThe man was the Marquis of Pombal, who ran Portugal for the king in the years after the great Lisbon earthquake, and this was his Royal Cloth Factory, a state manufacture. Have a look at what's under your feet once you're inside. When the university was converting these buildings, the builders found the dye works of the old royal factory, and rather than build over them, they kept the remains. The museum opened around them in 1992. That part alone covers about seven hundred and fifty square metres, and the whole thing is classified as national heritage.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-de-lanificios_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-de-lanificios_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-de-lanificios_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "31e7fabc-3f4f-5b46-8845-fefd07bf5441",
+          "order": 0,
+          "title": "Wool Museum | Museu de Lanifícios",
+          "caption": "At the University of Beira Interior's oldest campus, near the Goldra stream.",
+          "latitude": 40.2779779,
+          "longitude": -7.5084757,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-museu-de-lanificios.mp3",
+          "audioDurationSeconds": 104,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-de-lanificios_hero.webp",
+          "transcriptText": "In 1764, the most powerful man in Portugal decided this town would make the country's cloth.\n\nYou're at the University of Beira Interior, its oldest campus, near the Goldra stream. Look for the museum signs, for the Museu de Lanifícios, the wool museum, and the entrance to the old dye works.\n\nThe man was the Marquis of Pombal, who ran Portugal for the king in the years after the great Lisbon earthquake, and this was his Royal Cloth Factory, a state manufacture. Have a look at what's under your feet once you're inside. When the university was converting these buildings, the builders found the dye works of the old royal factory, and rather than build over them, they kept the remains. The museum opened around them in 1992. That part alone covers about seven hundred and fifty square metres, and the whole thing is classified as national heritage.\n\nThere's more of it round the town, if you've the appetite. The museum also looks after the Veiga factory, the headquarters of a wool company founded here by José Mendes Veiga in 1784, which opened as part of the museum in 2005. And it looks after the sun tenters at Sineiro, where the finished cloth was stretched out in the open to dry.\n\nWhat's worth knowing, standing here, is what happened next. When the mills closed, Covilhã didn't knock them down. It put a university inside them. The town that used to make the cloth now teaches, in the very same rooms. The museum's motto says it better than I can: the thread from the past weaving the future.\n\nIt's open Tuesday to Saturday, morning and afternoon. Ask about the guided walking routes, which take you out to the other wool sites in the town, the sun tenters included."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 104,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.2779779,
+      "centroidLongitude": -7.5084757,
+      "city": "Covilhã",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Museum",
+        "History",
+        "Commerce",
+        "Engineering"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2e94e6cb-70a2-511c-8fe9-b5a20404e59a",
+      "createdAt": "2026-12-22",
+      "title": "Santo André Lift | Elevador de Santo André",
+      "shortDescription": "In most towns, the public transport goes along. In Covilhã, it goes up.",
+      "longDescription": "In most towns, the public transport goes along. In Covilhã, it goes up.\n\nThis is the Santo André lift. It opened in March 2009, with a panoramic cabin for eight people, climbing at an angle of twenty-nine degrees. It's the easy way up to the University of Beira Interior, and the students know it.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-elevador-de-santo-andre_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-elevador-de-santo-andre_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-elevador-de-santo-andre_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "21f7400d-d37a-5d1c-be56-8d3a8890bbcd",
+          "order": 0,
+          "title": "Santo André Lift | Elevador de Santo André",
+          "caption": "At the foot of the Santo André steps, by the lift station.",
+          "latitude": 40.278594,
+          "longitude": -7.5055173,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-elevador-de-santo-andre.mp3",
+          "audioDurationSeconds": 80,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-elevador-de-santo-andre_hero.webp",
+          "transcriptText": "In most towns, the public transport goes along. In Covilhã, it goes up.\n\nAt the foot of the Santo André steps, by the lift station. Look up the slope: a glass cabin on rails, running up the hill alongside the stairs.\n\nThis is the Santo André lift. It opened in March 2009, with a panoramic cabin for eight people, climbing at an angle of twenty-nine degrees. It's the easy way up to the University of Beira Interior, and the students know it.\n\nIt isn't alone. In 2013 another lift opened at the Goldra Park, taking eleven people up to Rua Ávila e Bolama. There's a funicular at São João de Malta, two hundred metres long, free to use. And in 2015 a pair of lifts opened at the Public Garden, which, together with the Carpinteira footbridge, link the neighbourhood of Penedos Altos to the centre.\n\nHere's the thing. Covilhã sits on the side of the Serra da Estrela, and for most of its history, getting about meant stairs. Instead of fighting the hill with roads, the town has been quietly building a network of lifts and bridges, one piece at a time. You're standing on one of the pieces.\n\nRide it up, and at the top, turn round. The whole valley opens out behind you, the one the wool mills grew up in. Then go and find the Goldra lift for the next bit of the climb."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 80,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.278594,
+      "centroidLongitude": -7.5055173,
+      "city": "Covilhã",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Civic",
+        "Architecture",
+        "Engineering",
+        "Contemporary",
+        "Viewpoint"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "39997c37-41e1-5376-aac7-ace9b690880f",
+      "createdAt": "2026-12-22",
+      "title": "Abel Manta Museum of Modern Art | Museu Municipal de Arte Moderna Abel Manta",
+      "shortDescription": "A small mountain town is not where you'd expect to find Paula Rego. And yet.",
+      "longDescription": "A small mountain town is not where you'd expect to find Paula Rego. And yet.\n\nAbel Manta was born here in Gouveia in 1888 and died in Lisbon in 1982, having spent most of a long life painting and teaching. You'll find his best-known pictures in the big national collections; his Game of Draughts, from 1927, is in the Chiado museum in Lisbon. Here, the town keeps part of his own estate. Have a look for his self-portrait from around 1939.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-abel-manta_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-abel-manta_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a0c9efa2-f47f-57fb-b65b-fd46ae7ac8fd",
+          "order": 0,
+          "title": "Abel Manta Museum of Modern Art | Museu Municipal de Arte Moderna Abel Manta",
+          "caption": "On Rua Direita, in front of the manor house with the coat of arms over the door.",
+          "latitude": 40.4933683,
+          "longitude": -7.5922231,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-museu-abel-manta.mp3",
+          "audioDurationSeconds": 83,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-museu-abel-manta_hero.webp",
+          "transcriptText": "A small mountain town is not where you'd expect to find Paula Rego. And yet.\n\nRua Direita, the old main street of Gouveia. The manor house in front of you, with the family coat of arms over the main door, is the Solar dos Condes de Vinhó e Almedina. Since 1985 it's been the town's museum of modern art, named after the painter Abel Manta.\n\nAbel Manta was born here in Gouveia in 1888 and died in Lisbon in 1982, having spent most of a long life painting and teaching. You'll find his best-known pictures in the big national collections; his Game of Draughts, from 1927, is in the Chiado museum in Lisbon. Here, the town keeps part of his own estate. Have a look for his self-portrait from around 1939.\n\nThe house itself is plain and handsome: a cellar and two floors, bought by the council for the purpose. Until 1995 it was the town library as well.\n\nBut the interesting bit is what's hanging beside him. The collection runs to around a hundred works by Portuguese painters of the twentieth century, among them Vieira da Silva, Júlio Pomar and Paula Rego. In a town of this size, at the foot of the mountain, that's quite something to come across.\n\nWhen you come out, walk the length of Rua Direita. It's the street Abel Manta grew up on, and it's still the best way to see the old town."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 83,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.4933683,
+      "centroidLongitude": -7.5922231,
+      "city": "Gouveia",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Museum",
+        "Art",
+        "Modernist",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "cdf27d03-1908-556a-a3a2-5b999514af94",
+      "createdAt": "2026-12-22",
+      "title": "Our Lady of the Good Star | Nossa Senhora da Boa Estrela",
+      "shortDescription": "Somebody carved a Madonna more than seven metres tall into the side of this mountain. Most people drive straight past her.",
+      "longDescription": "Somebody carved a Madonna more than seven metres tall into the side of this mountain. Most people drive straight past her.\n\nThis is Nossa Senhora da Boa Estrela, Our Lady of the Good Star, patron saint of the shepherds of this mountain. The idea came from the local parish priest. In 1940 a cross had been put up on the highest point of the Serra, and he'd watched the crowds who came for it. Six years later, in 1946, this was unveiled, carved by the sculptor António Duarte.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-nossa-senhora-da-boa-estrela_hero.webp",
+      "additionalImageURLs": [],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a898735d-b6e3-5b50-ab1a-7dfcc8ca797f",
+          "order": 0,
+          "title": "Our Lady of the Good Star | Nossa Senhora da Boa Estrela",
+          "caption": "At Covão do Boi, just off the road below the Torre, facing the rock wall.",
+          "latitude": 40.3232256,
+          "longitude": -7.6021201,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-nossa-senhora-da-boa-estrela.mp3",
+          "audioDurationSeconds": 90,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-nossa-senhora-da-boa-estrela_hero.webp",
+          "transcriptText": "Somebody carved a Madonna more than seven metres tall into the side of this mountain. Most people drive straight past her.\n\nCovão do Boi, just off the road below the Torre, about eighteen hundred and fifty metres up. Face the rock wall. She's cut in low relief into the granite, so the shape comes and goes with the light. Give your eyes a moment.\n\nThis is Nossa Senhora da Boa Estrela, Our Lady of the Good Star, patron saint of the shepherds of this mountain. The idea came from the local parish priest. In 1940 a cross had been put up on the highest point of the Serra, and he'd watched the crowds who came for it. Six years later, in 1946, this was unveiled, carved by the sculptor António Duarte.\n\nHave a look at how little was added. There's no plinth, no niche, no building round her. The rock is the church. Every year, on the second Sunday of August, a pilgrimage comes up here, and the shepherds' patron gets her congregation, at about the height where the sheep used to spend the summer.\n\nWhat I find rather lovely is the name. Estrela is the mountain, and estrela is a star, so she's the good star of the Star Mountain, and the shepherds who walked up here at night would have known exactly what that meant.\n\nBefore you go, look at the rock around her. The granite here breaks into tall, column-like blocks; it's a protected geological site in its own right. And from here, the Torre, the top of the mountain, is only a couple of minutes up the road."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 90,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.3232256,
+      "centroidLongitude": -7.6021201,
+      "city": "Covilhã",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Monument",
+        "Faith",
+        "Art",
+        "Public Art",
+        "Free to Visit",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "101982fd-77ff-5841-8948-2cff53d44eab",
+      "createdAt": "2026-12-22",
+      "title": "Covão d'Ametade",
+      "shortDescription": "Twenty thousand years ago, you'd have been standing under several hundred metres of ice.",
+      "longDescription": "Twenty thousand years ago, you'd have been standing under several hundred metres of ice.\n\nThis flat ground is what a glacier leaves behind. The ice dug a hollow here, deeper than the valley around it, and when the ice went, the hollow filled up with sediment, which is why it's so level, and why it stays so damp. People farmed it and grazed their animals on it for centuries. And that stream at your feet is the young Zêzere, one of the great rivers of central Portugal, very near its start.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-covao-dametade_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-covao-dametade_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "bfbca2fc-8049-5a6a-a151-608642ef4e37",
+          "order": 0,
+          "title": "Covão d'Ametade",
+          "caption": "On the flat floor of the basin, among the birch trees by the stream.",
+          "latitude": 40.3283381,
+          "longitude": -7.5869952,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-covao-dametade.mp3",
+          "audioDurationSeconds": 87,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-covao-dametade_hero.webp",
+          "transcriptText": "Twenty thousand years ago, you'd have been standing under several hundred metres of ice.\n\nCovão d'Ametade, at the top of the Zêzere valley. Walk in from the road to the flat floor of the basin, among the birch trees, with the stream running through. Ahead of you and above, the great grey cliffs of the Cântaros, the granite peaks at the head of the valley.\n\nThis flat ground is what a glacier leaves behind. The ice dug a hollow here, deeper than the valley around it, and when the ice went, the hollow filled up with sediment, which is why it's so level, and why it stays so damp. People farmed it and grazed their animals on it for centuries. And that stream at your feet is the young Zêzere, one of the great rivers of central Portugal, very near its start.\n\nNow turn round and look down the valley. That's the Zêzere glacial valley, and it has the shape glaciers always leave: a U, not a V. It runs like that for ten kilometres, all the way to Manteigas. A little way down, near Covão da Albergaria, the ice was once three hundred and forty metres thick.\n\nHere's the thing. Most landscapes take some imagination. This one hardly needs any. You can stand here and see the outline of the ice, simply by looking at the shape of the space it's left.\n\nIf you've a couple of hours and decent shoes, walk down the valley floor towards Manteigas. And if you can, come back in autumn, when the birches go yellow."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 87,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.3283381,
+      "centroidLongitude": -7.5869952,
+      "city": "Manteigas",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Park",
+        "Green Escape",
+        "Viewpoint",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "d75e122f-1d60-5c64-baef-63317d49c2c7",
+      "createdAt": "2026-12-22",
+      "title": "Hell's Well | Poço do Inferno",
+      "shortDescription": "The name means Hell's Well. It's one of the coolest, greenest places on the mountain, which is a joke somebody local presumably enjoyed.",
+      "longDescription": "The name means Hell's Well. It's one of the coolest, greenest places on the mountain, which is a joke somebody local presumably enjoyed.\n\nThat stream is the Ribeira de Leandres, on its way down to join the Zêzere at Manteigas. The drop is about ten metres, at roughly a thousand and eighty metres above the sea. Have a look at the rock the water's cutting through. This is a listed geosite of the Estrela Geopark, picked out for the rock itself, the granite and the way it breaks.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-poco-do-inferno_hero.webp",
+      "additionalImageURLs": [],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "3824ff1b-2ab6-54e6-960d-04d12d584050",
+          "order": 0,
+          "title": "Hell's Well | Poço do Inferno",
+          "caption": "At the viewpoint below the falls.",
+          "latitude": 40.3725377,
+          "longitude": -7.5165289,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-poco-do-inferno.mp3",
+          "audioDurationSeconds": 80,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-poco-do-inferno_hero.webp",
+          "transcriptText": "The name means Hell's Well. It's one of the coolest, greenest places on the mountain, which is a joke somebody local presumably enjoyed.\n\nFrom the little car park, follow the path down to the viewpoint below the falls. In front of you, a stream drops off a granite ledge into a dark pool, with the rock walls closing in on either side.\n\nThat stream is the Ribeira de Leandres, on its way down to join the Zêzere at Manteigas. The drop is about ten metres, at roughly a thousand and eighty metres above the sea. Have a look at the rock the water's cutting through. This is a listed geosite of the Estrela Geopark, picked out for the rock itself, the granite and the way it breaks.\n\nThe gift, if you're lucky with the weather, comes in winter. In the hardest winters the fall freezes, and the water hangs off the ledge as ice. That's when the name starts to look like a deliberate bit of irony.\n\nHere's what I like about it. Hell, in most traditions, is hot. Up here, they gave the name to a cold, dark, wet hole in the hillside, and they were probably thinking less about fire than about how hard it was to get to.\n\nWhen you leave, take the road back down towards Manteigas slowly. It runs along the hillside above the Zêzere valley, and there are a few places to pull in and look straight down its U-shaped length."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 80,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.3725377,
+      "centroidLongitude": -7.5165289,
+      "city": "Manteigas",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Park",
+        "Green Escape",
+        "Viewpoint",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3542753d-cac4-5985-9e6c-812a0bace683",
+      "createdAt": "2026-12-22",
+      "title": "Torre",
+      "shortDescription": "You're standing on the highest point of mainland Portugal. It isn't, I'm afraid, a very pretty one.",
+      "longDescription": "You're standing on the highest point of mainland Portugal. It isn't, I'm afraid, a very pretty one.\n\nThe height is nineteen hundred and ninety-three metres. Seven short of two thousand, which has bothered people for a long time. The story goes that early in the nineteenth century, King João the Sixth had the stone tower built here to make up the difference, so that Portugal could have its two thousand metres. Nobody's ever proved it. But it's too good a story to leave out.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-torre_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-torre_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-torre_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "0e8179ea-f766-50e4-94af-b4fe769e3dde",
+          "order": 0,
+          "title": "Torre",
+          "caption": "At the summit of the Serra da Estrela, by the round-topped stone tower.",
+          "latitude": 40.3220624,
+          "longitude": -7.6129517,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-torre.mp3",
+          "audioDurationSeconds": 85,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-torre_hero.webp",
+          "transcriptText": "You're standing on the highest point of mainland Portugal. It isn't, I'm afraid, a very pretty one.\n\nThe summit of the Serra da Estrela. Find the stone tower, the little round-topped pillar that gives this place its name, Torre. Behind you, the white domes of the old radar station, and the summit buildings with their restaurant and shops.\n\nThe height is nineteen hundred and ninety-three metres. Seven short of two thousand, which has bothered people for a long time. The story goes that early in the nineteenth century, King João the Sixth had the stone tower built here to make up the difference, so that Portugal could have its two thousand metres. Nobody's ever proved it. But it's too good a story to leave out.\n\nThe domes are less romantic. They belong to an Air Force radar station, built in 1957, and they're the thing everyone sees from miles away.\n\nAnd here's the thing. This is the most built-on summit you'll ever stand on, and almost all of it is here for the same reason: because it's the top. The tower, the radar, the café, the car park. None of it would be here if this hill were seven metres lower than another one.\n\nSo turn your back on all of that and look out, east and south, over the plateau. Then drive a minute or two down the road towards Covilhã, and look out for a Madonna carved into the rock at Covão do Boi. Easily the best thing on this part of the mountain, and most people never stop."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 85,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.3220624,
+      "centroidLongitude": -7.6129517,
+      "city": "Seia",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Tower",
+        "History",
+        "Viewpoint",
+        "Iconic Landmark",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6086ac49-9d56-534a-9996-c6af05a17fcd",
+      "createdAt": "2026-12-22",
+      "title": "Linhares Castle | Castelo de Linhares",
+      "shortDescription": "Some castles are built on a rock. This one is built out of the rock, more or less.",
+      "longDescription": "Some castles are built on a rock. This one is built out of the rock, more or less.\n\nThe village is old. Its charter came from the first king of Portugal, Afonso Henriques, in 1169. The castle was already here under his son, Sancho the First, and in 1291 King Dinis gave it a thorough overhaul, which is largely what you see now. Have a look at how the walls follow the granite outcrop, about eight hundred and twenty metres up, swerving wherever the rock does, rather than marching in straight lines.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-castelo-de-linhares_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-castelo-de-linhares_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-castelo-de-linhares_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "9c48cfb1-eea4-591d-8f3e-f2db1c05c08e",
+          "order": 0,
+          "title": "Linhares Castle | Castelo de Linhares",
+          "caption": "At the top of Linhares da Beira, by the castle walls.",
+          "latitude": 40.5415105,
+          "longitude": -7.4612145,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-castelo-de-linhares.mp3",
+          "audioDurationSeconds": 92,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-castelo-de-linhares_hero.webp",
+          "transcriptText": "Some castles are built on a rock. This one is built out of the rock, more or less.\n\nLinhares da Beira, at the top of the village, by the castle walls. If you can, climb up beside the keep, the bigger of the two towers, and look out north over the Mondego valley.\n\nThe village is old. Its charter came from the first king of Portugal, Afonso Henriques, in 1169. The castle was already here under his son, Sancho the First, and in 1291 King Dinis gave it a thorough overhaul, which is largely what you see now. Have a look at how the walls follow the granite outcrop, about eight hundred and twenty metres up, swerving wherever the rock does, rather than marching in straight lines.\n\nThere are two towers: the keep, and a smaller one that, in the seventeenth century, was given a clock. A clock, on a castle. It's rather a nice detail. The soldiers had gone and the bell went on telling the village the time. Between them there are four gates and two cisterns, which, on a hilltop like this, mattered more than anything.\n\nLinhares has been a national monument since 1922, and it's one of the Historic Villages of Portugal. What I like about it is how little has been done to it. No museum inside, no gift shop. Just granite, sky, and a very long view.\n\nOn the way back down, find the Largo do Pelourinho, the little square with the pillory, the stone column where the town's justice was once done. Then wander the lanes below it. It's all granite, and nobody's in a hurry."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 92,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.5415105,
+      "centroidLongitude": -7.4612145,
+      "city": "Celorico da Beira",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "history",
+      "tags": [
+        "Notable Building",
+        "History",
+        "War",
+        "Gothic",
+        "Viewpoint"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a2a9ac6b-4d17-521e-95fe-e515b232af88",
+      "createdAt": "2026-12-22",
+      "title": "Loriga River Beach | Praia Fluvial de Loriga",
+      "shortDescription": "A beach, eight hundred metres up a mountain, with no sea for well over a hundred kilometres. Bring a towel, and be braced for the water.",
+      "longDescription": "A beach, eight hundred metres up a mountain, with no sea for well over a hundred kilometres. Bring a towel, and be braced for the water.\n\nHave a look at the shape of the valley first. During the last Ice Age a glacier crept down from the high plateau above you, and the valley you're sitting in is what it scraped out. It's billed as the only river beach in Portugal in a glacial valley, and the traces of that ice are still there in the landscape, if you know to look.",
+      "makerId": "19c22bf7-9d17-5399-9f04-64f5db353f27",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-praia-fluvial-de-loriga_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-praia-fluvial-de-loriga_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-praia-fluvial-de-loriga_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c3ea21c1-2fef-5dd2-931e-a6898948ebe8",
+          "order": 0,
+          "title": "Loriga River Beach | Praia Fluvial de Loriga",
+          "caption": "On the rocks beside the pools, facing upstream, towards the mountains.",
+          "latitude": 40.3273033,
+          "longitude": -7.6784268,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/cov-praia-fluvial-de-loriga.mp3",
+          "audioDurationSeconds": 130,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/cov-praia-fluvial-de-loriga_hero.webp",
+          "transcriptText": "A beach, eight hundred metres up a mountain, with no sea for well over a hundred kilometres. Bring a towel, and be braced for the water.\n\nFind a spot on the rocks beside the pools, facing upstream, towards the mountains. The water is coming down to you over granite boulders, in a run of small pools and little cascades, with the valley sides climbing steeply on either side. Downstream, behind you, it carries on towards the village of Loriga, about a kilometre away.\n\nHave a look at the shape of the valley first. During the last Ice Age a glacier crept down from the high plateau above you, and the valley you're sitting in is what it scraped out. It's billed as the only river beach in Portugal in a glacial valley, and the traces of that ice are still there in the landscape, if you know to look.\n\nNow the water. It rises high up in the Serra da Estrela and comes down the Ribeira de Loriga to reach you, which explains why it's so clear, and why it's so cold. It's good water, too. In 2022 it won a gold award from Quercus, the Portuguese environmental group, for its quality, and in 2023 a Blue Flag.\n\nThen look at the slopes. They've been built up into terraces, stepped by hand so that a steep, rocky valley could be farmed. Add the granite houses and the peaks, and you can see why Loriga gets called the Portuguese Switzerland.\n\nAnd here's the thing about this place. The beach itself has only been open since 1998. Loriga is far older than that. Its name is said to come from lorica, the Roman word for a soldier's armour, and from the fifteenth century the village made its living from wool, with dozens of mills at its height. For most of that history, mountain water was something you worked with. Now people drive up the valley to lie down beside it.\n\nIf you can, come back in winter. The mountains above are under snow, and the water comes down much harder over the falls. And if you've got the legs for it, the Garganta de Loriga trail heads up the valley from here, about nine kilometres of hard going, past the glacial lagoons on the plateau where all this water starts."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 130,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 40.3273033,
+      "centroidLongitude": -7.6784268,
+      "city": "Seia",
+      "country": "Portugal",
+      "relatedTourIds": [],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Waterfront",
+        "Green Escape",
+        "History"
       ],
       "priceUSD": 0
     }
