@@ -12942,8 +12942,8 @@
         "A017E8AC-74CB-56AD-A7F5-3FE7E4EA0DD2",
         "AFE37C10-3F2B-4ACF-A781-EBCC3A9A4563",
         "8618f79f-cc8d-4177-9bcb-bc9b2b5c92bd",
-        "121c5e14-92d3-524f-a947-cc7751d93a00",
-        "7A2C9E14-6B85-4F02-A1D3-8E4760B9C2F1"
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "121c5e14-92d3-524f-a947-cc7751d93a00"
       ],
       "walkingDistanceMeters": null
     },
@@ -15925,12 +15925,12 @@
       "relatedTourIds": [
         "85F8C2F4-E528-59A5-88EE-AC443AEA9AFF",
         "03A50FE4-0B29-470E-820F-95EA3905A7D1",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
         "08FA5214-28A6-4678-9AD9-6B9F1E13F9CF",
         "ae287886-2c55-4c3e-b8c2-e2389323aec6",
         "aaf11e1b-619b-49b7-99ab-7af06c549903",
         "f52baac3-7f4d-43c2-b516-4b703451f15a",
-        "57330DDF-BEBB-4218-AD87-DEB1A4D2647C",
-        "6B2D7C72-2F49-43F7-A66C-02C9B15D8F43"
+        "57330DDF-BEBB-4218-AD87-DEB1A4D2647C"
       ],
       "walkingDistanceMeters": null
     },
@@ -15981,12 +15981,12 @@
       "relatedTourIds": [
         "ea8727f6-b5f6-4344-8d7f-5665d60016ba",
         "A71280AB-9381-4EED-94A4-2E0ABC3C1FD8",
+        "6086ac49-9d56-534a-9996-c6af05a17fcd",
         "63b7938f-7011-53b8-9dae-47d17a36910b",
         "08FA5214-28A6-4678-9AD9-6B9F1E13F9CF",
         "03A50FE4-0B29-470E-820F-95EA3905A7D1",
         "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3",
-        "73c6f127-c1c7-49af-abd2-f889b57dc214",
-        "59c9eb6b-ddd3-5811-a779-ec4884fd90ba"
+        "73c6f127-c1c7-49af-abd2-f889b57dc214"
       ],
       "walkingDistanceMeters": null
     },
@@ -16041,10 +16041,10 @@
         "70a01d74-8edf-5f78-9d8b-a05850c0299a",
         "AAF6A3C7-3884-4ADD-B699-66CF5D91DD7F",
         "896D7154-018A-4C5C-BC1A-33E64F5F32C6",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
         "0165232e-3d55-5685-a448-a7bf5afece8f",
         "00bc47f9-639f-44d9-9735-65c8ac608144",
-        "b4a638a4-81fd-4876-90f5-60949a742c5f",
-        "40a5cbe9-fb42-5101-9655-127f8f9d803c"
+        "b4a638a4-81fd-4876-90f5-60949a742c5f"
       ],
       "walkingDistanceMeters": null
     },
@@ -21408,12 +21408,12 @@
       "relatedTourIds": [
         "9283D1D6-A58F-43A4-BF69-8BBBE41C1735",
         "08FA5214-28A6-4678-9AD9-6B9F1E13F9CF",
+        "520c51dc-9caf-5e04-962c-2fa153f84a1b",
         "633b095c-207f-4ccb-8936-920993e8793a",
         "a7361e23-3885-527a-ab4e-aea546cbf5d2",
         "88e43e44-255c-55a1-968e-3bd879397f24",
         "364fbc84-62fe-590d-acbe-71fa035d5b87",
-        "81f8d3f5-8462-5a39-bea6-a2e204a810b3",
-        "FE2C76C3-3A27-46B8-8DB5-89C718B311AA"
+        "81f8d3f5-8462-5a39-bea6-a2e204a810b3"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -63340,6 +63340,7 @@
         "e84e44ff-7613-55d5-960d-8092a53eb6df",
         "4f5eb672-dc6e-5d4d-a807-9f79771ba281",
         "e704db8e-daa4-5cf0-a27b-7a15e36e6793",
+        "a2a9ac6b-4d17-521e-95fe-e515b232af88",
         "7ad0a010-c31b-5d32-b9ad-9814a41c2239",
         "7408fa68-1c64-5c19-8923-2111426118f6"
       ],
@@ -89293,10 +89294,10 @@
         "0814a997-e316-59d8-94ea-11074b646413",
         "062d203b-ca32-5993-aa8d-c5c39552b621",
         "3352A793-95F0-4C16-B96B-3A7AFAB05CA3",
+        "3542753d-cac4-5985-9e6c-812a0bace683",
         "a25d5724-04fa-57bf-9b16-db2851bf0fcd",
         "21dad720-d2dd-5fb1-b263-d37752c18c5f",
-        "2DDA0046-686D-440B-8EEF-1E40E399CC34",
-        "243083e3-5607-5a7a-88b3-4e948c605e72"
+        "2DDA0046-686D-440B-8EEF-1E40E399CC34"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -90793,7 +90794,7 @@
         "fbe85c7f-66f7-5974-9099-3f8bf4e7d5e5",
         "645337e8-dc86-562f-b955-0065574dfa4e",
         "ea8727f6-b5f6-4344-8d7f-5665d60016ba",
-        "350c58c7-5367-514e-abfd-54948c96c1fa"
+        "3542753d-cac4-5985-9e6c-812a0bace683"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -108039,12 +108040,12 @@
       "relatedTourIds": [
         "D4B662A7-CE49-53CA-A6BA-2C76CE048BB5",
         "DA3B2BDE-11C9-5D7A-BE10-49B2F196E227",
+        "d75e122f-1d60-5c64-baef-63317d49c2c7",
         "afd4e29a-7b33-54b0-8934-a0e2dbe939f4",
+        "a2a9ac6b-4d17-521e-95fe-e515b232af88",
         "01983a92-413a-526d-b064-3d1d0a1d8006",
         "dbea7b8b-1ad8-5e23-a7f2-28008cb41213",
-        "4bf03bb0-01ff-5095-8e57-67ba897af057",
-        "ce3d360e-95fe-5553-b210-8d618e06ab50",
-        "f7809bb6-fa7b-5b3d-a254-3a75db0d4931"
+        "4bf03bb0-01ff-5095-8e57-67ba897af057"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -115233,8 +115234,8 @@
         "defeef28-4159-4ad2-813a-111c64720889",
         "A03FFA2D-6F9F-4BBD-9A32-43273D95D44C",
         "e3f3d8ac-afd5-5642-b0de-8329cf5cc492",
-        "45fc4e96-4d9c-5a6a-9d8f-aae30897aaff",
-        "313f063c-ee5d-55dc-a2ca-b8716c6bdd4e"
+        "5302b242-beff-5203-86d4-459651229fad",
+        "45fc4e96-4d9c-5a6a-9d8f-aae30897aaff"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -115387,11 +115388,11 @@
         "90574406-3020-589b-b385-e0684aff6f56",
         "d1692f72-8e9c-5cf8-aea2-1576a83a0ea1",
         "cf499e05-7751-59fe-b83b-eece14040d16",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
         "7af58788-37ef-5e32-8389-34e63e0234c9",
         "7f16bf79-a24f-566b-b645-8533d88f66c4",
         "dbea7b8b-1ad8-5e23-a7f2-28008cb41213",
-        "2f5ad875-4166-58fb-b1a3-8967ab6be2d4",
-        "696c85c9-6ec9-5d49-b4f4-76bfa36aaeac"
+        "2f5ad875-4166-58fb-b1a3-8967ab6be2d4"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -145749,14 +145750,14 @@
       "city": "Benimantell",
       "country": "Spain",
       "relatedTourIds": [
+        "11948eb3-6c06-55f3-b74c-8d2ebe51f5e7",
         "27763d00-d994-5d2c-8626-38032c382ce9",
         "13f598f3-b6e5-5653-9481-daab905ff60d",
         "9db246ee-f617-5efa-ae09-988b9b448806",
         "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
         "972f3ce7-084a-5bf8-a4d3-d96bb8a1bd96",
         "f67f6de1-e449-5b31-bb9c-8be2905e7b9a",
-        "FAEC55D1-8D65-5063-9A28-E46C0187E274",
-        "f0ff8c57-b498-53d5-9738-58f3f4904243"
+        "FAEC55D1-8D65-5063-9A28-E46C0187E274"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -170101,12 +170102,12 @@
       "relatedTourIds": [
         "7b4f5f61-16c2-5c61-aa3d-527c4fc99d5e",
         "2cc364cf-8f11-5b67-b0ef-5b7e1e4836ea",
+        "6086ac49-9d56-534a-9996-c6af05a17fcd",
         "a04f5bb2-d1cc-5876-accc-de2501105507",
         "33abafb1-404b-5078-abbb-fbd97132fbba",
         "1722c5fd-6939-5782-925a-5a19386a69ab",
         "e610bf6a-458c-5f6c-8fc1-3e46922f3acc",
-        "ee4e3363-0e29-55df-a5f5-de531a6d6cae",
-        "7efd2038-8b5d-5652-ac25-e5b644b83371"
+        "ee4e3363-0e29-55df-a5f5-de531a6d6cae"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -171095,8 +171096,8 @@
         "0ef7efea-3793-5100-8ac4-d2de48b3dbf2",
         "1ff51015-6af1-544e-91f5-bbd975bbfa28",
         "62cca756-02e7-5848-ace4-502800c37005",
-        "f96346b3-d5be-5ba4-8fa2-5bd3b0c11af2",
-        "34b8104f-318d-5276-bf7d-04e933deebe9"
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "f96346b3-d5be-5ba4-8fa2-5bd3b0c11af2"
       ],
       "primaryCategory": "architecture",
       "tags": [
@@ -183648,7 +183649,16 @@
       "centroidLongitude": -7.5333395,
       "city": "Covilhã",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "c186c838-17c3-520f-a85f-0a7adaddaac7",
+        "eef4670e-4cda-53d0-8cf6-e547051d6edf",
+        "cdf27d03-1908-556a-a3a2-5b999514af94",
+        "2e94e6cb-70a2-511c-8fe9-b5a20404e59a",
+        "520c51dc-9caf-5e04-962c-2fa153f84a1b",
+        "2971d97f-9e21-5261-9ce9-f954903a4774",
+        "11948eb3-6c06-55f3-b74c-8d2ebe51f5e7",
+        "f52baac3-7f4d-43c2-b516-4b703451f15a"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -183699,7 +183709,16 @@
       "centroidLongitude": -7.5398065,
       "city": "Manteigas",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "5302b242-beff-5203-86d4-459651229fad",
+        "895ae1f0-8481-5d01-9946-69c41b70ecea",
+        "ff5e93ba-0872-5e36-809a-6a149101f67d",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "deabaae8-79af-5ba6-b788-bb31bea00c97",
+        "27763d00-d994-5d2c-8626-38032c382ce9",
+        "03A50FE4-0B29-470E-820F-95EA3905A7D1",
+        "70a01d74-8edf-5f78-9d8b-a05850c0299a"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -183751,7 +183770,16 @@
       "centroidLongitude": -7.5674148,
       "city": "Manteigas",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "11948eb3-6c06-55f3-b74c-8d2ebe51f5e7",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "2DDA0046-686D-440B-8EEF-1E40E399CC34",
+        "a17dbd1d-3491-4062-a62e-9b0059c678f7",
+        "f52baac3-7f4d-43c2-b516-4b703451f15a",
+        "F1F109E7-BCE2-4AFE-98B1-844DCC77A56D",
+        "421D7599-EBF8-4898-9F80-14B63783C74E",
+        "aaf11e1b-619b-49b7-99ab-7af06c549903"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -183798,7 +183826,16 @@
       "centroidLongitude": -7.5370358,
       "city": "Manteigas",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "895ae1f0-8481-5d01-9946-69c41b70ecea",
+        "11948eb3-6c06-55f3-b74c-8d2ebe51f5e7",
+        "6678a052-2c9c-52da-a2f3-ed6b11ce1784",
+        "59387ac3-5340-5f61-910c-dcb255898752",
+        "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
+        "F4F21197-296D-5965-86C7-CF2D497B8C59",
+        "b6723c09-a77e-51ca-8ccd-0065488e1438"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -183845,7 +183882,16 @@
       "centroidLongitude": -7.5034105,
       "city": "Covilhã",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "eef4670e-4cda-53d0-8cf6-e547051d6edf",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "520c51dc-9caf-5e04-962c-2fa153f84a1b",
+        "2e94e6cb-70a2-511c-8fe9-b5a20404e59a",
+        "AE09A378-A06A-4890-BD3D-435FAC5EB7A9",
+        "b6a6ca1b-3be7-5fe3-881e-15b83aaf1c2e",
+        "aa220274-aadd-51cd-88c7-60654c1c13f1",
+        "3F66A2A6-CE5D-5042-9526-A0453C5D7AB4"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Notable Building",
@@ -183891,7 +183937,16 @@
       "centroidLongitude": -7.6945044,
       "city": "Seia",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "52187B20-0857-4F93-AF49-CA085BDF288D",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "5e03d190-77dd-5e59-9348-1010cb412f63",
+        "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
+        "26b9009e-f823-5649-9183-9d7efe0e28be",
+        "aa220274-aadd-51cd-88c7-60654c1c13f1",
+        "402ee171-04a3-523d-9eb0-76ccb6e4e454",
+        "483c7a81-f328-57ad-a3dc-f3fa166450bd"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Museum",
@@ -183935,7 +183990,16 @@
       "centroidLongitude": -7.4995683,
       "city": "Covilhã",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "c186c838-17c3-520f-a85f-0a7adaddaac7",
+        "2e94e6cb-70a2-511c-8fe9-b5a20404e59a",
+        "520c51dc-9caf-5e04-962c-2fa153f84a1b",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "77233bbb-4854-502a-8889-62c158ab4021",
+        "3e690d32-d53c-531a-b233-520598e82a05",
+        "59c9eb6b-ddd3-5811-a779-ec4884fd90ba",
+        "427ac069-e7ee-5bb8-b5c3-97a391dcba3e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -183979,7 +184043,16 @@
       "centroidLongitude": -7.5413711,
       "city": "Manteigas",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "ff5e93ba-0872-5e36-809a-6a149101f67d",
+        "11948eb3-6c06-55f3-b74c-8d2ebe51f5e7",
+        "4f57408c-2fe0-59d8-9936-4128dcda4647",
+        "3A61D9A3-8787-4AD2-B754-F33B3FFB03EB",
+        "2971d97f-9e21-5261-9ce9-f954903a4774",
+        "44975807-03d4-5a3c-bad0-768112afd0d6",
+        "45906845-63d5-529a-afb3-928eb323303b",
+        "b6d34420-492f-4f80-9c57-e281e9b365ff"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Notable Building",
@@ -184027,7 +184100,16 @@
       "centroidLongitude": -7.3913784,
       "city": "Celorico da Beira",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "ff5e93ba-0872-5e36-809a-6a149101f67d",
+        "59387ac3-5340-5f61-910c-dcb255898752",
+        "3e9d3ca7-eb94-5d22-8517-572b379930b3",
+        "69aca928-5ade-5659-8587-6e735b909f49",
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
+        "27bd7b12-9203-53ec-8b49-0c0d70e0f790",
+        "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
+        "03A50FE4-0B29-470E-820F-95EA3905A7D1"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Museum",
@@ -184074,7 +184156,16 @@
       "centroidLongitude": -7.503011,
       "city": "Covilhã",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2e94e6cb-70a2-511c-8fe9-b5a20404e59a",
+        "eef4670e-4cda-53d0-8cf6-e547051d6edf",
+        "c186c838-17c3-520f-a85f-0a7adaddaac7",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "89a46a3a-4e06-48c8-a27b-c1da6d376bf2",
+        "f7e9e489-f276-4681-9efa-b8064340d18b",
+        "9283D1D6-A58F-43A4-BF69-8BBBE41C1735",
+        "03D221D8-BC4A-4F95-806F-CF9094C28EA7"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Bridge",
@@ -184124,7 +184215,16 @@
       "centroidLongitude": -7.5084757,
       "city": "Covilhã",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "2e94e6cb-70a2-511c-8fe9-b5a20404e59a",
+        "3B78F99C-A031-4EF7-A55B-10D9D7C550A4",
+        "f6d23796-5e22-56fd-9717-4c93464ac8fe",
+        "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2",
+        "0aa26daf-e710-4eea-b08c-160ff35a71ee",
+        "868AE974-7EE5-4C95-9259-005771357CBA",
+        "efb1cd84-1608-5b75-b8b3-0550a40ddca4"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Museum",
@@ -184170,7 +184270,16 @@
       "centroidLongitude": -7.5055173,
       "city": "Covilhã",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "520c51dc-9caf-5e04-962c-2fa153f84a1b",
+        "eef4670e-4cda-53d0-8cf6-e547051d6edf",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "c186c838-17c3-520f-a85f-0a7adaddaac7",
+        "2971d97f-9e21-5261-9ce9-f954903a4774",
+        "FF1CD921-3EA7-458C-99D9-0411BC932FA7",
+        "f764d704-7116-5198-a01a-540a97860d81",
+        "021a8a86-110c-5b0c-929b-75b255681c3f"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Civic",
@@ -184216,7 +184325,16 @@
       "centroidLongitude": -7.5922231,
       "city": "Gouveia",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3CD5FE07-FE45-40D4-B0D3-233397ED1F0E",
+        "3B78F99C-A031-4EF7-A55B-10D9D7C550A4",
+        "44bb3a6d-09d3-5763-8e20-4c129fc5e27c",
+        "868AE974-7EE5-4C95-9259-005771357CBA",
+        "8ED8CB10-3E8A-4C09-AFFD-356102F75948",
+        "3619ca6e-f14c-50a3-a659-14ac5216160d",
+        "c3ddaab3-461e-5665-81cb-428132e60f9a",
+        "8D3B9E6A-EA04-4D47-8FE8-6C5E83C0D4C2"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Museum",
@@ -184259,7 +184377,16 @@
       "centroidLongitude": -7.6021201,
       "city": "Covilhã",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "e205b670-1574-5402-9f44-6bb2122d91e7",
+        "3542753d-cac4-5985-9e6c-812a0bace683",
+        "0165232e-3d55-5685-a448-a7bf5afece8f",
+        "c9f3078e-7d07-5530-aef1-e4cf255b9e09",
+        "8a734239-474d-56a3-ab5f-16f502d48def",
+        "F30B5657-82AD-4AC0-BD10-A10F7396297B",
+        "58ad0ebe-8426-512b-a6a9-4272c76ef748"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Monument",
@@ -184306,7 +184433,16 @@
       "centroidLongitude": -7.5869952,
       "city": "Manteigas",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "d75e122f-1d60-5c64-baef-63317d49c2c7",
+        "a2a9ac6b-4d17-521e-95fe-e515b232af88",
+        "1C225A43-22D6-5783-BF3B-8ED1982BA63C",
+        "08FA5214-28A6-4678-9AD9-6B9F1E13F9CF",
+        "2DDA0046-686D-440B-8EEF-1E40E399CC34",
+        "3542753d-cac4-5985-9e6c-812a0bace683",
+        "03D221D8-BC4A-4F95-806F-CF9094C28EA7",
+        "4bf03bb0-01ff-5095-8e57-67ba897af057"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Park",
@@ -184349,7 +184485,16 @@
       "centroidLongitude": -7.5165289,
       "city": "Manteigas",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "101982fd-77ff-5841-8948-2cff53d44eab",
+        "a2a9ac6b-4d17-521e-95fe-e515b232af88",
+        "95a1878d-cc59-5e30-b27b-68083645b395",
+        "4bf03bb0-01ff-5095-8e57-67ba897af057",
+        "8e8cfd3d-279e-5d8c-ac59-0134465d123e",
+        "6b508365-67f3-5851-b852-986b0c1ca11f",
+        "2cc364cf-8f11-5b67-b0ef-5b7e1e4836ea",
+        "40efe125-4d5e-5b0a-8b92-cc39aa010112"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Park",
@@ -184395,7 +184540,16 @@
       "centroidLongitude": -7.6129517,
       "city": "Seia",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "a2a9ac6b-4d17-521e-95fe-e515b232af88",
+        "51BB962E-016A-4ABD-8E61-7E83D45E59FF",
+        "08FA5214-28A6-4678-9AD9-6B9F1E13F9CF",
+        "dddb5bb5-fa78-5760-bedb-f8b5c21517cd",
+        "60de976a-a8da-4dfc-a1cc-9d2a26fea2fc",
+        "CAB7F0DE-0884-4B42-ACCA-AC3C8C878C68",
+        "d17ee5a8-3bd1-5183-a923-10509e722cf9",
+        "1C225A43-22D6-5783-BF3B-8ED1982BA63C"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Tower",
@@ -184442,7 +184596,16 @@
       "centroidLongitude": -7.4612145,
       "city": "Celorico da Beira",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "fa6c4699-ef21-4eb2-879c-d51b03bf830d",
+        "A71280AB-9381-4EED-94A4-2E0ABC3C1FD8",
+        "63b7938f-7011-53b8-9dae-47d17a36910b",
+        "3542753d-cac4-5985-9e6c-812a0bace683",
+        "2cc364cf-8f11-5b67-b0ef-5b7e1e4836ea",
+        "ea8727f6-b5f6-4344-8d7f-5665d60016ba",
+        "f0082ff3-030d-4742-99b8-8ab50969174a",
+        "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -184489,7 +184652,16 @@
       "centroidLongitude": -7.6784268,
       "city": "Seia",
       "country": "Portugal",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3542753d-cac4-5985-9e6c-812a0bace683",
+        "101982fd-77ff-5841-8948-2cff53d44eab",
+        "d75e122f-1d60-5c64-baef-63317d49c2c7",
+        "2cc364cf-8f11-5b67-b0ef-5b7e1e4836ea",
+        "1C225A43-22D6-5783-BF3B-8ED1982BA63C",
+        "88e43e44-255c-55a1-968e-3bd879397f24",
+        "A03FFA2D-6F9F-4BBD-9A32-43273D95D44C",
+        "0ae3efc4-479b-5440-8fe8-f5469237a6bb"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Waterfront",
