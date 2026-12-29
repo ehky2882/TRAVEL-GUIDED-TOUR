@@ -74261,10 +74261,10 @@
         "5c9e20e6-2c58-5265-8785-49c5bbaf15dd",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
         "e39e5daf-3604-5cad-982b-1c2fe7701ad2",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
         "e6531aa2-0785-53f0-b211-af15fe3121d1",
         "B7627925-C5C2-5AB4-BD7F-CE5E3D4A7438",
-        "633b095c-207f-4ccb-8936-920993e8793a",
-        "defeef28-4159-4ad2-813a-111c64720889"
+        "633b095c-207f-4ccb-8936-920993e8793a"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -81150,7 +81150,7 @@
         "b6723c09-a77e-51ca-8ccd-0065488e1438",
         "9838e17f-1d06-5893-bc37-a6292843e792",
         "ca135f56-0930-502e-8696-a1e5264741ab",
-        "59387ac3-5340-5f61-910c-dcb255898752"
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -90823,8 +90823,8 @@
         "a945386e-27f0-5994-9deb-7a8f878a395b",
         "fbe85c7f-66f7-5974-9099-3f8bf4e7d5e5",
         "645337e8-dc86-562f-b955-0065574dfa4e",
-        "ea8727f6-b5f6-4344-8d7f-5665d60016ba",
-        "3542753d-cac4-5985-9e6c-812a0bace683"
+        "405b5984-095e-59b0-9958-cfe5e183b91d",
+        "ea8727f6-b5f6-4344-8d7f-5665d60016ba"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -94107,7 +94107,7 @@
         "def325d6-0d20-5878-9ee3-7871efd61e93",
         "92f37b11-9516-53ee-8255-1303c088a097",
         "23013e1a-09bb-55f5-947e-282456ff1000",
-        "398425bf-adad-567f-b0cc-2b68980da1a3"
+        "087ece5f-6fbf-5526-93aa-d997629e81a6"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -94336,9 +94336,9 @@
         "868AE974-7EE5-4C95-9259-005771357CBA",
         "84a874f6-f0d0-5d70-9e75-633d49deedb0",
         "62ce120d-8f20-514c-b657-fcf679eab005",
+        "36f4f68b-155a-5945-80d8-41a3c526c252",
         "36ea545d-859f-5a0b-b4c0-6c5e6c2eb2c7",
-        "83a38ffc-e85c-52e8-8247-cb94d5b582c4",
-        "9ce96adc-fe36-5c7a-ad76-f116e58202ff"
+        "83a38ffc-e85c-52e8-8247-cb94d5b582c4"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -137523,8 +137523,8 @@
         "4feadb69-9ce2-566a-92f1-4cc76882304a",
         "5230cc32-e47b-51e7-a81c-ad53a8b3a3fa",
         "4a89091e-b6e7-5395-968d-3dbef6f63daf",
-        "59387ac3-5340-5f61-910c-dcb255898752",
-        "924fb37f-f106-5626-9112-e89b3ececd84"
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -140678,8 +140678,8 @@
         "27bd7b12-9203-53ec-8b49-0c0d70e0f790",
         "01deaa74-c2af-5cab-b0bb-cbf71651d47b",
         "EB123E68-A754-458A-9D1C-F9920DC1D18B",
-        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
-        "4b5d7fc1-be7f-5783-8c7b-408bdad18fc0"
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -144630,14 +144630,14 @@
       "city": "Godella",
       "country": "Spain",
       "relatedTourIds": [
+        "36f4f68b-155a-5945-80d8-41a3c526c252",
         "b2959033-0af9-5dc4-b2d3-29251878f4b9",
         "041846a5-bcfa-5472-99c8-a0ef4444fad0",
         "37f30f44-7a45-5398-9e86-6bed363415f7",
         "26CFBEFC-C1AE-5878-895E-1D9CCF35F732",
         "8751aa0e-b1e8-530f-8df7-2914cef14602",
         "52f82136-e260-594b-986a-6857f36d63a2",
-        "8b5f4585-4160-5355-9998-4507a211bd01",
-        "eb131ee3-341b-5ef8-beb5-ba687db2ae9c"
+        "8b5f4585-4160-5355-9998-4507a211bd01"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -144690,14 +144690,14 @@
       "city": "Bétera",
       "country": "Spain",
       "relatedTourIds": [
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
         "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
         "19ca1ab2-8a69-5931-9fe8-ac64e6143565",
         "b36072b2-2d64-505c-aa5e-93f8b72c4fa3",
         "b6723c09-a77e-51ca-8ccd-0065488e1438",
         "53cccceb-85c9-5bde-9a7a-da371eb680ca",
-        "8244e8c6-2039-5866-be1b-1887d22ac56d",
-        "ae20b167-fe77-51bf-ac3f-96499b418250",
-        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9"
+        "8244e8c6-2039-5866-be1b-1887d22ac56d"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -145495,7 +145495,7 @@
         "f84b3616-1878-52f6-87fb-6e67ef3e6e54",
         "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
         "c2a36340-9794-537a-a41f-a9a5e1cd756b",
-        "defeef28-4159-4ad2-813a-111c64720889"
+        "406b153b-dbde-521f-9aad-936d3e5f38db"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -169780,10 +169780,10 @@
         "8a734239-474d-56a3-ab5f-16f502d48def",
         "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
         "e6bd876c-7210-5d45-a806-b109bb5522d0",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
         "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27",
         "38075a37-7fc9-5e8f-bb3f-76129ced4044",
-        "7ed84c6e-2698-572e-901f-4fc13969845a",
-        "b22666df-064a-58ae-9bd2-9e1d6d1a566f"
+        "7ed84c6e-2698-572e-901f-4fc13969845a"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -171238,12 +171238,12 @@
       "relatedTourIds": [
         "e5051402-b0c7-5bbb-9e66-421e4a3b5c9d",
         "6470ff9f-f04a-5a33-be85-e6095c7333bf",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
         "dbb84b8b-eecf-5956-bedb-c0be8aea1227",
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
         "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
         "3e9d3ca7-eb94-5d22-8517-572b379930b3",
-        "91f5379d-a0a7-576f-83d3-c00c87a54d11",
-        "8a7957fb-3194-5427-8c9b-6a2eb40cb4bf",
-        "95f1cf65-d9b9-513c-8d9c-d556e0a07155"
+        "91f5379d-a0a7-576f-83d3-c00c87a54d11"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -177424,7 +177424,7 @@
         "e64345c2-0087-5327-ad46-c66bd4840c94",
         "d69649e9-8561-502f-813e-4e3672e8b3bb",
         "78a51416-0a83-502f-9bdc-19bd6178af2b",
-        "0af166e3-d41d-5f23-9338-49d6f0f95cba"
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -183864,7 +183864,7 @@
         "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
         "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
         "F4F21197-296D-5965-86C7-CF2D497B8C59",
-        "b6723c09-a77e-51ca-8ccd-0065488e1438"
+        "8bc95a86-e191-50a1-b30d-a7238abe0449"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -183968,14 +183968,14 @@
       "city": "Seia",
       "country": "Portugal",
       "relatedTourIds": [
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
         "52187B20-0857-4F93-AF49-CA085BDF288D",
         "53cccceb-85c9-5bde-9a7a-da371eb680ca",
         "5e03d190-77dd-5e59-9348-1010cb412f63",
         "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
         "26b9009e-f823-5649-9183-9d7efe0e28be",
         "aa220274-aadd-51cd-88c7-60654c1c13f1",
-        "402ee171-04a3-523d-9eb0-76ccb6e4e454",
-        "483c7a81-f328-57ad-a3dc-f3fa166450bd"
+        "402ee171-04a3-523d-9eb0-76ccb6e4e454"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -184133,12 +184133,12 @@
       "relatedTourIds": [
         "ff5e93ba-0872-5e36-809a-6a149101f67d",
         "59387ac3-5340-5f61-910c-dcb255898752",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
         "3e9d3ca7-eb94-5d22-8517-572b379930b3",
         "69aca928-5ade-5659-8587-6e735b909f49",
         "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
         "27bd7b12-9203-53ec-8b49-0c0d70e0f790",
-        "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
-        "03A50FE4-0B29-470E-820F-95EA3905A7D1"
+        "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -184633,8 +184633,8 @@
         "3542753d-cac4-5985-9e6c-812a0bace683",
         "2cc364cf-8f11-5b67-b0ef-5b7e1e4836ea",
         "ea8727f6-b5f6-4344-8d7f-5665d60016ba",
-        "f0082ff3-030d-4742-99b8-8ab50969174a",
-        "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3"
+        "405b5984-095e-59b0-9958-cfe5e183b91d",
+        "f0082ff3-030d-4742-99b8-8ab50969174a"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -184739,7 +184739,16 @@
       "centroidLongitude": -1.9800952,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -184788,7 +184797,16 @@
       "centroidLongitude": -1.984968,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -184837,7 +184855,16 @@
       "centroidLongitude": -2.0431401,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "491eb60d-8989-5a90-b6a1-5a530205108c"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -184888,7 +184915,16 @@
       "centroidLongitude": -1.9492931,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+        "93a96996-ec1e-5163-a24e-0546413ed53f"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -184936,7 +184972,16 @@
       "centroidLongitude": -1.9837606,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -184982,7 +185027,16 @@
       "centroidLongitude": -1.985312,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185029,7 +185083,16 @@
       "centroidLongitude": -1.9844699,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185075,7 +185138,16 @@
       "centroidLongitude": -1.9854904,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185119,7 +185191,16 @@
       "centroidLongitude": -1.9838808,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185166,7 +185247,16 @@
       "centroidLongitude": -1.9840899,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185214,7 +185304,16 @@
       "centroidLongitude": -1.917362,
       "city": "Errenteria",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "194398fe-4c19-5c96-8ab4-60f690c06f1d",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "7b59281b-dd29-5a7e-a352-7d67812472a7",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "b36072b2-2d64-505c-aa5e-93f8b72c4fa3"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185260,7 +185359,16 @@
       "centroidLongitude": -2.2050206,
       "city": "Getaria",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "23af7918-9f65-54f6-82be-e3d4dd03cf1d",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "19ca1ab2-8a69-5931-9fe8-ac64e6143565",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "b36072b2-2d64-505c-aa5e-93f8b72c4fa3",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185308,7 +185416,16 @@
       "centroidLongitude": -1.9847515,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "1DBCEBFD-F476-5125-8A08-807751B9BFE5",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "93a96996-ec1e-5163-a24e-0546413ed53f",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185356,7 +185473,16 @@
       "centroidLongitude": -1.9806389,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185402,7 +185528,16 @@
       "centroidLongitude": -1.9774217,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185449,7 +185584,16 @@
       "centroidLongitude": -1.9411861,
       "city": "Astigarraga",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
+        "da2a5ed9-e273-5f7e-b979-e6bf2aec956b",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185496,7 +185640,16 @@
       "centroidLongitude": -1.9839441,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "93a96996-ec1e-5163-a24e-0546413ed53f",
+        "46afbb86-0bb8-5abd-aee8-b09e5ad109e5",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "c20c79f4-a5d9-5012-9efd-fa731453c1b9",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Venue",
@@ -185542,7 +185695,16 @@
       "centroidLongitude": -1.9823883,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "c249fdd7-755f-5161-bfeb-901422cc849d",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "93a96996-ec1e-5163-a24e-0546413ed53f",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "afea9b92-960c-5aac-be4e-6634e078562f",
+        "b5013294-7605-5684-ab58-a59178b1ed62"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185590,7 +185752,16 @@
       "centroidLongitude": -1.9834435,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "4f71b7b4-58c2-52f1-95ab-155456242219",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "d5a1d997-4466-560f-bc2e-c2c45f17f7be",
+        "31EC0DA2-81C2-5FAE-B67F-C6B561673CF3",
+        "2521ac27-0a45-5dbd-84be-4eff7aa65133",
+        "973a0cd9-c5dd-5865-8e4c-f6fd41570c0f",
+        "ec9acdc8-2598-5bc8-9c64-65151e43a395",
+        "5230cc32-e47b-51e7-a81c-ad53a8b3a3fa"
+      ],
       "primaryCategory": "hiddenGems",
       "tags": [
         "Venue",
@@ -185638,7 +185809,16 @@
       "centroidLongitude": -1.9841692,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "4f71b7b4-58c2-52f1-95ab-155456242219",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Venue",
@@ -185684,7 +185864,16 @@
       "centroidLongitude": -1.9826108,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "55ca98e9-7258-5d3e-9810-c3658a9a07a5",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [
         "Market",
@@ -185733,7 +185922,16 @@
       "centroidLongitude": -1.9828138,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "7a99c773-c03c-55f7-a374-2949bad860aa",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "afea9b92-960c-5aac-be4e-6634e078562f"
+      ],
       "primaryCategory": "literature",
       "tags": [
         "Venue",
@@ -185782,7 +185980,16 @@
       "centroidLongitude": -1.9783249,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Venue",
@@ -185834,7 +186041,16 @@
       "centroidLongitude": -1.9848333,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "405b5984-095e-59b0-9958-cfe5e183b91d",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "3cc2a064-57a9-538f-b256-53c236f3d879",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Museum",
@@ -185886,7 +186102,16 @@
       "centroidLongitude": -1.975865,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "93a96996-ec1e-5163-a24e-0546413ed53f",
+        "55ca98e9-7258-5d3e-9810-c3658a9a07a5",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "6cbe0b2a-3ba9-5426-b450-b56cfc8eaa9e",
+        "84055312-74c1-5042-8c10-f291ff5b69ee"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Venue",
@@ -185937,7 +186162,16 @@
       "centroidLongitude": -2.0006399,
       "city": "Hernani",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "3619ca6e-f14c-50a3-a659-14ac5216160d",
+        "70a01d74-8edf-5f78-9d8b-a05850c0299a",
+        "0165232e-3d55-5685-a448-a7bf5afece8f",
+        "4ef6e60c-d579-50d6-b27c-e611a3fe08c8",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "8b5f4585-4160-5355-9998-4507a211bd01",
+        "b4f87483-ebae-567e-896f-b7b4042ca34a"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Museum",
@@ -185985,7 +186219,16 @@
       "centroidLongitude": -2.0054427,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Monument",
@@ -186034,7 +186277,16 @@
       "centroidLongitude": -1.9934804,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "72eb1a07-1494-5066-8387-e5709122ecbd"
+      ],
       "primaryCategory": "visualArt",
       "tags": [
         "Monument",
@@ -186082,7 +186334,16 @@
       "centroidLongitude": -1.9974173,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Notable Building",
@@ -186133,7 +186394,16 @@
       "centroidLongitude": -1.9815869,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "405b5984-095e-59b0-9958-cfe5e183b91d"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -186184,7 +186454,16 @@
       "centroidLongitude": -1.9865851,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3cc2a064-57a9-538f-b256-53c236f3d879",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "c249fdd7-755f-5161-bfeb-901422cc849d",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195"
+      ],
       "primaryCategory": "sacredSites",
       "tags": [
         "Religious Building",
@@ -186232,7 +186511,16 @@
       "centroidLongitude": -1.9806645,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6"
+      ],
       "primaryCategory": "musicAndPerformance",
       "tags": [
         "Venue",
@@ -186282,7 +186570,16 @@
       "centroidLongitude": -1.9815711,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "726a0fba-a5fd-5771-9d83-677c11a89309",
+        "75DEA19C-0126-509E-A5FB-34C593A0315A",
+        "0042d665-7040-5fee-86ae-dfbce0cb5f54",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "DEC5417D-5A76-53EE-A578-23D91E859ACC"
+      ],
       "primaryCategory": "literature",
       "tags": [
         "Library",
@@ -186330,7 +186627,16 @@
       "centroidLongitude": -2.0063177,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Notable Building",
@@ -186382,7 +186688,16 @@
       "centroidLongitude": -1.9898126,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37"
+      ],
       "primaryCategory": "history",
       "tags": [
         "Park",
@@ -186430,7 +186745,16 @@
       "centroidLongitude": -1.9865985,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Waterfront",
@@ -186475,7 +186799,16 @@
       "centroidLongitude": -1.9729115,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Waterfront",
@@ -186519,7 +186852,16 @@
       "centroidLongitude": -1.9782916,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "72eb1a07-1494-5066-8387-e5709122ecbd"
+      ],
       "primaryCategory": "architecture",
       "tags": [
         "Bridge",
@@ -186569,7 +186911,16 @@
       "centroidLongitude": -1.9748597,
       "city": "San Sebastián",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6"
+      ],
       "primaryCategory": "natureAndParks",
       "tags": [
         "Park",
@@ -186618,7 +186969,16 @@
       "centroidLongitude": -1.9258099,
       "city": "Pasaia",
       "country": "Spain",
-      "relatedTourIds": [],
+      "relatedTourIds": [
+        "11B4526D-530F-4792-B2A0-CBBB23065AA0",
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+        "6ffc77ab-8e6e-5ebf-9ac6-32113f739673",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "e776f6a5-340f-544d-9435-399aa31c1ed6",
+        "00d8049c-5d23-56ce-a057-1ebe16e51a29",
+        "a6af8461-6f38-489f-a8d0-f05768ecf107",
+        "3352A793-95F0-4C16-B96B-3A7AFAB05CA3"
+      ],
       "primaryCategory": "culturalHeritage",
       "tags": [
         "Venue",
@@ -335924,6 +336284,10 @@
       "centroidLongitude": -1.9847417,
       "city": "San Sebastián",
       "country": "Spain",
+      "relatedTourIds": [
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [],
       "priceUSD": 0
@@ -335965,6 +336329,16 @@
       "centroidLongitude": -1.9855317,
       "city": "San Sebastián",
       "country": "Spain",
+      "relatedTourIds": [
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [],
       "priceUSD": 0
