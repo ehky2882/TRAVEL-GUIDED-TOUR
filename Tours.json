@@ -6011,6 +6011,16 @@
       "websiteURL": null
     },
     {
+      "id": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "displayName": "Atlas Studio EAS",
+      "platform": "dozent",
+      "handle": "atlas.eas",
+      "avatarURL": null,
+      "avatarEmoji": "🇪🇸",
+      "bio": "Atlas Studio's San Sebastián bureau: pintxo bars and burnt cheesecake in the old town, a queen's summer resort around a shell-shaped bay, Chillida and Oteiza facing each other across the water, and the cider houses, kitchens and shipyards in the hills and harbours nearby.",
+      "websiteURL": null
+    },
+    {
       "id": "AC52DD77-1381-5650-8B5F-62BC5EF4D2B3",
       "displayName": "TikTok @agathusstudios",
       "platform": "tiktok",
@@ -74251,10 +74261,10 @@
         "5c9e20e6-2c58-5265-8785-49c5bbaf15dd",
         "21cee03a-e920-5018-adff-7b2f10f5ff91",
         "e39e5daf-3604-5cad-982b-1c2fe7701ad2",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
         "e6531aa2-0785-53f0-b211-af15fe3121d1",
         "B7627925-C5C2-5AB4-BD7F-CE5E3D4A7438",
-        "633b095c-207f-4ccb-8936-920993e8793a",
-        "defeef28-4159-4ad2-813a-111c64720889"
+        "633b095c-207f-4ccb-8936-920993e8793a"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -81140,7 +81150,7 @@
         "b6723c09-a77e-51ca-8ccd-0065488e1438",
         "9838e17f-1d06-5893-bc37-a6292843e792",
         "ca135f56-0930-502e-8696-a1e5264741ab",
-        "59387ac3-5340-5f61-910c-dcb255898752"
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -90813,8 +90823,8 @@
         "a945386e-27f0-5994-9deb-7a8f878a395b",
         "fbe85c7f-66f7-5974-9099-3f8bf4e7d5e5",
         "645337e8-dc86-562f-b955-0065574dfa4e",
-        "ea8727f6-b5f6-4344-8d7f-5665d60016ba",
-        "3542753d-cac4-5985-9e6c-812a0bace683"
+        "405b5984-095e-59b0-9958-cfe5e183b91d",
+        "ea8727f6-b5f6-4344-8d7f-5665d60016ba"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -94097,7 +94107,7 @@
         "def325d6-0d20-5878-9ee3-7871efd61e93",
         "92f37b11-9516-53ee-8255-1303c088a097",
         "23013e1a-09bb-55f5-947e-282456ff1000",
-        "398425bf-adad-567f-b0cc-2b68980da1a3"
+        "087ece5f-6fbf-5526-93aa-d997629e81a6"
       ],
       "primaryCategory": "culturalHeritage",
       "tags": [
@@ -94326,9 +94336,9 @@
         "868AE974-7EE5-4C95-9259-005771357CBA",
         "84a874f6-f0d0-5d70-9e75-633d49deedb0",
         "62ce120d-8f20-514c-b657-fcf679eab005",
+        "36f4f68b-155a-5945-80d8-41a3c526c252",
         "36ea545d-859f-5a0b-b4c0-6c5e6c2eb2c7",
-        "83a38ffc-e85c-52e8-8247-cb94d5b582c4",
-        "9ce96adc-fe36-5c7a-ad76-f116e58202ff"
+        "83a38ffc-e85c-52e8-8247-cb94d5b582c4"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -137513,8 +137523,8 @@
         "4feadb69-9ce2-566a-92f1-4cc76882304a",
         "5230cc32-e47b-51e7-a81c-ad53a8b3a3fa",
         "4a89091e-b6e7-5395-968d-3dbef6f63daf",
-        "59387ac3-5340-5f61-910c-dcb255898752",
-        "924fb37f-f106-5626-9112-e89b3ececd84"
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -140668,8 +140678,8 @@
         "27bd7b12-9203-53ec-8b49-0c0d70e0f790",
         "01deaa74-c2af-5cab-b0bb-cbf71651d47b",
         "EB123E68-A754-458A-9D1C-F9920DC1D18B",
-        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
-        "4b5d7fc1-be7f-5783-8c7b-408bdad18fc0"
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -144620,14 +144630,14 @@
       "city": "Godella",
       "country": "Spain",
       "relatedTourIds": [
+        "36f4f68b-155a-5945-80d8-41a3c526c252",
         "b2959033-0af9-5dc4-b2d3-29251878f4b9",
         "041846a5-bcfa-5472-99c8-a0ef4444fad0",
         "37f30f44-7a45-5398-9e86-6bed363415f7",
         "26CFBEFC-C1AE-5878-895E-1D9CCF35F732",
         "8751aa0e-b1e8-530f-8df7-2914cef14602",
         "52f82136-e260-594b-986a-6857f36d63a2",
-        "8b5f4585-4160-5355-9998-4507a211bd01",
-        "eb131ee3-341b-5ef8-beb5-ba687db2ae9c"
+        "8b5f4585-4160-5355-9998-4507a211bd01"
       ],
       "primaryCategory": "visualArt",
       "tags": [
@@ -144680,14 +144690,14 @@
       "city": "Bétera",
       "country": "Spain",
       "relatedTourIds": [
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
         "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
         "19ca1ab2-8a69-5931-9fe8-ac64e6143565",
         "b36072b2-2d64-505c-aa5e-93f8b72c4fa3",
         "b6723c09-a77e-51ca-8ccd-0065488e1438",
         "53cccceb-85c9-5bde-9a7a-da371eb680ca",
-        "8244e8c6-2039-5866-be1b-1887d22ac56d",
-        "ae20b167-fe77-51bf-ac3f-96499b418250",
-        "8fc11acc-7d23-58fb-8fb7-5ed3f78b2cb9"
+        "8244e8c6-2039-5866-be1b-1887d22ac56d"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -145485,7 +145495,7 @@
         "f84b3616-1878-52f6-87fb-6e67ef3e6e54",
         "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
         "c2a36340-9794-537a-a41f-a9a5e1cd756b",
-        "defeef28-4159-4ad2-813a-111c64720889"
+        "406b153b-dbde-521f-9aad-936d3e5f38db"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -169770,10 +169780,10 @@
         "8a734239-474d-56a3-ab5f-16f502d48def",
         "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
         "e6bd876c-7210-5d45-a806-b109bb5522d0",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
         "99d7310b-4ab2-5e14-9b1f-ca2d0fec3f27",
         "38075a37-7fc9-5e8f-bb3f-76129ced4044",
-        "7ed84c6e-2698-572e-901f-4fc13969845a",
-        "b22666df-064a-58ae-9bd2-9e1d6d1a566f"
+        "7ed84c6e-2698-572e-901f-4fc13969845a"
       ],
       "primaryCategory": "sacredSites",
       "tags": [
@@ -171228,12 +171238,12 @@
       "relatedTourIds": [
         "e5051402-b0c7-5bbb-9e66-421e4a3b5c9d",
         "6470ff9f-f04a-5a33-be85-e6095c7333bf",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
         "dbb84b8b-eecf-5956-bedb-c0be8aea1227",
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
         "734e5f61-f82f-52b1-ab20-4639a5c99d3a",
         "3e9d3ca7-eb94-5d22-8517-572b379930b3",
-        "91f5379d-a0a7-576f-83d3-c00c87a54d11",
-        "8a7957fb-3194-5427-8c9b-6a2eb40cb4bf",
-        "95f1cf65-d9b9-513c-8d9c-d556e0a07155"
+        "91f5379d-a0a7-576f-83d3-c00c87a54d11"
       ],
       "primaryCategory": "natureAndParks",
       "tags": [
@@ -177414,7 +177424,7 @@
         "e64345c2-0087-5327-ad46-c66bd4840c94",
         "d69649e9-8561-502f-813e-4e3672e8b3bb",
         "78a51416-0a83-502f-9bdc-19bd6178af2b",
-        "0af166e3-d41d-5f23-9338-49d6f0f95cba"
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -183854,7 +183864,7 @@
         "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
         "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
         "F4F21197-296D-5965-86C7-CF2D497B8C59",
-        "b6723c09-a77e-51ca-8ccd-0065488e1438"
+        "8bc95a86-e191-50a1-b30d-a7238abe0449"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -183958,14 +183968,14 @@
       "city": "Seia",
       "country": "Portugal",
       "relatedTourIds": [
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
         "52187B20-0857-4F93-AF49-CA085BDF288D",
         "53cccceb-85c9-5bde-9a7a-da371eb680ca",
         "5e03d190-77dd-5e59-9348-1010cb412f63",
         "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
         "26b9009e-f823-5649-9183-9d7efe0e28be",
         "aa220274-aadd-51cd-88c7-60654c1c13f1",
-        "402ee171-04a3-523d-9eb0-76ccb6e4e454",
-        "483c7a81-f328-57ad-a3dc-f3fa166450bd"
+        "402ee171-04a3-523d-9eb0-76ccb6e4e454"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -184123,12 +184133,12 @@
       "relatedTourIds": [
         "ff5e93ba-0872-5e36-809a-6a149101f67d",
         "59387ac3-5340-5f61-910c-dcb255898752",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
         "3e9d3ca7-eb94-5d22-8517-572b379930b3",
         "69aca928-5ade-5659-8587-6e735b909f49",
         "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
         "27bd7b12-9203-53ec-8b49-0c0d70e0f790",
-        "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7",
-        "03A50FE4-0B29-470E-820F-95EA3905A7D1"
+        "a2e83e1e-21f6-5f2f-8416-f58e23f61fd7"
       ],
       "primaryCategory": "foodAndDrink",
       "tags": [
@@ -184623,8 +184633,8 @@
         "3542753d-cac4-5985-9e6c-812a0bace683",
         "2cc364cf-8f11-5b67-b0ef-5b7e1e4836ea",
         "ea8727f6-b5f6-4344-8d7f-5665d60016ba",
-        "f0082ff3-030d-4742-99b8-8ab50969174a",
-        "d565af69-7ad3-539c-8ad7-2bb4b5c57dd3"
+        "405b5984-095e-59b0-9958-cfe5e183b91d",
+        "f0082ff3-030d-4742-99b8-8ab50969174a"
       ],
       "primaryCategory": "history",
       "tags": [
@@ -184686,6 +184696,2294 @@
       "tags": [
         "Waterfront",
         "Green Escape",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "491eb60d-8989-5a90-b6a1-5a530205108c",
+      "createdAt": "2026-12-29",
+      "title": "Hotel María Cristina",
+      "shortDescription": "In July, 1912, the first person through these doors was the woman whose name is written above them.",
+      "longDescription": "In July, 1912, the first person through these doors was the woman whose name is written above them.\n\nMaría Cristina was the queen regent of Spain, and she spent her summers here. Where the court went, everybody else followed, and San Sebastián spent the decades either side of 1900 turning itself into one of the most fashionable seaside towns in Europe. A town like that needed a hotel to match.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-maria-cristina_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-maria-cristina_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-maria-cristina_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-maria-cristina_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-maria-cristina_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-maria-cristina_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a133acbc-2aa0-5b18-8f3b-f50d16764137",
+          "order": 0,
+          "title": "Hotel María Cristina",
+          "caption": "On the riverside, with the Urumea behind you, facing the long stone front.",
+          "latitude": 43.3219717,
+          "longitude": -1.9800952,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-hotel-maria-cristina.mp3",
+          "audioDurationSeconds": 109,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-maria-cristina_hero.webp",
+          "transcriptText": "In July, 1912, the first person through these doors was the woman whose name is written above them.\n\nStand on the riverside, with the Urumea behind you, and the hotel fills the view: a long, formal front of pale carved stone, a few minutes' walk from the beach. On the same street, a step to one side, is the Victoria Eugenia theatre. If you can see both, you're in the right place.\n\nMaría Cristina was the queen regent of Spain, and she spent her summers here. Where the court went, everybody else followed, and San Sebastián spent the decades either side of 1900 turning itself into one of the most fashionable seaside towns in Europe. A town like that needed a hotel to match.\n\nSo the job went to a Frenchman, Charles Mewès, the architect behind the Ritz hotels in Paris and Madrid. Have a look at the stonework. This is the Belle Époque at its most confident, the same grand manner Mewès brought to the Place Vendôme, carried down to the mouth of a Basque river. Inside, the rooms are still dressed in that period.\n\nAnd here's the thing. The theatre beside it opened in the same year. A hotel and a theatre, built side by side in 1912, on the same stretch of riverbank. The city wasn't simply putting up buildings. It was building a stage set for its summer visitors, and the hotel was the dressing room.\n\nThe stage found a second use in 1953, when the San Sebastián Film Festival began. Every September since, the festival's guests have stayed here, which is why so many famous faces have been photographed on these steps.\n\nWhen you're ready, follow the river towards the sea. In five minutes you'll reach the Kursaal's two glass blocks, a very different idea of what this city should look like, built nearly ninety years later."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 109,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3219717,
+      "centroidLongitude": -1.9800952,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "History",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Charles Mewès"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+      "createdAt": "2026-12-29",
+      "title": "Hotel de Londres y de Inglaterra",
+      "shortDescription": "There aren't many hotels that can say a queen stopped here on her way into exile. This one can.",
+      "longDescription": "There aren't many hotels that can say a queen stopped here on her way into exile. This one can.\n\nThe hotel was built by two local businessmen, named Balda and Mateu, and it didn't start here at all. Its first home was back on the Avenida, the main street of the new town. It later moved to this spot on the seafront, taking the place of an older establishment called the Hotel Inglés. The name it carries now arrived in 1876, and you can see why a resort chasing foreign money would want both London and England over the door.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-de-londres-y-de-inglaterra_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-de-londres-y-de-inglaterra_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-de-londres-y-de-inglaterra_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-de-londres-y-de-inglaterra_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2f241086-7d24-5a05-84b1-65ae016ef986",
+          "order": 0,
+          "title": "Hotel de Londres y de Inglaterra",
+          "caption": "On the Paseo de la Concha, by the white railings, turned back to face the hotel.",
+          "latitude": 43.318269,
+          "longitude": -1.984968,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-hotel-de-londres-y-de-inglaterra.mp3",
+          "audioDurationSeconds": 104,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-hotel-de-londres-y-de-inglaterra_hero.webp",
+          "transcriptText": "There aren't many hotels that can say a queen stopped here on her way into exile. This one can.\n\nThe Paseo de la Concha, by the white railings. The bay is in front of you, and the hotel is at your back. It's the tall white building on the corner of Zubieta Street, with rows of balconies looking out over the sand. Turn round and take it in.\n\nThe hotel was built by two local businessmen, named Balda and Mateu, and it didn't start here at all. Its first home was back on the Avenida, the main street of the new town. It later moved to this spot on the seafront, taking the place of an older establishment called the Hotel Inglés. The name it carries now arrived in 1876, and you can see why a resort chasing foreign money would want both London and England over the door.\n\nEight years before the name, in 1868, it sheltered Queen Isabel the Second as she fled Spain for France. A revolution had taken her throne, and the border is only half an hour's drive from here.\n\nIn 1919 the Urbistondo family bought the place for one million, four hundred thousand pesetas.\n\nLook up at the very top of the building. The seventh floor has a nickname, el séptimo cielo, the seventh heaven. Given the view, that's fair.\n\nAnd that's the thing about this hotel. It isn't the grandest in town. The María Cristina, by the river, wins that contest easily. But it's the one that faces La Concha straight on, and for a hundred and fifty years that's what people have come here for.\n\nBefore you move on, lean on the railings for a minute. Then walk west along the promenade towards Miramar Palace. It's the classic San Sebastián walk, and the bay opens up the whole way along."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 104,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.318269,
+      "centroidLongitude": -1.984968,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Notable Building",
+        "History",
+        "Waterfront",
+        "Viewpoint"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+      "createdAt": "2026-12-29",
+      "title": "Akelarre",
+      "shortDescription": "The name means a gathering of witches. Make of that what you will, because what goes on here is a kind of magic.",
+      "longDescription": "The name means a gathering of witches. Make of that what you will, because what goes on here is a kind of magic.\n\nAkelarre opened in 1970. Five years later a young cook called Pedro Subijana took over the kitchen, and he's been here ever since. In the middle of the seventies, he and Juan Mari Arzak were at the heart of a group of chefs who started what became known as the New Basque Cuisine: taking the food their grandmothers cooked and rethinking it, plate by plate. Without that group, San Sebastián would probably not be the eating city it is today.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-akelarre_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-akelarre_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-akelarre_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-akelarre_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-akelarre_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-akelarre_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "22e8c9c3-3cb8-5c23-8e9b-7603662e8f9c",
+          "order": 0,
+          "title": "Akelarre",
+          "caption": "On the western slope of Monte Igueldo, with nothing in front but the sea.",
+          "latitude": 43.3079391,
+          "longitude": -2.0431401,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-akelarre.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-akelarre_hero.webp",
+          "transcriptText": "The name means a gathering of witches. Make of that what you will, because what goes on here is a kind of magic.\n\nYou're on the western slope of Monte Igueldo, on the road that climbs out of the city towards the coast. The buildings sit right on the hillside, and in front of them there's nothing at all but the Cantabrian Sea. If the city has disappeared behind you and the horizon is all water, you've found it.\n\nAkelarre opened in 1970. Five years later a young cook called Pedro Subijana took over the kitchen, and he's been here ever since. In the middle of the seventies, he and Juan Mari Arzak were at the heart of a group of chefs who started what became known as the New Basque Cuisine: taking the food their grandmothers cooked and rethinking it, plate by plate. Without that group, San Sebastián would probably not be the eating city it is today.\n\nThe Michelin stars came slowly. The first arrived in 1978, the second in 1982, and the third not until 2007. Nobody rushed anything here.\n\nSubijana also became famous in a way most chefs never do. In 1992 he began a cooking programme on Basque television, which ran for more than fourteen hundred episodes. For a generation of people here, he's not a Michelin name. He's the man who taught their parents to cook.\n\nThen, in 2017, the place grew. A hotel with twenty-two rooms opened, every one facing the sea, along with a more relaxed dining room called Espazio Oteiza.\n\nIf you've got time before or after, follow the road back up to the top of Igueldo. From the summit, the whole of La Concha bay is laid out below you, and you'll see exactly why people have been climbing this hill for more than a century."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3079391,
+      "centroidLongitude": -2.0431401,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "491eb60d-8989-5a90-b6a1-5a530205108c"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary",
+        "Viewpoint",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Mecanismo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "6bdef904-3823-59cb-a530-f424db68b22a",
+      "createdAt": "2026-12-29",
+      "title": "Arzak",
+      "shortDescription": "From the outside, this is a house on a main road. Inside is one of the most influential kitchens in Europe.",
+      "longDescription": "From the outside, this is a house on a main road. Inside is one of the most influential kitchens in Europe.\n\nThe house was built in 1897 by Juan Mari Arzak's grandparents, José María Arzak and Escolástica Lete, as a wine cellar and tavern. This was the road out of town, and a tavern on it made sense. Their son's wife, Paquita Arratibel, turned it into a restaurant, cooking for weddings and banquets.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-arzak_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-arzak_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-arzak_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-arzak_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-arzak_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "284a6339-3ce0-50d3-9eff-d7a401c6fe57",
+          "order": 0,
+          "title": "Arzak",
+          "caption": "At number 273, Avenida Alcalde Elósegui, on the Miracruz hill.",
+          "latitude": 43.3216056,
+          "longitude": -1.9492931,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-arzak.mp3",
+          "audioDurationSeconds": 118,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-arzak_hero.webp",
+          "transcriptText": "From the outside, this is a house on a main road. Inside is one of the most influential kitchens in Europe.\n\nNumber two hundred and seventy-three, Avenida Alcalde Elósegui, up on the Miracruz hill on the eastern edge of the city. Look for a substantial old house set back a little from the traffic, with the Arzak name above the door. If you're standing at a bus stop wondering whether this can possibly be it, it is.\n\nThe house was built in 1897 by Juan Mari Arzak's grandparents, José María Arzak and Escolástica Lete, as a wine cellar and tavern. This was the road out of town, and a tavern on it made sense. Their son's wife, Paquita Arratibel, turned it into a restaurant, cooking for weddings and banquets.\n\nIn 1966 her son Juan Mari joined her in the kitchen. Within ten years he was one of the leaders of the New Basque Cuisine, the movement that took traditional cooking and asked what it might become. In 1989 Arzak was awarded its third Michelin star.\n\nThen came the fourth generation. His daughter Elena joined him, and in 2012 she was named the world's best female chef. The family's own website sums it up in three words: four Arzak generations.\n\nThere's one more thing worth knowing. The family also keeps what they call a laboratory, a room devoted to flavours, textures and how food is made. The tavern became a research kitchen, without ever leaving the family's house.\n\nAnd here's what I find rather lovely about it. A restaurant this famous could have moved somewhere grand long ago. It never did. The cooking that changed Spanish food is still being done in the house where a family once poured wine for travellers on the road to France.\n\nFrom here, carry on east along the hill and pick up the footpath onto Monte Ulía. It's the old whale-spotting hill, and the coastal path along its top leads all the way to the La Plata lighthouse."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 118,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3216056,
+      "centroidLongitude": -1.9492931,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+        "93a96996-ec1e-5163-a24e-0546413ed53f"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "8bc95a86-e191-50a1-b30d-a7238abe0449",
+      "createdAt": "2026-12-29",
+      "title": "Bar Nestor",
+      "shortDescription": "Two tortillas a day. One at lunch, one at dinner. That's it.",
+      "longDescription": "Two tortillas a day. One at lunch, one at dinner. That's it.\n\nStart with the famous part. This bar makes just two potato tortillas each day, one for lunchtime and one for the evening, at around one o'clock and eight o'clock. There's no buying a slice when you feel like it. You go in early, put your name on the list, and come back when it's served. It's sliced, shared out, and gone within minutes. People who've had it describe it as barely set in the middle and gloriously golden.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bar-nestor_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bar-nestor_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bar-nestor_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bar-nestor_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bar-nestor_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "f4b834cb-20da-5527-9bdd-38f48b5e02f4",
+          "order": 0,
+          "title": "Bar Nestor",
+          "caption": "At number eleven, Pescadería Street, in the old town.",
+          "latitude": 43.3240281,
+          "longitude": -1.9837606,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-bar-nestor.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bar-nestor_hero.webp",
+          "transcriptText": "Two tortillas a day. One at lunch, one at dinner. That's it.\n\nYou're on Pescadería Street in the Parte Vieja, the old town, at number eleven. It's a small bar with a narrow counter and very little room to spare, and quite often a little crowd outside with drinks in hand. If people seem to be waiting for something rather than going somewhere, you've found it.\n\nStart with the famous part. This bar makes just two potato tortillas each day, one for lunchtime and one for the evening, at around one o'clock and eight o'clock. There's no buying a slice when you feel like it. You go in early, put your name on the list, and come back when it's served. It's sliced, shared out, and gone within minutes. People who've had it describe it as barely set in the middle and gloriously golden.\n\nThe menu barely changes, and it's short enough to remember. Sliced ham. A tomato salad, just tomatoes and good oil, which sounds like nothing until you taste it. Green Gernika peppers, blistered in the pan. And the txuleta: an aged beef chop, grilled and served pink, with its fat cap still on. Ask a regular and they'll tell you the steak, not the tortilla, is the real reason to come.\n\nAnd here's the point. Most of the old town competes on variety: counters piled high, dozens of choices. Nestor goes the other way, and does four or five things, every day, the same way. In a street full of choice, the bar that offers almost none is the one with a queue.\n\nIf your name's on the list, you've got time to kill. Walk two minutes to the end of the street and up to the Basilica of Santa María. Its doorway is carved like an altarpiece, and by the time you're back, the tortilla should be ready."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3240281,
+      "centroidLongitude": -1.9837606,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+      "createdAt": "2026-12-29",
+      "title": "La Cuchara de San Telmo",
+      "shortDescription": "There's nothing on the counter here. That's the point.",
+      "longDescription": "There's nothing on the counter here. That's the point.\n\nMost pintxo bars in this city work on display. The food sits on the bar under cling film or glass, and you point at what you want. La Cuchara does the opposite. Nothing is laid out in advance. You read the menu, you order, and the dish is cooked for you there and then, so it reaches you hot.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-cuchara-de-san-telmo_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-cuchara-de-san-telmo_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-cuchara-de-san-telmo_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-cuchara-de-san-telmo_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "eaedb74f-6448-598f-834a-e09b28a2f706",
+          "order": 0,
+          "title": "La Cuchara de San Telmo",
+          "caption": "In the narrow lane behind the San Telmo museum, in the back corner of the old town.",
+          "latitude": 43.3246733,
+          "longitude": -1.985312,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-la-cuchara-de-san-telmo.mp3",
+          "audioDurationSeconds": 96,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-cuchara-de-san-telmo_hero.webp",
+          "transcriptText": "There's nothing on the counter here. That's the point.\n\nYou'll find this one tucked into the narrow lane behind the San Telmo museum, in the back corner of the old town, close to the foot of Monte Urgull. Look for a tiny bar with people standing shoulder to shoulder and very little on the counter. If you've walked past it twice, that's normal.\n\nMost pintxo bars in this city work on display. The food sits on the bar under cling film or glass, and you point at what you want. La Cuchara does the opposite. Nothing is laid out in advance. You read the menu, you order, and the dish is cooked for you there and then, so it reaches you hot.\n\nThe chef, Alex Montiel, trained in serious kitchens, including Ferran Adrià's, before he came here. So you get small plates with proper technique behind them, served on a bar top in a back street.\n\nA few dishes have become house classics over the years. There's seared foie gras with an apple compote. There's beef cheek, braised until a spoon goes through it, which is the dish that gives the place its name: cuchara means spoon. And there's suckling pig with a crackling top.\n\nAnd here's the thing worth noticing. In a city built on the pintxo display, choosing not to have one is a statement. Nothing has been sitting about. Everything is made for you, now. If you ask me, it's the most honest way to eat in the old town.\n\nWhen you've eaten, step back out and look up at the San Telmo museum's newer wing, right beside you. Its metal facade is pierced with thousands of holes, and plants grow through them, so the building is slowly turning green against the hill."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 96,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3246733,
+      "centroidLongitude": -1.985312,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+      "createdAt": "2026-12-29",
+      "title": "Casa Urola",
+      "shortDescription": "\"Because they were, we are. And because we are, they will be.\" The restaurant puts that line on its own front page.",
+      "longDescription": "\"Because they were, we are. And because we are, they will be.\" The restaurant puts that line on its own front page.\n\nCasa Urola was founded in 1956, and for decades it was simply part of the street. In the summer of 2012 it was taken on by the chef Pablo Loureiro Rodil, and it changed gear. The quotation belongs to José Miguel de Barandiarán, the priest and anthropologist who spent his life recording Basque traditions, and it's the right motto for a cook who treats the old dishes as something to carry forward.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-urola_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-urola_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-urola_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-urola_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "79e95b28-beef-584e-90a5-0317da2f4219",
+          "order": 0,
+          "title": "Casa Urola",
+          "caption": "At number twenty, Fermín Calbetón Street, in the old town.",
+          "latitude": 43.3234933,
+          "longitude": -1.9844699,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-casa-urola.mp3",
+          "audioDurationSeconds": 103,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-urola_hero.webp",
+          "transcriptText": "\"Because they were, we are. And because we are, they will be.\" The restaurant puts that line on its own front page.\n\nNumber twenty, Fermín Calbetón Street, in the old town: a lively bar on the ground floor, with a dining room on the first floor above it. If the bar is full and the windows upstairs look calmer, you've found it.\n\nCasa Urola was founded in 1956, and for decades it was simply part of the street. In the summer of 2012 it was taken on by the chef Pablo Loureiro Rodil, and it changed gear. The quotation belongs to José Miguel de Barandiarán, the priest and anthropologist who spent his life recording Basque traditions, and it's the right motto for a cook who treats the old dishes as something to carry forward.\n\nYou can see that in the menu. There's txangurro a la donostiarra, spider crab baked in the old San Sebastián way. There's kokotxas, the tender throat of the hake, a Basque delicacy for generations. And there's fresh foie gras straight off the grill. The menu changes with the seasons, because the cooking follows the market.\n\nThen there's the shape of the place. Downstairs is a pintxo bar, fast and noisy. Upstairs is a restaurant with tablecloths, where you'll need to book at least a day ahead. Two speeds under one roof. Fermín Calbetón is one of the busiest bar streets in the old town, and Casa Urola gives you a way to take part in it or step out of it.\n\nIf you're doing a round of bars, you're in the right street. Borda Berri is a few doors along at number twelve, with its braised dishes. Walk the length of Fermín Calbetón and you'll pass half a dozen others worth stopping at."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 103,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3234933,
+      "centroidLongitude": -1.9844699,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+      "createdAt": "2026-12-29",
+      "title": "Ganbara",
+      "shortDescription": "Ganbara is the Basque word for an attic, the space under the roof where a farmhouse kept its harvest. Quite a good name for a bar that's all…",
+      "longDescription": "Ganbara is the Basque word for an attic, the space under the roof where a farmhouse kept its harvest. Quite a good name for a bar that's all about what comes in from the fields.\n\nThe family story starts round the corner. In 1941, Manolo Martínez and Juliana Gil opened a place called Bar Martínez, on the Calle Treinta y Uno de Agosto. In 1984, the next generation, José Ignacio and his wife Amaia, opened Ganbara. Amaia ran the kitchen. In 1998 their daughter Nagore joined them, and it's been a three-generation affair ever since.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-ganbara_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-ganbara_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-ganbara_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-ganbara_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ded97869-debf-557e-b2f4-84e309b69010",
+          "order": 0,
+          "title": "Ganbara",
+          "caption": "At number twenty-one, San Jerónimo Street, in the old town.",
+          "latitude": 43.3236446,
+          "longitude": -1.9854904,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-ganbara.mp3",
+          "audioDurationSeconds": 99,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-ganbara_hero.webp",
+          "transcriptText": "Ganbara is the Basque word for an attic, the space under the roof where a farmhouse kept its harvest. Quite a good name for a bar that's all about what comes in from the fields.\n\nYou should be on San Jerónimo Street in the old town, at number twenty-one. Look for a pintxo bar with a long counter stacked with food and a dining room alongside it. If you can see wild mushrooms piled up at the bar, you've found it.\n\nThe family story starts round the corner. In 1941, Manolo Martínez and Juliana Gil opened a place called Bar Martínez, on the Calle Treinta y Uno de Agosto. In 1984, the next generation, José Ignacio and his wife Amaia, opened Ganbara. Amaia ran the kitchen. In 1998 their daughter Nagore joined them, and it's been a three-generation affair ever since.\n\nNow, what to order. Everyone will tell you the same thing: eat the mushrooms. When they're in season, Ganbara is known for its wild mushrooms, cooked simply and served hot. The counter changes with the months, so what's piled up there tells you the time of year.\n\nAnd that's the real point of this place. A good Basque bar is a calendar you can eat. Spring brings one thing, autumn brings another, and the bar simply serves whatever the land and the sea are giving it that week. That's why the name fits so well. An attic full of whatever the season has brought in.\n\nFrom here, walk to the end of San Jerónimo and turn onto Treinta y Uno de Agosto. Somewhere along it was the family's first bar, back in 1941. It's also the only street in the old town that survived the great fire of 1813."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 99,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3236446,
+      "centroidLongitude": -1.9854904,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "0916ed49-9e2c-5285-9e85-69beae8be75e",
+      "createdAt": "2026-12-29",
+      "title": "Borda Berri",
+      "shortDescription": "The sign over the bar reads \"Aquí se guisa\". Here, we stew. Everything you need to know is in those three words.",
+      "longDescription": "The sign over the bar reads \"Aquí se guisa\". Here, we stew. Everything you need to know is in those three words.\n\nBorda berri means \"new farmhouse\" in Basque, and the food has that sort of country kitchen behind it. Rather than cold pintxos on display, the kitchen makes small plates to order, and the house speciality is anything braised slowly. Beef, octopus, rabbit: whatever's on the board has usually spent a long time in a pot before it reaches you. You'll find no reservations at the bar. You simply find a gap and stay in it.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-borda-berri_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-borda-berri_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "9639e76d-6b24-5890-ae4d-fd77674b11f6",
+          "order": 0,
+          "title": "Borda Berri",
+          "caption": "At number twelve, Fermín Calbetón Street, in the old town.",
+          "latitude": 43.3236228,
+          "longitude": -1.9838808,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-borda-berri.mp3",
+          "audioDurationSeconds": 93,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-borda-berri_hero.webp",
+          "transcriptText": "The sign over the bar reads \"Aquí se guisa\". Here, we stew. Everything you need to know is in those three words.\n\nLook for number twelve on Fermín Calbetón Street, in the old town. It's a small, crowded bar with very little on the counter. If you've had to turn sideways to get through the door, you're in.\n\nBorda berri means \"new farmhouse\" in Basque, and the food has that sort of country kitchen behind it. Rather than cold pintxos on display, the kitchen makes small plates to order, and the house speciality is anything braised slowly. Beef, octopus, rabbit: whatever's on the board has usually spent a long time in a pot before it reaches you. You'll find no reservations at the bar. You simply find a gap and stay in it.\n\nLook at the counter, and you'll see how it works. Lucía Huezo runs the bar front, taking orders from three directions at once and keeping track of the lot. Behind her, the kitchen is turning out careful, made-from-scratch Basque cooking in a very small kitchen.\n\nI always think this is the interesting part. Fermín Calbetón is the rowdiest street in the old town, full of noise and people moving from bar to bar. Borda Berri sits in the middle of all that and serves food that takes hours to make. Slow cooking, eaten fast, standing up. It shouldn't work, and it does.\n\nCasa Urola is a few doors along at number twenty, if you'd like a second stop with a different pace. Or walk to the end of the street, where the old town opens onto the harbour and the fishing boats."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 93,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3236228,
+      "centroidLongitude": -1.9838808,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+      "createdAt": "2026-12-29",
+      "title": "Txepetxa",
+      "shortDescription": "According to the family, the marinade for these anchovies is kept under lock and key, in a bank.",
+      "longDescription": "According to the family, the marinade for these anchovies is kept under lock and key, in a bank.\n\nThis is an anchovy bar, and nothing else matters here. Each pintxo is a slice of toasted baguette with two marinated anchovies on top, and then a topping. There are about a dozen to choose from, so you shout your order to the bar and see what arrives.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-txepetxa_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-txepetxa_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-txepetxa_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-txepetxa_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-txepetxa_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "fa8be015-c91c-5c49-94c7-a48e2fcb74d3",
+          "order": 0,
+          "title": "Txepetxa",
+          "caption": "At number five, Pescadería Street, in the old town.",
+          "latitude": 43.3239332,
+          "longitude": -1.9840899,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-txepetxa.mp3",
+          "audioDurationSeconds": 111,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-txepetxa_hero.webp",
+          "transcriptText": "According to the family, the marinade for these anchovies is kept under lock and key, in a bank.\n\nYou should be on Pescadería Street in the old town, at number five, also signed in Basque as Arrandegi. It's a narrow bar with photographs of famous customers covering the walls, and a counter where the bartender is quite used to being shouted at. If you can see anchovies lined up on toast, you're in the right place.\n\nThis is an anchovy bar, and nothing else matters here. Each pintxo is a slice of toasted baguette with two marinated anchovies on top, and then a topping. There are about a dozen to choose from, so you shout your order to the bar and see what arrives.\n\nThe family behind it say the story goes back more than a hundred years. The grandmother took the heads off anchovies, by hand, in Zarautz, along the coast. The grandfather worked behind the bar at the Bodega Donostiarra, across the river in Gros. And the father spent forty years testing and adjusting the marinade until he was satisfied. That's the recipe that's now kept in the bank.\n\nIt's paid off. Txepetxa won prizes at the first San Sebastián pintxo competition, back in 1997. And in 2021 it picked up an award with a rather good title: Bar de Bares, the bar of bars.\n\nAnd here's the thing about it. In a city where chefs win awards for invention, this bar has spent three generations perfecting one small fish. It's a reminder that a lot of the best Basque food is just an old process, done properly, for long enough.\n\nIf you'd like to follow the family trail, cross the river into Gros and find the Bodega Donostiarra on Peña y Goñi Street, where the grandfather worked. It's ten minutes on foot, and their completo, a little sandwich of tuna, pickled pepper and anchovy, makes a fitting next stop."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 111,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3239332,
+      "centroidLongitude": -1.9840899,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "da2a5ed9-e273-5f7e-b979-e6bf2aec956b",
+      "createdAt": "2026-12-29",
+      "title": "Mugaritz",
+      "shortDescription": "In Basque, muga is a border. Haritz is an oak tree. Put them together and you have the name of one of the most experimental restaurants in the…",
+      "longDescription": "In Basque, muga is a border. Haritz is an oak tree. Put them together and you have the name of one of the most experimental restaurants in the world.\n\nThe chef is Andoni Luis Aduriz. He was born in San Sebastián in 1971, trained at the hotel school in Gipuzkoa, and then went to work at El Bulli, Ferran Adrià's restaurant on the Catalan coast, which taught a whole generation of cooks to question everything. In 1998 he opened Mugaritz. Since 2006 it has held two Michelin stars.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-mugaritz_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-mugaritz_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-mugaritz_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-mugaritz_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-mugaritz_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-mugaritz_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "83e2daad-2915-5ef5-baed-03a059d09be0",
+          "order": 0,
+          "title": "Mugaritz",
+          "caption": "In the hills between Astigarraga and Errenteria, at the end of the country lane.",
+          "latitude": 43.2724747,
+          "longitude": -1.917362,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-mugaritz.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-mugaritz_hero.webp",
+          "transcriptText": "In Basque, muga is a border. Haritz is an oak tree. Put them together and you have the name of one of the most experimental restaurants in the world.\n\nYou're in the green hills between Astigarraga and Errenteria, about fifteen minutes from the centre of San Sebastián, at the end of a country lane. You should be in open countryside, among fields and trees, with nothing urban in sight. If it feels like you've come to the wrong place for dinner, that's rather the idea.\n\nThe chef is Andoni Luis Aduriz. He was born in San Sebastián in 1971, trained at the hotel school in Gipuzkoa, and then went to work at El Bulli, Ferran Adrià's restaurant on the Catalan coast, which taught a whole generation of cooks to question everything. In 1998 he opened Mugaritz. Since 2006 it has held two Michelin stars.\n\nWhat makes it unusual is the calendar. The restaurant spends six months of each year closed, searching: testing, experimenting and inventing. Then it spends six months open, sharing what it has found. Each season's menu exists only for that season, and the menu itself is a run of more than twenty small dishes.\n\nAnd here's what I find interesting. Most great restaurants are famous for a dish, something you can go back for. Mugaritz deliberately won't give you one. You can't eat last year's menu, because it no longer exists. You're paying, in a sense, for a question rather than an answer.\n\nIf you're out in these hills anyway, the cider houses of Astigarraga are just down the road. Petritegi, a five-hundred-year-old farmhouse, still runs the old cider ritual, and it's a world away from a tasting menu."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.2724747,
+      "centroidLongitude": -1.917362,
+      "city": "Errenteria",
+      "country": "Spain",
+      "relatedTourIds": [
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "194398fe-4c19-5c96-8ab4-60f690c06f1d",
+        "53cccceb-85c9-5bde-9a7a-da371eb680ca",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "7b59281b-dd29-5a7e-a352-7d67812472a7",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "b36072b2-2d64-505c-aa5e-93f8b72c4fa3"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Contemporary",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "ad73fc78-9b1c-59ef-9636-b896871ff176",
+      "createdAt": "2026-12-29",
+      "title": "Elkano",
+      "shortDescription": "\"You should look a fish in the eye, the same as you would a person.\" That's Pedro, the man whose legacy this restaurant carries, and they still…",
+      "longDescription": "\"You should look a fish in the eye, the same as you would a person.\" That's Pedro, the man whose legacy this restaurant carries, and they still quote him.\n\nThe restaurant was founded in 1964, and today it's run by Aitor Arregui and his team, carrying on what Pedro began. The idea hasn't changed: cook what the fishermen and farmers bring in that day, over coals, and leave it alone. There's no tasting menu. You order from the menu, like any restaurant, and what's on it depends on what came off the boats.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-elkano_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-elkano_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-elkano_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "5c1424ad-89fc-57a5-bc12-8786a9532f81",
+          "order": 0,
+          "title": "Elkano",
+          "caption": "At number two, Herrerieta Street, a short walk up from Getaria's harbour.",
+          "latitude": 43.3031157,
+          "longitude": -2.2050206,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-elkano.mp3",
+          "audioDurationSeconds": 109,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-elkano_hero.webp",
+          "transcriptText": "\"You should look a fish in the eye, the same as you would a person.\" That's Pedro, the man whose legacy this restaurant carries, and they still quote him.\n\nYou're in Getaria, a fishing town about half an hour west of San Sebastián, on Herrerieta Street, a short walk up from the harbour. Elkano is at number two. If you can smell charcoal and see the boats below you, you're there.\n\nThe restaurant was founded in 1964, and today it's run by Aitor Arregui and his team, carrying on what Pedro began. The idea hasn't changed: cook what the fishermen and farmers bring in that day, over coals, and leave it alone. There's no tasting menu. You order from the menu, like any restaurant, and what's on it depends on what came off the boats.\n\nThe grill is the heart of it. The restaurant calls its approach \"a sea of embers\", and it traces the method back to the grills that cooked for sailors on the great ocean voyages of the sixteenth century. That's a particularly good story to tell in Getaria, because this is the home town of Juan Sebastián Elkano, who brought the last surviving ship of Magellan's fleet home in 1522, completing the first voyage around the world. The restaurant is named after him.\n\nThe dish many people come for is turbot, grilled whole and brought to the table to be taken apart bone by bone, with every part of the fish treated as worth eating.\n\nAnd that's the thesis of the place. Plenty of restaurants put the chef at the centre. Here, the fish is the star, the fire is the method, and the cook's job is to know when to stop.\n\nAfter lunch, walk down to the harbour and out along the breakwater to the hill they call the Mouse of Getaria, the rocky headland that shelters the port. Look back from there, and you'll see the whole town stacked up behind the boats."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 109,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3031157,
+      "centroidLongitude": -2.2050206,
+      "city": "Getaria",
+      "country": "Spain",
+      "relatedTourIds": [
+        "23af7918-9f65-54f6-82be-e3d4dd03cf1d",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452",
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "19ca1ab2-8a69-5931-9fe8-ac64e6143565",
+        "37e87679-b780-5cb8-9d66-170c0b45610e",
+        "b36072b2-2d64-505c-aa5e-93f8b72c4fa3",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Maritime",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+      "createdAt": "2026-12-29",
+      "title": "La Viña",
+      "shortDescription": "The cheesecake that the whole world copied was invented in 1990, by a cook who was still practising.",
+      "longDescription": "The cheesecake that the whole world copied was invented in 1990, by a cook who was still practising.\n\nLa Viña has been here since 1959. Eladio Rivera and Carmen Jiménez ran it together, and their son Santiago grew up right on top of it. He was born in 1960, next door, at number five of this same street, and today he's the chef.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-vina_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-vina_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-vina_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-vina_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-vina_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "c894e479-52a7-5d1d-86a3-17dac1ba7535",
+          "order": 0,
+          "title": "La Viña",
+          "caption": "At number three, Calle 31 de Agosto, in the old town.",
+          "latitude": 43.3246124,
+          "longitude": -1.9847515,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-la-vina.mp3",
+          "audioDurationSeconds": 112,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-vina_hero.webp",
+          "transcriptText": "The cheesecake that the whole world copied was invented in 1990, by a cook who was still practising.\n\nNumber three, Calle Treinta y Uno de Agosto, in the old town. In front of you is a traditional bar with a counter full of pintxos. Look for the dark, burnished cheesecakes lined up on the bar or in the window. If you can see them, you're in exactly the right place.\n\nLa Viña has been here since 1959. Eladio Rivera and Carmen Jiménez ran it together, and their son Santiago grew up right on top of it. He was born in 1960, next door, at number five of this same street, and today he's the chef.\n\nIn 1990, while trying out new recipes to improve his cooking, Santiago made a cheesecake. It was baked very hot, so it came out of the oven dark and caramelised on top, almost burnt, and soft and creamy in the middle. It went on the menu, and then, slowly, across borders, until cooks all over the world were copying it under the name \"Basque cheesecake\". The bar is rather firm about this: the original is the one made here, and you can only buy it here or on their own website.\n\nNow, the street. Treinta y Uno de Agosto means the thirty-first of August, and the date is 1813. That's the day British and Portuguese troops stormed the city during the Peninsular War and the old town burned. This street was the only one left standing. Almost everything else you can see in the old town was rebuilt afterwards.\n\nAnd that's the twist. The world's most-copied modern dessert comes from the city's oldest street.\n\nWhen you've had a slice, walk to the end of the street and look up. The Basilica of Santa María is right there, and it lines up perfectly with the cathedral at the other end of the city. You can see one from the doorway of the other."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 112,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3246124,
+      "centroidLongitude": -1.9847515,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "1DBCEBFD-F476-5125-8A08-807751B9BFE5",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "93a96996-ec1e-5163-a24e-0546413ed53f",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Iconic Landmark"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+      "createdAt": "2026-12-29",
+      "title": "Antonio Bar",
+      "shortDescription": "No sea view. No old town. Just a small bar on a side street in the centre, which happens to be one of the best places in the city to eat…",
+      "longDescription": "No sea view. No old town. Just a small bar on a side street in the centre, which happens to be one of the best places in the city to eat standing up.\n\nAntonio is a bar and restaurant in one. The pintxos are made to order at the counter rather than left sitting out, and the bar is known for its tortillas. That's the rhythm: you arrive, you order something small, you eat it standing up, and you either stay for another or move on.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-antonio-bar_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-antonio-bar_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-antonio-bar_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-antonio-bar_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-antonio-bar_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "45edb04f-8bc7-502b-a457-b330fc7500b5",
+          "order": 0,
+          "title": "Antonio Bar",
+          "caption": "At number three, Bergara Street, in the centre.",
+          "latitude": 43.3198636,
+          "longitude": -1.9806389,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-antonio-bar.mp3",
+          "audioDurationSeconds": 93,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-antonio-bar_hero.webp",
+          "transcriptText": "No sea view. No old town. Just a small bar on a side street in the centre, which happens to be one of the best places in the city to eat standing up.\n\nYou should be on Bergara Street in the centro, the grid of nineteenth-century streets between the old town and the river, at number three. Look for a small bar with a busy counter. If it looks like a bar where office workers stop on the way home, that's exactly what it is.\n\nAntonio is a bar and restaurant in one. The pintxos are made to order at the counter rather than left sitting out, and the bar is known for its tortillas. That's the rhythm: you arrive, you order something small, you eat it standing up, and you either stay for another or move on.\n\nIt doesn't need much more description than that, and it doesn't claim much more for itself. But it keeps turning up on lists. The Opinionated About Dining guide, which ranks casual restaurants across Europe, has included it every year from 2023 to 2025, climbing as it went.\n\nNow, the point of all this. Visitors to San Sebastián mostly stay in the old town, where the bars are famous and the streets are full. Antonio is ten minutes away in the new town, where the people who live here have their drink after work. Some of the best eating in this city is where the visitors aren't.\n\nFrom here, walk two streets towards the river and you'll find the Victoria Eugenia theatre and the Hotel María Cristina, side by side, both opened in 1912. They make a grand contrast with this small bar."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 93,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3198636,
+      "centroidLongitude": -1.9806389,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+      "createdAt": "2026-12-29",
+      "title": "Bodega Donostiarra",
+      "shortDescription": "Five pickled chillies on a piece of tuna. One for each Tour de France.",
+      "longDescription": "Five pickled chillies on a piece of tuna. One for each Tour de France.\n\nThe Bodega Donostiarra has been on this spot since 1928. It began as a wine shop with a counter, the kind of place you'd fill a jug, and it grew into a bar with a kitchen. It was refurbished in 2009, but it kept its old character.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bodega-donostiarra_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bodega-donostiarra_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bodega-donostiarra_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bodega-donostiarra_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "82bc9898-38ed-5169-a424-d40d45f6700b",
+          "order": 0,
+          "title": "Bodega Donostiarra",
+          "caption": "At number thirteen, Peña y Goñi Street, in Gros.",
+          "latitude": 43.3233485,
+          "longitude": -1.9774217,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-bodega-donostiarra.mp3",
+          "audioDurationSeconds": 90,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-bodega-donostiarra_hero.webp",
+          "transcriptText": "Five pickled chillies on a piece of tuna. One for each Tour de France.\n\nGros, Peña y Goñi Street, number thirteen, a few metres from the Kursaal and Zurriola beach. Look for an old-style bodega with shelves of tins and bottles. If you can smell vinegar and the grill at the same time, you've found it.\n\nThe Bodega Donostiarra has been on this spot since 1928. It began as a wine shop with a counter, the kind of place you'd fill a jug, and it grew into a bar with a kitchen. It was refurbished in 2009, but it kept its old character.\n\nTwo things to order. The first is the Induráin. It's a piece of bonito tuna with a row of pickled guindilla chillies and spring onion. The joke is in the count: traditionally five chillies, for the five Tours de France won by the Navarrese cyclist Miguel Induráin.\n\nThe second is the completo: a small sandwich of tuna, pickled pepper and anchovy. It's simple, cheap, and exactly what a bodega with good tins on the shelves ought to serve.\n\nAnd here's a connection worth knowing. Across the river in the old town is Txepetxa, the famous anchovy bar. The family who run it say their grandfather worked here, behind this counter. The two bars are tied together by one man's working life, and by a good deal of anchovy.\n\nWhen you leave, turn right and walk to the end of the street. You'll be on the Zurriola promenade, with the beach in front of you and the Kursaal's glass blocks to your left. It's especially good at sunset."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 90,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3233485,
+      "centroidLongitude": -1.9774217,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "a17e0c21-9b52-50dd-888b-61d6defd2d96",
+      "createdAt": "2026-12-29",
+      "title": "Petritegi Cider House | Petritegi Sagardotegia",
+      "shortDescription": "Somebody opens a tap in an enormous barrel, and cider shoots out across the room. Your job is to catch it.",
+      "longDescription": "Somebody opens a tap in an enormous barrel, and cider shoots out across the room. Your job is to catch it.\n\nStart with the building. Petritegi is a farmhouse and cider press built at the start of the sixteenth century, about five hundred years ago. The name means simply \"Petri's house\". In the early twentieth century it was bought by Agapito Goikoetxea, and it has been making cider ever since.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-petritegi_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-petritegi_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-petritegi_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-petritegi_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-petritegi_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "dd169c74-a3c6-53db-ab47-079a9c846cad",
+          "order": 0,
+          "title": "Petritegi Cider House | Petritegi Sagardotegia",
+          "caption": "In the hills at Astigarraga, in front of the old stone farmhouse.",
+          "latitude": 43.2905309,
+          "longitude": -1.9411861,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-petritegi.mp3",
+          "audioDurationSeconds": 111,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-petritegi_hero.webp",
+          "transcriptText": "Somebody opens a tap in an enormous barrel, and cider shoots out across the room. Your job is to catch it.\n\nYou're in the hills at Astigarraga, about five kilometres outside San Sebastián, in apple country. In front of you is an old stone farmhouse with a press, a cellar full of enormous barrels, and dining rooms alongside. If the air smells of apples and grilled meat, you're there.\n\nStart with the building. Petritegi is a farmhouse and cider press built at the start of the sixteenth century, about five hundred years ago. The name means simply \"Petri's house\". In the early twentieth century it was bought by Agapito Goikoetxea, and it has been making cider ever since.\n\nThen the ritual, which is called the txotx. During the meal, someone calls out \"txotx\", and everybody gets up from the table and walks to the cellar. The cider maker opens a tiny tap in the side of a barrel, and a thin stream of cider shoots out. You hold your glass at the right angle so the stream hits the side of it, take just a small amount, and step out of the way for the next person. Hitting the glass wakes the cider up. It's meant to be drunk at once, and then you go back to the table and eat.\n\nThe meal is the classic cider-house order: salt cod omelette, more cod, and then a thick beef chop from the grill.\n\nThe traditional season runs from the middle of January to the end of April, when the new cider is ready to taste from the barrel.\n\nAnd that's the heart of it. The txotx started out as a tasting. Cider makers and buyers moved from barrel to barrel to choose the year's best. Somewhere along the way the tasting turned into a party, and it never turned back.\n\nIf you've come by daylight, walk a little way up the lane before you leave. This is apple country, and the trees that fill the barrels grow on the slopes all around you."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 111,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.2905309,
+      "centroidLongitude": -1.9411861,
+      "city": "Astigarraga",
+      "country": "Spain",
+      "relatedTourIds": [
+        "1d7e97a5-3bff-5d27-bb3c-e299d03c732a",
+        "da2a5ed9-e273-5f7e-b979-e6bf2aec956b",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "fd8b107d-e836-5c91-a31a-19d550dd304b",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "187d822e-aaac-5723-ae98-1ac7b44a7452"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History",
+        "Notable Building"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "4f71b7b4-58c2-52f1-95ab-155456242219",
+      "createdAt": "2026-12-29",
+      "title": "Casa Ponsol",
+      "shortDescription": "This shop once supplied the king of Spain with his berets.",
+      "longDescription": "This shop once supplied the king of Spain with his berets.\n\nCasa Ponsol was founded in 1838 by Bernardo Ponsol, a Frenchman, who began by making headdresses for ladies. The berets came later. In 1897 the queen regent, María Cristina, named it an official supplier to the royal household, because it was making the berets worn by the young King Alfonso the Thirteenth.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-ponsol_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-ponsol_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-ponsol_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-ponsol_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a2d7a7d1-79fc-5c64-9ab0-b0a1e1e548fd",
+          "order": 0,
+          "title": "Casa Ponsol",
+          "caption": "At number four, Narrika Street, in the old town.",
+          "latitude": 43.323026,
+          "longitude": -1.9839441,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-casa-ponsol.mp3",
+          "audioDurationSeconds": 107,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-ponsol_hero.webp",
+          "transcriptText": "This shop once supplied the king of Spain with his berets.\n\nYou should be on Narrika Street in the old town, at number four. It's a small, old-fashioned shop with hats and berets in the window. Step inside if you can. The counter, shelves and display cabinets are the originals.\n\nCasa Ponsol was founded in 1838 by Bernardo Ponsol, a Frenchman, who began by making headdresses for ladies. The berets came later. In 1897 the queen regent, María Cristina, named it an official supplier to the royal household, because it was making the berets worn by the young King Alfonso the Thirteenth.\n\nLook up when you're inside. The stained-glass windows are signed \"De Taffe, Bruxelles, 1893\". Brussels glass, in a hat shop in a Basque old town.\n\nThe shop has lived through a good deal. In the First World War it sold rainwear made to a Macintosh formula. During the Spanish Civil War it was taken over to make military caps. Bernardo's son, Agapito, ran it until he died in 1922 with no children of his own. A man called José Leclercq took over and kept the Ponsol name over the door, and his family still runs it today. The current head, Iñaki Leclercq, is the fourth generation.\n\nAnd here's the thing. A beret is about as Basque an object as there is, the hat of the farmer and the fisherman. Yet the shop that made it fit for a king was founded by a Frenchman, and kept alive by a family who took on someone else's name. Which is rather how traditions survive.\n\nBefore you leave the street, walk a few doors along to number fifteen, Casa Otaegui. It's another royal supplier, a pastry shop that's been here since 1886. Two old institutions on one short street."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 107,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.323026,
+      "centroidLongitude": -1.9839441,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "93a96996-ec1e-5163-a24e-0546413ed53f",
+        "46afbb86-0bb8-5abd-aee8-b09e5ad109e5",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "c20c79f4-a5d9-5012-9efd-fa731453c1b9",
+        "f47df09c-b395-5cda-80f7-42c3101d31b6"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Venue",
+        "Fashion",
+        "Commerce",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "55ca98e9-7258-5d3e-9810-c3658a9a07a5",
+      "createdAt": "2026-12-29",
+      "title": "Aitor Lasa Gaztategia",
+      "shortDescription": "This shop began as a market stall. When the market was remodelled and the stall had to go, the family simply walked it across the road.",
+      "longDescription": "This shop began as a market stall. When the market was remodelled and the stall had to go, the family simply walked it across the road.\n\nAitor Lasa's parents made and sold farmhouse produce at La Bretxa, the market across the road, as one of the \"caseras\", the farm women who came into town to sell. In 1998 the market was remodelled, and those traditional stalls had no place in the new plan. So Aitor and his wife Maixux opened a shop of their own, on the eleventh of March, 1998, with his parents teaching them the trade.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-aitor-lasa_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-aitor-lasa_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-aitor-lasa_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "0231236f-665a-53e3-a6c1-08247490b667",
+          "order": 0,
+          "title": "Aitor Lasa Gaztategia",
+          "caption": "At number twelve, Aldamar Street, opposite the La Bretxa market.",
+          "latitude": 43.3238328,
+          "longitude": -1.9823883,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-aitor-lasa.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-aitor-lasa_hero.webp",
+          "transcriptText": "This shop began as a market stall. When the market was remodelled and the stall had to go, the family simply walked it across the road.\n\nThe shop in front of you is at number twelve, Aldamar Street, on the edge of the old town, opposite the La Bretxa market. Look for a narrow shop with fruit, vegetables and wild mushrooms displayed out front on the pavement. If you can smell the cheese from the doorway, you're there.\n\nAitor Lasa's parents made and sold farmhouse produce at La Bretxa, the market across the road, as one of the \"caseras\", the farm women who came into town to sell. In 1998 the market was remodelled, and those traditional stalls had no place in the new plan. So Aitor and his wife Maixux opened a shop of their own, on the eleventh of March, 1998, with his parents teaching them the trade.\n\nHave a look at how it's laid out. It was designed to feel like an old-fashioned grocer, an ultramarinos, the kind of shop that sold everything from tins to cheese.\n\nThen look at what's on sale. The heart of it is Latxa sheep's cheese, from shepherds in the Basque hills; that's the breed behind Idiazabal cheese. There's preserved apple from Errezil. And there are wild mushrooms, fresh in season and preserved in jars the rest of the year. The shop has its own label for those, called Lapiko.\n\nAnd here's what I like about it. Plenty of old markets have been modernised, and the traditional sellers simply disappeared. This one didn't. The stall moved a few metres and became a shop, and it still sells what the farm stall sold.\n\nNow cross the road to La Bretxa. The fish market downstairs is where the old town has bought its fish for generations, and the market building has its own story to tell."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3238328,
+      "centroidLongitude": -1.9823883,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "c249fdd7-755f-5161-bfeb-901422cc849d",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "93a96996-ec1e-5163-a24e-0546413ed53f",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+        "8bc95a86-e191-50a1-b30d-a7238abe0449",
+        "afea9b92-960c-5aac-be4e-6634e078562f",
+        "b5013294-7605-5684-ab58-a59178b1ed62"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "Commerce",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "46afbb86-0bb8-5abd-aee8-b09e5ad109e5",
+      "createdAt": "2026-12-29",
+      "title": "Loreak Mendian",
+      "shortDescription": "The logo of this clothing brand first appeared on stickers in the toilets of music venues.",
+      "longDescription": "The logo of this clothing brand first appeared on stickers in the toilets of music venues.\n\nThe name means \"flowers on the mountain\", or wildflowers, in Basque. The brand began in the middle of the 1990s, and its first shop opened in 1995 in the old town. It sold clothes, second-hand clothes and vinyl records. That tells you a lot about where it came from: music and skateboarding, the youth culture of the Basque coast.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-loreak-mendian_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-loreak-mendian_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-loreak-mendian_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-loreak-mendian_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-loreak-mendian_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "cf1e1a1d-e98a-5f45-a4e9-0515c295eecb",
+          "order": 0,
+          "title": "Loreak Mendian",
+          "caption": "At number twenty-two, Garibay Street, in the centre.",
+          "latitude": 43.3206933,
+          "longitude": -1.9834435,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-loreak-mendian.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-loreak-mendian_hero.webp",
+          "transcriptText": "The logo of this clothing brand first appeared on stickers in the toilets of music venues.\n\nYou should be on Garibay Street in the centre of town, at number twenty-two, outside the Loreak Mendian shop. It sells men's and women's clothes: knitwear, shirts, jackets, the kind of quiet, well-made casual clothes you might wear on a cold morning at the beach. Look out for the little daisy logo.\n\nThe name means \"flowers on the mountain\", or wildflowers, in Basque. The brand began in the middle of the 1990s, and its first shop opened in 1995 in the old town. It sold clothes, second-hand clothes and vinyl records. That tells you a lot about where it came from: music and skateboarding, the youth culture of the Basque coast.\n\nThe daisy logo spread the way things did before social media. First it was stuck up in the bathrooms of music venues, then it appeared at festivals, then at skate parks, and slowly it became something people recognised.\n\nSince then the brand has grown up. It has worked with the Thyssen museum in Madrid and with Monocle magazine, among others. But the clothes have kept the same feel: simple, practical, made for the weather here.\n\nAnd here's the thing worth noticing. The Basque Country has some very old shops, and this city is proud of them. Loreak Mendian is the young version of the same idea: a local brand that grew out of a local way of life, and became one of the things people take home from San Sebastián.\n\nFrom here, walk two blocks towards the old town, to Narrika Street. Casa Ponsol, the hat shop, has been making berets since 1838. One of the oldest shops in the city, a few minutes from one of its youngest brands."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3206933,
+      "centroidLongitude": -1.9834435,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "4f71b7b4-58c2-52f1-95ab-155456242219",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "d5a1d997-4466-560f-bc2e-c2c45f17f7be",
+        "31EC0DA2-81C2-5FAE-B67F-C6B561673CF3",
+        "2521ac27-0a45-5dbd-84be-4eff7aa65133",
+        "973a0cd9-c5dd-5865-8e4c-f6fd41570c0f",
+        "ec9acdc8-2598-5bc8-9c64-65151e43a395",
+        "5230cc32-e47b-51e7-a81c-ad53a8b3a3fa"
+      ],
+      "primaryCategory": "hiddenGems",
+      "tags": [
+        "Venue",
+        "Fashion",
+        "Commerce",
+        "Contemporary"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "93a96996-ec1e-5163-a24e-0546413ed53f",
+      "createdAt": "2026-12-29",
+      "title": "Casa Otaegui",
+      "shortDescription": "On a busy weekend, this shop can sell more than a thousand of one single cake.",
+      "longDescription": "On a busy weekend, this shop can sell more than a thousand of one single cake.\n\nCasa Otaegui was founded in 1886 by a couple, an Otaegui and a Malcorra, and it's still in the family. In 2026 it reached a hundred and forty years. This shop on Narrika is the one that keeps its original architecture. In the basement there's a wooden worktable almost three metres long, and shelves that were once used for customers' hats, back when there was a café upstairs.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-otaegui_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-otaegui_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-otaegui_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-otaegui_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-otaegui_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "da47d360-acb8-56df-bf96-fc42f2706fe3",
+          "order": 0,
+          "title": "Casa Otaegui",
+          "caption": "At number fifteen, Narrika Street, in the old town.",
+          "latitude": 43.3232542,
+          "longitude": -1.9841692,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-casa-otaegui.mp3",
+          "audioDurationSeconds": 99,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 15,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-casa-otaegui_hero.webp",
+          "transcriptText": "On a busy weekend, this shop can sell more than a thousand of one single cake.\n\nAt number fifteen Narrika Street, in the old town, there's a pastry shop with a traditional front and a window full of tarts, chocolates and cakes. If one of the cakes in the window is round, golden, and covered in almonds, you're in the right place.\n\nCasa Otaegui was founded in 1886 by a couple, an Otaegui and a Malcorra, and it's still in the family. In 2026 it reached a hundred and forty years. This shop on Narrika is the one that keeps its original architecture. In the basement there's a wooden worktable almost three metres long, and shelves that were once used for customers' hats, back when there was a café upstairs.\n\nLater, the shop was run by a widow, Emiliana Malcorra, who carried on alone after her husband's death, with nine children to raise. The family credit her with the shop's most famous cake.\n\nThat's the pantxineta. It's puff pastry, filled with pastry cream and topped with Marcona almonds, baked until golden. It's the cake San Sebastián thinks of as its own. Queen María Cristina was a customer here too. The shop supplied the royal household, and she was particularly fond of its almond sponge.\n\nAnd that's the point. Before the world fell for a burnt cheesecake from a bar a few streets away, this city already had a famous cake. It's been made here, the same way, for the best part of a century.\n\nBuy one if you can and take it with you. And before you go, look a few doors along the street at number four, Casa Ponsol. A hatmaker since 1838, and another royal supplier."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 99,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3232542,
+      "centroidLongitude": -1.9841692,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "4f71b7b4-58c2-52f1-95ab-155456242219",
+        "6bdef904-3823-59cb-a530-f424db68b22a",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Venue",
+        "Food",
+        "History"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "c249fdd7-755f-5161-bfeb-901422cc849d",
+      "createdAt": "2026-12-29",
+      "title": "La Bretxa Market | Mercado de la Bretxa",
+      "shortDescription": "Bretxa means breach, as in a gap blown in a city wall. That's how this market got its name.",
+      "longDescription": "Bretxa means breach, as in a gap blown in a city wall. That's how this market got its name.\n\nFor centuries San Sebastián was a walled city, and more than once its walls were broken by armies besieging it. The market takes its name from those breaches. The best remembered came in 1813, when British and Portuguese troops stormed the town during the Peninsular War, and most of it burned. The walls came down in the 1860s so that the city could grow.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-bretxa_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-bretxa_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-bretxa_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-bretxa_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "593a02ef-0a77-5063-955c-d006d5e1e76c",
+          "order": 0,
+          "title": "La Bretxa Market | Mercado de la Bretxa",
+          "caption": "By the market building on Aldamar Street, on the edge of the old town.",
+          "latitude": 43.3232478,
+          "longitude": -1.9826108,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-la-bretxa.mp3",
+          "audioDurationSeconds": 98,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-la-bretxa_hero.webp",
+          "transcriptText": "Bretxa means breach, as in a gap blown in a city wall. That's how this market got its name.\n\nYou should be on the edge of the old town, by the Bretxa market building on Aldamar Street. Look for a classical stone market hall facing the street, with the entrances to the fish market below. If there's a cheese shop called Aitor Lasa directly across the road, you're in the spot.\n\nFor centuries San Sebastián was a walled city, and more than once its walls were broken by armies besieging it. The market takes its name from those breaches. The best remembered came in 1813, when British and Portuguese troops stormed the town during the Peninsular War, and most of it burned. The walls came down in the 1860s so that the city could grow.\n\nThe market building was finished in 1870, designed by the architect Antonio Cortázar, and enlarged in 1898 by José de Goicoa. Have a look at the classical front. It was built to say that buying your fish was a civic matter.\n\nThese days most of the upper building is shops, but go down to the lower level and you'll find what the market was always about: fish. San Sebastián is a port, and the fishmongers here sell to the kitchens of the old town every morning. The fish market building is being renovated, so check before you go.\n\nAnd that's the thing. The upstairs of La Bretxa has changed with the times. The downstairs is still the city's larder. And the sellers who couldn't stay inside have set up across the road.\n\nWhen you're done here, cross to Aitor Lasa's cheese shop. The family started on a stall in this market, and when the market changed, they took the stall across the street."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 98,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3232478,
+      "centroidLongitude": -1.9826108,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "55ca98e9-7258-5d3e-9810-c3658a9a07a5",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a"
+      ],
+      "primaryCategory": "foodAndDrink",
+      "tags": [
+        "Market",
+        "Food",
+        "Commerce",
+        "History",
+        "Designed by a Master",
+        "Antonio Cortázar",
+        "José de Goicoa"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+      "createdAt": "2026-12-29",
+      "title": "Kaxilda",
+      "shortDescription": "A bookshop that feeds you. Body and mind, under one roof.",
+      "longDescription": "A bookshop that feeds you. Body and mind, under one roof.\n\nKaxilda opened in about 2012, and the newspapers described it then as an \"alternative library\". It's an independent bookshop that focuses on books that make you think: politics, society, ideas, along with literature and children's books. Alongside it there's a small restaurant, with vegetarian options and small plates.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kaxilda_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kaxilda_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kaxilda_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "a3d923f5-2a04-523d-bcc5-d1b8086be2ff",
+          "order": 0,
+          "title": "Kaxilda",
+          "caption": "At number two, Arroka Street, in Amara.",
+          "latitude": 43.3147241,
+          "longitude": -1.9828138,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-kaxilda.mp3",
+          "audioDurationSeconds": 91,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 20,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kaxilda_hero.webp",
+          "transcriptText": "A bookshop that feeds you. Body and mind, under one roof.\n\nAmara is the twentieth-century district south of the centre, and you should be on its Arroka Street, at number two. Look for an independent bookshop with a small eating area inside. If there are people at tables between the shelves, with a book and a plate in front of them, you're there.\n\nKaxilda opened in about 2012, and the newspapers described it then as an \"alternative library\". It's an independent bookshop that focuses on books that make you think: politics, society, ideas, along with literature and children's books. Alongside it there's a small restaurant, with vegetarian options and small plates.\n\nIt's also one of the places where the city's literary life actually happens. Kaxilda hosts book launches and talks, especially during the city's book fair, and it runs storytelling sessions and workshops for children and families.\n\nIf you ask me, this is the point. San Sebastián is famous for food, and visitors tend to arrive with a list of bars. But a city is also its bookshops, and this one is a deliberately local one, away from the tourist streets, where reading, talking and eating happen in the same room. That's a very Basque kind of idea: culture as something you do together, around a table.\n\nFrom here, walk ten minutes north to the river and the Tabakalera, the old tobacco factory that is now the city's centre for contemporary culture. Go up to the roof terrace for the view over the city."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 91,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3147241,
+      "centroidLongitude": -1.9828138,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "7a99c773-c03c-55f7-a374-2949bad860aa",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e",
+        "afea9b92-960c-5aac-be4e-6634e078562f"
+      ],
+      "primaryCategory": "literature",
+      "tags": [
+        "Venue",
+        "Literature",
+        "Food",
+        "Hidden Gem"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+      "createdAt": "2026-12-29",
+      "title": "Kursaal",
+      "shortDescription": "The architect described these as two rocks, washed up at the mouth of the river.",
+      "longDescription": "The architect described these as two rocks, washed up at the mouth of the river.\n\nThis is the Kursaal, a congress centre and concert hall designed by the Spanish architect Rafael Moneo. It opened in August 1999, with a concert, and it went on to win the Mies van der Rohe award, the most important architecture prize in Europe.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kursaal_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kursaal_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kursaal_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kursaal_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kursaal_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kursaal_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2fa48feb-54df-5941-add6-43a094c57ce0",
+          "order": 0,
+          "title": "Kursaal",
+          "caption": "At the mouth of the Urumea, on the Gros side, facing the two glass blocks.",
+          "latitude": 43.3245203,
+          "longitude": -1.9783249,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-kursaal.mp3",
+          "audioDurationSeconds": 118,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-kursaal_hero.webp",
+          "transcriptText": "The architect described these as two rocks, washed up at the mouth of the river.\n\nThe mouth of the Urumea, on the Gros side, with the river to one side and Zurriola beach to the other. In front of you are two big blocks of translucent glass, one large, one smaller. If they look as though they've just been set down there, you're in the right place.\n\nThis is the Kursaal, a congress centre and concert hall designed by the Spanish architect Rafael Moneo. It opened in August 1999, with a concert, and it went on to win the Mies van der Rohe award, the most important architecture prize in Europe.\n\nBut the story starts earlier. On this spot, in 1922, a grand casino opened: the Gran Kursaal, the very symbol of San Sebastián's Belle Époque. It lasted only a couple of years as a casino. Gambling was banned in Spain, and the doors closed at midnight on the thirty-first of October. The building limped on as a makeshift venue for nearly fifty years, and in 1972 its owners agreed to pull it down.\n\nThen nothing. For years, this was an empty plot in the most prominent spot in the city. In 1989 the council invited six architects to propose something, among them Norman Foster and Arata Isozaki. Moneo won, the judges said, for the rotundity, courage and originality of his idea.\n\nHere's the thinking behind it. Moneo saw the river mouth as a piece of geography, not a building plot. So instead of a palace, he made two pieces of landscape: two rocks, beached on the sand. The big one holds the auditorium, which looks out to the sea and Monte Urgull. The small one holds the chamber hall, which faces the sea and Monte Ulía.\n\nCome back after dark if you can. At night the glass is lit from within, and the two rocks glow over the river mouth like lanterns. It's the best way to see what Moneo meant."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 118,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3245203,
+      "centroidLongitude": -1.9783249,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Venue",
+        "Architecture",
+        "Performance",
+        "Contemporary",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Rafael Moneo"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+      "createdAt": "2026-12-29",
+      "title": "San Telmo Museum | San Telmo Museoa",
+      "shortDescription": "In the space of five hundred years, this building has been a convent, a barracks and a museum. Now it's growing plants on its walls.",
+      "longDescription": "In the space of five hundred years, this building has been a convent, a barracks and a museum. Now it's growing plants on its walls.\n\nThe old part was built by the Dominican friars. The church was founded around 1539 and consecrated in 1562, in a style that mixes late Gothic with the Renaissance. When the Spanish state took over church property in 1836, the friars had to leave, and the convent became a military barracks. It stayed that way for much of the next century. In 1932 it opened as the city's museum.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-san-telmo-museoa_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-san-telmo-museoa_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-san-telmo-museoa_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-san-telmo-museoa_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-san-telmo-museoa_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-san-telmo-museoa_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "dc5184fa-c4d3-5971-a871-7eeadf9b0133",
+          "order": 0,
+          "title": "San Telmo Museum | San Telmo Museoa",
+          "caption": "In Plaza Zuloaga, at the back of the old town, where Monte Urgull begins.",
+          "latitude": 43.3251374,
+          "longitude": -1.9848333,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-san-telmo-museoa.mp3",
+          "audioDurationSeconds": 109,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-san-telmo-museoa_hero.webp",
+          "transcriptText": "In the space of five hundred years, this building has been a convent, a barracks and a museum. Now it's growing plants on its walls.\n\nPlaza Zuloaga is at the back of the old town, where the houses stop and Monte Urgull begins. In front of you is a stone building with a church and a cloister. To one side, pressed right against the rock of the hill, is a long, low new wing faced in metal panels, pierced with holes. If you can see both, the old and the new, that's where you want to be.\n\nThe old part was built by the Dominican friars. The church was founded around 1539 and consecrated in 1562, in a style that mixes late Gothic with the Renaissance. When the Spanish state took over church property in 1836, the friars had to leave, and the convent became a military barracks. It stayed that way for much of the next century. In 1932 it opened as the city's museum.\n\nNow step inside the church if you can. Its walls are covered by eleven enormous canvases by the Catalan painter Josep María Sert. Together they cover nearly eight hundred square metres, which is about three tennis courts of painting.\n\nThen come back out and look at the newer wing. In 2011 the architects Nieto Sobejano restored the old buildings and added this extension along the foot of Urgull. The metal facade is full of holes, and look closely: plants grow in them. Over time, the new building is meant to merge into the hill.\n\nAnd that's the idea. The old convent was built to stand out from the landscape. The new wing was built to become part of it.\n\nWhen you've finished here, walk up the steps beside the museum onto Monte Urgull. Within ten minutes you'll be looking down on the museum's roof, and out across the whole of the bay."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 109,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3251374,
+      "centroidLongitude": -1.9848333,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "405b5984-095e-59b0-9958-cfe5e183b91d",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "3cc2a064-57a9-538f-b256-53c236f3d879",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Museum",
+        "Architecture",
+        "Art",
+        "History",
+        "Contemporary",
+        "Designed by a Master",
+        "Nieto Sobejano"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "afea9b92-960c-5aac-be4e-6634e078562f",
+      "createdAt": "2026-12-29",
+      "title": "Tabakalera",
+      "shortDescription": "The square in front of this building has a Basque name, Andre Zigarrogileen plaza. It means the Square of the Women Cigar Makers.",
+      "longDescription": "The square in front of this building has a Basque name, Andre Zigarrogileen plaza. It means the Square of the Women Cigar Makers.\n\nFrom the eighteenth of July, 1913, this was the city's tobacco factory. The work moved here from smaller premises on Garibay Street, in the centre. For ninety years cigarettes and cigars were made here, and many of the hands that made them were women's. Hence the name of the square.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-tabakalera_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-tabakalera_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-tabakalera_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-tabakalera_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-tabakalera_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-tabakalera_6.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ae3d48d5-2d31-55ab-9398-e4ce8b048bbb",
+          "order": 0,
+          "title": "Tabakalera",
+          "caption": "In the square in front of the old factory, beside the railway.",
+          "latitude": 43.3168254,
+          "longitude": -1.975865,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-tabakalera.mp3",
+          "audioDurationSeconds": 104,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-tabakalera_hero.webp",
+          "transcriptText": "The square in front of this building has a Basque name, Andre Zigarrogileen plaza. It means the Square of the Women Cigar Makers.\n\nThe huge industrial building in front of you, near the Urumea and beside the railway, dates from the early twentieth century, and it takes up an entire block. If there are a lot of people with laptops going in and out, you're in the right place.\n\nFrom the eighteenth of July, 1913, this was the city's tobacco factory. The work moved here from smaller premises on Garibay Street, in the centre. For ninety years cigarettes and cigars were made here, and many of the hands that made them were women's. Hence the name of the square.\n\nIn 2003 the tobacco industry was privatised, and the new company closed eight of its factories, this one included. The city council, the province of Gipuzkoa and the Basque Government bought the building together, and in September 2015 it reopened as the International Centre for Contemporary Culture.\n\nHave a walk through the ground floor. The big spaces that once held machinery now hold exhibitions, film, a library and workshops, as well as cafés and places to sit. The historic factory was carefully kept, and the new spaces were fitted inside it.\n\nAnd here's what I find interesting. A factory is a building designed to make things, in quantity, for money. Tabakalera is still a building for making things. It's just that the products are now films, exhibitions and ideas. The architecture hasn't needed to change much at all.\n\nBefore you leave, take the lift to the roof. The terrace looks out over the river, the station and the hills, and it's one of the best views in the city that most visitors never find."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 104,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3168254,
+      "centroidLongitude": -1.975865,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "93a96996-ec1e-5163-a24e-0546413ed53f",
+        "55ca98e9-7258-5d3e-9810-c3658a9a07a5",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "6cbe0b2a-3ba9-5426-b450-b56cfc8eaa9e",
+        "84055312-74c1-5042-8c10-f291ff5b69ee"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Venue",
+        "Art",
+        "History",
+        "Contemporary",
+        "Viewpoint",
+        "Designed by a Master",
+        "Jon and Naiara Montero"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "36f4f68b-155a-5945-80d8-41a3c526c252",
+      "createdAt": "2026-12-29",
+      "title": "Chillida Leku",
+      "shortDescription": "The sculptor said of this place: it will not be a museum. It will be a sign that I come from here.",
+      "longDescription": "The sculptor said of this place: it will not be a museum. It will be a sign that I come from here.\n\nThis is the home Eduardo Chillida made for his own work. He was born in San Sebastián in 1924, and became one of the great sculptors of the twentieth century. He died in his home city in 2002.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-chillida-leku_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-chillida-leku_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-chillida-leku_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-chillida-leku_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-chillida-leku_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "af027e0f-d58a-52c4-85bb-3b91688cacad",
+          "order": 0,
+          "title": "Chillida Leku",
+          "caption": "On the meadow in front of the Zabalaga farmhouse, among the sculptures.",
+          "latitude": 43.2783323,
+          "longitude": -2.0006399,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-chillida-leku.mp3",
+          "audioDurationSeconds": 116,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 80,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-chillida-leku_hero.webp",
+          "transcriptText": "The sculptor said of this place: it will not be a museum. It will be a sign that I come from here.\n\nYou're in the hills at Hernani, a few kilometres south of San Sebastián. In front of you is a big, old Basque farmhouse with walls of stone, and around it a wide sloping meadow, with woods behind. Scattered across the grass, at a distance from each other, are huge sculptures of rusted steel and granite. If the house is surrounded by them, you've found it.\n\nThis is the home Eduardo Chillida made for his own work. He was born in San Sebastián in 1924, and became one of the great sculptors of the twentieth century. He died in his home city in 2002.\n\nStart with the farmhouse. It's called Zabalaga, and it still looks the way a traditional Basque farmhouse should, with mixed stone walls, two triangular buttresses on the south side, and the carved Zabalaga coat of arms on the north. Chillida restored it over many years, and he treated the job as though it were a sculpture: opening up the inside to bring in space and light, while keeping the old wooden frame. That frame is still visible inside.\n\nThen walk out into the garden. It covers eleven hectares, in the old sheep pastures and the woods, and holds more than forty of his monumental pieces. You're allowed to touch some of them, to feel the different textures. Some you can walk right inside.\n\nWhich brings us to the point. Most sculpture lives in museums, behind ropes. Chillida wanted his to stand outdoors, in the weather, in the landscape he came from, where you could put your hand on it. His own words: the sculpture should always stand and be counted.\n\nIf you're heading back to the city, go and find his most famous work, the Peine del Viento. Three steel combs on the rocks at the far end of La Concha bay. After this, you'll see them differently."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 116,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.2783323,
+      "centroidLongitude": -2.0006399,
+      "city": "Hernani",
+      "country": "Spain",
+      "relatedTourIds": [
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "3619ca6e-f14c-50a3-a659-14ac5216160d",
+        "70a01d74-8edf-5f78-9d8b-a05850c0299a",
+        "0165232e-3d55-5685-a448-a7bf5afece8f",
+        "4ef6e60c-d579-50d6-b27c-e611a3fe08c8",
+        "b55defea-148f-5c7c-98b0-51e978e3b801",
+        "8b5f4585-4160-5355-9998-4507a211bd01",
+        "b4f87483-ebae-567e-896f-b7b4042ca34a"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Museum",
+        "Park",
+        "Art",
+        "Green Escape",
+        "Designed by a Master",
+        "Joaquín Montero"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+      "createdAt": "2026-12-29",
+      "title": "The Comb of the Wind | Peine del Viento",
+      "shortDescription": "The sculptor said this was a place for looking at the sea. Look at the sea.",
+      "longDescription": "The sculptor said this was a place for looking at the sea. Look at the sea.\n\nThese are the Peine del Viento, the Comb of the Wind, by Eduardo Chillida, who was born in this city. He began sketching the idea in the 1950s. The three steel pieces were finally put in place in 1977, after more than twenty years of thinking, set into the rocks where the sea hits them first.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-peine-del-viento_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-peine-del-viento_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-peine-del-viento_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "b81ccef1-6755-5a87-8b93-b287d18e9c5b",
+          "order": 0,
+          "title": "The Comb of the Wind | Peine del Viento",
+          "caption": "At the western end of the bay, on the granite square at the foot of Monte Igueldo.",
+          "latitude": 43.3219539,
+          "longitude": -2.0054427,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-peine-del-viento.mp3",
+          "audioDurationSeconds": 105,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-peine-del-viento_hero.webp",
+          "transcriptText": "The sculptor said this was a place for looking at the sea. Look at the sea.\n\nWalk to the very western end of La Concha bay, past Ondarreta beach, to the foot of Monte Igueldo. In front of you is a granite square stepping down to the rocks, and out on the rocks themselves, three big pieces of rusted steel, reaching out into the waves. If you can feel the spray, that's the one.\n\nThese are the Peine del Viento, the Comb of the Wind, by Eduardo Chillida, who was born in this city. He began sketching the idea in the 1950s. The three steel pieces were finally put in place in 1977, after more than twenty years of thinking, set into the rocks where the sea hits them first.\n\nNow look down at the square you're standing on. It was designed by the architect Luis Peña Ganchegui, as a kind of amphitheatre, with steps facing the sea. Look out for the holes set into the paving. When the waves are strong, the sea forces air and water up through the channels underneath, and they blast out of the ground: geysers, with sound effects. On a rough day it's like the square is breathing.\n\nAnd here's the thing. The bay of San Sebastián is all about calm: the shell of La Concha, sheltered and still. This is the spot where the open sea comes in. Chillida and Peña Ganchegui didn't try to make it peaceful. They gave the wind and the waves something to comb through, and a place for people to watch them do it.\n\nWhen you've had enough of the spray, turn back towards the city and look along the bay. Right at the other end, at the foot of Monte Urgull, is another sculpture, Oteiza's Construcción vacía. The two great Basque sculptors, at the two ends of the bay."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 105,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3219539,
+      "centroidLongitude": -2.0054427,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Monument",
+        "Waterfront",
+        "Art",
+        "Public Art",
+        "Iconic Landmark",
+        "Free to Visit",
+        "Designed by a Master",
+        "Luis Peña Ganchegui"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+      "createdAt": "2026-12-29",
+      "title": "Empty Construction | Construcción vacía",
+      "shortDescription": "It's a sculpture about empty space. You'll have to look at what isn't there.",
+      "longDescription": "It's a sculpture about empty space. You'll have to look at what isn't there.\n\nThis is Construcción vacía, Empty Construction, by Jorge Oteiza, who lived from 1908 to 2003, and was one of the most important Basque artists of the twentieth century. With this work, he won the prize for sculpture at the São Paulo Biennial in 1957.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-construccion-vacia_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-construccion-vacia_2.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "b3da85e3-2be5-5c5d-9457-003d6b9d3abc",
+          "order": 0,
+          "title": "Empty Construction | Construcción vacía",
+          "caption": "On the Paseo Nuevo, at the western tip of Monte Urgull, in front of the sculpture.",
+          "latitude": 43.3246209,
+          "longitude": -1.9934804,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-construccion-vacia.mp3",
+          "audioDurationSeconds": 111,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-construccion-vacia_hero.webp",
+          "transcriptText": "It's a sculpture about empty space. You'll have to look at what isn't there.\n\nYou should be on the Paseo Nuevo, the promenade that runs around the foot of Monte Urgull, at its western tip. Monte Urgull should be on your left, the open sea on your right, and Santa Clara island off to the right as well. Standing in front of you is a large construction of dark steel plates, open on the sides. If you can see right through it to the sea, you're in the right place.\n\nThis is Construcción vacía, Empty Construction, by Jorge Oteiza, who lived from 1908 to 2003, and was one of the most important Basque artists of the twentieth century. With this work, he won the prize for sculpture at the São Paulo Biennial in 1957.\n\nHave a look at how it's built. Most sculpture is a solid thing in space. Oteiza did the reverse. He took steel plates and arranged them to enclose an empty volume, a space shaped and defined by the metal around it. The sculpture isn't the steel. It's the air inside. On this spot, that air is full of sea and sky.\n\nThe city tourist board makes the point that it's even more impressive on stormy days, when big waves come up over the promenade. The emptiness fills with spray.\n\nAnd there's a reason it's here. Look out along the bay to the far western end, at the foot of Monte Igueldo. That's where Chillida's Peine del Viento sits. Two great Basque sculptors face each other across the water from either end of the bay. One made sculptures of solid iron, the other made sculptures of emptiness. The city put them both on its edge, facing the sea.\n\nCarry on along the Paseo Nuevo round the base of Urgull. In about ten minutes it brings you out at the mouth of the river, with the Kursaal in front of you. It's the wildest stretch of seafront in the city."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 111,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3246209,
+      "centroidLongitude": -1.9934804,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "72eb1a07-1494-5066-8387-e5709122ecbd"
+      ],
+      "primaryCategory": "visualArt",
+      "tags": [
+        "Monument",
+        "Waterfront",
+        "Art",
+        "Public Art",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+      "createdAt": "2026-12-29",
+      "title": "Miramar Palace | Palacio de Miramar",
+      "shortDescription": "A queen chose this hill because it had the best view in the city. She was right.",
+      "longDescription": "A queen chose this hill because it had the best view in the city. She was right.\n\nIn 1887, Queen María Cristina, the regent of Spain, chose this headland for a summer palace. The next year, the design was commissioned from an English architect, Selden Wornum. That's why it looks the way it does: it's a piece of the English countryside, transplanted to the Basque coast. On the facade, look for the Habsburg coat of arms, because the queen was an Austrian Habsburg, and the date, 1892, carved in Roman numerals.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-palacio-de-miramar_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-palacio-de-miramar_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-palacio-de-miramar_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-palacio-de-miramar_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2ca9bed7-69d4-58e1-a4bd-2a3f9fc629f2",
+          "order": 0,
+          "title": "Miramar Palace | Palacio de Miramar",
+          "caption": "In the palace gardens, on the headland between La Concha and Ondarreta.",
+          "latitude": 43.3146528,
+          "longitude": -1.9974173,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-palacio-de-miramar.mp3",
+          "audioDurationSeconds": 106,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 50,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-palacio-de-miramar_hero.webp",
+          "transcriptText": "A queen chose this hill because it had the best view in the city. She was right.\n\nThe gardens of the Miramar Palace sit on the little headland between La Concha and Ondarreta beaches, and that's where you should be. In front of you is a large house built in the manner of an English country house. Below you, the bay. If the road disappears into a tunnel underneath the gardens, you've found it.\n\nIn 1887, Queen María Cristina, the regent of Spain, chose this headland for a summer palace. The next year, the design was commissioned from an English architect, Selden Wornum. That's why it looks the way it does: it's a piece of the English countryside, transplanted to the Basque coast. On the facade, look for the Habsburg coat of arms, because the queen was an Austrian Habsburg, and the date, 1892, carved in Roman numerals.\n\nFor decades the royal family spent their summers here, and the court, and with it half of fashionable Spain, followed them to San Sebastián. Much of the city you've walked through, the hotels, the casino and the promenade, was built for those summer visitors.\n\nIn the early 1970s the city council bought the palace, and today it's used for the summer courses of the University of the Basque Country. The gardens are open to everyone.\n\nStep back and look at the whole thing. San Sebastián likes to describe itself as Basque, and proudly so. But the city's elegance, its whole Belle Époque face, came from an Austrian queen in an English house. That's not a contradiction. That's how resorts get made.\n\nWalk to the edge of the gardens and look out over the bay. Santa Clara island is right in front of you, and the whole curve of La Concha runs to your right. This is the view the queen chose."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 106,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3146528,
+      "centroidLongitude": -1.9974173,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Notable Building",
+        "Architecture",
+        "Power",
+        "Viewpoint",
+        "Victorian",
+        "Designed by a Master",
+        "Selden Wornum"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3cc2a064-57a9-538f-b256-53c236f3d879",
+      "createdAt": "2026-12-29",
+      "title": "Cathedral of the Good Shepherd | Catedral del Buen Pastor",
+      "shortDescription": "In 1946, a young man climbed this spire and hung a flag that was banned in Spain at the time.",
+      "longDescription": "In 1946, a young man climbed this spire and hung a flag that was banned in Spain at the time.\n\nThe Good Shepherd church was opened in 1897, built in the neo-Gothic style. It's the tallest building in San Sebastián, and the largest church. But it didn't become a cathedral until 1953.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-catedral-del-buen-pastor_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-catedral-del-buen-pastor_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-catedral-del-buen-pastor_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-catedral-del-buen-pastor_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-catedral-del-buen-pastor_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "334a53f0-68b3-52fc-9bb9-f6e451b22920",
+          "order": 0,
+          "title": "Cathedral of the Good Shepherd | Catedral del Buen Pastor",
+          "caption": "In the square in front of the cathedral.",
+          "latitude": 43.3169424,
+          "longitude": -1.9815869,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-catedral-del-buen-pastor.mp3",
+          "audioDurationSeconds": 106,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-catedral-del-buen-pastor_hero.webp",
+          "transcriptText": "In 1946, a young man climbed this spire and hung a flag that was banned in Spain at the time.\n\nThe square in front of the cathedral, in the heart of the nineteenth-century centre. In front of you is a big neo-Gothic church with a single tall spire. If it's the tallest thing in sight, you're in the right place.\n\nThe Good Shepherd church was opened in 1897, built in the neo-Gothic style. It's the tallest building in San Sebastián, and the largest church. But it didn't become a cathedral until 1953.\n\nLook along the street that runs from the front door towards the old town. In the distance, at the far end, is the Basilica of Santa María. The city was laid out so that the two churches face each other along one straight line, the old town and the new town connected by a single view.\n\nNow the story. On the eighteenth of July, 1946, ten years after the start of the Spanish Civil War, a young man called Joseba Elosegi and his friends got up this spire and placed the Basque flag, the ikurriña, at the top. It was banned under Franco. It was a symbol, and a risky one. In 2021 the city named a viewpoint after him, on the hill of San Bartolomé nearby.\n\nI always think this is the interesting part. A neo-Gothic cathedral is, deliberately, a building that looks older than it is. It's borrowing the authority of the Middle Ages. And yet the best-remembered moment in its history is a modern one: one person, a flag, and a very tall climb.\n\nFollow the line of the street from the front door all the way to the old town. It takes about ten minutes, and the whole way, the Basilica of Santa María grows larger in front of you. Turn round when you get there and look back."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 106,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3169424,
+      "centroidLongitude": -1.9815869,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "405b5984-095e-59b0-9958-cfe5e183b91d"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "History",
+        "Iconic Landmark",
+        "Designed by a Master",
+        "Manuel de Echave",
+        "Ramón Cortázar"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "72eb1a07-1494-5066-8387-e5709122ecbd",
+      "createdAt": "2026-12-29",
+      "title": "Basilica of Santa María del Coro | Basílica de Santa María del Coro",
+      "shortDescription": "The city tourist board has a nice way of putting it: this church was built with Venezuelan cocoa.",
+      "longDescription": "The city tourist board has a nice way of putting it: this church was built with Venezuelan cocoa.\n\nBuilding work began in 1743 and the church was completed in 1774. The money came from the sea. It was paid for by the Royal Guipuzcoan Company of Caracas, a Basque trading company, which made its fortune shipping cocoa from Venezuela to Spain. So the tourist board's line is fair: the cocoa paid for the church.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-basilica-de-santa-maria-del-coro_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-basilica-de-santa-maria-del-coro_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-basilica-de-santa-maria-del-coro_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-basilica-de-santa-maria-del-coro_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-basilica-de-santa-maria-del-coro_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "ae46682f-3735-5ede-b605-e190443efff5",
+          "order": 0,
+          "title": "Basilica of Santa María del Coro | Basílica de Santa María del Coro",
+          "caption": "At the end of the Calle Mayor, facing the carved doorway.",
+          "latitude": 43.323993,
+          "longitude": -1.9865851,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-basilica-de-santa-maria-del-coro.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 25,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-basilica-de-santa-maria-del-coro_hero.webp",
+          "transcriptText": "The city tourist board has a nice way of putting it: this church was built with Venezuelan cocoa.\n\nYou should be at the end of the Calle Mayor, in the old town, at the foot of Monte Urgull. In front of you is a tall church front in sand-coloured stone, squeezed between houses, with two towers and a huge carved doorway in the middle. If a statue of a man pierced by arrows is looking down at you, you're there.\n\nBuilding work began in 1743 and the church was completed in 1774. The money came from the sea. It was paid for by the Royal Guipuzcoan Company of Caracas, a Basque trading company, which made its fortune shipping cocoa from Venezuela to Spain. So the tourist board's line is fair: the cocoa paid for the church.\n\nNow the doorway. It's set between the two towers and carved like a church altarpiece, but on the outside. At the centre stands the martyr Saint Sebastian, the patron of the city, bound and pierced with arrows. Around him are the papal symbols and the city's coat of arms. Inside, at the main altar, is the image of the Virgin of the Choir, the patron saint of San Sebastián, which gives the church its name.\n\nThen turn round. Look down the Calle Mayor, straight away from the door. At the far end, in the new town, you'll see the spire of the Good Shepherd cathedral. The two churches line up on one straight axis through the city.\n\nAnd that's the story San Sebastián tells about itself. The old town and the new, the eighteenth century and the nineteenth, the port and the boulevard, all on one line of sight.\n\nBeside the church, a stepped path leads up onto Monte Urgull. Ten minutes' climb, and you'll be looking down on the roof of this church, with the harbour and the bay beyond."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.323993,
+      "centroidLongitude": -1.9865851,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3cc2a064-57a9-538f-b256-53c236f3d879",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "c249fdd7-755f-5161-bfeb-901422cc849d",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195"
+      ],
+      "primaryCategory": "sacredSites",
+      "tags": [
+        "Religious Building",
+        "Faith",
+        "Baroque",
+        "Commerce",
+        "Designed by a Master",
+        "Pedro Ignacio de Lizardi"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+      "createdAt": "2026-12-29",
+      "title": "Victoria Eugenia Theatre | Teatro Victoria Eugenia",
+      "shortDescription": "This theatre is dressed in a style made fashionable by a pavilion at a world's fair in Paris.",
+      "longDescription": "This theatre is dressed in a style made fashionable by a pavilion at a world's fair in Paris.\n\nThe Victoria Eugenia opened in 1912, named after the queen of the day, the British-born wife of King Alfonso the Thirteenth. The design was chosen in a competition, and the winner was the architect Francisco de Urcola.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-teatro-victoria-eugenia_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-teatro-victoria-eugenia_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-teatro-victoria-eugenia_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "d16ab9e2-dc70-5a63-9b1c-fc17f6b395a2",
+          "order": 0,
+          "title": "Victoria Eugenia Theatre | Teatro Victoria Eugenia",
+          "caption": "On the Paseo de la República Argentina, beside the river.",
+          "latitude": 43.3228644,
+          "longitude": -1.9806645,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-teatro-victoria-eugenia.mp3",
+          "audioDurationSeconds": 108,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-teatro-victoria-eugenia_hero.webp",
+          "transcriptText": "This theatre is dressed in a style made fashionable by a pavilion at a world's fair in Paris.\n\nPaseo de la República Argentina, beside the Urumea, near the Plaza Okendo. In front of you is a theatre of carved sandstone, with a grand entrance. Right next door is the Hotel María Cristina. If you can see both, you're in the right place.\n\nThe Victoria Eugenia opened in 1912, named after the queen of the day, the British-born wife of King Alfonso the Thirteenth. The design was chosen in a competition, and the winner was the architect Francisco de Urcola.\n\nHave a look at the carving. The style is called neo-Plateresque. The original Plateresque was a Spanish style of the early sixteenth century, so called because its fine, crowded stone carving looked like the work of silversmiths, plateros. In 1900, Spain's pavilion at the World's Fair in Paris was built in that style, it was a great success, and suddenly it was the fashionable way for a Spanish building to look. This theatre is one of the results: a modern building of 1912, dressed in the national style of the sixteenth century.\n\nAnd here's the thing. The theatre and the hotel next to it opened in the same year. San Sebastián was the summer home of the royal court, and here was its grandest stretch of riverbank, given a theatre named after one queen and a hotel named after another.\n\nThen a long life, and a long rest. The theatre was closed for about six years for a complete renovation, and reopened in March 2007, its interior brought up to date but its face unchanged.\n\nIf there's something on, go in. If not, cross the road to the river and look back at the theatre and the hotel together. It's the best way to see the Belle Époque city that the royal summers built."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 108,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3228644,
+      "centroidLongitude": -1.9806645,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "ef3fcb63-0d6a-5ab8-98d6-ae5cda4ecfe4",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6"
+      ],
+      "primaryCategory": "musicAndPerformance",
+      "tags": [
+        "Venue",
+        "Performance",
+        "Architecture",
+        "History",
+        "Designed by a Master",
+        "Francisco de Urcola"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7a99c773-c03c-55f7-a374-2949bad860aa",
+      "createdAt": "2026-12-29",
+      "title": "Koldo Mitxelena Cultural Centre | Koldo Mitxelena Kulturunea",
+      "shortDescription": "It was built as a school. Today it's named after one of the people who understood the Basque language best.",
+      "longDescription": "It was built as a school. Today it's named after one of the people who understood the Basque language best.\n\nThe building was designed as a secondary school, for the Gipuzkoa institute, which was moving to San Sebastián from the town of Bergara. The first wing built, the one in front of you, is what's now the Koldo Mitxelena cultural centre. It opened in 1909.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-koldo-mitxelena-kulturunea_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-koldo-mitxelena-kulturunea_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-koldo-mitxelena-kulturunea_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-koldo-mitxelena-kulturunea_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-koldo-mitxelena-kulturunea_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "e9c14b4a-1b45-56a3-a8b9-589bd1ad18e4",
+          "order": 0,
+          "title": "Koldo Mitxelena Cultural Centre | Koldo Mitxelena Kulturunea",
+          "caption": "At number nine, Urdaneta Street.",
+          "latitude": 43.3161417,
+          "longitude": -1.9815711,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-koldo-mitxelena-kulturunea.mp3",
+          "audioDurationSeconds": 95,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 30,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-koldo-mitxelena-kulturunea_hero.webp",
+          "transcriptText": "It was built as a school. Today it's named after one of the people who understood the Basque language best.\n\nYou should be on Urdaneta Street, at number nine, beside the Plaza Gipuzkoa, in the middle of the nineteenth-century centre. In front of you is a large, formal stone building of about 1900. If there's a library sign and a gallery entrance, you've found it.\n\nThe building was designed as a secondary school, for the Gipuzkoa institute, which was moving to San Sebastián from the town of Bergara. The first wing built, the one in front of you, is what's now the Koldo Mitxelena cultural centre. It opened in 1909.\n\nIt's named after Koldo Mitxelena, the linguist who was one of the leading figures behind modern unified Basque: a single standard form of a language that had been split into many dialects. So it's fitting that the building now holds a major library, run by the provincial government of Gipuzkoa since 1993, with historic collections of books and documents. It also has exhibition halls.\n\nThe building has gone through a long, comprehensive renovation to make it more accessible and sustainable, so check what's open before you go in.\n\nAnd here's what I find worth noticing. A school, a library, and the name of a man who gave a language its standard grammar. The building has been about the same thing for more than a century: teaching people to read and to think, in more than one language.\n\nStep across into the Plaza Gipuzkoa, just beside you. It's a small, leafy garden square, and one of the calmest spots in the centre."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 95,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3161417,
+      "centroidLongitude": -1.9815711,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3759c6cb-d620-5cf8-b2f9-4e11683a42ba",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "726a0fba-a5fd-5771-9d83-677c11a89309",
+        "75DEA19C-0126-509E-A5FB-34C593A0315A",
+        "0042d665-7040-5fee-86ae-dfbce0cb5f54",
+        "7747e212-6df3-596e-af2c-c217b6642ce1",
+        "DEC5417D-5A76-53EE-A578-23D91E859ACC"
+      ],
+      "primaryCategory": "literature",
+      "tags": [
+        "Library",
+        "Literature",
+        "History",
+        "Designed by a Master",
+        "Ramón Cortázar",
+        "Luis Elizalde"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "087ece5f-6fbf-5526-93aa-d997629e81a6",
+      "createdAt": "2026-12-29",
+      "title": "Igueldo Funicular | Funicular de Igueldo",
+      "shortDescription": "It opened on the twenty-fifth of August, 1912, and it's the oldest funicular railway in the Basque Country.",
+      "longDescription": "It opened on the twenty-fifth of August, 1912, and it's the oldest funicular railway in the Basque Country.\n\nHave a look at the carriages. They're made of wood, and they've been taking visitors up this hill for more than a century. The ride is short and steep, and the view opens up behind you as you climb, so sit facing downhill if you can.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-igueldo-funicular_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-igueldo-funicular_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-igueldo-funicular_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2779724d-3a50-5df2-90a8-09a3395ccb4b",
+          "order": 0,
+          "title": "Igueldo Funicular | Funicular de Igueldo",
+          "caption": "At the lower station, at the far western end of the bay.",
+          "latitude": 43.3193794,
+          "longitude": -2.0063177,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-monte-igueldo-funicular.mp3",
+          "audioDurationSeconds": 99,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-igueldo-funicular_hero.webp",
+          "transcriptText": "It opened on the twenty-fifth of August, 1912, and it's the oldest funicular railway in the Basque Country.\n\nThe lower station is at the far western end of the bay, close to the Peine del Viento. In front of you is the station building, and climbing up the hill behind it, the narrow track. If a little wooden carriage is waiting at the bottom, you're in the spot.\n\nHave a look at the carriages. They're made of wood, and they've been taking visitors up this hill for more than a century. The ride is short and steep, and the view opens up behind you as you climb, so sit facing downhill if you can.\n\nAt the top you'll find an amusement park. It has around twenty vintage rides, the kind of old-fashioned fairground that has disappeared almost everywhere else. There's also the Torreón, a stone tower built in the eighteenth century. Before the modern lighthouse, a tower on this hill held a fixed light for shipping from 1748, until the Carlist Wars shut it down for good. The working lighthouse of Igueldo was built in 1855, a little further along the hill.\n\nWhat's worth knowing, standing here, is this. San Sebastián's view is a single, famous picture: the round shell of La Concha bay, with Santa Clara island in the middle and the city behind it. You've seen it on every postcard. Many of those pictures were taken from up there. The funicular was built so that a summer resort could sell its own view.\n\nAt the top, walk to the edge of the terrace and look east. La Concha, Santa Clara, Urgull and the whole city are spread out in front of you. Then, if you've the time, walk back down on foot instead of riding."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 99,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3193794,
+      "centroidLongitude": -2.0063177,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Notable Building",
+        "Engineering",
+        "History",
+        "Viewpoint",
+        "Designed by a Master",
+        "Luis Elizalde"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "405b5984-095e-59b0-9958-cfe5e183b91d",
+      "createdAt": "2026-12-29",
+      "title": "Mount Urgull | Monte Urgull",
+      "shortDescription": "The figure at the top of this hill is more than twelve metres tall. Its whole monument is more than twenty-four.",
+      "longDescription": "The figure at the top of this hill is more than twelve metres tall. Its whole monument is more than twenty-four.\n\nFor eight hundred years this hill was a fortress. It became a military stronghold in the twelfth century, and from then on its walls were attacked and besieged again and again. The castle on the top is called the Castillo de la Mota. Inside it today is a small museum, the House of the History of Urgull.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-urgull_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-urgull_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-urgull_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-urgull_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-urgull_5.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-urgull_6.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-urgull_7.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "8efed043-adc2-5074-8e7f-0b2b5be1531c",
+          "order": 0,
+          "title": "Mount Urgull | Monte Urgull",
+          "caption": "On Monte Urgull, at the end of the old town, beneath the castle and the statue.",
+          "latitude": 43.3254083,
+          "longitude": -1.9898126,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-monte-urgull.mp3",
+          "audioDurationSeconds": 97,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 100,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-monte-urgull_hero.webp",
+          "transcriptText": "The figure at the top of this hill is more than twelve metres tall. Its whole monument is more than twenty-four.\n\nMonte Urgull is the wooded hill at the end of the old town, with the harbour on one side and the open sea on the other, and you should be at its foot. Above you, among the trees, are old walls and gun batteries, and right on the summit a stone castle topped by a great statue of Christ. If you can see that statue, you're in the right place.\n\nFor eight hundred years this hill was a fortress. It became a military stronghold in the twelfth century, and from then on its walls were attacked and besieged again and again. The castle on the top is called the Castillo de la Mota. Inside it today is a small museum, the House of the History of Urgull.\n\nThe statue is the Sagrado Corazón, the Sacred Heart, and it's been watching over the city since 1950.\n\nOn the way up, look out for the English cemetery, on the slope facing the sea. Local tradition holds that it is the resting place of British soldiers who died fighting here in the First Carlist War, in the 1830s. It's a quiet spot.\n\nI always think this is the interesting part. For centuries, this was the most dangerous place in the city: the target of every attack. Now it's a park. Paths wind through the trees and people come up to read on a bench. The fortress didn't disappear. It simply lost its enemies.\n\nThe gates close at night, so plan your visit by daylight. And when you reach the top, walk all the way round the castle walls. On one side is the open sea, on the other the whole of La Concha bay."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 97,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3254083,
+      "centroidLongitude": -1.9898126,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "0ee85783-12ed-58a7-a19c-a2a6e3396788",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "72eb1a07-1494-5066-8387-e5709122ecbd",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37"
+      ],
+      "primaryCategory": "history",
+      "tags": [
+        "Park",
+        "War",
+        "History",
+        "Viewpoint",
+        "Green Escape",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+      "createdAt": "2026-12-29",
+      "title": "New Promenade | Paseo Nuevo",
+      "shortDescription": "On a stormy day, the sea comes right over the wall here. People come to watch.",
+      "longDescription": "On a stormy day, the sea comes right over the wall here. People come to watch.\n\nThe promenade was opened in 1916, running along the foot of the cliffs and joining the harbour on one side of the hill with the river mouth on the other.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-paseo-nuevo_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-paseo-nuevo_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-paseo-nuevo_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "80c131a2-461b-5a37-8a33-5391278a30d7",
+          "order": 0,
+          "title": "New Promenade | Paseo Nuevo",
+          "caption": "On the promenade around the seaward side of Monte Urgull.",
+          "latitude": 43.3266195,
+          "longitude": -1.9865985,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-paseo-nuevo.mp3",
+          "audioDurationSeconds": 98,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 60,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-paseo-nuevo_hero.webp",
+          "transcriptText": "On a stormy day, the sea comes right over the wall here. People come to watch.\n\nYou should be on the Paseo Nuevo, the promenade that wraps around the seaward side of Monte Urgull, with the steep wooded hill on one side and the open sea on the other. There's a low sea wall, and beyond it, the rocks. If there are waves crashing below you, that's where you want to be.\n\nThe promenade was opened in 1916, running along the foot of the cliffs and joining the harbour on one side of the hill with the river mouth on the other.\n\nLook along it in both directions. At the western tip, facing the bay, stands Jorge Oteiza's sculpture Construcción vacía, the empty construction. At the other end, near the harbour, is the Aquarium. Its whale skeleton belonged to a whale caught in 1871.\n\nThe Paseo Nuevo is also one stretch of a much longer walk. The seafront path runs for about six kilometres, from Zurriola beach, around this headland and all along La Concha bay, to the Peine del Viento at the far end. You can walk the whole of San Sebastián's coastline in an afternoon.\n\nAnd here's the thing. La Concha is the calm, postcard side of the city, sheltered and still. The Paseo Nuevo is the other side, where the Atlantic arrives with nothing in its way. You can walk from one to the other in ten minutes, which tells you a good deal about why the bay is so prized.\n\nIf the sea is rough, stay back from the wall. The waves here are serious. But if you can, come on a stormy evening and watch the spray from a safe distance. Few city promenades offer anything like it."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 98,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3266195,
+      "centroidLongitude": -1.9865985,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37"
+      ],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Waterfront",
+        "Viewpoint",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "406b153b-dbde-521f-9aad-936d3e5f38db",
+      "createdAt": "2026-12-29",
+      "title": "Zurriola Beach | Playa de la Zurriola",
+      "shortDescription": "Locals call it the Zurri. It's where the city goes to surf.",
+      "longDescription": "Locals call it the Zurri. It's where the city goes to surf.\n\nThe beach is about eight hundred metres of sand, and it's the opposite of La Concha. La Concha, round the headland, is the calm, sheltered bay. Zurriola faces the open sea, with nothing to stop the waves. That's why it's a surf beach. There are surf schools giving lessons every day, and it hosts surfing championships.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-zurriola-beach_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-zurriola-beach_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-zurriola-beach_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "4dd3a4b2-dd65-52e5-ba70-fdb61ee118a0",
+          "order": 0,
+          "title": "Zurriola Beach | Playa de la Zurriola",
+          "caption": "On the promenade above the beach, in Gros, facing the sea.",
+          "latitude": 43.3269217,
+          "longitude": -1.9729115,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-zurriola-beach.mp3",
+          "audioDurationSeconds": 97,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 80,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-zurriola-beach_hero.webp",
+          "transcriptText": "Locals call it the Zurri. It's where the city goes to surf.\n\nStand on the promenade above Zurriola beach, in Gros, on the east side of the river, and face the sea. To your left are the two glass blocks of the Kursaal. Straight ahead, the open sea. And to your right, the green slopes of Monte Ulía. If there are surfers in the water, which there nearly always are, you're in the right place.\n\nThe beach is about eight hundred metres of sand, and it's the opposite of La Concha. La Concha, round the headland, is the calm, sheltered bay. Zurriola faces the open sea, with nothing to stop the waves. That's why it's a surf beach. There are surf schools giving lessons every day, and it hosts surfing championships.\n\nThe beach has been remodelled in recent decades, but its character hasn't changed. It belongs to the surfers.\n\nHave a look along the promenade, too. This is Gros, the neighbourhood behind the beach, and one of the liveliest parts of the city. The streets behind the beach are full of pintxo bars, and on a summer evening, the beach and the bars are where the young people of the city are.\n\nAnd here's what I find worth noticing. San Sebastián is a city of the Belle Époque, of queens and casinos and promenades. But here, a few metres from Moneo's modern glass, is another city altogether: wetsuits, boards and sand. Both are real. They just face different seas.\n\nStay for the sunset if you can. The sun goes down behind Monte Urgull, and the Kursaal's glass catches the last of the light. Then walk one street back for a pintxo at the Bodega Donostiarra."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 97,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3269217,
+      "centroidLongitude": -1.9729115,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+        "7794cb6f-dcbb-5417-8e8f-468eff16b35c",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825"
+      ],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Waterfront",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+      "createdAt": "2026-12-29",
+      "title": "María Cristina Bridge | Puente de María Cristina",
+      "shortDescription": "Four stone obelisks, each eighteen metres high, standing at the ends of a bridge. That's quite an entrance.",
+      "longDescription": "Four stone obelisks, each eighteen metres high, standing at the ends of a bridge. That's quite an entrance.\n\nThe bridge was opened in 1905. It's one of six bridges across the Urumea in the city, but it's the grand one, the one that was meant to impress.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-puente-de-maria-cristina_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-puente-de-maria-cristina_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-puente-de-maria-cristina_3.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "b266a8cc-8aa9-5899-bc64-34062337db3f",
+          "order": 0,
+          "title": "María Cristina Bridge | Puente de María Cristina",
+          "caption": "On the bridge, between the obelisks.",
+          "latitude": 43.3175432,
+          "longitude": -1.9782916,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-puente-de-maria-cristina.mp3",
+          "audioDurationSeconds": 94,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-puente-de-maria-cristina_hero.webp",
+          "transcriptText": "Four stone obelisks, each eighteen metres high, standing at the ends of a bridge. That's quite an entrance.\n\nThe Puente de María Cristina crosses the Urumea between the city centre and the Egia district, and you should be on it. At each end of the bridge stand two tall obelisks, four in all. If you're between them, you've arrived.\n\nThe bridge was opened in 1905. It's one of six bridges across the Urumea in the city, but it's the grand one, the one that was meant to impress.\n\nHave a look at the obelisks. They're eighteen metres tall, far bigger than any bridge needs. The bridge was named after the queen regent, María Cristina, whose summers made San Sebastián fashionable. She also gave her name to the hotel at the river's mouth.\n\nAnd look at where it is. The railway station is right beside it, at the Egia end. Visitors arriving by train in the summer season stepped out of the station and walked straight onto this bridge. It was their first sight of the city. So it was built like a triumphal gateway: monumental, a little theatrical, deliberately setting the tone.\n\nAnd here's the thing about it. The best way to understand a resort is to see how it greets you. San Sebastián greeted its visitors with obelisks and a queen's name, before they'd even seen the sea.\n\nStand in the middle of the bridge and look downstream. You'll see the river running towards the sea, past the Hotel María Cristina and the Kursaal, with the bridges lined up one after another. It's one of the best views along the river."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 94,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3175432,
+      "centroidLongitude": -1.9782916,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "7dc36531-590e-51e4-b57f-2d281dd11c37",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "087ece5f-6fbf-5526-93aa-d997629e81a6",
+        "72eb1a07-1494-5066-8387-e5709122ecbd"
+      ],
+      "primaryCategory": "architecture",
+      "tags": [
+        "Bridge",
+        "Architecture",
+        "History",
+        "Viewpoint",
+        "Free to Visit",
+        "Designed by a Master",
+        "Julio Zapata"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "7dc36531-590e-51e4-b57f-2d281dd11c37",
+      "createdAt": "2026-12-29",
+      "title": "Cristina Enea Park | Parque Cristina Enea",
+      "shortDescription": "A duke built himself a palace in a private park, and named the whole thing after his wife.",
+      "longDescription": "A duke built himself a palace in a private park, and named the whole thing after his wife.\n\nThis is the largest park in the city, and the most densely wooded. It was laid out as the private estate of the Duke of Mandas. In Basque, Enea means \"the house of\", so Cristina Enea is \"Cristina's house\". The Cristina in question was the duchess.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-cristina-enea_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-cristina-enea_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-cristina-enea_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-cristina-enea_4.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "3f7742fa-a940-5f5d-b3e9-efb441d3321d",
+          "order": 0,
+          "title": "Cristina Enea Park | Parque Cristina Enea",
+          "caption": "In the park, among the old trees near the duke's house.",
+          "latitude": 43.3143825,
+          "longitude": -1.9748597,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-cristina-enea.mp3",
+          "audioDurationSeconds": 93,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 80,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-cristina-enea_hero.webp",
+          "transcriptText": "A duke built himself a palace in a private park, and named the whole thing after his wife.\n\nCristina Enea park, on the east bank of the Urumea, in the Egia district. Around you are tall old trees, lawns and winding paths, a pond, and somewhere among them, a large old house. If you can't hear the traffic any more, you're in the right place.\n\nThis is the largest park in the city, and the most densely wooded. It was laid out as the private estate of the Duke of Mandas. In Basque, Enea means \"the house of\", so Cristina Enea is \"Cristina's house\". The Cristina in question was the duchess.\n\nAt the heart of the park is the duke's former palace. The estate later passed to the city, and in 2007 the whole park was restored. Today the Cristina Enea Foundation is based here, working on the environment, and it runs nature centres on Urgull and Ulía as well.\n\nHave a walk round. The paths were laid out to be wandered, not crossed, and the trees are big enough now to shut the city out completely.\n\nIf you ask me, this is the point. Most visitors to San Sebastián look at the sea. Almost nobody comes here. But this was a nineteenth-century nobleman's idea of paradise, and the city kept it whole. It's one of the most peaceful places in town, ten minutes from the station, and still not very well known.\n\nWhen you leave, walk out to the river and across the María Cristina bridge with its obelisks. Turn left and follow the river, and you'll reach the sea in about fifteen minutes."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 93,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3143825,
+      "centroidLongitude": -1.9748597,
+      "city": "San Sebastián",
+      "country": "Spain",
+      "relatedTourIds": [
+        "2a4f80c8-1e38-55c5-ae6a-d39e515b9825",
+        "491eb60d-8989-5a90-b6a1-5a530205108c",
+        "1f164183-9c3b-53c9-ba2e-cd5e051c8f61",
+        "406b153b-dbde-521f-9aad-936d3e5f38db",
+        "acf38e24-348b-5c0d-8d67-6bd8f721043a",
+        "921c1fc7-45a4-53ef-b2a1-f74a5e114195",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6"
+      ],
+      "primaryCategory": "natureAndParks",
+      "tags": [
+        "Park",
+        "Green Escape",
+        "History",
+        "Hidden Gem",
+        "Free to Visit"
+      ],
+      "priceUSD": 0
+    },
+    {
+      "id": "5d0f3046-53fc-5fb6-92c2-2068ade56ca6",
+      "createdAt": "2026-12-29",
+      "title": "Albaola Maritime Factory | Albaola Itsas Kultur Faktoria",
+      "shortDescription": "In 1565, a Basque whaling ship sank off the coast of Canada. Here, they've built it again.",
+      "longDescription": "In 1565, a Basque whaling ship sank off the coast of Canada. Here, they've built it again.\n\nThe ship is the San Juan. In the sixteenth century, Basque whalers sailed across the Atlantic every year to hunt whales off Labrador and Newfoundland. The San Juan sailed from this harbour, and in 1565 it sank in Red Bay, in Labrador. Four hundred years later, in 1978, its wreck was found. Parks Canada excavated it, led by Robert Grenier, after the historian Selma Huxley had tracked the ship down in the archives.",
+      "makerId": "75dc366f-4cf9-556c-8a65-4f305194a333",
+      "heroImageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-albaola_hero.webp",
+      "additionalImageURLs": [
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-albaola_2.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-albaola_3.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-albaola_4.webp",
+        "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-albaola_5.webp"
+      ],
+      "kind": "single",
+      "stops": [
+        {
+          "id": "2d59dbb6-625e-5c0d-952e-16b624a3cc20",
+          "order": 0,
+          "title": "Albaola Maritime Factory | Albaola Itsas Kultur Faktoria",
+          "caption": "On the waterfront at Pasai San Pedro, in front of the shipyard.",
+          "latitude": 43.3293334,
+          "longitude": -1.9258099,
+          "audioURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/audio/eas-albaola.mp3",
+          "audioDurationSeconds": 113,
+          "triggerMode": "geofenced",
+          "triggerRadiusMeters": 40,
+          "imageURL": "https://ehky2882.github.io/TRAVEL-GUIDED-TOUR/images/eas-albaola_hero.webp",
+          "transcriptText": "In 1565, a Basque whaling ship sank off the coast of Canada. Here, they've built it again.\n\nPasai San Pedro, on the waterfront of the harbour of Pasaia, just east of San Sebastián: this is the Albaola maritime factory. In front of you is a working shipyard on the water's edge. If you can see a wooden ship, or the timbers of one, you're in the right place.\n\nThe ship is the San Juan. In the sixteenth century, Basque whalers sailed across the Atlantic every year to hunt whales off Labrador and Newfoundland. The San Juan sailed from this harbour, and in 1565 it sank in Red Bay, in Labrador. Four hundred years later, in 1978, its wreck was found. Parks Canada excavated it, led by Robert Grenier, after the historian Selma Huxley had tracked the ship down in the archives.\n\nThe wreck taught archaeologists a great deal about how these ships were built. So, since 2014, Albaola has been rebuilding it here, as a full-size scientific replica, with the materials and techniques of the original. And you can watch them work.\n\nOn the seventh of November, 2025, after more than ten years of work, the new San Juan was launched into this harbour. It was christened with cider, not champagne. The masts and sails are being made here too, and the plan is to sail her to Canada in 2027, with a crew of about forty, living for two months much as sailors lived in the sixteenth century.\n\nThe interesting bit is this. The Basques were among the great seafarers of Europe, crossing the Atlantic to hunt whales for generations. Albaola isn't a museum about that. It's a working yard, bringing the skill back to life.\n\nWhen you leave, take the little ferry across the harbour to Pasai Donibane. It's an old fishing village strung along the water, and worth an hour of anyone's time."
+        }
+      ],
+      "introAudioURL": null,
+      "totalDurationSeconds": 113,
+      "walkingDistanceMeters": null,
+      "centroidLatitude": 43.3293334,
+      "centroidLongitude": -1.9258099,
+      "city": "Pasaia",
+      "country": "Spain",
+      "relatedTourIds": [
+        "11B4526D-530F-4792-B2A0-CBBB23065AA0",
+        "3cfc5c11-e731-5b0b-b6c3-3593695a6567",
+        "6ffc77ab-8e6e-5ebf-9ac6-32113f739673",
+        "bc2e63cb-3f93-5679-91df-eb04af38b8f6",
+        "e776f6a5-340f-544d-9435-399aa31c1ed6",
+        "00d8049c-5d23-56ce-a057-1ebe16e51a29",
+        "a6af8461-6f38-489f-a8d0-f05768ecf107",
+        "3352A793-95F0-4C16-B96B-3A7AFAB05CA3"
+      ],
+      "primaryCategory": "culturalHeritage",
+      "tags": [
+        "Venue",
+        "Maritime",
+        "Engineering",
         "History"
       ],
       "priceUSD": 0
@@ -333986,6 +336284,10 @@
       "centroidLongitude": -1.9847417,
       "city": "San Sebastián",
       "country": "Spain",
+      "relatedTourIds": [
+        "3204be1c-bb1f-56b5-8732-ce95b33e3c48",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [],
       "priceUSD": 0
@@ -334027,6 +336329,16 @@
       "centroidLongitude": -1.9855317,
       "city": "San Sebastián",
       "country": "Spain",
+      "relatedTourIds": [
+        "4c61cdf0-a20c-579a-9990-fdb7d23ee5e9",
+        "11be52e1-39cc-5334-a394-b0a7b9e061c9",
+        "b761203a-e7fd-5489-88ac-8f2c2dc87c37",
+        "7e1ae8ff-0bd3-5764-88cb-258013744aea",
+        "891999b2-8e8f-5e34-9ae7-81b56c4207a8",
+        "0ac2bcdc-b8a1-5c06-bcb8-e72409019353",
+        "0916ed49-9e2c-5285-9e85-69beae8be75e",
+        "41691dd1-c36a-5cf5-99d6-fc0a2c51208e"
+      ],
       "primaryCategory": "foodAndDrink",
       "tags": [],
       "priceUSD": 0
