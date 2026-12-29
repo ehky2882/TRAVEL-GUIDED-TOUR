@@ -442,6 +442,7 @@ let architectTags: Set<String> = [
     "Bill Bensley", "Vo Trong Nghia Architects", "85 Architecture", "TA Landscape Architecture", "Ammann & Whitney", "Delaval & Auclair",
     "Louis Berger Group",
     "Cottinelli Telmo", "Rogério de Azevedo", "Site Specific Arquitectura", "João Luís Carrilho da Graça",
+    "Charles Mewès", "Mecanismo", "Antonio Cortázar", "José de Goicoa", "Nieto Sobejano", "Jon and Naiara Montero", "Joaquín Montero", "Luis Peña Ganchegui", "Selden Wornum", "Manuel de Echave", "Ramón Cortázar", "Pedro Ignacio de Lizardi", "Francisco de Urcola", "Luis Elizalde", "Julio Zapata",
     "Alajos Hauszmann", "Endre Sebestyén", "Ármin Hegedűs", "Artúr Sebestyén", "Izidor Sterk",
 ]
 let validTags: Set<String> = placeTypeTags
