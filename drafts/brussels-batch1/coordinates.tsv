@@ -1,0 +1,53 @@
+category	slug	google_maps_name	lat	lng	address
+Stay	bru_01_mix_brussels	Mix Brussels Souverain	50.8030129	4.4262515	Boulevard du Souverain 25, Watermael-Boitsfort
+Stay	bru_02_hoxton	The Hoxton, Brussels	50.8557157	4.3632744	Victoria Tower, Square Victoria Régina 1, Saint-Josse-ten-Noode
+Stay	bru_03_jam_hotel	JAM Hotel Brussels	50.8270971	4.3553464	Chaussée de Charleroi 132, Saint-Gilles
+Stay	bru_04_astoria	Corinthia Grand Hotel Astoria Brussels	50.8511628	4.3650924	Rue Royale 103, Brussels
+Stay	bru_05_esperance	Hôtel Espérance	50.8527998	4.3552008	Rue du Finistère 1-3, Brussels
+Dine	bru_06_kline	Kline Brussels	50.8529271	4.3435556	Rue de Flandre 162, Brussels
+Dine	bru_07_barge	Barge	50.8569384	4.3469411	Boulevard d'Ypres 33, Brussels
+Dine	bru_08_humus_hortense	humus x hortense	50.8294938	4.3704224	Rue de Vergnies 2, Ixelles
+Dine	bru_09_le_tournant	Le Tournant	50.8357044	4.3696004	Chaussée de Wavre 168, Ixelles
+Dine	bru_10_nenu	Nénu	50.8342267	4.3548258	Rue Dejoncker 21, Saint-Gilles
+Dine	bru_11_fernand_obb	Fernand Obb Delicatessen Saint-Gilles	50.8260055	4.3474941	Rue de Tamines 27, Saint-Gilles
+Dine	bru_12_noordzee	Noordzee - Mer du Nord	50.8502933	4.3476576	Rue Sainte-Catherine 45, Brussels
+Dine	bru_13_taverne_du_passage	Taverne du Passage	50.8475999	4.3546018	Galerie de la Reine 30, Brussels
+Drink	bru_14_archiduc	L'Archiduc	50.8490508	4.3475546	Rue Antoine Dansaert 6, Brussels
+Drink	bru_15_fleur_papier_dore	La Fleur en Papier Doré	50.842895	4.3507398	Rue des Alexiens 55, Brussels
+Drink	bru_16_le_cirio	Le Cirio	50.8483055	4.3507131	Rue de la Bourse 18-20, Brussels
+Drink	bru_17_verschueren	Brasserie Verschueren	50.830211	4.3442467	Parvis de Saint-Gilles 11, Saint-Gilles
+Drink	bru_18_cantillon	Brasserie Cantillon Brewery & Museum	50.8415113	4.3356532	Rue Gheude 56, Anderlecht
+Drink	bru_19_brasserie_senne	Brasserie de la Senne	50.8677058	4.3489372	Drève Anna Boch 19-21, Tour & Taxis, Brussels
+Drink	bru_20_mok	MOK Coffee	50.8528793	4.3417987	Rue Antoine Dansaert 196, Brussels
+Drink	bru_21_lil_bouche	Lil' BOUCHE	50.8449026	4.3531218	Rue des Éperonniers 60-62, Brussels
+Shop	bru_22_rotor_dc	Rotor DC	50.8752558	4.4170367	Avenue de Bâle 3, Evere
+Shop	bru_23_peinture_fraiche	Peinture Fraîche	50.827906	4.3705945	Rue Lesbroussart 9, Ixelles
+Shop	bru_24_saint_martin_bookshop	Saint-Martin Bookshop	50.8527784	4.3453002	Rue de Flandre 114, Brussels
+Shop	bru_25_tropismes	Tropismes	50.8481864	4.3548706	Galerie des Princes 11, Brussels
+Shop	bru_26_stijl	Stijl	50.8504525	4.3457352	Rue Antoine Dansaert 74, Brussels
+Shop	bru_27_spazio_nobile	Spazio Nobile	50.8166757	4.3520825	Rue Franz Merjay 142 and 169, Ixelles
+Shop	bru_28_vieux_marche	Vieux Marché, Place du Jeu de Balle	50.8370477	4.34582	Place du Jeu de Balle, Marolles, Brussels
+Visit	bru_29_musee_horta	Musée Horta	50.8241396	4.3555171	Rue Américaine 27, Saint-Gilles
+Visit	bru_30_hotel_solvay	Hôtel Solvay	50.8263577	4.3654132	Avenue Louise 224, Brussels
+Visit	bru_31_hotel_van_eetvelde	Hôtel van Eetvelde	50.8472083	4.380497	Avenue Palmerston 4, Brussels
+Visit	bru_32_maison_hannon	Maison Hannon	50.8209031	4.3522043	Avenue de la Jonction 1, Saint-Gilles
+Visit	bru_33_maison_autrique	Maison Autrique	50.8632575	4.3731694	Chaussée de Haecht 266, Schaerbeek
+Visit	bru_34_kanal	Kanal - Centre Pompidou	50.8586734	4.3479138	Square Sainctelette 21, Brussels
+Visit	bru_35_villa_empain	Villa Empain	50.8075063	4.3843535	Avenue Franklin Roosevelt 67, Brussels
+Visit	bru_36_van_buuren	Museum & Gardens David and Alice van Buuren	50.8100523	4.3538278	Avenue Léo Errera 41, Uccle
+Visit	bru_37_wiels	Wiels	50.8243881	4.3257873	Avenue Van Volxem 354, Forest
+Visit	bru_38_bozar	Bozar - Centre for Fine Arts	50.8442559	4.3595536	Rue Ravenstein 23, Brussels
+Visit	bru_39_foodmet	Foodmet	50.8423011	4.329235	Rue Ropsy Chaudron 24, Anderlecht
+Observe	bru_40_stoclet	Stoclet Palace	50.8351107	4.4161112	Avenue de Tervueren 279-281, Woluwe-Saint-Pierre
+Observe	bru_41_cbr	CBR Building	50.7952199	4.4053365	Chaussée de la Hulpe 185, Watermael-Boitsfort
+Observe	bru_42_royale_belge	Royale Belge	50.8026912	4.4264837	Boulevard du Souverain 25, Watermael-Boitsfort
+Observe	bru_43_ing_marnix	ING Marnix	50.8398201	4.3654926	Avenue Marnix 24, Brussels
+Observe	bru_44_bnp_paribas_fortis	BNP Paribas Fortis Montagne du Parc	50.8449178	4.360095	Rue Montagne du Parc, Brussels
+Observe	bru_45_cite_administrative	Jardin de la Cité Administrative	50.8517443	4.363173	Boulevard Pachéco / Rue Royale, Brussels
+Observe	bru_46_ravenstein	Galerie Ravenstein	50.8447361	4.3585078	Between Rue Ravenstein and Cantersteen, Brussels
+Observe	bru_47_gare_maritime	Gare Maritime	50.8641378	4.3449312	Rue Picard 7-11, Tour & Taxis, Brussels
+Observe	bru_48_flagey	Flagey	50.826749	4.3728102	Place Sainte-Croix, Ixelles
+Observe	bru_49_saint_jean_baptiste	Église Saint-Jean-Baptiste	50.8570599	4.3404021	Parvis Saint-Jean-Baptiste, Molenbeek
+Observe	bru_50_logis_floreal	Le Logis-Floréal	50.8001886	4.4153366	Around Avenue Georges Benoidt 22 and Place des Trois Tilleuls, Watermael-Boitsfort
+Observe	bru_51_cite_moderne	Pl. des Coopérateurs (Cité Moderne)	50.8680321	4.3043239	Place des Coopérateurs, Berchem-Sainte-Agathe
+Observe	bru_52_alma	Alma	50.8498672	4.4533654	Place de l'Alma, Woluwe-Saint-Lambert
